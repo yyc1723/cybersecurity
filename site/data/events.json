@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:05:12+00:00",
+ "generated": "2026-11-29T01:17:30+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -2598,11 +2598,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
    "pts": [
-    "影響 Google Chrome 158.0.8127.88 前版本及多項元件，**可讓遠端攻擊者執行任意程式碼**。",
-    "CVSS 9.8，目前尚未遭利用；部分漏洞無須使用者互動與額外權限即可觸發，其餘需透過惡意網頁或互動。"
+    "同日公布 15 個漏洞，最高 CVSS 9.8。",
+    "In FuchsiaVideoOutputProvider of fuchsia_video_output_provider.cc, there is a possible use after free due to a race condition. This could le"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:AI 平台:2026-11-24",
@@ -3891,11 +3891,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99322",
    "pts": [
-    "影響 Linux 核心與 Synology 產品，涵蓋 SMB 緩衝區溢位、lockd 釋放後使用及 NFSD 等**多項核心漏洞**。",
-    "CVSS 達 9.8，目前尚未遭利用或用於勒索軟體，主要涉及網路檔案系統與虛擬化介面處理。"
+    "同日公布 20 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: SUNRPC: Do not credit control-record octets to the RPC stream svc_tcp_so"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:VMware:2026-11-19",

@@ -2959,15 +2959,15 @@
    "cvss": 9.8,
    "published": "2026-11-23T17:17:58+00:00",
    "first_seen": "2026-11-24T00:57:42+00:00",
-   "updated": "2026-11-25T23:43:32+00:00",
+   "updated": "2026-11-29T01:17:53+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
    "pts": [
-    "影響 Google Chrome 158.0.8127.88 前版本及多項元件，**可讓遠端攻擊者執行任意程式碼**。",
-    "CVSS 9.8，目前尚未遭利用；部分漏洞無須使用者互動與額外權限即可觸發，其餘需透過惡意網頁或互動。"
+    "同日公布 15 個漏洞，最高 CVSS 9.8。",
+    "In FuchsiaVideoOutputProvider of fuchsia_video_output_provider.cc, there is a possible use after free due to a race condition. This could le"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -2992,7 +2992,8 @@
      "In HandleRxPdu of channel.cc, there is a possible use after free due to the channel being destroyed while it is still processing a received frame. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
      "In LogicalLink::SignalError of logical_link.cc, there is a possible use after free due to an error callback that can synchronously destroy the link while its channels are still being iterated. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
      "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
-     "In Phase2SecureConnections::OnPeerPublicKey of phase_2_secure_connections.cc, there is a possible way to learn the passkey used during pairing due to an incomplete check for a reflected public key. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation."
+     "In Phase2SecureConnections::OnPeerPublicKey of phase_2_secure_connections.cc, there is a possible way to learn the passkey used during pairing due to an incomplete check for a reflected public key. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is needed for exploitation.",
+     "Improper input validation in Variations in Google Chrome prior to 158.0.8127.88 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)"
     ]
    }
   },
@@ -4799,15 +4800,15 @@
    "cvss": 9.8,
    "published": "2026-11-19T15:17:42+00:00",
    "first_seen": "2026-11-22T15:20:54+00:00",
-   "updated": "2026-11-27T20:03:25+00:00",
+   "updated": "2026-11-29T01:17:53+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99322",
    "pts": [
-    "影響 Linux 核心與 Synology 產品，涵蓋 SMB 緩衝區溢位、lockd 釋放後使用及 NFSD 等**多項核心漏洞**。",
-    "CVSS 達 9.8，目前尚未遭利用或用於勒索軟體，主要涉及網路檔案系統與虛擬化介面處理。"
+    "同日公布 20 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: SUNRPC: Do not credit control-record octets to the RPC stream svc_tcp_so"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4849,6 +4850,7 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: fix OOB read and cross-share confusion in ksmbd_validate_name_reconnect()\n\nksmbd_validate_name_reconnect() indexes\nab_pathname[share->path_sz + 1] without checking that the path is\nlonger than share->path_sz + 1 (d_path() fills the buffer from the\nend). A durable fp is not bound to its original share, so a client\ncan preserve a file from a short-path share and reconnect it on a\nlong-path share, making strcmp() read past the PATH_MAX buffer -\nwith a long enough share path this oopses the kernel, and on a\nmapped page it also gives a byte-equality oracle on adjacent heap\n(the reconnect succeeds exactly when the out-of-bounds string\nequals the requested name). A same-share variant with the durable\nfp at the share root reads 1 byte past the buffer\n(strlen(ab_pathname) == share->path_sz).\n\nCheck before comparing: the path must be longer than share->path_sz,\nit must start with share->path, and the next character must be '/'.\nThe share root itself is accepted only for an empty name.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nSUNRPC: fix oversized GSS proxy token copy\n\ngss_read_proxy_verf() allocates one page per token chunk, but it copies the\nentire linear head of an RPC request into in_token->pages[0]. A UDP datagram\ncan leave more than PAGE_SIZE bytes in the linear head, so a large\nRPCSEC_GSS INIT token overwrites following pages.\n\nCopy the linear head in page-sized chunks before switching to the request\npage array. The linear head itself can span multiple pages.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: hold MP_JOIN msk ref when cloning reqsk\n\nTCP request migration clones pending request sockets with\ninet_reqsk_clone().  For MPTCP MP_JOIN requests this byte-copies\nsubflow_req->msk, but the clone does not own a reference.\n\nThe original and cloned requests can consequently drop the same msk\nreference, leaving one request with a dangling pointer.  This manifests as\na KASAN slab-use-after-free in subflow_req_destructor():\n\n  BUG: KASAN: slab-use-after-free in subflow_req_destructor (net/mptcp/subflow.c:45)\n  Write of size 4 at addr ff1100010e008d40 by task swapper/0/0\n  CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Not tainted 7.2.0-rc5-00353-gc27e36054537 #10 PREEMPT(full)\n\n  Call Trace:\n   subflow_req_destructor (net/mptcp/subflow.c:45)\n   subflow_v4_req_destructor (net/mptcp/subflow.c:694)\n   __reqsk_free (net/ipv4/inet_connection_sock.c:906)\n   reqsk_timer_handler (include/net/request_sock.h:137 net/ipv4/inet_connection_sock.c:1147)\n\n  Allocated by task 10014:\n   sk_prot_alloc (net/core/sock.c:2246)\n   sk_clone (net/core/sock.c:2488)\n   mptcp_sk_clone_init (include/net/sock.h:1848 net/mptcp/protocol.c:3564)\n   subflow_syn_recv_sock (net/mptcp/subflow.c:883)\n   tcp_check_req (net/ipv4/tcp_minisocks.c:934)\n\n  Freed by task 0:\n   slab_free_after_rcu_debug (include/linux/kasan.h:235 mm/slub.c:2677 mm/slub.c:6439)\n   rcu_core (kernel/rcu/tree.c:2645 kernel/rcu/tree.c:2897)\n\n  Last potentially related work creation:\n   kmem_cache_free (mm/slub.c:2638 mm/slub.c:6377 mm/slub.c:6504)\n   __sk_destruct (net/core/sock.c:2289 net/core/sock.c:2391)\n   sk_destruct (net/core/sock.c:2419)\n   __sk_free (net/core/sock.c:2430)\n   sk_free (net/core/sock.c:2441)\n   mptcp_close (include/net/sock.h:2020 net/mptcp/protocol.c:3399)\n   inet_release (net/ipv4/af_inet.c:442)\n\n  The buggy address belongs to the cache MPTCP of size 2968\n  The buggy address is 128 bytes inside a freed 2968-byte region\n\nA non-NULL subflow_req->msk means that the request owns one reference. The\nthird ACK can concurrently transfer the original request reference to the\nchild and release it, so taking an unconditional hold on the copied pointer\nis unsafe.\n\nMPTCP sockets use SLAB_TYPESAFE_BY_RCU and all current inet_reqsk_clone()\ncallers run in an RCU read-side critical section. Document and\nlockdep-check that calling-context requirement.  Read the pointer from the\noriginal request and acquire a reference only if it is still live.  Use\nrefcount_inc_not_zero_acquire() so the subsequent ownership validation\ncannot be reordered before the try-get, then re-read the original request\nto verify that it still owns the same msk. If either check fails, clear the\nclone pointer; otherwise its normal destructor balances the new reference.\nMark the ownership-transfer store with WRITE_ONCE() to match the lockless\nreads.\n\nThe following patch completes the clone fixup for MP_CAPABLE token\nownership. Both patches carry the same Fixes tag and are required for\nstable backports.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that follows.\nnfsd4_encode_operation() returns without running\nnfsd4_encode_sequence(), so cstate.data_offset stays zero. It leaves\nop->status at nfs_ok as well, so the COMPOUND is treated as having\nsucceeded.\n\nnfsd4_store_cache_entry() declines to cache a lone SEQUENCE that\nreturned an error. That test reads the status the operation\nreported, so it passes here. The copy starts at offset zero and\ntakes the whole reply, RPC and COMPOUND headers included, into the\nzero-length sl_data[]. The COMPOUND tag is copied along with it, so\nthe client picks most of the bytes written past the end of the slot:\n\n  BUG: KASAN: slab-out-of-bounds in read_bytes_from_xdr_buf+0x1bc/0x390\n  Write of size 80 at addr ffff888003a549cd by task kunit_try_catch/24\n   __asan_memcpy+0x38/0x60\n   read_bytes_from_xdr_buf+0x1bc/0x390\n   nfsd4_sequence_done+0x5b0/0x810\n   nfs4svc_encode_compoundres+0x1bf/0x240\n\nCheck that the fixed-size SEQUENCE result, plus room for a following\noperation's error status, fits the negotiated limit before narrowing\nthe buffer and consuming the slot seqid. The slot and its reply\ncache are left unchanged, as RFC 8881 Section 2.10.6.1.2 requires of\nan error returned from SEQUENCE.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that follows.\nnfsd4_encode_operation() returns without running\nnfsd4_encode_sequence(), so cstate.data_offset stays zero. It leaves\nop->status at nfs_ok as well, so the COMPOUND is treated as having\nsucceeded.\n\nnfsd4_store_cache_entry() declines to cache a lone SEQUENCE that\nreturned an error. That test reads the status the operation\nreported, so it passes here. The copy starts at offset zero and\ntakes the whole reply, RPC and COMPOUND headers included, into the\nzero-length sl_data[]. The COMPOUND tag is copied along with it, so\nthe client picks most of the bytes written past the end of the slot:\n\n  BUG: KASAN: slab-out-of-bounds in read_bytes_from_xdr_buf+0x1bc/0x390\n  Write of size 80 at addr ffff888003a549cd by task kunit_try_catch/24\n   __asan_memcpy+0x38/0x60\n   read_bytes_from_xdr_buf+0x1bc/0x390\n   nfsd4_sequence_done+0x5b0/0x810\n   nfs4svc_encode_compoundres+0x1bf/0x240\n\nCheck that the fixed-size SEQUENCE result, plus room for a following\noperation's error status, fits the negotiated limit before narrowing\nthe buffer and consuming the slot seqid. The slot and its reply\ncache are left unchanged, as RFC 8881 Section 2.10.6.1.2 requires of\nan error returned from SEQUENCE."
     ]
    }
@@ -23107,10 +23109,14 @@
   "CVE-2026-138256": [],
   "CVE-2026-138293": [],
   "CVE-2026-126804": [],
-  "CVE-2026-136453": []
+  "CVE-2026-136453": [],
+  "CVE-2026-138082": [],
+  "CVE-2026-138090": [],
+  "CVE-2026-138091": [],
+  "CVE-2026-138099": []
  },
- "nvd_last": "2026-11-28T20:05:12+00:00",
- "kev_last": "2026-11-28T20:05:12+00:00",
+ "nvd_last": "2026-11-29T01:17:30+00:00",
+ "kev_last": "2026-11-29T01:17:30+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
