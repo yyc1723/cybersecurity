@@ -4,16 +4,8 @@
   "2026-Nov"
  ],
  "todo": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
-   {
-    "title": "AI 平台授權與資源耗盡漏洞",
-    "desc": "CVSS 達 9.3，目前尚未發現遭利用或用於勒索軟體，部分漏洞無須驗證即可遠端觸發。"
-   },
-   {
-    "title": "VMware ESX 重大漏洞",
-    "desc": "VMware ESX 9.1.x.x 需更新至 ESXi-9.1.2.0-25946735。"
-   },
    {
     "title": "其他：萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩",
     "desc": "在11月27日晚間，臺灣連鎖量販超市萬家福的會員收到電子郵件通知，當中說明近日其委外廠商發現網購系統遭到攻擊，經初步調查，部分會員及訂單資料可能遭不當擷取，已立即阻擋異常存取來源、"
@@ -29,6 +21,14 @@
    {
     "title": "其他：假求職測驗暗藏惡意NuGet套件，駭客藉開發人員應徵流程散布惡意軟體",
     "desc": "資安公司Socket發現針對.NET開發人員的惡意程式散布活動，攻擊者偽造求職技術測驗，誘使應徵者下載GitHub專案，並使用Visual Studio建置、執行程式，進而利用惡意"
+   },
+   {
+    "title": "其他：北韓駭客從事供應鏈攻擊PolinRider，污染逾375個GitHub儲存",
+    "desc": "資安公司SafeDep於11月24日揭露，北韓駭客從事名為PolinRider的惡意軟體攻擊活動近期出現變化，開始將攻擊範圍擴大至Python專案，駭客透過竄改GitHub儲存庫，"
+   },
+   {
+    "title": "其他：SYS010竊資攻擊濫用瀏覽器管理功能，可攔讀並刪除Gmail與Outlo",
+    "desc": "資安業者Bitdefender揭露新一波鎖定Meta企業帳號的SYS010攻擊活動，駭客透過Meta廣告誘導使用者下載免費動態桌布軟體，並濫用瀏覽器的企業管理功能，在Chrome、"
    }
   ],
   "ai": false
@@ -2993,11 +2993,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
    "pts": [
-    "同日公布 15 個漏洞，最高 CVSS 9.8。",
-    "In FuchsiaVideoOutputProvider of fuchsia_video_output_provider.cc, there is a possible use after free due to a race condition. This could le"
+    "影響 Chrome（含 158.0.8127.88 前版本），因釋放後使用與輸入驗證不當，**可遠端執行程式碼**與沙箱逃逸。",
+    "含 10 項漏洞（CVSS 9.8），目前尚無遭利用或勒索軟體利用紀錄，部分無須額外權限或使用者互動即可觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4796,7 +4796,7 @@
   {
    "id": "grp:Linux:2026-11-19",
    "kind": "group",
-   "title": "Linux 核心溢位與記憶體漏洞",
+   "title": "Linux 核心溢位等漏洞",
    "sub": "20 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -4834,11 +4834,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99322",
    "pts": [
-    "同日公布 20 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: SUNRPC: Do not credit control-record octets to the RPC stream svc_tcp_so"
+    "影響 Linux 與 Synology，**包含 SMB 緩衝區溢位與 lockd 釋放後使用**，及 NFSD 等元件異常。",
+    "含 10 項漏洞（CVSS 9.8），目前尚無遭利用或勒索軟體利用紀錄，涉及網路檔案協定與虛擬化驅動等元件。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -23150,10 +23150,34 @@
   "CVE-2026-138199": [],
   "CVE-2026-138201": [],
   "CVE-2026-138345": [],
-  "CVE-2026-138341": []
+  "CVE-2026-138341": [],
+  "CVE-2026-138223": [],
+  "CVE-2026-138286": [],
+  "CVE-2026-138225": [],
+  "CVE-2026-138226": [],
+  "CVE-2026-138227": [],
+  "CVE-2026-138274": [],
+  "CVE-2026-138278": [],
+  "CVE-2026-138279": [],
+  "CVE-2026-138280": [],
+  "CVE-2017-20292": [],
+  "CVE-2026-138287": [],
+  "CVE-2026-138288": [],
+  "CVE-2026-138290": [],
+  "CVE-2026-138378": [],
+  "CVE-2026-138289": [],
+  "CVE-2026-138374": [],
+  "CVE-2026-138282": [],
+  "CVE-2026-138284": [],
+  "CVE-2026-138285": [],
+  "CVE-2026-138408": [],
+  "CVE-2026-138377": [],
+  "CVE-2026-138376": [],
+  "CVE-2026-138382": [],
+  "CVE-2015-20131": []
  },
- "nvd_last": "2026-11-29T10:25:34+00:00",
- "kev_last": "2026-11-29T10:25:34+00:00",
+ "nvd_last": "2026-11-29T19:15:17+00:00",
+ "kev_last": "2026-11-29T19:15:17+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -23201,6 +23225,7 @@
   "tw:b569ca38fe47",
   "tw:005c6562d9cd",
   "tw:431f884804a9",
-  "tw:7f3397a6c647"
+  "tw:7f3397a6c647",
+  "tw:71a2248c364b"
  ]
 }
