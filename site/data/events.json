@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:06:09+00:00",
+ "generated": "2026-12-01T19:18:33+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,11 +324,19 @@
   }
  ],
  "todo": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
    {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "升級至 0.115.0 以上（依原文擷取）"
+   },
+   {
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds"
+   },
+   {
+    "title": "Apache 多個高風險漏洞",
+    "desc": "升級至 6.13.0、7.5.0 以上（依原文擷取）"
    },
    {
     "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
@@ -341,14 +349,6 @@
    {
     "title": "其他：安心會員資料遭未經授權存取，確認信用卡及身分證字號未受影響",
     "desc": "經營摩斯漢堡的連鎖餐飲服務公司的連鎖餐飲集團安心（1259）於11月27日，在股市公開資訊觀測站發布重大訊息，揭露會員資料外洩事件。公司近期偵測到異常惡意網路攻擊，導致會員資料遭到"
-   },
-   {
-    "title": "其他：【資安日報】11月30日，New Balance第三方服務廠商遭入侵，37",
-    "desc": "本日新聞焦點 ● New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響 ● 假求職測驗暗藏惡意NuGet套件，駭客藉應徵流程散布惡意軟體 ● 微軟提醒Window"
-   },
-   {
-    "title": "其他：Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未",
-    "desc": "Google所屬的資安團隊Mandiant揭露，ASP.NET防跨網站請求偽造（CSRF）函式庫Idunno.AntiCsrf存在重大漏洞CVE-2026-131914，CVSS "
    }
   ],
   "ai": false
@@ -361,6 +361,331 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:19a9bebb5ea0",
+   "kind": "news",
+   "title": "樹莓派不再預載瀏覽器，Raspberry Pi OS安裝映像檔改為每日更新",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180934",
+   "pts": [
+    "樹莓派調整以Debian為基礎的Linux作業系統Raspberry Pi OS發布方式，將官方下載的安裝映像檔從過去每隔數月更新一次，改為每日更新，讓使用者安裝系統時就能取得最近幾天發布的修補程式與錯誤修正。此外，官方不再預先安裝Chromium與Firefox，改由使用者在首次開機時選擇安裝其中"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:112f58234167",
+   "kind": "news",
+   "title": "60場機關資安稽核揭露四大面向六大缺失，物聯網安全設定問題最普遍",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180935",
+   "pts": [
+    "數位發展部資通安全署2026年完成60場《資通安全管理法》納管機關資安稽核，涵蓋公務機關及特定非公務機關總計60個。資安署從稽核結果整理出策略面、管理面、技術面及工控面四大面向，共六項常見缺失。 其中，物聯網設備未落實安全性設定的比例最高，達受稽機關數的100％；營運持續計畫演練流於技術測試，以及委"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:416408f77671",
+   "kind": "news",
+   "title": "React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180932",
+   "pts": [
+    "一年前揭露的React Server Components（RSC）CVSS滿分的重大漏洞React2Shell（CVE-2025-55182），近期成為AI自動化攻擊利用的標的。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:560f48fe4efd",
+   "kind": "news",
+   "title": "研究人員揭露Cacti零時差漏洞4HTTP2Shell，攻擊者僅需發送4個HTTP請求就有機會觸發",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180928",
+   "pts": [
+    "開源網路監控工具Cacti傳出零時差漏洞，研究人員ek0ms savi0r於11月26日在GitHub公開名為4HTTP2Shell（最初稱作4HTTP2Root，目前尚未登記CVE編號）的漏洞細節，展示如何利用Cacti訪客帳號權限不足的檢查機制，串連SQL注入及Poller命令執行，僅需4個HT"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:af925a7727be",
+   "kind": "news",
+   "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180920",
+   "pts": [
+    "本日新聞焦點 ● 中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取 ● 研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響 ● 迪卡儂外部服務商遭入侵，逾13.7萬筆客戶電子郵件地址外洩"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:61b81d63cb03",
+   "kind": "news",
+   "title": "加拿大網域名稱註冊商easyDNS遭駭，客戶個資與AWS存取金鑰外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180919",
+   "pts": [
+    "加拿大網域名稱註冊商及DNS服務商easyDNS證實發生資料外洩事件，該公司於11月26日先行發出緊急通知，表示發現用戶存放於控制臺、供easyRoute53整合使用的AWS存取金鑰遭未授權存取，懷疑不只一組金鑰受影響，並暫停該整合服務，要求用戶立即輪替金鑰。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a265e9e30343",
+   "kind": "news",
+   "title": "美國CISA警告Rejetto HFS、TYPO3 CMS漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:19:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180918",
+   "pts": [
+    "11月30日美國網路安全與基礎設施安全局（CISA）宣布，將兩個已遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響檔案伺服器Rejetto HTTP File Server（HFS），以及內容管理系統TYPO3 CMS，漏洞編號是CVE-2026-61500與CVE-2026-125160，"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f70dda94db9d",
+   "kind": "news",
+   "title": "新光人壽電子保單下載系統遭未經授權存取",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180917",
+   "pts": [
+    "台新新光金控（2887）於11月30日晚間，於股市公開資訊觀測站發布重大訊息，表示子公司新光人壽發生資安事件，電子保單下載系統遭未經授權存取。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7804b44e3b72",
+   "kind": "news",
+   "title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180916",
+   "pts": [
+    "11月30日晚間紡織公司新紡（1419）於股市公開資訊觀測站發布重大訊息，該公司委外電商平臺服務廠商伊比薩近期發現異常資料存取情形，初步確認事件涉及部分新紡客戶個人資料及交易記錄，但不包括會員帳號密碼、完整信用卡號，以及其他付款資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:dc83952e938f",
+   "kind": "news",
+   "title": "雲端服務平臺pCloud密碼管理器遭網路攻擊，部分使用者電子郵件地址外洩並出現異常登入",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180914",
+   "pts": [
+    "瑞士雲端服務商pCloud證實其所屬密碼管理器pCloud Pass近期遭到網路攻擊，部分使用者的電子郵件地址外洩，攻擊者並曾發動登入嘗試。事件起因是多名使用者在Reddit論壇回報收到不明裝置的連線通知，裝置名稱為「pd」，來源IP位址則屬於pCloud在盧森堡的網路基礎設施，部分使用者表示即使啟"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5d059788ae21",
+   "kind": "news",
+   "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180913",
+   "pts": [
+    "11月30日生技保健食品公司葡萄王（1707）於股市公開資訊觀測站發布重大訊息，子公司葡眾企業偵測到內部企業流程管理系統（BPM）遭異常網路攻擊，部分會員資料遭未經授權存取。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c68de4ac4ef9",
+   "kind": "news",
+   "title": "迪卡儂外部服務商遭入侵，逾13.7萬筆客戶電子郵件地址外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180912",
+   "pts": [
+    "法國體育用品零售商迪卡儂（Decathlon）發生資料外洩事件，該公司於11月23日向法國媒體證實，攻擊者於11月22日有未經授權存取一家外部服務供應商持有的客戶個資，影響部分透過法國官網decathlon.fr購物的消費者。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f0c455b0aaa9",
+   "kind": "news",
+   "title": "中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T19:19:49+00:00",
+   "first_seen": "2026-12-01T19:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180911",
+   "pts": [
+    "11月30日電信公司中華電信（2412）於股市公開資訊觀測站發布重大訊息，該公司透過主動監測，發現旗下非屬關鍵基礎設施的系統遭外部駭客利用AI發動攻擊，經委託第三方資安專業機構進行鑑識調查，初步評估約有4.6萬筆過往年度的抽獎及贈獎資料疑似遭未授權存取，可能涉及民眾姓名、身分證字號及聯絡電話。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-138252",
+   "kind": "cve",
+   "title": "Windows Server 遠端執行漏洞",
+   "sub": "CVE-2026-138252 · CVSS 7.7",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [
+    "CVE-2026-138252"
+   ],
+   "cvss": 7.7,
+   "published": "2026-12-01T11:18:55+00:00",
+   "first_seen": "2026-12-01T19:19:46+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138252",
+   "pts": [
+    "影響 Windows Server，可藉 NTFS 替代資料流標記繞過副檔名檢查，存入 PHP 檔至網頁路徑並**遠端執行程式碼**。",
+    "目前尚未遭利用，需具上傳外掛權限（預設限已驗證前端使用者）；若清除 allowedFrontendGroups 則無需驗證。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:11713c271e88",
    "kind": "news",
@@ -432,6 +757,70 @@
     "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operato"
    ],
    "fix": "升級至 0.115.0 以上（依原文擷取）",
+   "ai": false
+  },
+  {
+   "id": "grp:Linux:2026-11-30",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "39 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-100026",
+    "CVE-2026-100046",
+    "CVE-2026-100051",
+    "CVE-2026-100099",
+    "CVE-2026-100100",
+    "CVE-2026-138816",
+    "CVE-2026-138839",
+    "CVE-2026-138852",
+    "CVE-2026-138871",
+    "CVE-2026-139082",
+    "CVE-2026-139103",
+    "CVE-2026-139112",
+    "CVE-2026-139113",
+    "CVE-2026-139115",
+    "CVE-2026-139120",
+    "CVE-2026-139121",
+    "CVE-2026-139133",
+    "CVE-2026-139150",
+    "CVE-2026-139159",
+    "CVE-2026-139240",
+    "CVE-2026-139281",
+    "CVE-2026-139293",
+    "CVE-2026-139316",
+    "CVE-2026-139326",
+    "CVE-2026-139377",
+    "CVE-2026-139768",
+    "CVE-2026-99852",
+    "CVE-2026-99854",
+    "CVE-2026-99858",
+    "CVE-2026-99889",
+    "CVE-2026-99890",
+    "CVE-2026-99891",
+    "CVE-2026-99894",
+    "CVE-2026-99895",
+    "CVE-2026-99896",
+    "CVE-2026-99900",
+    "CVE-2026-99901",
+    "CVE-2026-99902",
+    "CVE-2026-99903"
+   ],
+   "cvss": 9.8,
+   "published": "2026-11-30T14:17:18+00:00",
+   "first_seen": "2026-12-01T19:19:46+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
+   "pts": [
+    "同日公布 39 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the la"
+   ],
+   "fix": "",
    "ai": false
   },
   {
@@ -1865,6 +2254,31 @@
    "pts": [
     "同日公布 2 個漏洞，最高 CVSS 8.7。",
     "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval becau"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-99805",
+   "kind": "cve",
+   "title": "Linux 核心 漏洞 CVE-2026-99805",
+   "sub": "CVE-2026-99805 · CVSS 8.4",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-99805"
+   ],
+   "cvss": 8.4,
+   "published": "2026-11-25T19:17:43+00:00",
+   "first_seen": "2026-12-01T19:19:46+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99805",
+   "pts": [
+    "In the Linux kernel, the following vulnerability has been resolved: net: limit priority VLAN untag depth The priority VLAN receive path can "
    ],
    "fix": "",
    "ai": false
@@ -4934,11 +5348,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127222",
    "pts": [
-    "影響 Dialoqbase、Zyrabit Platform、SGLang 與 Obot 指定版本，**可致未授權存取或竊取權杖**。",
-    "最高 CVSS 9.8，部分端點無須驗證即可經網路觸及；目前尚未發現遭實際或勒索軟體利用。"
+    "同日公布 4 個漏洞，最高 CVSS 9.8。",
+    "Dialoqbase is an application for creating chatbots. Prior to 1.11.5, the unauthenticated GET /api/v1/view/* route in server/src/routes/api/v"
    ],
-   "fix": "Dialoqbase 升至 1.11.5、Zyrabit Platform 升至 2.4.4、Obot 升至 0.27.0；SGLang 套用 commit 7b5fb39。",
-   "ai": true
+   "fix": "升級至 1.11.5 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "grp:nginx:2026-11-19",
@@ -9103,8 +9517,8 @@
    "id": "grp:Windows Server:2026-11-11",
    "kind": "group",
    "title": "Audition 提權與執行漏洞",
-   "sub": "10 個 CVE · 最高 CVSS 8.8",
-   "sev": "high",
+   "sub": "31 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -9120,9 +9534,30 @@
     "CVE-2026-113562",
     "CVE-2026-113563",
     "CVE-2026-113565",
-    "CVE-2026-113567"
+    "CVE-2026-113567",
+    "CVE-2026-121349",
+    "CVE-2026-121350",
+    "CVE-2026-121351",
+    "CVE-2026-121352",
+    "CVE-2026-121353",
+    "CVE-2026-121354",
+    "CVE-2026-121355",
+    "CVE-2026-121356",
+    "CVE-2026-121887",
+    "CVE-2026-121889",
+    "CVE-2026-121890",
+    "CVE-2026-121892",
+    "CVE-2026-121894",
+    "CVE-2026-121896",
+    "CVE-2026-121898",
+    "CVE-2026-121900",
+    "CVE-2026-121902",
+    "CVE-2026-121904",
+    "CVE-2026-121906",
+    "CVE-2026-121908",
+    "CVE-2026-121913"
    ],
-   "cvss": 8.8,
+   "cvss": 10.0,
    "published": "2026-11-10T21:18:48+00:00",
    "first_seen": "2026-11-14T06:31:50+00:00",
    "src": "NVD",
@@ -9132,7 +9567,7 @@
     "目前尚未遭利用，CVSS 8.8；低權限攻擊者可免互動提權，執行程式碼須誘使開啟惡意檔案。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-102166",
