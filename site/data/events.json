@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:37:16+00:00",
+ "generated": "2026-12-01T02:06:09+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,19 +324,11 @@
   }
  ],
  "todo": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
    {
-    "title": "其他：萬家福網購系統遭攻擊，會員及訂單資料恐外洩，目前未發現金融資料外洩",
-    "desc": "在11月27日晚間，臺灣連鎖量販超市萬家福的會員收到電子郵件通知，當中說明近日其委外廠商發現網購系統遭到攻擊，經初步調查，部分會員及訂單資料可能遭不當擷取，已立即阻擋異常存取來源、"
-   },
-   {
-    "title": "AI 平台：Kestra 反射型 XSS 漏洞",
-    "desc": "CVSS 為 8.7，目前尚未遭利用，未驗證攻擊者可誘使已登入使用者點擊特製連結以執行 JavaScript。"
-   },
-   {
-    "title": "其他：Google行事曆邀請暗藏釣魚攻擊，多因子驗證仍難防帳號劫持",
-    "desc": "資安廠商Material Security於2026年10月28日公布Operation CloudFire調查結果，指出攻擊者自2026年8月中旬起，利用Google Calen"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "升級至 0.115.0 以上（依原文擷取）"
    },
    {
     "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
@@ -349,6 +341,14 @@
    {
     "title": "其他：安心會員資料遭未經授權存取，確認信用卡及身分證字號未受影響",
     "desc": "經營摩斯漢堡的連鎖餐飲服務公司的連鎖餐飲集團安心（1259）於11月27日，在股市公開資訊觀測站發布重大訊息，揭露會員資料外洩事件。公司近期偵測到異常惡意網路攻擊，導致會員資料遭到"
+   },
+   {
+    "title": "其他：【資安日報】11月30日，New Balance第三方服務廠商遭入侵，37",
+    "desc": "本日新聞焦點 ● New Balance第三方服務廠商遭入侵，374萬筆會員個資恐受影響 ● 假求職測驗暗藏惡意NuGet套件，駭客藉應徵流程散布惡意軟體 ● 微軟提醒Window"
+   },
+   {
+    "title": "其他：Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未",
+    "desc": "Google所屬的資安團隊Mandiant揭露，ASP.NET防跨網站請求偽造（CSRF）函式庫Idunno.AntiCsrf存在重大漏洞CVE-2026-131914，CVSS "
    }
   ],
   "ai": false
@@ -361,6 +361,107 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:11713c271e88",
+   "kind": "news",
+   "title": "工具整合不易、資安事件偵測不彰成為企業運用威脅情資的主要挑戰",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T02:11:56+00:00",
+   "first_seen": "2026-12-01T02:11:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180892",
+   "pts": [
+    "威脅情資業者Recorded Future近期調查企業如何運用威脅情資，發現企業對現有威脅情資供應商最不滿的地方，包括產品難以與既有資安工具及工作流程整合、原本應能藉由情資偵測到的資安事件卻未能發現或是發現得太晚，以及情資內容過於籠統。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:73d612c49bc3",
+   "kind": "news",
+   "title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-01T02:11:56+00:00",
+   "first_seen": "2026-12-01T02:11:56+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180867",
+   "pts": [
+    "美國加州大學柏克萊分校長期網路安全中心（CLTC）11月發布研究報告指出，現階段AI對網路犯罪的主要影響，並非催生全新的攻擊手法，而是讓既有的詐騙及身分冒用手法更容易執行、成本更低，偽造的訊息及影音也更具說服力。犯罪者可利用AI冒用企業主管身分，誘使員工在尚未充分查證的情況下匯款或授予系統存取權限。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:AI 平台:2026-12-01",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-137180",
+    "CVE-2026-93329"
+   ],
+   "cvss": 9.9,
+   "published": "2026-11-30T18:18:37+00:00",
+   "first_seen": "2026-12-01T02:11:54+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.9。",
+    "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operato"
+   ],
+   "fix": "升級至 0.115.0 以上（依原文擷取）",
+   "ai": false
+  },
+  {
+   "id": "grp:Apache:2026-11-30",
+   "kind": "group",
+   "title": "Apache 多個高風險漏洞",
+   "sub": "3 個 CVE · 最高 CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-133637",
+    "CVE-2026-133640",
+    "CVE-2026-133641"
+   ],
+   "cvss": 8.8,
+   "published": "2026-11-30T12:18:02+00:00",
+   "first_seen": "2026-12-01T02:11:54+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
+   "pts": [
+    "同日公布 3 個漏洞，最高 CVSS 8.8。",
+    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
+   ],
+   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
+   "ai": false
+  },
   {
    "id": "tw:f406287fa3fd",
    "kind": "news",
@@ -1375,11 +1476,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137543",
    "pts": [
-    "影響 LaraDashboard(1.5.2)、LMDeploy 與 Vertex AI 舊版，**可致未授權存取、SSRF 或記憶體耗盡**。",
-    "CVSS 達 9.3，目前尚未發現遭利用或用於勒索軟體，部分漏洞無須驗證即可遠端觸發。"
+    "同日公布 3 個漏洞，最高 CVSS 9.3。",
+    "LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services b"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:VMware:2026-11-26",
@@ -1404,11 +1505,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
    "pts": [
-    "影響 VMware ESX 9.0.x.x、9.1.x.x、Workstation 與 Fusion，**存在越界寫入、釋放後使用與溢位漏洞**。",
-    "目前尚未遭利用，包含 CVE-2026-123910 至 123913 共 4 個漏洞，最高 CVSS 評分達 9.8。"
+    "同日公布 4 個漏洞，最高 CVSS 9.8。",
+    "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in "
    ],
-   "fix": "VMware ESX 9.1.x.x 需更新至 ESXi-9.1.2.0-25946735。",
-   "ai": true
+   "fix": "升級至 5.2.5 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "tw:a971f19318cd",
@@ -1735,11 +1836,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123680",
    "pts": [
-    "影響 StellarOne（含 5.0.3232 前版本），更新與上傳驗證不當，**可致 root 權限執行或端點寫檔**。",
-    "涵蓋 CVE-2026-123680、CVE-2026-123687（CVSS 8.6），目前尚未遭利用，須管理員權限方可利用。"
+    "同日公布 2 個漏洞，最高 CVSS 8.6。",
+    "An authenticated remote code execution vulnerability exists in the firmware update functionality of StellarOne. An attacker with admin privi"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:AI 平台:2026-11-26",
@@ -1762,11 +1863,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137056",
    "pts": [
-    "影響 DeepSeek-Reasonix 2.53.0 前與 LibreChat 0.7.3 至 0.8.9 前，可執行指令或使伺服器當機。",
-    "CVE-2026-137056、CVE-2026-137586（CVSS 8.7）尚未遭利用；**LibreChat 無須驗證即可觸發**。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval becau"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:SQL Server:2026-11-26",
@@ -2312,11 +2413,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132264",
    "pts": [
-    "影響 AutoGPT 0.11.0 前多個版本，可能導致**工作流程遭接管、MCP 憑證外洩及記憶體耗盡**。",
-    "CVSS 9.1，目前尚未遭利用；攻擊者可透過網路存取 API、帳號或誘使執行共用代理觸發。"
+    "同日公布 4 個漏洞，最高 CVSS 9.1。",
+    "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1"
    ],
-   "fix": "",
-   "ai": true
+   "fix": "升級至 0.11.0 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "CVE-2026-82169",
@@ -2943,11 +3044,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
    "pts": [
-    "影響 Chrome（含 158.0.8127.88 前版本），因釋放後使用與輸入驗證不當，**可遠端執行程式碼**與沙箱逃逸。",
-    "含 10 項漏洞（CVSS 9.8），目前尚無遭利用或勒索軟體利用紀錄，部分無須額外權限或使用者互動即可觸發。"
+    "同日公布 15 個漏洞，最高 CVSS 9.8。",
+    "In FuchsiaVideoOutputProvider of fuchsia_video_output_provider.cc, there is a possible use after free due to a race condition. This could le"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:AI 平台:2026-11-24",
@@ -3835,11 +3936,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99586",
    "pts": [
-    "影響 Linux 核心 ceph、mptcp、net、xfs、smb/server、iommu/virtio 與 batman-adv 等子系統。",
-    "含資料長度未設上限與引用計數異常等 10 個 CVE，**CVSS 最高達 9.8**；目前尚未發現遭利用。"
+    "同日公布 11 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: ceph: clamp the inline data length in ceph_fill_inline_data() The MDS de"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:195ea95bb6de",
