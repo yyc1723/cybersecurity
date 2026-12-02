@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:18:33+00:00",
+ "generated": "2026-12-02T16:07:40+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
    {
     "title": "AI 平台 多個高風險漏洞",
@@ -335,20 +335,20 @@
     "desc": "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds"
    },
    {
-    "title": "Apache 多個高風險漏洞",
-    "desc": "升級至 6.13.0、7.5.0 以上（依原文擷取）"
+    "title": "Chrome 漏洞 CVE-2026-58896",
+    "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission "
    },
    {
-    "title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
-    "desc": "資安公司OpenSec揭露存在於Linux核心的重大漏洞NFS2Root，此弱點存在於網路檔案系統（NFS）伺服器元件nfsd，攻擊者只要能連線至目標伺服器的TCP 2049連接埠"
+    "title": "憑證/CA：憑證機構 漏洞 CVE-2026-118856",
+    "desc": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certifica"
    },
    {
-    "title": "其他：王品委外訂位系統遭異常存取，11名顧客歷史訂位記錄受影響",
-    "desc": "11月29日餐飲集團王品（2727）於股市公開資訊觀測站發布重大訊息，他們接獲委外訂位服務廠商通知，其訂位服務系統發現異常資料存取情形，初步確認涉及過去5個月前的部分歷史訂位記錄，"
+    "title": "Ivanti 多個高風險漏洞",
+    "desc": "升級至 15.3.1 以上（依原文擷取）"
    },
    {
-    "title": "其他：安心會員資料遭未經授權存取，確認信用卡及身分證字號未受影響",
-    "desc": "經營摩斯漢堡的連鎖餐飲服務公司的連鎖餐飲集團安心（1259）於11月27日，在股市公開資訊觀測站發布重大訊息，揭露會員資料外洩事件。公司近期偵測到異常惡意網路攻擊，導致會員資料遭到"
+    "title": "其他：研究人員揭露Cacti零時差漏洞4HTTP2Shell，攻擊者僅需發送4個",
+    "desc": "開源網路監控工具Cacti傳出零時差漏洞，研究人員ek0ms savi0r於11月26日在GitHub公開名為4HTTP2Shell（最初稱作4HTTP2Root，目前尚未登記CV"
    }
   ],
   "ai": false
@@ -361,6 +361,454 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:c6c01ee9d9ac",
+   "kind": "news",
+   "title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180969",
+   "pts": [
+    "資安研究人員Alon Hertz及其團隊展示劫持Hugging Face帳號，作為發動供應鏈攻擊管道的手法。研究團隊透過重新註冊模型發布者已失效的網域，從而控制Hugging Face上的Kokoro模型帳號，進而竄改模型權重。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:05ce08b4c6b4",
+   "kind": "news",
+   "title": "日本大型發電公司JERA證實遭駭客入侵，428筆資料外流但供電未受影響",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180967",
+   "pts": [
+    "日本大型發電公司JERA於11月29日證實發生資安事件，攻擊者入侵公司內部網路並竊取資料，後續調查發現，外洩資訊可能包含商業合作夥伴資料及部分電子郵件地址。JERA強調，這起事件並未影響發電設施及供電業務，目前也沒有發現信用卡等個人金融交易資訊外洩。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:0af684a7a427",
+   "kind": "news",
+   "title": "Cacti漏洞4HTTP2Shell遭嘗試利用，4天出現逾1,800次攻擊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180962",
+   "pts": [
+    "研究人員ek0ms savi0r於11月26日公開網路監控工具Cacti零時差漏洞4HTTP2Shell（最初稱作4HTTP2Root）細節，然而在漏洞資訊公布不久，有人已嘗試將其用於實際攻擊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:3ac3fa0b7696",
+   "kind": "news",
+   "title": "西柏資訊系統疑遭駭客攻擊，已委外資安公司協助調查",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180956",
+   "pts": [
+    "12月1日光學設備公司西柏（3541）在股市公開資訊觀測站發布重大訊息，資訊系統疑似遭受駭客網路攻擊，目前已啟動資訊安全防禦機制，委請第三方資安公司及專家協助調查與處理，初步評估事件對公司營運暫無重大影響，至於實際受影響範圍及可能損失，仍有待進一步調查確認。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5c731ed9a66d",
+   "kind": "news",
+   "title": "日本台灣交流協會網站遭非法存取，約5萬筆個資外洩，包含身分證及護照號碼",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180954",
+   "pts": [
+    "日本台灣交流協會於12月2日公告，協會網站遭到非法存取，造成儲存於網站伺服器約5萬筆個人資料外洩，受影響對象包括使用協會網站圖書館功能及「聯繫我們」功能的民眾。外洩資料類型涵蓋姓名、電子郵件及電話號碼，也可能包含居住地址、出生年月日、身分證字號、居留證號，以及護照號碼等個人資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5cfe177a9ec4",
+   "kind": "news",
+   "title": "【資安日報】12月2日，CISA警告駭客利用AI代理工具攻擊美國政府機關",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux",
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180953",
+   "pts": [
+    "本日新聞焦點 ● CISA警告駭客利用AI代理工具攻擊美國政府機關 ● React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證 ● USB2Shell漏洞可導致攻擊者透過USB裝置取得Linux主機的root權限"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a06fa3647c9c",
+   "kind": "news",
+   "title": "新型GitDoor、GraphDoor後門濫用GitHub與SharePoint，隱匿C2通訊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180951",
+   "pts": [
+    "資安廠商卡巴斯基（Kaspersky）11月17日公布Operation ShadowCloud網路間諜活動調查，指出今年初已發現這起網路間諜行動，受害者主要位於亞洲、非洲及中亞地區的政府機關，研究人員也在一家臺灣組織發現兩個被用於投放後門程式的MeshCentral Agent執行個體。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:74c2ffa1c610",
+   "kind": "news",
+   "title": "RubyGems.org修補重大漏洞，防範具套件發布API金鑰者藉此觸發遠端程式碼執行",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180950",
+   "pts": [
+    "Ruby程式語言的套件註冊與發布平臺RubyGems.org近日修補一個重大漏洞，可能導致持有發布套件API金鑰的攻擊者，在平臺的套件處理工作程序中執行任意程式。該漏洞尚未取得CVE編號，GitHub的追蹤編號為GHSA-7h7w-m82c-x2xg，CVSS 4.0風險評分達9.0分。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:012dc49b240c",
+   "kind": "news",
+   "title": "研究人員揭露實體外接裝置漏洞USB2Shell，影響近3年的Linux版本",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180949",
+   "pts": [
+    "義大利物聯網資安公司Drivesec本週公開Linux核心漏洞USB2Shell，攻擊者只要短暫接觸目標設備的USB連接埠，插入特製USB裝置，就可能在無須使用者登入、掛載磁碟或點擊任何內容的情況下，讓Linux核心執行攻擊者指定的命令，取得Root最高權限。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:85d9d5ada18e",
+   "kind": "news",
+   "title": "CISA警告駭客利用AI代理工具攻擊美國政府機關",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180946",
+   "pts": [
+    "美國網路安全暨基礎設施管理署（CISA）本週警告駭客正使用AI代理框架來攻擊聯邦政府機關網路，呼籲各機關提高警覺並強化安全措施。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ad2a2af01fd6",
+   "kind": "news",
+   "title": "Erlang/OTP TLS重大漏洞可偽冒伺服器，攻擊者可能藉此攔截加密流量",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180945",
+   "pts": [
+    "Erlang/OTP（Open Telecom Platform）維護團隊於11月24日揭露重大漏洞CVE-2026-124286，CVSS嚴重性評分達9.1分，可能導致攻擊者攔截加密流量。Erlang是源自瑞典電信設備商愛立信（Ericsson）的程式語言，OTP則是基於Erlang的開發平臺，提"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:040588dd5aee",
+   "kind": "news",
+   "title": "WordPress快取外掛WP Rocket重大漏洞被用於嘗試入侵網站",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:28+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180943",
+   "pts": [
+    "上週末資安公司Patchstack針對WordPress快取外掛程式WP Rocket用戶提出警告，該公司於世界協調時間（UTC）11月25日15時27分，首度偵測到利用重大漏洞CVE-2026-125812的活動，之後相關攻擊活動的數量大幅上升。最初攻擊者以人工方式少量測試，並在請求遭到阻擋後，改"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1d5be0f2be18",
+   "kind": "news",
+   "title": "訂位平臺inline公告遭外部攻擊，部分顧客訂位資料遭未經授權存取",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:34+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180941",
+   "pts": [
+    "餐飲訂位平臺inline發布資安公告，該公司系統自11月25日起陸續遭受外部惡意網路攻擊，隔日盤查時發現部分訂位資料遭未經授權存取，inline啟動資安事件應變程序，優先進行攻擊防禦及漏洞修補，並同步盤點受影響資料與顧客範圍。遭存取的資料主要為訂位資訊，可能包含訂位人姓名、電話號碼、電子郵件地址及訂"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5d64f6832e57",
+   "kind": "news",
+   "title": "展望2027年，Fortinet資安長呼籲資安須從預防攻擊走向營運韌性",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:34+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180929",
+   "pts": [
+    "資安業者Fortinet資安長（CISO）Carl Windsor近日提出2027年資安趨勢展望，指出企業陸續讓AI代理存取內部資料、自主執行任務，相關資安治理措施卻未能及時跟上，使AI代理成為企業內部新的攻擊面。與此同時，AI也讓駭客能更快利用漏洞、大規模發動攻擊，企業能否及時採取防禦措施，將成為"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:38b4bda19183",
+   "kind": "news",
+   "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T16:13:21+00:00",
+   "first_seen": "2026-12-02T16:13:34+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180907",
+   "pts": [
+    "資安業者趨勢科技（Trend Micro）公布2027年資安威脅預測，指出AI不僅將加快駭客入侵系統的速度，也將改變勒索軟體集團的牟利方式，而企業部署的AI代理及相關基礎設施本身也將面臨攻擊威脅。另一方面，AI加速漏洞挖掘，將加重軟體廠商的修補負擔，若因此倉促發布未經充分測試的安全更新，甚至可能引發"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-13637",
+   "kind": "cve",
+   "title": "Synology 漏洞 CVE-2026-13637",
+   "sub": "CVE-2026-13637 · CVSS 8.5",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Synology"
+   ],
+   "cves": [
+    "CVE-2026-13637"
+   ],
+   "cvss": 8.5,
+   "published": "2026-12-02T15:17:23+00:00",
+   "first_seen": "2026-12-02T16:13:18+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13637",
+   "pts": [
+    "A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to r"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-118856",
+   "kind": "cve",
+   "title": "憑證機構 漏洞 CVE-2026-118856",
+   "sub": "CVE-2026-118856 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-118856"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-01T23:17:38+00:00",
+   "first_seen": "2026-12-02T16:13:18+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118856",
+   "pts": [
+    "Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority (CA) certificates whose private keys wer"
+   ],
+   "fix": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority (CA) certificates whose private keys were generated with insufficient entropy",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-58896",
+   "kind": "cve",
+   "title": "Chrome 漏洞 CVE-2026-58896",
+   "sub": "CVE-2026-58896 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-58896"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-01T20:19:09+00:00",
+   "first_seen": "2026-12-02T16:13:18+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58896",
+   "pts": [
+    "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission bypass due to a logic error in the code. This coul"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Ivanti:2026-12-02",
+   "kind": "group",
+   "title": "Ivanti 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-128050",
+    "CVE-2026-142005"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-01T20:18:08+00:00",
+   "first_seen": "2026-12-02T16:13:18+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128050",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricti"
+   ],
+   "fix": "升級至 15.3.1 以上（依原文擷取）",
+   "ai": false
+  },
   {
    "id": "tw:19a9bebb5ea0",
    "kind": "news",
