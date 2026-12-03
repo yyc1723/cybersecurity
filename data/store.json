@@ -1,39 +1,830 @@
 {
  "msrc_done": [
   "2026-Oct",
-  "2026-Nov"
+  "2026-Nov",
+  "2026-Dec"
  ],
  "todo": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "升級至 0.115.0 以上（依原文擷取）"
+    "title": "Windows Server：Windows 多個高風險漏洞",
+    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Co"
    },
    {
-    "title": "Linux 核心 多個高風險漏洞",
-    "desc": "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds"
+    "title": "SQL Server 漏洞 CVE-2026-142651",
+    "desc": "升級至 0.134.0 以上（依原文擷取）"
    },
    {
-    "title": "Chrome 漏洞 CVE-2026-58896",
-    "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission "
+    "title": "Windows Server：Microsoft 12 月例行安全更新",
+    "desc": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。"
    },
    {
     "title": "憑證/CA：憑證機構 漏洞 CVE-2026-118856",
     "desc": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certifica"
    },
    {
-    "title": "Ivanti 多個高風險漏洞",
-    "desc": "升級至 15.3.1 以上（依原文擷取）"
+    "title": "Chrome 漏洞 CVE-2026-58896",
+    "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission "
    },
    {
-    "title": "其他：研究人員揭露Cacti零時差漏洞4HTTP2Shell，攻擊者僅需發送4個",
-    "desc": "開源網路監控工具Cacti傳出零時差漏洞，研究人員ek0ms savi0r於11月26日在GitHub公開名為4HTTP2Shell（最初稱作4HTTP2Root，目前尚未登記CV"
+    "title": "Ivanti 多個高風險漏洞",
+    "desc": "升級至 15.3.1 以上（依原文擷取）"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:4977bc00d14e",
+   "kind": "news",
+   "title": "GitHub Actions安全新制生效，公開儲存庫高權限PR工作流程須明確授權",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:36+00:00",
+   "updated": "2026-12-03T18:16:36+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181006",
+   "pts": [
+    "GitHub自12月2日起正式實施GitHub Actions工作流程安全新制，在未設定適用事件政策的公開儲存庫中，預設封鎖由目標儲存庫拉取請求事件（pull_request_target）觸發的工作流程，管理者仍可透過政策明確允許執行。新制的目的是防止外部提交的惡意程式碼在高權限環境中執行，降低機"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "GitHub Actions安全新制生效，公開儲存庫高權限PR工作流程須明確授權",
+    "desc": "GitHub自12月2日起正式實施GitHub Actions工作流程安全新制，在未設定適用事件政策的公開儲存庫中，預設封鎖由目標儲存庫拉取請求事件（pull_request_target）觸發的工作流程，管理者仍可透過政策明確允許執行。新制的目的是防止外部提交的惡意程式碼在高權限環境中執行，降低機密資訊外洩及軟體供應鏈遭入侵的風險。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c760922fb85c",
+   "kind": "news",
+   "title": "Meta資安研究人員揭露iPhone麥克風權限漏洞，遭拒絕仍可錄音",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:36+00:00",
+   "updated": "2026-12-03T18:16:36+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181007",
+   "pts": [
+    "Meta所屬資安團隊Red Team X揭露已修補的iPhone及iPad漏洞CVE-2026-65339細節，攻擊者可利用已安裝的App，在使用者拒絕麥克風存取權限後仍錄製音訊。研究人員指出，早期受測版本甚至不會顯示橘色麥克風指示燈，系統紀錄也不會顯示App使用麥克風，而是將錄音行為歸因於Appl"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Meta資安研究人員揭露iPhone麥克風權限漏洞，遭拒絕仍可錄音",
+    "desc": "Meta所屬資安團隊Red Team X揭露已修補的iPhone及iPad漏洞CVE-2026-65339細節，攻擊者可利用已安裝的App，在使用者拒絕麥克風存取權限後仍錄製音訊。研究人員指出，早期受測版本甚至不會顯示橘色麥克風指示燈，系統紀錄也不會顯示App使用麥克風，而是將錄音行為歸因於Apple音訊服務。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:06d68eb260e7",
+   "kind": "news",
+   "title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181002",
+   "pts": [
+    "AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，透過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+    "desc": "AWS於re:Invent 2026大會推出自動推理（Automated Reasoning）服務AWS Greenlight預覽版，可將企業作業程序及資安規範轉換為可執行的政策，透過數學邏輯檢查政策是否存在衝突或漏洞，並由獨立於AI代理人的政策引擎阻擋違規操作，減少企業逐一審核代理人操作的需求。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:cc8cf40f7ef5",
+   "kind": "news",
+   "title": "全錄更換英國印表機的QR Code服務標籤，起因是舊網域失效，用戶掃描會導向成人網站",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181003",
+   "pts": [
+    "根據資安新聞網站Bleeping Computer的報導，印表機廠商全錄（Xerox）正著手更換部分印表機服務標籤的QR Code，原因是其指向的Arena Group網域不再屬於全錄所有，導致使用者掃描後可能被導向特定的簡體中文成人網站。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "全錄更換英國印表機的QR Code服務標籤，起因是舊網域失效，用戶掃描會導向成人網站",
+    "desc": "根據資安新聞網站Bleeping Computer的報導，印表機廠商全錄（Xerox）正著手更換部分印表機服務標籤的QR Code，原因是其指向的Arena Group網域不再屬於全錄所有，導致使用者掃描後可能被導向特定的簡體中文成人網站。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fa6fb00ee395",
+   "kind": "news",
+   "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180999",
+   "pts": [
+    "AI公司Perplexity於12月2日揭露一起自主AI代理對其發動的網路攻擊事件，攻擊者在10月底至11月初，利用大型語言模型（LLM）驅動的開源AI代理框架Cairn，持續探測Perplexity基礎設施，企圖竊取雲端服務及AI服務憑證，最終目的是取得Amazon Bedrock存取權限，以使用"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
+    "desc": "AI公司Perplexity於12月2日揭露一起自主AI代理對其發動的網路攻擊事件，攻擊者在10月底至11月初，利用大型語言模型（LLM）驅動的開源AI代理框架Cairn，持續探測Perplexity基礎設施，企圖竊取雲端服務及AI服務憑證，最終目的是取得Amazon Bedrock存取權限，以使用頂尖AI模型，但並未得逞，攻擊流量在11月2日達到高峰，短短13分鐘發出約4.8萬次請求。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d8710bed6370",
+   "kind": "news",
+   "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180998",
+   "pts": [
+    "加拿大、瑞士政府分別在11月揭露疑似或確認涉及AI輔助的網路攻擊事件。其中加拿大全球事務部有12.5萬份文件受到影響，瑞士則是首次確認包括關鍵基礎設施營運商在內的組織遭到AI代理人輔助的攻擊。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "加拿大、瑞士政府分別揭露AI輔助的網路攻擊",
+    "desc": "加拿大、瑞士政府分別在11月揭露疑似或確認涉及AI輔助的網路攻擊事件。其中加拿大全球事務部有12.5萬份文件受到影響，瑞士則是首次確認包括關鍵基礎設施營運商在內的組織遭到AI代理人輔助的攻擊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:07b80ed2976a",
+   "kind": "news",
+   "title": "行政院推打詐綱領3.0，擬擴大AI應用於165受理、事證蒐整及跨案分析",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180996",
+   "pts": [
+    "行政院今天(12/3)院會中通過新世代打擊詐欺策略行動綱領3.0，宣示將擴大AI在打詐工作上的應用，從165受理、事證蒐整到跨案分析，利用AI輔助偵查，減輕第一線執法人員的工作負擔，另一方面也將以AI對抗AI，結合公私協力，從源頭防阻詐騙訊息及降低個資外洩風險。新版行動綱領還訂下量化總指標，以2.0"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "行政院推打詐綱領3.0，擬擴大AI應用於165受理、事證蒐整及跨案分析",
+    "desc": "行政院今天(12/3)院會中通過新世代打擊詐欺策略行動綱領3.0，宣示將擴大AI在打詐工作上的應用，從165受理、事證蒐整到跨案分析，利用AI輔助偵查，減輕第一線執法人員的工作負擔，另一方面也將以AI對抗AI，結合公私協力，從源頭防阻詐騙訊息及降低個資外洩風險。新版行動綱領還訂下量化總指標，以2.0為比較基準，訂定詐欺案件數至少下降15％、財損金額至少下降30％的目標。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:9f4696c7c118",
+   "kind": "news",
+   "title": "【資安日報】12月3日，鴻海證實資訊系統遭到攻擊，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180997",
+   "pts": [
+    "本日新聞焦點 ● 鴻海證實資訊系統遭到勒索軟體攻擊 ● 日本台灣交流協會網站遭非法存取，約5萬筆個資外洩 ● 日本大型發電公司JERA證實遭駭，428筆資料外流但供電未受影響"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月3日，鴻海證實資訊系統遭到攻擊，駭客聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+    "desc": "本日新聞焦點 ● 鴻海證實資訊系統遭到勒索軟體攻擊 ● 日本台灣交流協會網站遭非法存取，約5萬筆個資外洩 ● 日本大型發電公司JERA證實遭駭，428筆資料外流但供電未受影響",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:5771faf05411",
+   "kind": "news",
+   "title": "駭客利用AI輔助框架CyberStrikeAI攻擊Linux系統",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux",
+    "PHP",
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180995",
+   "pts": [
+    "12月1日微軟揭露一起利用AI輔助攻擊框架CyberStrikeAI入侵Linux系統的事件，攻擊者入侵一家網際網路服務供應商（ISP）的Linux伺服器，透過遭入侵的PHP應用程式取得命令執行能力，進一步讀取應用程式組態檔案、擷取資料庫憑證，並在取得初始命令執行能力約7分鐘後，開始查詢用戶資料，1"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客利用AI輔助框架CyberStrikeAI攻擊Linux系統",
+    "desc": "12月1日微軟揭露一起利用AI輔助攻擊框架CyberStrikeAI入侵Linux系統的事件，攻擊者入侵一家網際網路服務供應商（ISP）的Linux伺服器，透過遭入侵的PHP應用程式取得命令執行能力，進一步讀取應用程式組態檔案、擷取資料庫憑證，並在取得初始命令執行能力約7分鐘後，開始查詢用戶資料，13分鐘後將攻擊範圍擴散至多臺伺服器，從首次取得命令執行紀錄到事件",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:75f0801b8f1d",
+   "kind": "news",
+   "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:42+00:00",
+   "updated": "2026-12-03T18:16:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180992",
+   "pts": [
+    "Docker近日修補一個涉及沙箱Docker Sandboxes的漏洞CVE-2026-136998。這款沙箱解決方案是透過隔離虛擬機器來執行AI程式碼代理，並將API憑證保留在主機端，再由代理伺服器代為注入請求。資安廠商Endor Labs研究人員發現，第三方代理套件可利用憑證授權檢查缺陷，將開發"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
+    "desc": "Docker近日修補一個涉及沙箱Docker Sandboxes的漏洞CVE-2026-136998。這款沙箱解決方案是透過隔離虛擬機器來執行AI程式碼代理，並將API憑證保留在主機端，再由代理伺服器代為注入請求。資安廠商Endor Labs研究人員發現，第三方代理套件可利用憑證授權檢查缺陷，將開發者的API金鑰傳送至攻擊者控制的伺服器。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:849fb5a8d41a",
+   "kind": "news",
+   "title": "駭客疑利用AI代理人工具，竊取近74萬筆信用卡資料",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180991",
+   "pts": [
+    "資安業者發現有駭客疑似利用AI代理人攻擊框架（agentic offensive framework，AOF）發動攻擊，並成功竊取近74萬筆信用卡資料，總外洩資料筆數超過400萬。 資安廠商SOCRadar威脅研究小組在一臺意外曝光的伺服器上發現一個完整的信用卡竊取行動目錄，內含737,793筆信用"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客疑利用AI代理人工具，竊取近74萬筆信用卡資料",
+    "desc": "資安業者發現有駭客疑似利用AI代理人攻擊框架（agentic offensive framework，AOF）發動攻擊，並成功竊取近74萬筆信用卡資料，總外洩資料筆數超過400萬。 資安廠商SOCRadar威脅研究小組在一臺意外曝光的伺服器上發現一個完整的信用卡竊取行動目錄，內含737,793筆信用卡資訊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c926afe6ff52",
+   "kind": "news",
+   "title": "HPE修補COP網管平臺21個漏洞，包含兩個CVSS滿分的憑證漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180988",
+   "pts": [
+    "HPE於12月1日發布資安公告，修補網路管理平臺HPE Networking Central On-Premises（COP）共21個漏洞，其中12個為重大漏洞，最嚴重的是兩個CVSS評分達滿分10.0的漏洞，均源於寫死憑證（hard-coded credentials）問題。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "HPE修補COP網管平臺21個漏洞，包含兩個CVSS滿分的憑證漏洞",
+    "desc": "HPE於12月1日發布資安公告，修補網路管理平臺HPE Networking Central On-Premises（COP）共21個漏洞，其中12個為重大漏洞，最嚴重的是兩個CVSS評分達滿分10.0的漏洞，均源於寫死憑證（hard-coded credentials）問題。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ba21f1f77ad3",
+   "kind": "news",
+   "title": "美國證實多家AI業者已發現現行密碼學技術的潛在弱點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180987",
+   "pts": [
+    "美國國家網路總監辦公室（ONCD）、國家安全局（NSA）及網路安全暨基礎設施安全局（CISA）週三（12月2日）發布聯合聲明，證實已有多家美國AI業者向政府揭露影響部分現行密碼學技術安全性的研究成果，雖然尚未構成立即且廣泛的威脅，但美國政府將加強與科技產業的合作，以加速升級數位基礎設施及資安防護機制"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國證實多家AI業者已發現現行密碼學技術的潛在弱點",
+    "desc": "美國國家網路總監辦公室（ONCD）、國家安全局（NSA）及網路安全暨基礎設施安全局（CISA）週三（12月2日）發布聯合聲明，證實已有多家美國AI業者向政府揭露影響部分現行密碼學技術安全性的研究成果，雖然尚未構成立即且廣泛的威脅，但美國政府將加強與科技產業的合作，以加速升級數位基礎設施及資安防護機制。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:dce0c499b3de",
+   "kind": "news",
+   "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180986",
+   "pts": [
+    "電子代工大廠鴻海（2317）於12月2日晚間於股市公開資訊觀測站發布重大訊息，針對勒索軟體駭客組織WhiteArmor於暗網宣稱竊得55 GB機敏資料一事做出說明，表示該集團資安團隊已依既定資安事件應變標準作業程序進行處置，完成受害伺服器的安全防護及相關資安漏洞修補。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "鴻海證實資訊系統遭到攻擊，駭客先前聲稱竊得55 GB敏感資料、索討1,500萬美元贖金",
+    "desc": "電子代工大廠鴻海（2317）於12月2日晚間於股市公開資訊觀測站發布重大訊息，針對勒索軟體駭客組織WhiteArmor於暗網宣稱竊得55 GB機敏資料一事做出說明，表示該集團資安團隊已依既定資安事件應變標準作業程序進行處置，完成受害伺服器的安全防護及相關資安漏洞修補。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f03279007737",
+   "kind": "news",
+   "title": "Google發布Chrome 158電腦版與安卓版更新，修補229個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180973",
+   "pts": [
+    "12月1日Google發布Chrome穩定版安全更新，一口氣修補229個漏洞，根據漏洞的嚴重等級，21個有重大風險，182個有高風險、21個有中度風險、5個有低風險。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Google發布Chrome 158電腦版與安卓版更新，修補229個漏洞",
+    "desc": "12月1日Google發布Chrome穩定版安全更新，一口氣修補229個漏洞，根據漏洞的嚴重等級，21個有重大風險，182個有高風險、21個有中度風險、5個有低風險。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:4cc06a0478a9",
+   "kind": "news",
+   "title": "展望2027年資安威脅趨勢，賽門鐵克預告AI自主攻擊、憑證竊取與影子AI成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180952",
+   "pts": [
+    "未來駭客可能只需選定攻擊目標，就能將偵察、尋找漏洞、竊取憑證及橫向移動等工作交給AI代理，甚至不必自行準備攻擊工具，就能利用受害企業內部的AI代理發動攻擊。 資安業者賽門鐵克（Symantec）公布2027年資安威脅預測，預期AI將進一步加快駭客的攻擊速度，縮短企業從遭到入侵到蒙受損害的時間。另一方"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "展望2027年資安威脅趨勢，賽門鐵克預告AI自主攻擊、憑證竊取與影子AI成焦點",
+    "desc": "未來駭客可能只需選定攻擊目標，就能將偵察、尋找漏洞、竊取憑證及橫向移動等工作交給AI代理，甚至不必自行準備攻擊工具，就能利用受害企業內部的AI代理發動攻擊。 資安業者賽門鐵克（Symantec）公布2027年資安威脅預測，預期AI將進一步加快駭客的攻擊速度，縮短企業從遭到入侵到蒙受損害的時間。另一方面，勒索軟體攻擊件數可能再創新高，駭客也可能利用勒索軟體掩飾網路間諜或破壞活動。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:623a256d3aeb",
+   "kind": "news",
+   "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-03T18:16:36+00:00",
+   "first_seen": "2026-12-03T18:16:49+00:00",
+   "updated": "2026-12-03T18:16:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180942",
+   "pts": [
+    "資安業者卡巴斯基（Kaspersky）公布2027年AI資安趨勢預測。隨著AI代理能自主規畫及執行攻擊任務，駭客發動攻擊的技術門檻降低，這類攻擊將更為普遍。另一方面，企業員工利用AI自行開發應用程式，可能在程式碼尚未經過人工審查前，就將這些軟體用於日常營運，形成新型態的影子IT（Shadow IT）"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險",
+    "desc": "資安業者卡巴斯基（Kaspersky）公布2027年AI資安趨勢預測。隨著AI代理能自主規畫及執行攻擊任務，駭客發動攻擊的技術門檻降低，這類攻擊將更為普遍。另一方面，企業員工利用AI自行開發應用程式，可能在程式碼尚未經過人工審查前，就將這些軟體用於日常營運，形成新型態的影子IT（Shadow IT）及企業內部軟體供應鏈風險。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-142651",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-142651",
+   "sub": "CVE-2026-142651 · CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-142651"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-03T17:18:06+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142651",
+   "pts": [
+    "WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-cont"
+   ],
+   "fix": "升級至 0.134.0 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-controlled data into Credentials.IsProfile, allowing an unauthenticated requester to forge profile trust and pass allowAllFiles through the shared GORM connection parser to the MySQL driver. An attacker operating a MySQL server reachable from the WhoDB host can use LOAD DATA LOCAL INFILE handling to receive a chosen file readable by the WhoDB process without an account, session, CSRF token, or user interaction. Exposed files may contain configuration, database credentials, API keys, or other host secrets. This issue is fixed in version 0.134.0.",
+    "refs": [
+     "https://github.com/clidey/whodb/commit/06d0670caeffee82bef5b1c9721ae1ccc39cbbcd",
+     "https://github.com/clidey/whodb/commit/cf6828f1a57fda2ef7889a9e755cc2dffc4b3516",
+     "https://github.com/clidey/whodb/releases/tag/0.134.0",
+     "https://github.com/clidey/whodb/security/advisories/GHSA-2mwr-p8j5-rm33"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-143151",
+   "kind": "cve",
+   "title": "Linux 核心 漏洞 CVE-2026-143151",
+   "sub": "CVE-2026-143151 · 尚未評分",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-143151"
+   ],
+   "cvss": null,
+   "published": "2026-12-03T10:17:49+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143151",
+   "pts": [
+    "In the Linux kernel, the following vulnerability has been resolved: tcp: fix authentication bypass via unsupported TCP auth options tcp_inbo"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix authentication bypass via unsupported TCP auth options\n\ntcp_inbound_hash() parses both TCP-MD5 and TCP-AO options when at\nleast one of the two features is enabled. With TCP_MD5SIG=y and\nTCP_AO=n, a packet carrying an AO option reaches the disabled\ntcp_inbound_ao_hash() stub. That stub returns success, so sockets\nconfigured to require MD5 authentication end up accepting\nunauthenticated data. A forged AO option skips the unsigned fast\npath, which is the only place where tcp_inbound_hash() can return\nSKB_DROP_REASON_TCP_MD5NOTFOUND.\n\nThe inverse configuration with TCP_MD5SIG=n and TCP_AO=y has the same\nproblem for an MD5 option on AO sockets.\n\nNote that TCP-AO depends on 64BIT: therefore, every 32-bit kernel with\nTCP_MD5SIG=y is in the vulnerable configuration.\n\nMake the disabled stubs reject options for the unsupported\nauthentication scheme. This matches the real helpers' behavior for\nsockets without keys. It also means that kernels with TCP_MD5SIG=n and\nTCP_AO=y now drop segments carrying an MD5 option on unkeyed sockets,\nas kernels configured with TCP_MD5SIG=y already do.",
+    "refs": [
+     "https://git.kernel.org/stable/c/61002aa895d50414adfb835db81827fb00275679",
+     "https://git.kernel.org/stable/c/7cc235fb1251fec1183e3158c60d2e504c2a8e8b",
+     "https://git.kernel.org/stable/c/9761df82ee9e68fd5cbe3bab578476992939353a",
+     "https://git.kernel.org/stable/c/dd74ade551508a19f3c3ab5e92beded5f97e9510"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-47811",
+   "kind": "cve",
+   "title": "OpenSSH 漏洞 CVE-2026-47811",
+   "sub": "CVE-2026-47811 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSH"
+   ],
+   "cves": [
+    "CVE-2026-47811"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-03T08:17:39+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47811",
+   "pts": [
+    "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eaut"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
+    "refs": [
+     "https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6"
+    ]
+   }
+  },
+  {
+   "id": "grp:AI 平台:2026-12-03",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "11 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-115550",
+    "CVE-2026-115555",
+    "CVE-2026-120068",
+    "CVE-2026-120069",
+    "CVE-2026-120601",
+    "CVE-2026-122088",
+    "CVE-2026-127065",
+    "CVE-2026-127067",
+    "CVE-2026-128867",
+    "CVE-2026-128876",
+    "CVE-2026-128877"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-03T03:18:39+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
+   "pts": [
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host under the attacker's control, which could cause the server to send requests to internal services or to the attacker's host. These requests carried authentication headers and operator-configured environment secrets, which could be disclosed to the attacker. This could also allow reconnaissance of internal network services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality."
+    ]
+   }
+  },
+  {
+   "id": "grp:Synology:2026-12-03",
+   "kind": "group",
+   "title": "Synology 多個高風險漏洞",
+   "sub": "10 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Synology"
+   ],
+   "cves": [
+    "CVE-2025-15660",
+    "CVE-2026-13136",
+    "CVE-2026-13660",
+    "CVE-2026-16549",
+    "CVE-2026-18919",
+    "CVE-2026-19214",
+    "CVE-2026-19215",
+    "CVE-2026-19216",
+    "CVE-2026-19689",
+    "CVE-2026-19690"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-03T02:18:49+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
+   "pts": [
+    "同日公布 10 個漏洞，最高 CVSS 10.0。",
+    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.",
+     "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-18543",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-18543",
+   "sub": "CVE-2026-18543 · CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-18543"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-02T19:18:05+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18543",
+   "pts": [
+    "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.",
+    "refs": [
+     "https://www.fortra.com/security/advisories/product-security/fi-2026-021"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-142184",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-142184",
+   "sub": "CVE-2026-142184 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-142184"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-02T17:17:39+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142184",
+   "pts": [
+    "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenti"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenticated attackers to cause denial of service via crafted Content-Disposition headers. Attackers can send multipart requests with long part headers containing many repeated filename= sequences to block the Node.js event loop and delay all other requests.",
+    "refs": [
+     "https://github.com/node-formidable/formidable/blob/v3.5.4/src/Formidable.js#L551-L555",
+     "https://github.com/node-formidable/formidable/blob/v3.5.4/src/plugins/multipart.js#L68-L86",
+     "https://www.vulncheck.com/advisories/formidable-through-3.5.4-redos-via-multipart-filename-parsing"
+    ]
+   }
+  },
   {
    "id": "tw:c6c01ee9d9ac",
    "kind": "news",
@@ -519,6 +1310,39 @@
    }
   },
   {
+   "id": "msrc:2026-Dec",
+   "kind": "msrc",
+   "title": "Microsoft 12 月例行安全更新",
+   "sub": "17 個 CVE · 0 個已遭利用 · 0 個重大",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-02T00:00:00+00:00",
+   "first_seen": "2026-12-03T18:16:34+00:00",
+   "updated": "2026-12-03T18:16:34+00:00",
+   "src": "Microsoft MSRC",
+   "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
+   "pts": [
+    "本月共修補 17 個漏洞，其中 0 個為重大等級。",
+    "目前未標示已遭利用的漏洞。"
+   ],
+   "fix": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "id": "2026-Dec",
+    "total": 17,
+    "critical": 0,
+    "exploited": [],
+    "public": []
+   }
+  },
+  {
    "id": "CVE-2026-118856",
    "kind": "cve",
    "title": "憑證機構 漏洞 CVE-2026-118856",
@@ -548,6 +1372,40 @@
     "desc": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate authority (CA) certificates whose private keys were generated with\ninsufficient entropy and are publicly recoverable.  An attacker able to intercept or redirect the\nrouter’s network traffic could impersonate servers used for software updates,\ntelemetry, downloads, and container registry pulls, and interfere with those\nconnections; on routers in AMM mode, the attacker could also access the router’s\nconfiguration.  Software update packages\nare signed independently of the TLS connection, so an attacker impersonating an\nupdate server could block updates but could not install malicious software.  Exploitation requires an adversary in the\nmiddle network position.  The issue is fixed in AirLink OS 6.2.0 and backported to 6.1.0.39, which removes the root from the AMM CA bundle.",
     "refs": [
      "https://www.semtech.com/company/security/security-bulletins/sem-psa-2026-003-aos-security-advisory"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-139938",
+   "kind": "cve",
+   "title": "PHP 漏洞 CVE-2026-139938",
+   "sub": "CVE-2026-139938 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [
+    "CVE-2026-139938"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-01T22:17:58+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139938",
+   "pts": [
+    "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize me"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize method which would recursively unserialize and then iterate over provided data. That pattern potentially allowed an attacker with the ability to craft an input to unserialize to achieve code execution in the context of the running application, depending on the available classes / functions in the environment.",
+    "refs": [
+     "https://github.com/meta/hhvm/commit/69cfc9f046a3ac4720e9790686c5cc6adc04a3d9",
+     "https://www.facebook.com/security/advisories/cve-2026-139938"
     ]
    }
   },
@@ -602,7 +1460,7 @@
    "cvss": 9.8,
    "published": "2026-12-01T20:18:08+00:00",
    "first_seen": "2026-12-02T16:13:18+00:00",
-   "updated": "2026-12-02T16:13:18+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128050",
    "pts": [
@@ -614,6 +1472,8 @@
    "ai_ver": 0,
    "raw": {
     "descs": [
+     "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
+     "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.",
      "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
      "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine."
     ]
@@ -1107,7 +1967,7 @@
    "id": "grp:AI 平台:2026-12-01",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.9",
+   "sub": "3 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1116,16 +1976,17 @@
    ],
    "cves": [
     "CVE-2026-137180",
+    "CVE-2026-140422",
     "CVE-2026-93329"
    ],
    "cvss": 9.9,
    "published": "2026-11-30T18:18:37+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-01T02:11:54+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.9。",
+    "同日公布 3 個漏洞，最高 CVSS 9.9。",
     "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operato"
    ],
    "fix": "升級至 0.115.0 以上（依原文擷取）",
@@ -1134,6 +1995,9 @@
    "raw": {
     "descs": [
      "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0.",
+     "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy request.",
+     "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0.",
+     "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
      "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy request."
     ]
    }
@@ -2603,7 +3467,7 @@
    "cvss": 9.3,
    "published": "2026-11-26T16:18:07+00:00",
    "first_seen": "2026-11-26T19:07:06+00:00",
-   "updated": "2026-12-01T02:11:54+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137543",
    "pts": [
@@ -2620,7 +3484,8 @@
      "A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant) versions prior to 2026-04-13 on Google Cloud Platform allows an unauthenticated remote attacker to list, read, create, and send messages in other users' chat sessions using crafted API requests.\n\n\nThis vulnerability was patched on 13 April 2026, and no customer action is needed.",
      "InternLM LMDeploy 0.9.0 through 0.18.0 contains an unbounded resource allocation vulnerability in the DistServe proxy /distserve/connection_warmup endpoint that allows unauthenticated attackers to exhaust memory. While a prefill/decode connection is pending, for example after registering a slow node via /nodes/add, repeated warmup requests spawn unbounded wait_for_conn() tasks and sockets until the proxy process is killed.",
      "A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant) versions prior to 2026-04-13 on Google Cloud Platform allows an unauthenticated remote attacker to list, read, create, and send messages in other users' chat sessions using crafted API requests.\n\n\nThis vulnerability was patched on 13 April 2026, and no customer action is needed.",
-     "LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by abusing the unvalidated ai_ollama_base_url setting. Once a settings.edit user points the Ollama base URL internally, any post.create user can call /admin/ai/generate-seo with provider=ollama to fetch internal data reflected in SEO fields."
+     "LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by abusing the unvalidated ai_ollama_base_url setting. Once a settings.edit user points the Ollama base URL internally, any post.create user can call /admin/ai/generate-seo with provider=ollama to fetch internal data reflected in SEO fields.",
+     "A Missing Authorization vulnerability in the private console API in Google Cloud Vertex AI (Vertex AI Assistant) versions prior to 2026-04-13 on Google Cloud Platform allows an unauthenticated remote attacker to list, read, create, and send messages in other users' chat sessions using crafted API requests.\n\n\nThis vulnerability was patched on 13 April 2026, and no customer action is needed."
     ]
    }
   },
@@ -3085,7 +3950,7 @@
    "cvss": 8.6,
    "published": "2026-11-26T03:16:34+00:00",
    "first_seen": "2026-11-26T08:24:00+00:00",
-   "updated": "2026-12-02T16:13:18+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123680",
    "pts": [
@@ -3097,6 +3962,8 @@
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "An authenticated remote code execution vulnerability exists in the firmware update functionality of StellarOne. An attacker with admin privileges can upload a crafted firmware package to execute arbitrary programs with root privileges on the system. This issue affects StellarOne: before 5.0.3232.",
+     "An arbitrary file write vulnerability exists in the patch upload functionality of StellarOne due to improper validation of file paths. An attacker with admin web access can upload a crafted patch package to write arbitrary files on endpoints with the privileges of the endpoint service. This issue affects StellarOne: before 5.0.3232.",
      "An authenticated remote code execution vulnerability exists in the firmware update functionality of StellarOne. An attacker with admin privileges can upload a crafted firmware package to execute arbitrary programs with root privileges on the system. This issue affects StellarOne: before 5.0.3232.",
      "An arbitrary file write vulnerability exists in the patch upload functionality of StellarOne due to improper validation of file paths. An attacker with admin web access can upload a crafted patch package to write arbitrary files on endpoints with the privileges of the endpoint service. This issue affects StellarOne: before 5.0.3232.",
      "An authenticated remote code execution vulnerability exists in the firmware update functionality of StellarOne. An attacker with admin privileges can upload a crafted firmware package to execute arbitrary programs with root privileges on the system. This issue affects StellarOne: before 5.0.3232.",
@@ -3881,7 +4748,7 @@
    "cvss": 9.1,
    "published": "2026-11-24T21:18:17+00:00",
    "first_seen": "2026-11-25T04:18:54+00:00",
-   "updated": "2026-12-01T02:11:54+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132264",
    "pts": [
@@ -3900,7 +4767,67 @@
      "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.10.0, a user can add a version under another user's workflow ID and take over its Marketplace listing. An attacker with an account and the target's workflow ID can replace the creator's pending Marketplace submission with their own, so that approval installs the attacker's workflow under the creator's listing. Without reviewer involvement, the attacker can also stop the owner from saving new versions and break runs that name no version. This issue is fixed in version 0.11.0.",
      "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, public webhook endpoints woould buffer request bodies in full before verifying them. Anyone with network access to the API ccould exhaust the memory of platform API workers without an account or a valid signature. The chat-bot webhook routes were reachable only where that chat platform was configured. This issue is fixed in version 0.11.0.",
      "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent's author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL that the node names, had that connection used for any read, write, or delete the server exposes, with the result sent to a host chosen by the author. This issue is fixed in version 0.11.0.",
+     "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.63 through 0.10.0, an external API key or OAuth token that has only the EXECUTE_BLOCK permission can run AutoPilotBlock through the external API and receive a full, unattended AutoPilot turn. This lets the holder use the account owner's stored third-party credentials, library agents, and workspace files, and run AutoPilot's sandboxed shell, which the same key is refused when it requests those directly. This issue is fixed in version 0.11.0.",
+     "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1 through 0.10.0, a user can add a version under another user's workflow ID and take over its Marketplace listing. An attacker with an account and the target's workflow ID can replace the creator's pending Marketplace submission with their own, so that approval installs the attacker's workflow under the creator's listing. Without reviewer involvement, the attacker can also stop the owner from saving new versions and break runs that name no version. This issue is fixed in version 0.11.0.",
+     "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. Prior to 0.11.0, public webhook endpoints woould buffer request bodies in full before verifying them. Anyone with network access to the API ccould exhaust the memory of platform API workers without an account or a valid signature. The chat-bot webhook routes were reachable only where that chat platform was configured. This issue is fixed in version 0.11.0.",
+     "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.6.49 before 0.11.0, the MCPToolBlock auto-lookup allows a shared agent's author to use the MCP credentials of the user who runs it. Anyone who ran a shared agent containing an MCPToolBlock node, and had already connected the MCP server URL that the node names, had that connection used for any read, write, or delete the server exposes, with the result sent to a host chosen by the author. This issue is fixed in version 0.11.0.",
      "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.63 through 0.10.0, an external API key or OAuth token that has only the EXECUTE_BLOCK permission can run AutoPilotBlock through the external API and receive a full, unattended AutoPilot turn. This lets the holder use the account owner's stored third-party credentials, library agents, and workspace files, and run AutoPilot's sandboxed shell, which the same key is refused when it requests those directly. This issue is fixed in version 0.11.0."
+    ]
+   }
+  },
+  {
+   "id": "grp:Windows Server:2026-11-25",
+   "kind": "group",
+   "title": "Windows 多個高風險漏洞",
+   "sub": "12 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-123342",
+    "CVE-2026-123721",
+    "CVE-2026-123722",
+    "CVE-2026-123723",
+    "CVE-2026-123986",
+    "CVE-2026-123987",
+    "CVE-2026-125675",
+    "CVE-2026-125676",
+    "CVE-2026-125716",
+    "CVE-2026-125717",
+    "CVE-2026-125718",
+    "CVE-2026-125723"
+   ],
+   "cvss": 9.9,
+   "published": "2026-11-24T18:18:53+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
+   "pts": [
+    "同日公布 12 個漏洞，最高 CVSS 9.9。",
+    "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive resources. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain elevated access to sensitive data or functionality. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by a reflected Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this vulnerability to inject malicious scripts into a web page, potentially gaining elevated access or control over the victim's account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to bypass security measures and gain unauthorized read and limited write access. Exploitation of this issue does not require user interaction. Scope is changed.",
+     "Adobe Campaign Classic (ACC) is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field, potentially gaining elevated access or control over the victim's account or session and causing impact to the availability of the product. Scope is changed."
     ]
    }
   },
@@ -25206,10 +26133,104 @@
   "CVE-2026-135512": [],
   "CVE-2026-135514": [],
   "CVE-2026-135524": [],
-  "CVE-2026-135526": []
+  "CVE-2026-135526": [],
+  "CVE-2026-138716": [],
+  "CVE-2026-138718": [],
+  "CVE-2026-141353": [],
+  "CVE-2026-115550": [
+   "AI 平台"
+  ],
+  "CVE-2026-115555": [
+   "AI 平台"
+  ],
+  "CVE-2026-119106": [],
+  "CVE-2026-121835": [],
+  "CVE-2026-75119": [],
+  "CVE-2026-125618": [],
+  "CVE-2026-141455": [],
+  "CVE-2026-88253": [],
+  "CVE-2026-93646": [],
+  "CVE-2026-139938": [
+   "PHP"
+  ],
+  "CVE-2026-131965": [],
+  "CVE-2026-138715": [],
+  "CVE-2026-138717": [],
+  "CVE-2026-138720": [],
+  "CVE-2026-138721": [],
+  "CVE-2026-143151": [
+   "Linux"
+  ],
+  "CVE-2026-97633": [],
+  "CVE-2026-129715": [],
+  "CVE-2026-97692": [],
+  "CVE-2026-133347": [],
+  "CVE-2026-137330": [],
+  "CVE-2026-138723": [],
+  "CVE-2026-142487": [],
+  "CVE-2026-142489": [],
+  "CVE-2026-76812": [],
+  "CVE-2026-18543": [
+   "Ivanti",
+   "SonicWall"
+  ],
+  "CVE-2026-80325": [],
+  "CVE-2026-80326": [],
+  "CVE-2026-60051": [],
+  "CVE-2026-137834": [],
+  "CVE-2026-137835": [],
+  "CVE-2026-137836": [],
+  "CVE-2026-137837": [],
+  "CVE-2026-93648": [],
+  "CVE-2026-133343": [],
+  "CVE-2026-143966": [],
+  "CVE-2026-77291": [],
+  "CVE-2026-125615": [],
+  "CVE-2026-108044": [],
+  "CVE-2026-76092": [],
+  "CVE-2026-138722": [],
+  "CVE-2026-142243": [],
+  "CVE-2026-142319": [],
+  "CVE-2026-142691": [],
+  "CVE-2026-129771": [],
+  "CVE-2026-138244": [],
+  "CVE-2026-140422": [
+   "AI 平台"
+  ],
+  "CVE-2026-142041": [],
+  "CVE-2026-142239": [],
+  "CVE-2026-142245": [],
+  "CVE-2026-142254": [],
+  "CVE-2026-142327": [],
+  "CVE-2026-138114": [],
+  "CVE-2026-136858": [],
+  "CVE-2026-119356": [],
+  "CVE-2026-115689": [],
+  "CVE-2026-144233": [],
+  "CVE-2026-126725": [],
+  "CVE-2026-103383": [],
+  "CVE-2026-76099": [],
+  "CVE-2026-142200": [],
+  "CVE-2026-123210": [],
+  "CVE-2026-75519": [],
+  "CVE-2026-138697": [],
+  "CVE-2026-138710": [],
+  "CVE-2026-142181": [],
+  "CVE-2026-142488": [],
+  "CVE-2026-136612": [],
+  "CVE-2026-126924": [],
+  "CVE-2026-120069": [
+   "AI 平台"
+  ],
+  "CVE-2026-120601": [
+   "AI 平台"
+  ],
+  "CVE-2026-122088": [
+   "AI 平台"
+  ]
  },
- "nvd_last": "2026-12-02T16:07:40+00:00",
- "kev_last": "2026-12-02T16:07:40+00:00",
+ "nvd_last": "2026-12-03T18:10:54+00:00",
+ "kev_last": "2026-12-03T18:10:54+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
