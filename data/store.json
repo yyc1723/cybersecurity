@@ -6,15 +6,15 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
-   {
-    "title": "Windows Server：Windows 多個高風險漏洞",
-    "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Co"
-   },
    {
     "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
     "desc": "CVE-2026-139934 已確認遭實際利用，尚未發現勒索軟體利用情事，無先行公開項目。"
+   },
+   {
+    "title": "Windows Server：ACC 注入與權限提升漏洞",
+    "desc": "尚未遭利用，CVSS 最高 9.9；低權限攻擊者無須使用者互動即可利用授權錯誤漏洞存取敏感資源。"
    },
    {
     "title": "SQL Server：WhoDB 任意檔案讀取漏洞",
@@ -22,20 +22,153 @@
    },
    {
     "title": "Windows Server：Microsoft 12 月例行安全更新",
-    "desc": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。"
+    "desc": "目前無已遭利用漏洞、無勒索軟體利用紀錄，亦無先行公開項目。"
    },
    {
-    "title": "AI 平台：Langflow 遠端執行漏洞",
-    "desc": "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
+    "title": "Veeam 權限提升與命令執行",
+    "desc": "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
    },
    {
-    "title": "Synology 套件嚴重漏洞",
-    "desc": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259"
+    "title": "憑證/CA：Certifi 憑證信任與偽冒漏洞",
+    "desc": "更新 Certifi 至 2026.10.18 版本。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:00b69f2388b7",
+   "kind": "news",
+   "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T19:10:14+00:00",
+   "first_seen": "2026-12-04T19:10:14+00:00",
+   "updated": "2026-12-04T19:10:14+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181043",
+   "pts": [
+    "因應企業AI應用衍生的資安風險，並進一步強化上市櫃公司資安治理，臺灣證券交易所於11月11日公布新版《上市上櫃公司資通安全管控指引》，該指引自2021年12月首次發布、2024年9月首次修訂後，如今再度修訂，此次共新增3條、修正10條，整部指引由41條增至44條。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+    "desc": "因應企業AI應用衍生的資安風險，並進一步強化上市櫃公司資安治理，臺灣證券交易所於11月11日公布新版《上市上櫃公司資通安全管控指引》，該指引自2021年12月首次發布、2024年9月首次修訂後，如今再度修訂，此次共新增3條、修正10條，整部指引由41條增至44條。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:87003c75af12",
+   "kind": "news",
+   "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T19:10:14+00:00",
+   "first_seen": "2026-12-04T19:10:14+00:00",
+   "updated": "2026-12-04T19:10:14+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181034",
+   "pts": [
+    "繼安碁資訊與中華資安先後掛牌進入股市，國內另一家資安服務大廠數聯資安，也於12月1日正式登錄興櫃，股票代號為7974，為未來籌資及擴大營運規模奠定基礎。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
+    "desc": "繼安碁資訊與中華資安先後掛牌進入股市，國內另一家資安服務大廠數聯資安，也於12月1日正式登錄興櫃，股票代號為7974，為未來籌資及擴大營運規模奠定基礎。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "grp:AI 平台:2026-12-05",
+   "kind": "group",
+   "title": "AI 平台授權繞過及請求偽造",
+   "sub": "2 個 CVE · 最高 CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-145073",
+    "CVE-2026-145077"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-04T17:19:39+00:00",
+   "first_seen": "2026-12-04T19:10:10+00:00",
+   "updated": "2026-12-04T19:10:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+   "pts": [
+    "OpenClaw 特定版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可未經核准變更設定或繞過封鎖**。",
+    "CVSS 8.7 分（CVE-2026-145073 等），尚未遭利用；需透過受限代理或 Superadmin 權限觸發。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "descs": [
+     "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution.",
+     "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-144962",
+   "kind": "cve",
+   "title": "Nginx UI 繞過執行漏洞",
+   "sub": "CVE-2026-144962 · CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "nginx"
+   ],
+   "cves": [
+    "CVE-2026-144962"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-04T15:17:35+00:00",
+   "first_seen": "2026-12-04T19:10:10+00:00",
+   "updated": "2026-12-04T19:10:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144962",
+   "pts": [
+    "影響 Nginx UI 2.4.1 至 2.9.2 前版本，存在指令黑名單繞過，**可載入模組並在 nginx worker 執行程式碼**。",
+    "CVSS 8.6 分（CVE-2026-144962），尚未遭利用；需具設定寫入權限的已驗證使用者透過 API 或 MCP 工具觸發。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#;'. Attackers can submit crafted content through the config API, site and stream saves, or MCP tools to load njs or perl modules and gain code execution in the nginx worker.",
+    "refs": [
+     "https://github.com/0xJacky/nginx-ui/blob/v2.9.1/internal/config/validation.go#L383-L394",
+     "https://github.com/0xJacky/nginx-ui/blob/v2.9.1/internal/config/validation.go#L447-L453",
+     "https://github.com/0xJacky/nginx-ui/commit/d1359aa73a560153d9e022136d66f557bed1d1e6",
+     "https://github.com/0xJacky/nginx-ui/releases/tag/v2.9.2",
+     "https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-xwxf-xc5j-p7hx"
+    ]
+   }
+  },
   {
    "id": "tw:00fba81eb702",
    "kind": "news",
@@ -369,7 +502,7 @@
   {
    "id": "CVE-2026-87887",
    "kind": "cve",
-   "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+   "title": "Acronis 外掛資訊洩漏",
    "sub": "CVE-2026-87887 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -387,11 +520,12 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181010",
    "pts": [
-    "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM "
+    "Acronis Backup：cPanel&WHM(1.9.3.1031,1.9.4)及Plesk(1.8.12.659)洩漏敏感資訊。",
+    "授權不當所致，CVSS 7.5；CISA 於 12 月 3 日將其列入 KEV 名單，指**已掌握遭積極利用證據**。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "cPanel & WHM 升級至 1.9.3.1031 以上（1.9.4 可降級至 1.9.3）；Plesk 升級至 1.8.12.659 以上。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
     "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
@@ -1413,15 +1547,15 @@
    "cvss": 10.0,
    "published": "2026-12-03T02:18:49+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-04T19:10:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
-    "影響 Synology MailPlus Server 與 CMS 套件，**遠端攻擊者可任意讀寫檔案或發動阻斷服務**。",
-    "CVSS 10.0，涵蓋 10 個 CVE，包含未授權存取及 SQL 注入；目前尚未傳出遭利用或勒索軟體利用。"
+    "同日公布 10 個漏洞，最高 CVSS 10.0。",
+    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
    ],
-   "fix": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259",
-   "ai": true,
+   "fix": "",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1431,6 +1565,13 @@
      "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.",
+     "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
      "A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.",
      "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.",
@@ -2012,12 +2153,12 @@
    "src": "Microsoft MSRC",
    "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
    "pts": [
-    "本月共修補 17 個漏洞，其中 0 個為重大等級。",
-    "目前未標示已遭利用的漏洞。"
+    "影響產品為 Windows Server，微軟 2026-Dec 例行更新**共揭露 17 項漏洞**，其中重大等級為 0 項。",
+    "目前無已遭利用漏洞、無勒索軟體利用紀錄，亦無先行公開項目。"
    ],
-   "fix": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "id": "2026-Dec",
     "total": 17,
@@ -2652,8 +2793,8 @@
   {
    "id": "grp:AI 平台:2026-12-01",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
-   "sub": "3 個 CVE · 最高 CVSS 9.9",
+   "title": "AI 平台注入與認證繞過漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2662,36 +2803,39 @@
    ],
    "cves": [
     "CVE-2026-137180",
+    "CVE-2026-140365",
     "CVE-2026-140422",
     "CVE-2026-93329"
    ],
    "cvss": 9.9,
    "published": "2026-11-30T18:18:37+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-04T19:10:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.9。",
-    "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operato"
+    "影響 Breeze 0.115.0 前、ARTEX 0.5.1 前及 Gemini Agent Studio，可致注入、SSRF 或帳號接管。",
+    "尚未遭利用，CVSS 最高 9.9；**未經認證遠端攻擊者可設定或猜測 ARTEX 管理員密碼接管系統**。"
    ],
-   "fix": "升級至 0.115.0 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0.",
      "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy request.",
      "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0.",
      "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
-     "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy request."
+     "A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemini Enterprise Agent Platform — Agent Studio App Builder versions prior to 2026-09-02 on Cloud Run allows an attacker with access to a deployed application to read private Cloud Storage objects in the hosting project using a maliciously crafted proxy request.",
+     "ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.",
+     "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials."
     ]
    }
   },
   {
    "id": "grp:Linux:2026-11-30",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心記憶體與驗證漏洞",
    "sub": "39 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2747,12 +2891,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
    "pts": [
-    "同日公布 39 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the la"
+    "影響 Linux 核心 rds、nvmet、rnbd-srv 與 blk-mq 模組，**存在釋放後使用、越界存取與認證缺失漏洞**。",
+    "尚未遭利用，CVSS 最高 9.8；漏洞多發生於多連線處理或異常路徑下的競態條件與認證檢查疏漏。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "In the Linux kernel, the following vulnerability has been resolved:\n\nrds: fix out-of-bounds conn_path walks via handshake exthdrs\n\nBoth the lane and the connection-generation negotiation are driven by\nextension headers in handshake packets, and both are processed\nunconditionally, even on transports that are not multipath capable.\nA non-MP connection (t_mp_capable unset) owns exactly one\nrds_conn_path slot, so a peer claiming up to RDS_MPATH_WORKERS lanes\nmakes every subsequent fan-out walk conn->c_path[0..7] at 504-byte\nstrides past the single allocated slot (KASAN: \"Read of size 8 in\nrds_conn_path_connect_if_down\"); the generation negotiation opens a\nsimilar out-of-bounds walk on the same array.\n\nOnly process handshake extension headers when the connection's\ntransport is multipath capable, so a peer can never make us walk\nlanes that do not exist.  Both call sites in rds_recv_incoming() are\ngated.\n\nThis is a port of the Oracle UEK fix for the same issue, picked up\nwhere Paula's series of the same change left off.\n\nThis issue was discovered by Tencent CodeBuddy Security.",
@@ -2801,7 +2945,7 @@
   {
    "id": "grp:Apache:2026-11-30",
    "kind": "group",
-   "title": "Apache 多個高風險漏洞",
+   "title": "Struts 注入與資源消耗",
    "sub": "3 個 CVE · 最高 CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -2821,12 +2965,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 8.8。",
-    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
+    "影響 Apache Struts，存在非對稱資源消耗與 EL 運算式注入漏洞，**可能遭運算式注入或消耗系統資源**。",
+    "CVSS 8.8 分（CVE-2026-133637 等 3 項），尚未遭利用；需用到 BigDecimal 或 Bean Validation。"
    ],
-   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7.4.0 does not cover all affected values. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered as text through the property tag or a form field, the framework can still produce a response many orders of magnitude larger than the request, allowing an unauthenticated remote attacker to exhaust server CPU and outbound network capacity with sustained low-volume traffic. Applications that do not bind request parameters to BigDecimal properties, or never render such a property as text through the property tag or a form field, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
@@ -4137,7 +4281,7 @@
   {
    "id": "grp:AI 平台:2026-11-27",
    "kind": "group",
-   "title": "AI 平台授權與資源耗盡漏洞",
+   "title": "AI 平台未授權與SSRF漏洞",
    "sub": "3 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -4157,11 +4301,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137543",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.3。",
-    "LaraDashboard before 1.5.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services b"
+    "影響 LaraDashboard 1.5.2 前及 LMDeploy 0.9.0-0.18.0，分別可致 SSRF 及記憶體耗盡。",
+    "**Vertex AI 2026-04-13 前版允許未認證遠端存取他人對話**；整體 CVSS 最高 9.3，尚未遭利用。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4178,7 +4322,7 @@
   {
    "id": "grp:VMware:2026-11-26",
    "kind": "group",
-   "title": "VMware ESX 重大漏洞",
+   "title": "VMware 記憶體寫入漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -4199,11 +4343,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123910",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.8。",
-    "ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in "
+    "影響 VMware ESX 9.0.x.x、9.1.x.x、Workstation 與 Fusion，**存在越界寫入與溢位等漏洞**。",
+    "尚未遭利用，CVSS 最高 9.8；漏洞位於 I/O filter 服務、XHCI USB 控制器與 VMkernel。"
    ],
-   "fix": "升級至 5.2.5 以上（依原文擷取）",
-   "ai": false,
+   "fix": "VMware ESX 9.1.x.x 升級至 ESXi-9.1.2.0-25946735",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4620,7 +4764,7 @@
   {
    "id": "grp:Ivanti:2026-11-26",
    "kind": "group",
-   "title": "StellarOne寫檔等漏洞",
+   "title": "Ivanti 等產品執行漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -4640,11 +4784,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123680",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.6。",
-    "An authenticated remote code execution vulnerability exists in the firmware update functionality of StellarOne. An attacker with admin privi"
+    "影響 StellarOne（5.0.3232 前，列於 Ivanti、SonicWall），**可執行 root 程式或於端點寫入任意檔案**。",
+    "CVSS 8.6 分（CVE-2026-123680、CVE-2026-123687），尚未遭利用；需管理員權限透過韌體或修補上傳觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4662,7 +4806,7 @@
   {
    "id": "grp:AI 平台:2026-11-26",
    "kind": "group",
-   "title": "AI 平台指令執行等漏洞",
+   "title": "AI 平台命令執行與當機漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -4677,18 +4821,20 @@
    "cvss": 8.7,
    "published": "2026-11-25T20:18:39+00:00",
    "first_seen": "2026-11-25T23:43:32+00:00",
-   "updated": "2026-12-01T19:19:46+00:00",
+   "updated": "2026-12-04T19:10:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137056",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.7。",
-    "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval becau"
+    "DeepSeek-Reasonix 2.53.0前與 LibreChat 0.7.3至0.8.9前，可致**執行命令或伺服器當機**。",
+    "目前尚未遭利用，CVSS 8.7；攻擊者可透過惡意 Git 設定或未經身分驗證的登入請求觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-chosen commands with the user's privileges, exposing stored provider API keys and session history.",
+     "LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the /api/auth/login route that allows unauthenticated attackers to crash the server. Attackers can send a JSON login request with an existing directory user's email and a non-string password, triggering an ldapjs assertion error that terminates the Node.js process.",
      "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-chosen commands with the user's privileges, exposing stored provider API keys and session history.",
      "LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the /api/auth/login route that allows unauthenticated attackers to crash the server. Attackers can send a JSON login request with an existing directory user's email and a non-string password, triggering an ldapjs assertion error that terminates the Node.js process.",
      "DeepSeek-Reasonix before 2.53.0 contains a command execution vulnerability that allows attackers to run commands without user approval because the shellsafe classifier treats git blame and git whatchanged as read-only. Attackers can plant a diff textconv driver in .gitattributes and .git/config so that git blame, triggered via prompt injection or routine use, executes attacker-chosen commands with the user's privileges, exposing stored provider API keys and session history.",
@@ -4699,7 +4845,7 @@
   {
    "id": "CVE-2026-99805",
    "kind": "cve",
-   "title": "Linux 核心 漏洞 CVE-2026-99805",
+   "title": "Linux 核心記憶體越界漏洞",
    "sub": "CVE-2026-99805 · CVSS 8.4",
    "sev": "high",
    "kev": false,
@@ -4717,11 +4863,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99805",
    "pts": [
-    "In the Linux kernel, the following vulnerability has been resolved: net: limit priority VLAN untag depth The priority VLAN receive path can "
+    "影響 Linux 核心網路接收路徑，處理過多巢狀 VID 0 標籤時偏移量會溢位，導致**越界存取記憶體**。",
+    "目前尚未遭利用，CVSS 8.4；需透過多個連續巢狀 VID 0 優先權標籤觸發，正規 VLAN 路徑不受影響。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: limit priority VLAN untag depth\n\nThe priority VLAN receive path can repeatedly remove VID 0 tags and retry\npacket processing. Unlike the read-only VLAN protocol parser, this path has\nno limit on the number of nested tags it consumes.\n\nEach skb_vlan_untag() advances skb->data and resets header offsets. The\noffsets are stored in 16-bit fields. With enough nested tags, the network\nor transport offset can wrap. A later protocol handler can then derive a\nlarge pull length from the wrapped offsets and access memory outside the\nskb allocation.\n\nApply the existing VLAN_MAX_DEPTH limit to the exceptional VID 0 retry.\nCount the tag already stored in skb VLAN metadata as the first level, then\nstop before untagging a ninth level. Keep the accounting inside this\nuncommon branch so the regular VLAN receive path is unaffected.\n\nA single VID 0 priority tag before a real VLAN tag is valid. No normal\ndeployment was found that intentionally emits multiple consecutive VID 0\ntags; permitting eight levels is therefore conservative.\n\nThe issue was found while researching the Linux network receive path for\nGoogle kvmCTF, with OpenAI Codex (gpt-5.6-sol) assisting the analysis. The\naffected path, reproducer and fix were manually reviewed and tested.",
     "refs": [
@@ -5417,7 +5564,7 @@
   {
    "id": "grp:AI 平台:2026-11-25",
    "kind": "group",
-   "title": "AutoGPT 多項安全漏洞",
+   "title": "AutoGPT 權限與憑證漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.1",
    "sev": "crit",
    "kev": false,
@@ -5438,11 +5585,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132264",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.1。",
-    "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.7.1"
+    "影響 AutoGPT 0.11.0 前版本，**可使共用代理作者取得執行者 MCP 憑證**、接管市集項目或耗盡記憶體。",
+    "尚未遭利用，CVSS 最高 9.1；具網路存取權或受限權限 API 金鑰者即可觸發阻斷服務或執行區塊。"
    ],
-   "fix": "升級至 0.11.0 以上（依原文擷取）",
-   "ai": false,
+   "fix": "",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -5464,7 +5611,7 @@
   {
    "id": "grp:Windows Server:2026-11-25",
    "kind": "group",
-   "title": "Windows 多個高風險漏洞",
+   "title": "ACC 注入與權限提升漏洞",
    "sub": "12 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -5494,12 +5641,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123342",
    "pts": [
-    "同日公布 12 個漏洞，最高 CVSS 9.9。",
-    "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in "
+    "影響 Windows Server 與 Linux 上的 Adobe Campaign Classic，**可致任意程式碼執行與權限提升**。",
+    "尚未遭利用，CVSS 最高 9.9；低權限攻擊者無須使用者互動即可利用授權錯誤漏洞存取敏感資源。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
@@ -6332,11 +6479,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134401",
    "pts": [
-    "同日公布 15 個漏洞，最高 CVSS 9.8。",
-    "In FuchsiaVideoOutputProvider of fuchsia_video_output_provider.cc, there is a possible use after free due to a race condition. This could le"
+    "影響 Google Chrome 158.0.8127.88 之前等元件，存在記憶體釋放後使用與輸入驗證不當，**可導致沙盒外遠端執行程式碼**。",
+    "CVSS 9.8 分，涵蓋 CVE-2026-134401 等 10 項漏洞；目前尚未遭利用，部分無須使用者互動即可觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -26931,10 +27078,89 @@
   ],
   "CVE-2026-18155": [],
   "CVE-2026-18158": [],
-  "CVE-2026-18160": []
+  "CVE-2026-18160": [],
+  "CVE-2026-130609": [],
+  "CVE-2026-45262": [],
+  "CVE-2026-77526": [],
+  "CVE-2026-121827": [],
+  "CVE-2026-144737": [],
+  "CVE-2026-132063": [],
+  "CVE-2026-129109": [],
+  "CVE-2026-145025": [],
+  "CVE-2026-145039": [],
+  "CVE-2026-136358": [],
+  "CVE-2026-136369": [],
+  "CVE-2026-136376": [],
+  "CVE-2026-145040": [],
+  "CVE-2026-145051": [],
+  "CVE-2026-145055": [],
+  "CVE-2026-47677": [],
+  "CVE-2026-77432": [],
+  "CVE-2026-77308": [],
+  "CVE-2026-145153": [],
+  "CVE-2026-140365": [
+   "AI 平台"
+  ],
+  "CVE-2026-144579": [],
+  "CVE-2026-144598": [],
+  "CVE-2026-144956": [],
+  "CVE-2026-136364": [],
+  "CVE-2026-145038": [],
+  "CVE-2026-144591": [],
+  "CVE-2026-118966": [],
+  "CVE-2026-81135": [],
+  "CVE-2026-139866": [],
+  "CVE-2026-145179": [],
+  "CVE-2026-62360": [],
+  "CVE-2026-144410": [],
+  "CVE-2026-113970": [],
+  "CVE-2026-77418": [],
+  "CVE-2026-136368": [],
+  "CVE-2026-137408": [],
+  "CVE-2026-144965": [],
+  "CVE-2026-145021": [],
+  "CVE-2026-145028": [],
+  "CVE-2026-145031": [],
+  "CVE-2026-145034": [],
+  "CVE-2026-145042": [],
+  "CVE-2026-145060": [],
+  "CVE-2026-145062": [],
+  "CVE-2026-145069": [],
+  "CVE-2026-145077": [
+   "AI 平台"
+  ],
+  "CVE-2026-145079": [],
+  "CVE-2026-145081": [],
+  "CVE-2026-145082": [],
+  "CVE-2026-145085": [],
+  "CVE-2026-145091": [],
+  "CVE-2026-145157": [],
+  "CVE-2026-145164": [],
+  "CVE-2026-145165": [],
+  "CVE-2026-145182": [],
+  "CVE-2026-145191": [],
+  "CVE-2026-140424": [],
+  "CVE-2026-141327": [],
+  "CVE-2026-141328": [],
+  "CVE-2026-141342": [],
+  "CVE-2026-132799": [],
+  "CVE-2026-142098": [],
+  "CVE-2026-142183": [],
+  "CVE-2026-142184": [],
+  "CVE-2026-142198": [],
+  "CVE-2026-142206": [],
+  "CVE-2026-142212": [],
+  "CVE-2026-142241": [],
+  "CVE-2026-142278": [],
+  "CVE-2026-142295": [],
+  "CVE-2026-142692": [],
+  "CVE-2026-142780": [],
+  "CVE-2026-143959": [],
+  "CVE-2026-143961": [],
+  "CVE-2026-143968": []
  },
- "nvd_last": "2026-12-04T09:41:02+00:00",
- "kev_last": "2026-12-04T09:41:02+00:00",
+ "nvd_last": "2026-12-04T19:04:33+00:00",
+ "kev_last": "2026-12-04T19:04:33+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
