@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:10:54+00:00",
+ "generated": "2026-12-04T09:41:02+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -331,24 +331,24 @@
     "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Co"
    },
    {
-    "title": "SQL Server 漏洞 CVE-2026-142651",
-    "desc": "升級至 0.134.0 以上（依原文擷取）"
+    "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
+    "desc": "CVE-2026-139934 已確認遭實際利用，尚未發現勒索軟體利用情事，無先行公開項目。"
+   },
+   {
+    "title": "SQL Server：WhoDB 任意檔案讀取漏洞",
+    "desc": "升級 WhoDB 至 0.134.0 版本。"
    },
    {
     "title": "Windows Server：Microsoft 12 月例行安全更新",
     "desc": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。"
    },
    {
-    "title": "憑證/CA：憑證機構 漏洞 CVE-2026-118856",
-    "desc": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certifica"
+    "title": "AI 平台：Langflow 遠端執行漏洞",
+    "desc": "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
    },
    {
-    "title": "Chrome 漏洞 CVE-2026-58896",
-    "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission "
-   },
-   {
-    "title": "Ivanti 多個高風險漏洞",
-    "desc": "升級至 15.3.1 以上（依原文擷取）"
+    "title": "Synology 套件嚴重漏洞",
+    "desc": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259"
    }
   ],
   "ai": false
@@ -361,6 +361,448 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:00fba81eb702",
+   "kind": "news",
+   "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181026",
+   "pts": [
+    "回顧2026年12月第一週的資安動態，AI對密碼學的衝擊成為最大焦點，相關研究不僅觸及後量子密碼學（PQC）的數學基礎，也涉及傳統密碼學機制的安全性。一是Anthropic公布AI輔助研究成果，提出針對特定模組晶格（Module Lattices）數學問題的準多項式時間量子攻擊演算法，雖尚不構成對N"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:55d3eb030f7d",
+   "kind": "news",
+   "title": "【資安日報】12月4日，中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181023",
+   "pts": [
+    "本日新聞焦點 ● 中國駭客藉GitHub間諜行動，滲透臺灣政黨、軍事供應商及基礎設施 ● Linux存在可繞過IPv6防火牆規則的漏洞，近21年Linux版本都受影響 ● 8家科技巨頭聯合呼籲加速後量子密碼學轉型"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:164570dc9946",
+   "kind": "news",
+   "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181021",
+   "pts": [
+    "Linux核心近日揭露存在近21年的重大漏洞CVE-2026-139281，攻擊者可透過傳送特製IPv6封包，繞過Linux防火牆規則，存取原本受到限制的網路服務，Linux核心開發團隊評其CVSS嚴重程度達9.1分。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d2a66354af6f",
+   "kind": "news",
+   "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181020",
+   "pts": [
+    "開源VPN軟體OpenVPN於12月2日發布2.7.10版，修補3個資安漏洞，涵蓋UDP封包處理、TLS握手及DNS設定機制的安全問題，其中兩個可能造成拒絕服務，另一個則可能讓攻擊者取得更高系統權限。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ef9fc7401eea",
+   "kind": "news",
+   "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181019",
+   "pts": [
+    "根據BreachNews等多家資安媒體的報導，12月1日勒索軟體駭客組織INC Ransom將IT服務與顧問公司Accenture列於資料外洩網站，並表明手上握有35 GB內部資料，其中包含該公司作為承包商的檔案。為取信買家，駭客公布超過20份文件，並要脅Accenture若是不予理會，將在12月2"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:47a2f1ce848f",
+   "kind": "news",
+   "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181018",
+   "pts": [
+    "英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求中大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9f411d9e07e1",
+   "kind": "news",
+   "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181016",
+   "pts": [
+    "資安廠商Cato Networks研究團隊揭露統稱為ReLeak的三種Microsoft 365 Copilot零點擊資料外洩攻擊手法。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1ee4e6f9fc74",
+   "kind": "news",
+   "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181014",
+   "pts": [
+    "11月17日卡巴斯基揭露網路間諜活動Operation ShadowCloud，攻擊者鎖定包含臺灣在內的亞洲與非洲政府機關長期滲透，使用新型後門GitDoor、GraphDoor並濫用GitHub儲存庫，本週資安公司Apiiro公布最新發現，研判這波攻擊是中國駭客所為，範圍橫跨23個國家，為期至少兩"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:55456036d79d",
+   "kind": "news",
+   "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181012",
+   "pts": [
+    "IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O Server（VIOS）共20個漏洞，影響AIX 7.2、7.3版及VIOS 4.1版，其中最嚴重的兩個漏洞CVE-2026-119106與CVE-2026-121835，CVSS 3.1評分均達9.8，兩者都"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:10c0982eca6f",
+   "kind": "news",
+   "title": "Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181011",
+   "pts": [
+    "習慣透過Gmail集中收發公司或其他信箱郵件的使用者，須留意Google即將停用多項第三方電子郵件帳戶整合功能。Google將於2027年1月停止支援網頁版及行動版Gmail的第三方帳戶代寄郵件功能（Send as），Gmailify及網頁版POP抓信功能也將同步退場。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1fed46e46b78",
+   "kind": "news",
+   "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181010",
+   "pts": [
+    "12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單（KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel & WHM與Acronis Backup extension f"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-87887",
+   "kind": "cve",
+   "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+   "sub": "CVE-2026-87887 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181010",
+   "pts": [
+    "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM "
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "tw:a3b4f6b1b9b9",
+   "kind": "news",
+   "title": "AI降低網路攻擊技術門檻，Group-IB預測2027年AI攻擊與身分安全成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181000",
+   "pts": [
+    "資安業者Group-IB發布2027年資安趨勢預測，執行長Dmitry Volkov指出，AI降低了探索漏洞及發動網路攻擊的技術門檻，金融業老舊系統、企業身分、開源軟體供應鏈及AI代理將面臨更大威脅。駭客除了利用AI加快攻擊速度，也將更頻繁地濫用企業既有的存取權限及業務流程，使企業更難及時辨識及阻止"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c6b9b4d50381",
+   "kind": "news",
+   "title": "顛覆資安防禦與應變認知，WatchGuard警示駭客明年恐劫持AI代理發動攻擊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180970",
+   "pts": [
+    "企業部署的AI代理可能成為駭客發動攻擊的工具，惡意指令甚至能在不同AI代理之間傳播，形成新型AI蠕蟲攻擊。網路安全業者WatchGuard發布2027年資安趨勢預測，除了上述威脅，駭客也將更常透過收買企業內部人員入侵系統。AI雖將加速漏洞利用程式的開發，卻也有望降低自主資安維運的成本，並協助軟體開發"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e6cf25cad637",
+   "kind": "news",
+   "title": "TWCERT/CC已通知國內疑似受Operation ShadowCloud攻擊行動影響之組織，持續掌握事件發展",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:05:00+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11514-17781-1.html",
+   "pts": [
+    "TWCERT/CC接獲國際資安合作夥伴提供的情資，得知代號為Operation ShadowCloud的長期網路間諜攻擊行動涉及國內組織，隨即逐一通知疑似受影響組織，建議其立即處置。此攻擊行動透過GitDoor等後門程式滲透多國政府機關及民間組織，目的在竊取資料，攻擊指令涉及23個國家。 2026年"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-144501",
+   "kind": "cve",
+   "title": "Hermine 資料庫覆寫漏洞",
+   "sub": "CVE-2026-144501 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-144501"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-04T00:19:17+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144501",
+   "pts": [
+    "Hermine 0.7.1 前版本（產品 GitLab）JSON 匯入控管不當，**可建立或覆寫含超級使用者之資料庫物件**。",
+    "CVSS 8.8，具授權或通用匯入權限之已驗證使用者可透過惡意 JSON 檔觸發，目前尚未遭利用或用於勒索軟體。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:Veeam:2026-12-04",
+   "kind": "group",
+   "title": "Veeam 權限提升與命令執行",
+   "sub": "18 個 CVE · 最高 CVSS 9.5",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Veeam"
+   ],
+   "cves": [
+    "CVE-2026-105479",
+    "CVE-2026-107664",
+    "CVE-2026-107665",
+    "CVE-2026-107666",
+    "CVE-2026-107667",
+    "CVE-2026-107668",
+    "CVE-2026-107669",
+    "CVE-2026-107670",
+    "CVE-2026-108137",
+    "CVE-2026-108144",
+    "CVE-2026-108145",
+    "CVE-2026-108146",
+    "CVE-2026-108557",
+    "CVE-2026-87904",
+    "CVE-2026-87905",
+    "CVE-2026-93023",
+    "CVE-2026-93025",
+    "CVE-2026-93027"
+   ],
+   "cvss": 9.5,
+   "published": "2026-12-03T19:17:13+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
+   "pts": [
+    "影響 Veeam Backup & Replication 及 Veeam ONE，**未經驗證即可遠端取得管理員權限**或執行任意命令。",
+    "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-144304",
+   "kind": "cve",
+   "title": "Certifi 憑證信任與偽冒漏洞",
+   "sub": "CVE-2026-144304 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-144304"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-03T18:17:27+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144304",
+   "pts": [
+    "影響 Certifi 2019.03.09 至 2026.10.18 前版本，**攻擊者攔截流量後可偽冒受信任 TLS 主機竊改通訊**。",
+    "CVSS 9.1，需具備攔截網路流量的能力方可利用；目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "更新 Certifi 至 2026.10.18 版本。",
+   "ai": true
+  },
   {
    "id": "tw:4977bc00d14e",
    "kind": "news",
@@ -757,7 +1199,7 @@
   {
    "id": "CVE-2026-142651",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-142651",
+   "title": "WhoDB 任意檔案讀取漏洞",
    "sub": "CVE-2026-142651 · CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -774,40 +1216,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142651",
    "pts": [
-    "WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-cont"
+    "WhoDB 0.47.0 至 0.134.0 前版本（標記 SQL Server）憑證解析缺陷，**可未經驗證讀取主機設定與金鑰等檔案**。",
+    "CVSS 8.6，攻擊者需架設 WhoDB 主機可連線的 MySQL 伺服器，無需帳號或使用者互動，目前尚未遭利用。"
    ],
-   "fix": "升級至 0.134.0 以上（依原文擷取）",
-   "ai": false
-  },
-  {
-   "id": "CVE-2026-143151",
-   "kind": "cve",
-   "title": "Linux 核心 漏洞 CVE-2026-143151",
-   "sub": "CVE-2026-143151 · 尚未評分",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux"
-   ],
-   "cves": [
-    "CVE-2026-143151"
-   ],
-   "cvss": null,
-   "published": "2026-12-03T10:17:49+00:00",
-   "first_seen": "2026-12-03T18:16:32+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143151",
-   "pts": [
-    "In the Linux kernel, the following vulnerability has been resolved: tcp: fix authentication bypass via unsupported TCP auth options tcp_inbo"
-   ],
-   "fix": "",
-   "ai": false
+   "fix": "升級 WhoDB 至 0.134.0 版本。",
+   "ai": true
   },
   {
    "id": "CVE-2026-47811",
    "kind": "cve",
-   "title": "OpenSSH 漏洞 CVE-2026-47811",
+   "title": "salt-ssh 指令執行漏洞",
    "sub": "CVE-2026-47811 · CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -824,15 +1242,89 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47811",
    "pts": [
-    "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eaut"
+    "salt-ssh 檢查 OpenSSH ProxyCommand 區分大小寫，可繞過過濾**於 Salt master 執行任意指令**。",
+    "CVSS 8.8，具 client: ssh 權限的 eauth 使用者於 SSH 呼叫時可觸發，目前尚未遭利用或用於勒索軟體。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
+  },
+  {
+   "id": "msrc:Dec-2026",
+   "kind": "msrc",
+   "title": "Microsoft Dec-2026 例行安全更新",
+   "sub": "4 個 CVE · 1 個已遭利用 · 4 個重大",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "cvss": null,
+   "published": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T09:42:17+00:00",
+   "src": "Microsoft MSRC",
+   "url": "https://msrc.microsoft.com/update-guide/releaseNote/Dec-2026",
+   "pts": [
+    "MSRC Dec-2026 更新涵蓋 Windows Server 等共 4 項重大漏洞，含 Azure API Management 權限提升。",
+    "**CVE-2026-139934 已確認遭實際利用**，尚未發現勒索軟體利用情事，無先行公開項目。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:Linux:2026-12-03",
+   "kind": "group",
+   "title": "Linux 核心多項高風險漏洞",
+   "sub": "21 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux",
+    "Synology"
+   ],
+   "cves": [
+    "CVE-2026-142938",
+    "CVE-2026-142957",
+    "CVE-2026-142961",
+    "CVE-2026-143041",
+    "CVE-2026-143042",
+    "CVE-2026-143046",
+    "CVE-2026-143060",
+    "CVE-2026-143063",
+    "CVE-2026-143068",
+    "CVE-2026-143136",
+    "CVE-2026-143150",
+    "CVE-2026-143151",
+    "CVE-2026-143152",
+    "CVE-2026-143156",
+    "CVE-2026-143159",
+    "CVE-2026-143211",
+    "CVE-2026-143228",
+    "CVE-2026-143229",
+    "CVE-2026-143230",
+    "CVE-2026-143262",
+    "CVE-2026-143289"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-03T04:18:35+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142938",
+   "pts": [
+    "影響 Linux 核心及 Synology，涵蓋 **TCP 驗證繞過與記憶體釋放後使用等 10 項漏洞**。",
+    "CVSS 9.8，涵蓋網路、驅動程式與檔案系統元件，目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "",
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-03",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "Langflow 遠端執行漏洞",
    "sub": "11 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -859,16 +1351,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.9。",
-    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
+    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，**可讓已驗證攻擊者遠端執行任意程式碼或提權執行命令**。",
+    "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Synology:2026-12-03",
    "kind": "group",
-   "title": "Synology 多個高風險漏洞",
+   "title": "Synology 套件嚴重漏洞",
    "sub": "10 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -894,11 +1386,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
-    "同日公布 10 個漏洞，最高 CVSS 10.0。",
-    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
+    "影響 Synology MailPlus Server 與 CMS 套件，**遠端攻擊者可任意讀寫檔案或發動阻斷服務**。",
+    "CVSS 10.0，涵蓋 10 個 CVE，包含未授權存取及 SQL 注入；目前尚未傳出遭利用或勒索軟體利用。"
    ],
-   "fix": "",
-   "ai": false
+   "fix": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259",
+   "ai": true
   },
   {
    "id": "CVE-2026-18543",
@@ -929,7 +1421,7 @@
   {
    "id": "CVE-2026-142184",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-142184",
+   "title": "Node.js 阻斷服務漏洞",
    "sub": "CVE-2026-142184 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -946,10 +1438,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142184",
    "pts": [
-    "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenti"
+    "Node.js 套件 Formidable 3.5.4 及以前版本存在低效正規表示式，**可阻斷事件迴圈導致阻斷服務**。",
+    "CVSS 8.7，遠端未經驗證攻擊者可藉由特製 Content-Disposition 標頭觸發並延遲所有請求，目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:c6c01ee9d9ac",
@@ -1300,7 +1793,7 @@
   {
    "id": "CVE-2026-13637",
    "kind": "cve",
-   "title": "Synology 漏洞 CVE-2026-13637",
+   "title": "Synology 溢位漏洞",
    "sub": "CVE-2026-13637 · CVSS 8.5",
    "sev": "high",
    "kev": false,
@@ -1317,10 +1810,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13637",
    "pts": [
-    "A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to r"
+    "DSM Secure SignIn Service 1.1.7-0455 前版本有堆疊緩衝區溢位，**可讀寫任意檔案或造成阻斷服務**。",
+    "CVSS 8.5，需遠端已驗證使用者且事先掌握行程記憶體配置才能利用，目前尚未遭利用或涉及勒索軟體。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "msrc:2026-Dec",
@@ -5449,7 +5943,7 @@
   {
    "id": "grp:Linux:2026-11-20",
    "kind": "group",
-   "title": "Linux 核心多項子系統漏洞",
+   "title": "Linux 核心多項高風險漏洞",
    "sub": "11 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -5476,11 +5970,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99586",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: ceph: clamp the inline data length in ceph_fill_inline_data() The MDS de"
+    "Linux 核心 ceph、xfs、smb 等子系統存在 CVE-2026-99586 等 10 項漏洞，**最高 CVSS 達 9.8 分**。",
+    "問題涉及未設限資料解析、參考計數與檔案控制代碼異常，目前尚未遭利用或用於勒索軟體攻擊。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:195ea95bb6de",

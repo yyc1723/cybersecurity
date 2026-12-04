@@ -2,7 +2,8 @@
  "msrc_done": [
   "2026-Oct",
   "2026-Nov",
-  "2026-Dec"
+  "2026-Dec",
+  "Dec-2026"
  ],
  "todo": {
   "date": "2026-12-04",
@@ -12,29 +13,620 @@
     "desc": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Co"
    },
    {
-    "title": "SQL Server 漏洞 CVE-2026-142651",
-    "desc": "升級至 0.134.0 以上（依原文擷取）"
+    "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
+    "desc": "CVE-2026-139934 已確認遭實際利用，尚未發現勒索軟體利用情事，無先行公開項目。"
+   },
+   {
+    "title": "SQL Server：WhoDB 任意檔案讀取漏洞",
+    "desc": "升級 WhoDB 至 0.134.0 版本。"
    },
    {
     "title": "Windows Server：Microsoft 12 月例行安全更新",
     "desc": "安裝 12 月累積更新（Windows Update／WSUS），並確認 Exchange、Office 等產品的個別更新。"
    },
    {
-    "title": "憑證/CA：憑證機構 漏洞 CVE-2026-118856",
-    "desc": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certifica"
+    "title": "AI 平台：Langflow 遠端執行漏洞",
+    "desc": "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
    },
    {
-    "title": "Chrome 漏洞 CVE-2026-58896",
-    "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission "
-   },
-   {
-    "title": "Ivanti 多個高風險漏洞",
-    "desc": "升級至 15.3.1 以上（依原文擷取）"
+    "title": "Synology 套件嚴重漏洞",
+    "desc": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:00fba81eb702",
+   "kind": "news",
+   "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181026",
+   "pts": [
+    "回顧2026年12月第一週的資安動態，AI對密碼學的衝擊成為最大焦點，相關研究不僅觸及後量子密碼學（PQC）的數學基礎，也涉及傳統密碼學機制的安全性。一是Anthropic公布AI輔助研究成果，提出針對特定模組晶格（Module Lattices）數學問題的準多項式時間量子攻擊演算法，雖尚不構成對N"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安週報】1130～1204，AI研究新進展引發密碼學安全疑慮，PQC轉型更顯迫切，多國政府近期也相繼揭露AI網攻事件",
+    "desc": "回顧2026年12月第一週的資安動態，AI對密碼學的衝擊成為最大焦點，相關研究不僅觸及後量子密碼學（PQC）的數學基礎，也涉及傳統密碼學機制的安全性。一是Anthropic公布AI輔助研究成果，提出針對特定模組晶格（Module Lattices）數學問題的準多項式時間量子攻擊演算法，雖尚不構成對NIST PQC標準ML-KEM及ML-DSA的實際威脅，但對結構化晶格密碼學長期安全性的影響仍值得關注；另一是美國政府證實多家AI業者已發現現行密碼學機制的潛在弱點，但未公布受影響的演算法，外界盛傳RSA-2048遭破解的說法也未獲證實。儘管實際影響仍待釐清，美國政府及8大科技業者已相繼呼籲加速PQC轉型，密碼學專家也強調演算法多元化及密碼學敏捷性（Crypto-Agility）的重要性。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:55d3eb030f7d",
+   "kind": "news",
+   "title": "【資安日報】12月4日，中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181023",
+   "pts": [
+    "本日新聞焦點 ● 中國駭客藉GitHub間諜行動，滲透臺灣政黨、軍事供應商及基礎設施 ● Linux存在可繞過IPv6防火牆規則的漏洞，近21年Linux版本都受影響 ● 8家科技巨頭聯合呼籲加速後量子密碼學轉型"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月4日，中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+    "desc": "本日新聞焦點 ● 中國駭客藉GitHub間諜行動，滲透臺灣政黨、軍事供應商及基礎設施 ● Linux存在可繞過IPv6防火牆規則的漏洞，近21年Linux版本都受影響 ● 8家科技巨頭聯合呼籲加速後量子密碼學轉型",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:164570dc9946",
+   "kind": "news",
+   "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181021",
+   "pts": [
+    "Linux核心近日揭露存在近21年的重大漏洞CVE-2026-139281，攻擊者可透過傳送特製IPv6封包，繞過Linux防火牆規則，存取原本受到限制的網路服務，Linux核心開發團隊評其CVSS嚴重程度達9.1分。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Linux存在可繞過IPv6防火牆規則的漏洞，21年的Linux版本都受到影響",
+    "desc": "Linux核心近日揭露存在近21年的重大漏洞CVE-2026-139281，攻擊者可透過傳送特製IPv6封包，繞過Linux防火牆規則，存取原本受到限制的網路服務，Linux核心開發團隊評其CVSS嚴重程度達9.1分。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d2a66354af6f",
+   "kind": "news",
+   "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181020",
+   "pts": [
+    "開源VPN軟體OpenVPN於12月2日發布2.7.10版，修補3個資安漏洞，涵蓋UDP封包處理、TLS握手及DNS設定機制的安全問題，其中兩個可能造成拒絕服務，另一個則可能讓攻擊者取得更高系統權限。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "OpenVPN發布2.7.10版，修補3個可能導致拒絕服務與權限提升的漏洞",
+    "desc": "開源VPN軟體OpenVPN於12月2日發布2.7.10版，修補3個資安漏洞，涵蓋UDP封包處理、TLS握手及DNS設定機制的安全問題，其中兩個可能造成拒絕服務，另一個則可能讓攻擊者取得更高系統權限。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ef9fc7401eea",
+   "kind": "news",
+   "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181019",
+   "pts": [
+    "根據BreachNews等多家資安媒體的報導，12月1日勒索軟體駭客組織INC Ransom將IT服務與顧問公司Accenture列於資料外洩網站，並表明手上握有35 GB內部資料，其中包含該公司作為承包商的檔案。為取信買家，駭客公布超過20份文件，並要脅Accenture若是不予理會，將在12月2"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "IT服務與顧問公司Accenture傳出資料外洩，勒索軟體INC Ransom聲稱竊得35 GB內部資料",
+    "desc": "根據BreachNews等多家資安媒體的報導，12月1日勒索軟體駭客組織INC Ransom將IT服務與顧問公司Accenture列於資料外洩網站，並表明手上握有35 GB內部資料，其中包含該公司作為承包商的檔案。為取信買家，駭客公布超過20份文件，並要脅Accenture若是不予理會，將在12月23日公開竊得資料。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:47a2f1ce848f",
+   "kind": "news",
+   "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181018",
+   "pts": [
+    "英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求中大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "英國擬禁止公共部門及關鍵基礎設施支付勒索贖金",
+    "desc": "英國政府周四（12/3）宣布，將禁止公共部門及國家關鍵基礎設施營運商支付勒索贖金，並強制要求中大型企業通報勒索軟體攻擊事件，相關措施將納入下周公布的《國家網路安全行動計畫》（National Cyber Action Plan）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:9f411d9e07e1",
+   "kind": "news",
+   "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181016",
+   "pts": [
+    "資安廠商Cato Networks研究團隊揭露統稱為ReLeak的三種Microsoft 365 Copilot零點擊資料外洩攻擊手法。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Cato揭露Microsoft 365 Copilot三種零點擊攻擊手法，企業機密恐遭外傳",
+    "desc": "資安廠商Cato Networks研究團隊揭露統稱為ReLeak的三種Microsoft 365 Copilot零點擊資料外洩攻擊手法。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1ee4e6f9fc74",
+   "kind": "news",
+   "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181014",
+   "pts": [
+    "11月17日卡巴斯基揭露網路間諜活動Operation ShadowCloud，攻擊者鎖定包含臺灣在內的亞洲與非洲政府機關長期滲透，使用新型後門GitDoor、GraphDoor並濫用GitHub儲存庫，本週資安公司Apiiro公布最新發現，研判這波攻擊是中國駭客所為，範圍橫跨23個國家，為期至少兩"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "中國駭客利用GitHub發動間諜行動，滲透臺灣三大政黨、軍事供應商及基礎設施",
+    "desc": "11月17日卡巴斯基揭露網路間諜活動Operation ShadowCloud，攻擊者鎖定包含臺灣在內的亞洲與非洲政府機關長期滲透，使用新型後門GitDoor、GraphDoor並濫用GitHub儲存庫，本週資安公司Apiiro公布最新發現，研判這波攻擊是中國駭客所為，範圍橫跨23個國家，為期至少兩年。其中臺灣是主要的目標之一，駭客對三大政黨、軍事供應商，以及關鍵基礎設施相關公司發動攻擊，並在九合一大選前夕仍持續活動。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:55456036d79d",
+   "kind": "news",
+   "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181012",
+   "pts": [
+    "IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O Server（VIOS）共20個漏洞，影響AIX 7.2、7.3版及VIOS 4.1版，其中最嚴重的兩個漏洞CVE-2026-119106與CVE-2026-121835，CVSS 3.1評分均達9.8，兩者都"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "IBM修補AIX與VIOS 20個漏洞，包含兩個遠端執行程式碼或指令的重大漏洞",
+    "desc": "IBM於11月30日發布公告，修補AIX作業系統及PowerVM Virtual I/O Server（VIOS）共20個漏洞，影響AIX 7.2、7.3版及VIOS 4.1版，其中最嚴重的兩個漏洞CVE-2026-119106與CVE-2026-121835，CVSS 3.1評分均達9.8，兩者都可透過遠端發動攻擊，無須先行取得系統權限，也不需要使用者互動。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:10c0982eca6f",
+   "kind": "news",
+   "title": "Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:32+00:00",
+   "updated": "2026-12-04T09:42:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181011",
+   "pts": [
+    "習慣透過Gmail集中收發公司或其他信箱郵件的使用者，須留意Google即將停用多項第三方電子郵件帳戶整合功能。Google將於2027年1月停止支援網頁版及行動版Gmail的第三方帳戶代寄郵件功能（Send as），Gmailify及網頁版POP抓信功能也將同步退場。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險",
+    "desc": "習慣透過Gmail集中收發公司或其他信箱郵件的使用者，須留意Google即將停用多項第三方電子郵件帳戶整合功能。Google將於2027年1月停止支援網頁版及行動版Gmail的第三方帳戶代寄郵件功能（Send as），Gmailify及網頁版POP抓信功能也將同步退場。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1fed46e46b78",
+   "kind": "news",
+   "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:32+00:00",
+   "updated": "2026-12-04T09:42:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181010",
+   "pts": [
+    "12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單（KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel & WHM與Acronis Backup extension f"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+    "desc": "12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單（KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel & WHM與Acronis Backup extension for Plesk，為授權不正確造成的弱點，",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-87887",
+   "kind": "cve",
+   "title": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+   "sub": "CVE-2026-87887 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "updated": "2026-12-04T09:42:39+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181010",
+   "pts": [
+    "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "Acronis網站管理控制系統的備份外掛程式漏洞遭積極利用",
+    "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+    "news": "12月3日美國網路安全與基礎設施安全局（CISA）更新已知遭利用的漏洞名單（KEV），原因是已掌握新漏洞CVE-2026-87887遭積極利用的證據而將其加入，此漏洞影響Acronis Backup plugin for cPanel & WHM與Acronis Backup extension for Plesk，為授權不正確造成的弱點，"
+   }
+  },
+  {
+   "id": "tw:a3b4f6b1b9b9",
+   "kind": "news",
+   "title": "AI降低網路攻擊技術門檻，Group-IB預測2027年AI攻擊與身分安全成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "updated": "2026-12-04T09:42:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181000",
+   "pts": [
+    "資安業者Group-IB發布2027年資安趨勢預測，執行長Dmitry Volkov指出，AI降低了探索漏洞及發動網路攻擊的技術門檻，金融業老舊系統、企業身分、開源軟體供應鏈及AI代理將面臨更大威脅。駭客除了利用AI加快攻擊速度，也將更頻繁地濫用企業既有的存取權限及業務流程，使企業更難及時辨識及阻止"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI降低網路攻擊技術門檻，Group-IB預測2027年AI攻擊與身分安全成焦點",
+    "desc": "資安業者Group-IB發布2027年資安趨勢預測，執行長Dmitry Volkov指出，AI降低了探索漏洞及發動網路攻擊的技術門檻，金融業老舊系統、企業身分、開源軟體供應鏈及AI代理將面臨更大威脅。駭客除了利用AI加快攻擊速度，也將更頻繁地濫用企業既有的存取權限及業務流程，使企業更難及時辨識及阻止攻擊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c6b9b4d50381",
+   "kind": "news",
+   "title": "顛覆資安防禦與應變認知，WatchGuard警示駭客明年恐劫持AI代理發動攻擊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:42:19+00:00",
+   "first_seen": "2026-12-04T09:42:39+00:00",
+   "updated": "2026-12-04T09:42:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/180970",
+   "pts": [
+    "企業部署的AI代理可能成為駭客發動攻擊的工具，惡意指令甚至能在不同AI代理之間傳播，形成新型AI蠕蟲攻擊。網路安全業者WatchGuard發布2027年資安趨勢預測，除了上述威脅，駭客也將更常透過收買企業內部人員入侵系統。AI雖將加速漏洞利用程式的開發，卻也有望降低自主資安維運的成本，並協助軟體開發"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "顛覆資安防禦與應變認知，WatchGuard警示駭客明年恐劫持AI代理發動攻擊",
+    "desc": "企業部署的AI代理可能成為駭客發動攻擊的工具，惡意指令甚至能在不同AI代理之間傳播，形成新型AI蠕蟲攻擊。網路安全業者WatchGuard發布2027年資安趨勢預測，除了上述威脅，駭客也將更常透過收買企業內部人員入侵系統。AI雖將加速漏洞利用程式的開發，卻也有望降低自主資安維運的成本，並協助軟體開發團隊減少長期累積的漏洞。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e6cf25cad637",
+   "kind": "news",
+   "title": "TWCERT/CC已通知國內疑似受Operation ShadowCloud攻擊行動影響之組織，持續掌握事件發展",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-04T09:05:00+00:00",
+   "first_seen": "2026-12-04T09:42:19+00:00",
+   "updated": "2026-12-04T09:42:19+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11514-17781-1.html",
+   "pts": [
+    "TWCERT/CC接獲國際資安合作夥伴提供的情資，得知代號為Operation ShadowCloud的長期網路間諜攻擊行動涉及國內組織，隨即逐一通知疑似受影響組織，建議其立即處置。此攻擊行動透過GitDoor等後門程式滲透多國政府機關及民間組織，目的在竊取資料，攻擊指令涉及23個國家。 2026年"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "TWCERT/CC已通知國內疑似受Operation ShadowCloud攻擊行動影響之組織，持續掌握事件發展",
+    "desc": "TWCERT/CC接獲國際資安合作夥伴提供的情資，得知代號為Operation ShadowCloud的長期網路間諜攻擊行動涉及國內組織，隨即逐一通知疑似受影響組織，建議其立即處置。此攻擊行動透過GitDoor等後門程式滲透多國政府機關及民間組織，目的在竊取資料，攻擊指令涉及23個國家。 2026年11月17日首度被資安業者公開揭露此攻擊行動，之後研究人員分析攻擊者留在GitHub公開儲存庫的歷史紀錄，還原攻擊者約兩年間下達的指令，並據此找出各國可能的受害組織。其研究人員也指出，這些指令紀錄只能顯示攻擊者曾要求蒐集哪些資料，無法直接證明資料已經外流，所以各受影響組織仍需進一步檢測確認。 攻擊者帳號已移除，惟受害主機恐仍殘留惡意程式 目前攻擊者使用的GitHub帳號及相關儲存庫已被移除，也未再觀察到它們與受害端的連線。不過受害主機上可能還殘留後門程式。如果沒有清除，攻擊者可能從其他管道重新取得存取權限。TWCERT/CC已把相關入侵指標（IoC）提供給受通知的組織，協助它們比對及清查。 持續與國際夥伴合作掌握後續發展 TWCERT/CC將持續與國際資安合作夥伴及國內相關單位保持聯繫，追蹤事件後續發展，並視情況提供必要協助。組織如果發現可疑跡象，請聯繫TWCERT/CC。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-144501",
+   "kind": "cve",
+   "title": "Hermine 資料庫覆寫漏洞",
+   "sub": "CVE-2026-144501 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-144501"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-04T00:19:17+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144501",
+   "pts": [
+    "Hermine 0.7.1 前版本（產品 GitLab）JSON 匯入控管不當，**可建立或覆寫含超級使用者之資料庫物件**。",
+    "CVSS 8.8，具授權或通用匯入權限之已驗證使用者可透過惡意 JSON 檔觸發，目前尚未遭利用或用於勒索軟體。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Improperly controlled model selection in the license and generic JSON import of Hermine before 0.7.1 allows an authenticated user with the license or generic import permission to create or overwrite arbitrary database objects, including a superuser account, via a crafted JSON file.",
+    "refs": [
+     "https://gitlab.com/hermine-project/hermine/-/merge_requests/775",
+     "https://gitlab.com/hermine-project/hermine/-/releases/v0.7.1"
+    ]
+   }
+  },
+  {
+   "id": "grp:Veeam:2026-12-04",
+   "kind": "group",
+   "title": "Veeam 權限提升與命令執行",
+   "sub": "18 個 CVE · 最高 CVSS 9.5",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Veeam"
+   ],
+   "cves": [
+    "CVE-2026-105479",
+    "CVE-2026-107664",
+    "CVE-2026-107665",
+    "CVE-2026-107666",
+    "CVE-2026-107667",
+    "CVE-2026-107668",
+    "CVE-2026-107669",
+    "CVE-2026-107670",
+    "CVE-2026-108137",
+    "CVE-2026-108144",
+    "CVE-2026-108145",
+    "CVE-2026-108146",
+    "CVE-2026-108557",
+    "CVE-2026-87904",
+    "CVE-2026-87905",
+    "CVE-2026-93023",
+    "CVE-2026-93025",
+    "CVE-2026-93027"
+   ],
+   "cvss": 9.5,
+   "published": "2026-12-03T19:17:13+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
+   "pts": [
+    "影響 Veeam Backup & Replication 及 Veeam ONE，**未經驗證即可遠端取得管理員權限**或執行任意命令。",
+    "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "descs": [
+     "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windows-based backup server while an Enterprise Manager registration is pending. The Enterprise Manager certificate update service is reachable without authentication and trusts a certificate thumbprint supplied by the caller instead of deriving it from the certificate data. An attacker can therefore register their own certificate as the Enterprise Manager signing key and request access tokens on its behalf.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to execute arbitrary commands on the backup server with the privileges of the Veeam Backup Service, which is SYSTEM on Windows-based servers. The job management interface of the backup service lets this role modify backup job options, including the pre-job script command, even though the role is not permitted to edit jobs. The user can then start the job to run the injected command.",
+     "A missing authorization check in the SSH file transfer interface of Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup service connect over SSH to an attacker-chosen host using a stored credential and write the retrieved file to an arbitrary path on the backup server. Because the write is performed by the backup service running as LocalSystem, this can be leveraged to execute arbitrary code as SYSTEM.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to enumerate stored credential records and test guessed passwords against them through the backup service remote interface, because the credential management service does not enforce server-side authorization. This can be used to recover saved credentials for protected infrastructure.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to cause a stored SSH credential to authenticate to an attacker-controlled server, and allows a user with the Backup Operator role to execute arbitrary commands with root privileges on managed Linux hosts using stored credentials, due to missing authorization checks on SSH connector interfaces of the backup service. This issue exists because of an incomplete fix for CVE-2026-21670.",
+     "A vulnerability in the Veeam Updater component of Veeam Backup & Replication on Linux-based backup servers and the Veeam Software Appliance allows an attacker who holds an Updater token to execute arbitrary commands as root. Files inside an uploaded update bundle are processed before the bundle signature is validated.",
+     "A vulnerability allowing a low-privileged local user to write arbitrary files on the Veeam ONE server with the privileges of the Veeam ONE Analytics Service, which can be leveraged to escalate privileges.",
+     "A vulnerability allowing a low-privileged local user to execute arbitrary commands with the privileges of the Veeam ONE Data Collection Service account.",
+     "A vulnerability in the Mount Service of Veeam Backup & Replication allows an authenticated user with any role, including the Backup Viewer role, to replace the antivirus scanner configuration used by Secure Restore and, during an active file-level restore session, to execute an arbitrary binary with attacker-supplied arguments on the mount server under the Mount Service account. The network interface of the Mount Service does not enforce per-method authorization.",
+     "A vulnerability allowing a low-privileged local user to read arbitrary files accessible to the Veeam ONE Agent Service account, which can be leveraged to escalate privileges to the Veeam ONE service account. The log collection function follows links created in a user-writable log directory.",
+     "A vulnerability allowing a low-privileged local user to delete and replace protected Veeam ONE configuration files, which can be leveraged to execute arbitrary code as the Veeam ONE service account after the service restarts.",
+     "A vulnerability allowing a low-privileged local user to write arbitrary files with the privileges of the Veeam ONE service account, which can be leveraged to execute arbitrary code as that account.",
+     "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account by supplying a modified satellite package that the service installs and runs.",
+     "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE service account by placing a malicious executable in a writable directory used by the LogAnalyzer component.",
+     "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account. The satellite package integrity check accepts unsigned files whose names do not match a limited set of patterns, allowing a DLL planted in a user-writable satellite directory to be loaded by a privileged satellite process.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with a low-privileged role, such as Backup Operator or Security Administrator, to execute arbitrary operating system commands on managed Linux hosts that are accessed over SSH without a deployed Data Mover, with the privileges of the stored SSH credential, which is often root. Several file commander methods of the backup service do not enforce authorization and pass caller-supplied paths and user names into shell commands without sanitization.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to coerce the backup service to authenticate to an attacker-controlled SMB server. The backup metadata test operation accepts an arbitrary UNC path and accesses it in the service context, disclosing the NTLMv2 hash of the backup server machine account for use in relay or offline cracking attacks.",
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup server authenticate to an attacker-controlled host using any stored credential, exposing its NTLM challenge-response. The captured material can be cracked offline to recover the plaintext passwords of credentials stored in the configuration database."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-144304",
+   "kind": "cve",
+   "title": "Certifi 憑證信任與偽冒漏洞",
+   "sub": "CVE-2026-144304 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-144304"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-03T18:17:27+00:00",
+   "first_seen": "2026-12-04T09:42:16+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144304",
+   "pts": [
+    "影響 Certifi 2019.03.09 至 2026.10.18 前版本，**攻擊者攔截流量後可偽冒受信任 TLS 主機竊改通訊**。",
+    "CVSS 9.1，需具備攔截網路流量的能力方可利用；目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "更新 Certifi 至 2026.10.18 版本。",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Certifi is a curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts. From 2019.03.09 until 2026.10.18, the certifi root certificate store included emSign root certificates with intermediates revoked after key compromise. An attacker able to intercept network traffic and present a certificate chaining through the compromised hierarchy could impersonate a trusted TLS host, exposing or altering protected communications. This issue is fixed in version 2026.10.18.",
+    "refs": [
+     "https://github.com/certifi/python-certifi/commit/5cb238caeeb6c30ec1a7309ad3e16a5aa7b10ce8",
+     "https://github.com/certifi/python-certifi/pull/437",
+     "https://github.com/certifi/python-certifi/releases/tag/2026.10.18",
+     "https://github.com/certifi/python-certifi/security/advisories/GHSA-6q48-6c7w-9gw2"
+    ]
+   }
+  },
   {
    "id": "tw:4977bc00d14e",
    "kind": "news",
@@ -550,7 +1142,7 @@
   {
    "id": "CVE-2026-142651",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-142651",
+   "title": "WhoDB 任意檔案讀取漏洞",
    "sub": "CVE-2026-142651 · CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -568,11 +1160,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142651",
    "pts": [
-    "WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-cont"
+    "WhoDB 0.47.0 至 0.134.0 前版本（標記 SQL Server）憑證解析缺陷，**可未經驗證讀取主機設定與金鑰等檔案**。",
+    "CVSS 8.6，攻擊者需架設 WhoDB 主機可連線的 MySQL 伺服器，無需帳號或使用者互動，目前尚未遭利用。"
    ],
-   "fix": "升級至 0.134.0 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級 WhoDB 至 0.134.0 版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-controlled data into Credentials.IsProfile, allowing an unauthenticated requester to forge profile trust and pass allowAllFiles through the shared GORM connection parser to the MySQL driver. An attacker operating a MySQL server reachable from the WhoDB host can use LOAD DATA LOCAL INFILE handling to receive a chosen file readable by the WhoDB process without an account, session, CSRF token, or user interaction. Exposed files may contain configuration, database credentials, API keys, or other host secrets. This issue is fixed in version 0.134.0.",
     "refs": [
@@ -584,45 +1177,9 @@
    }
   },
   {
-   "id": "CVE-2026-143151",
-   "kind": "cve",
-   "title": "Linux 核心 漏洞 CVE-2026-143151",
-   "sub": "CVE-2026-143151 · 尚未評分",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux"
-   ],
-   "cves": [
-    "CVE-2026-143151"
-   ],
-   "cvss": null,
-   "published": "2026-12-03T10:17:49+00:00",
-   "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143151",
-   "pts": [
-    "In the Linux kernel, the following vulnerability has been resolved: tcp: fix authentication bypass via unsupported TCP auth options tcp_inbo"
-   ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
-   "raw": {
-    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix authentication bypass via unsupported TCP auth options\n\ntcp_inbound_hash() parses both TCP-MD5 and TCP-AO options when at\nleast one of the two features is enabled. With TCP_MD5SIG=y and\nTCP_AO=n, a packet carrying an AO option reaches the disabled\ntcp_inbound_ao_hash() stub. That stub returns success, so sockets\nconfigured to require MD5 authentication end up accepting\nunauthenticated data. A forged AO option skips the unsigned fast\npath, which is the only place where tcp_inbound_hash() can return\nSKB_DROP_REASON_TCP_MD5NOTFOUND.\n\nThe inverse configuration with TCP_MD5SIG=n and TCP_AO=y has the same\nproblem for an MD5 option on AO sockets.\n\nNote that TCP-AO depends on 64BIT: therefore, every 32-bit kernel with\nTCP_MD5SIG=y is in the vulnerable configuration.\n\nMake the disabled stubs reject options for the unsupported\nauthentication scheme. This matches the real helpers' behavior for\nsockets without keys. It also means that kernels with TCP_MD5SIG=n and\nTCP_AO=y now drop segments carrying an MD5 option on unkeyed sockets,\nas kernels configured with TCP_MD5SIG=y already do.",
-    "refs": [
-     "https://git.kernel.org/stable/c/61002aa895d50414adfb835db81827fb00275679",
-     "https://git.kernel.org/stable/c/7cc235fb1251fec1183e3158c60d2e504c2a8e8b",
-     "https://git.kernel.org/stable/c/9761df82ee9e68fd5cbe3bab578476992939353a",
-     "https://git.kernel.org/stable/c/dd74ade551508a19f3c3ab5e92beded5f97e9510"
-    ]
-   }
-  },
-  {
    "id": "CVE-2026-47811",
    "kind": "cve",
-   "title": "OpenSSH 漏洞 CVE-2026-47811",
+   "title": "salt-ssh 指令執行漏洞",
    "sub": "CVE-2026-47811 · CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -640,11 +1197,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47811",
    "pts": [
-    "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eaut"
+    "salt-ssh 檢查 OpenSSH ProxyCommand 區分大小寫，可繞過過濾**於 Salt master 執行任意指令**。",
+    "CVSS 8.8，具 client: ssh 權限的 eauth 使用者於 SSH 呼叫時可觸發，目前尚未遭利用或用於勒索軟體。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.",
     "refs": [
@@ -653,9 +1211,123 @@
    }
   },
   {
+   "id": "msrc:Dec-2026",
+   "kind": "msrc",
+   "title": "Microsoft Dec-2026 例行安全更新",
+   "sub": "4 個 CVE · 1 個已遭利用 · 4 個重大",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "cvss": null,
+   "published": "2026-12-03T08:00:00+00:00",
+   "first_seen": "2026-12-04T09:42:17+00:00",
+   "updated": "2026-12-04T09:42:17+00:00",
+   "src": "Microsoft MSRC",
+   "url": "https://msrc.microsoft.com/update-guide/releaseNote/Dec-2026",
+   "pts": [
+    "MSRC Dec-2026 更新涵蓋 Windows Server 等共 4 項重大漏洞，含 Azure API Management 權限提升。",
+    "**CVE-2026-139934 已確認遭實際利用**，尚未發現勒索軟體利用情事，無先行公開項目。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "id": "Dec-2026",
+    "total": 4,
+    "critical": 4,
+    "exploited": [
+     [
+      "CVE-2026-139934",
+      "Azure API Management Elevation of Privilege Vulnerability"
+     ]
+    ],
+    "public": []
+   }
+  },
+  {
+   "id": "grp:Linux:2026-12-03",
+   "kind": "group",
+   "title": "Linux 核心多項高風險漏洞",
+   "sub": "21 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux",
+    "Synology"
+   ],
+   "cves": [
+    "CVE-2026-142938",
+    "CVE-2026-142957",
+    "CVE-2026-142961",
+    "CVE-2026-143041",
+    "CVE-2026-143042",
+    "CVE-2026-143046",
+    "CVE-2026-143060",
+    "CVE-2026-143063",
+    "CVE-2026-143068",
+    "CVE-2026-143136",
+    "CVE-2026-143150",
+    "CVE-2026-143151",
+    "CVE-2026-143152",
+    "CVE-2026-143156",
+    "CVE-2026-143159",
+    "CVE-2026-143211",
+    "CVE-2026-143228",
+    "CVE-2026-143229",
+    "CVE-2026-143230",
+    "CVE-2026-143262",
+    "CVE-2026-143289"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-03T04:18:35+00:00",
+   "first_seen": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142938",
+   "pts": [
+    "影響 Linux 核心及 Synology，涵蓋 **TCP 驗證繞過與記憶體釋放後使用等 10 項漏洞**。",
+    "CVSS 9.8，涵蓋網路、驅動程式與檔案系統元件，目前尚未傳出遭利用或勒索軟體利用。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix authentication bypass via unsupported TCP auth options\n\ntcp_inbound_hash() parses both TCP-MD5 and TCP-AO options when at\nleast one of the two features is enabled. With TCP_MD5SIG=y and\nTCP_AO=n, a packet carrying an AO option reaches the disabled\ntcp_inbound_ao_hash() stub. That stub returns success, so sockets\nconfigured to require MD5 authentication end up accepting\nunauthenticated data. A forged AO option skips the unsigned fast\npath, which is the only place where tcp_inbound_hash() can return\nSKB_DROP_REASON_TCP_MD5NOTFOUND.\n\nThe inverse configuration with TCP_MD5SIG=n and TCP_AO=y has the same\nproblem for an MD5 option on AO sockets.\n\nNote that TCP-AO depends on 64BIT: therefore, every 32-bit kernel with\nTCP_MD5SIG=y is in the vulnerable configuration.\n\nMake the disabled stubs reject options for the unsupported\nauthentication scheme. This matches the real helpers' behavior for\nsockets without keys. It also means that kernels with TCP_MD5SIG=n and\nTCP_AO=y now drop segments carrying an MD5 option on unkeyed sockets,\nas kernels configured with TCP_MD5SIG=y already do.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not coalesce segments after FIN\n\nA FIN consumes a sequence number. If another FIN segment is coalesced\ninto an skb that already carries FIN, end_seq advances to account for\nthe additional FIN, but tcp_flags still contains only one FIN bit.\n\nWhen the preceding gap is filled and tcp_ofo_queue() processes the\ncoalesced skb, rcv_nxt advances to the skb's end_seq. When the receive\npath consumes all data in the skb, copied_seq advances by the data\nlength and one sequence number for FIN. If three or more FIN segments\nhave been coalesced into one skb, tcp_inq() can still return a positive\nvalue after the receive queue becomes empty and the SOCK_DONE adjustment\nis applied.\n\nTCP_ZEROCOPY_RECEIVE is another consumer affected by this state.\ntcp_zerocopy_receive() takes its length from tcp_inq() and follows\nskb->next without checking for the end of the receive queue.\n\nSoftware kTLS receive is one consumer affected by this state. When\nstrp->copy_mode is false, tls_strp_msg_consume() calls the TCP helper\ntcp_read_done() to consume the current TLS record. In the reproducer,\ntcp_read_done() consumed the record data and one FIN before freeing the\nreceive skb.\n\nWhen kTLS looked for the next record, tcp_inq() reported at least\nTLS_HEADER_SIZE bytes even though the receive queue was empty.\ntcp_recv_skb() returned NULL, so tls_strp_load_anchor_with_queue() hit\nWARN_ON_ONCE() and returned without updating the anchor.\n\nSince tcp_inq() had reported at least TLS_HEADER_SIZE,\ntls_strp_read_sock() proceeded to tls_strp_check_queue_ok().\nskb_shinfo(strp->anchor)->frag_list still pointed to the freed receive\nskb. tls_strp_check_queue_ok() then read TCP_SKB_CB(first)->seq through\nthe stale pointer, causing a use-after-free.\n\nThe reproducer followed this call path:\n\n  tls_rx_rec_done()\n    tls_strp_msg_consume()\n      tcp_read_done()                       // frees the receive skb\n    tls_strp_check_rcv()\n      tls_strp_read_sock()\n        tls_strp_load_anchor_with_queue()   // returns after WARN_ON_ONCE()\n          tcp_recv_skb() == NULL\n        tls_strp_check_queue_ok()\n          TCP_SKB_CB(first)->seq            // reads the freed receive skb\n\nKASAN reported:\n\n  BUG: KASAN: slab-use-after-free in tls_strp_check_queue_ok.isra.0+0x5f/0x100\n  Read of size 4 at addr ffff888103169ca8 by task ktls-server/71\n  ...\n  Call Trace:\n   <TASK>\n   ...\n   tls_strp_check_queue_ok.isra.0+0x5f/0x100\n   tls_strp_check_rcv+0x2a9/0x400\n   ...\n   tls_sw_recvmsg+0x3ce/0xa10\n   ...\n   sock_recvmsg+0xea/0x100\n   __sys_recvfrom+0x142/0x1f0\n   ...\n   __x64_sys_recvfrom+0x76/0x90\n   do_syscall_64+0xdd/0x4a0\n   entry_SYSCALL_64_after_hwframe+0x77/0x7f\n   ...\n   </TASK>\n  ...\n  Freed by task 71:\n   ...\n   napi_skb_cache_put+0x24/0xf0\n   skb_attempt_defer_free+0x183/0x3b0\n   tcp_read_done+0x2d4/0x340\n   tls_strp_msg_consume+0x45/0x80\n   tls_sw_recvmsg+0x3c4/0xa10\n   ...\n\nIn tcp_try_coalesce(), skip coalescing when the destination skb already\ncarries FIN. tcp_add_backlog() calls skb_try_coalesce() directly instead\nof using this helper, so add the same check there. Since both paths check\nonly the destination skb, a final segment carrying data and FIN can still\nbe coalesced into an skb without FIN when the other coalescing checks pass.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nxprtrdma: serialize unmap_sync with xprt_disconnect\n\nfrwr_unmap_sync() posts LOCAL_INV Work Requests to the QP and waits\nfor the matching CQE. This can race with rpcrdma_xprt_disconnect():\n\n    1. frwr_unmap_sync() samples r_xprt->rx_ep\n    2. rpcrdma_xprt_disconnect() drains the QP\n    3. frwr_unmap_sync() posts LOCAL_INV WRs after the drain\n    4. No CQE arrives, so wait_for_completion() blocks indefinitely\n\nThe hung task appears in the rpciod workqueue:\n\nWorkqueue: rpciod rpc_async_schedule [sunrpc]\n    wait_for_completion()\n    frwr_unmap_sync()\n    xprt_rdma_free()\n    xprt_release()\n\nSerialize synchronous MR invalidation against QP teardown with\nrx_unmap_rwsem. frwr_unmap_sync() holds the read side while it builds\nand submits the LOCAL_INV chain. Disconnect holds the write side across\nQP drain and resource teardown. Drop the read side before waiting so\ndisconnect can drain the submitted Work Requests and deliver their CQEs.\n\nDisconnect can reset a request while frwr_unmap_sync() waits for the\nread side. Recheck rl_registered after acquiring the rwsem and return\nwithout posting if the request has already been reset.\n\nMove the synchronous invalidation completion from the final MR to the\nrequest, whose lifetime covers xprt_rdma_free(). This allows disconnect\nto destroy MRs after draining the QP while frwr_unmap_sync() is still\nwaiting. On a post failure, call rpcrdma_force_disconnect() before\ndropping the read side so the endpoint is not dereferenced after\ndisconnect can run.\n\nfrwr_unmap_async() runs inline from Receive completion processing.\nrpcrdma_xprt_drain() drains the Receive Queue before the Send Queue, so\nasynchronous LOCAL_INV Work Requests are submitted before Send Queue\ndrain. frwr_unmap_sync(), however, runs from xprt_rdma_free() after the\ntransport send lock has been released, so it is not ordered against\ndisconnect.\n\nTested on v7.4-rc1 under pNFS load with repeated data server restarts\nto provoke rapid QP disconnect/reconnect cycling. Without the fix, a\nhung task in frwr_unmap_sync() reproduced twice in six attempts. With\nthe fix, no hang occurred across 200 cycles.\n\nAlso observed on v6.8 and v6.18.34.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nptp: kvm: x86: Leak clock_pair page if changing its encryption fails\n\nIn a confidential guest, kvm_arch_ptp_init() shares the clock_pair page\nwith the host using set_memory_decrypted(), and kvm_arch_ptp_exit()\nmakes it private again with set_memory_encrypted() before freeing it.\n\nThe untrusted host can make either call fail and leave the page shared.\nBoth paths still free the page: the init error path with __free_page(),\nand kvm_arch_ptp_exit() after only a WARN_ON(). The page allocator can\nthen hand a page the host can still access to an unrelated user.\n\nLeak the page in both cases instead, as was done for the same situation\nin commit b9fa16949d18 (\"dma-direct: Leak pages on dma_set_decrypted()\nfailure\") and commit 03f5a999adba (\"Drivers: hv: vmbus: Leak pages if\nset_memory_encrypted() fails\").",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\niio: temperature: hid-sensor-temperature: Use per-instance callbacks\n\nhid-sensor-temperature keeps a single static struct\nhid_sensor_hub_callbacks for all instances and overwrites its pdev in\nevery probe.  With two temperature sensors, input reports for one are\ndelivered with the other's platform device; once that device is\nremoved, platform_get_drvdata() returns NULL and\ntemperature_capture_sample() dereferences it:\n\n  BUG: kernel NULL pointer dereference, address: 00000000000003a8\n  RIP: 0010:temperature_capture_sample+0xd/0x50 [hid_sensor_temperature]\n\nThe oops happens in sensor_hub_raw_event() with the hub's spinlock\nheld, so the hub's removal then hangs.  It reproduces with two uhid\ndevices that each declare a temperature sensor, one destroyed while\nthe other still sends input reports.\n\nKeep the callbacks in struct temperature_state, as the other HID\nsensor drivers (accel, gyro, als, ...) do.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\niio: humidity: hid-sensor-humidity: Use per-instance callbacks\n\nhid-sensor-humidity keeps a single static struct\nhid_sensor_hub_callbacks for all instances and overwrites its pdev in\nevery probe, so with two humidity sensors, input reports for one are\ndelivered with the other's platform device, and a NULL dereference\nfollows once that device is removed.  The same bug was found in\nhid-sensor-temperature, which shares this code.\n\nKeep the callbacks in struct hid_humidity_state, as the other HID\nsensor drivers (accel, gyro, als, ...) do.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: hold the inode across cifs_oplock_break()\n\ncifs_oplock_break() drops the handle reference in the middle of the\nhandler and keeps using cinode afterwards, to send the break\nacknowledgment and again in cifs_done_oplock_break().  The reference\ncifs_queue_oplock_break() takes is the only pin: the handle holds the\ndentry and the dentry is what keeps the inode alive.\n\nWhen that put is the last reference, the dput() in\ncifsFileInfo_put_final() kills an unhashed dentry, drops the last\ni_count and evicts the inode, so the rest of the handler runs on an\nobject whose free is only RCU-deferred.  An unhashed dentry that a\nhandle still references is an ordinary state: unlinking an open file\nleaves the dentry that way, and so does the dcache teardown at unmount.\n\nTake a reference on the inode for the lifetime of the handler and drop\nit once the break has been reported.  This also covers the\ncifs_get_tlink() failure path, where the put is followed directly by\nthe out label.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: fix use-after-free on TTLM disconnect\n\nIf ieee80211_process_adv_ttlm() disconnects, and some other\nchanges were also detected in the beacon, the link update\nto the driver is still done, leading to use-after-free. Fix\nthis by returning, like other functions, whether or not the\nupdate was accepted by the function.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: drain link readers before stopping removed links\n\nRemoving an MLO link can leave work queued on its link container after\nthe container is freed.\n\nieee80211_tear_down_links() stops each link before the RCU grace period.\nA reader that fetched the link earlier can therefore queue work after\nieee80211_link_stop() has canceled it. ieee80211_request_smps() and\nieee80211_csa_finish() can both reach this window.\n\nRecord each removed link while removing its keys and debugfs state. Wait\nfor RCU readers, then stop the recorded links so cancellation includes\nwork queued by those readers. Free the detached keys after the grace\nperiod as before.\n\nLLM assistance was used to find the bug and review.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio-net: fix frag overflow in big packets receive\n\nIn big packets mode with guest GSO, add_recvbuf_big() posts a chain of\nMAX_SKB_FRAGS + 1 pages. page_to_skb() copies only ETH_HLEN of the\nfirst page into the linear area and adds the rest of that page as a\nfrag, then one frag per remaining page. A device that fills the entire\nbuffer therefore causes MAX_SKB_FRAGS + 1 frags, writing one\nskb_frag_t past the end of skb_shinfo(skb)->frags[].\n\nPost one page less. The buffer still fits a maximal GSO packet. A well\nbehaved device does not trigger this, as GSO packets are at most 64KB.\n\nAlso check the frag count in page_to_skb() before adding any frag as\ndefense in depth.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/smc: fix link group ownership in handshake abort\n\nAn aborted first-contact handshake can hang the handshake worker on the\nsocket lock it already holds, reset the clcsock of a socket that has\nfallen back to TCP, or corrupt the alert-node lookup when the handshake\nretries with the same connection.\n\nThe abort leaves a connection registered in a link group that another\ncontext has already unlinked for termination: smc_conn_free() skips the\nunregister when lgr->list is empty, so the alert token and alert node\nstay in lgr->conns_all. If the handshake retries another device or SMC\nversion, smc_conn_create() creates a second link group and\nsmc_lgr_register_conn() inserts the same alert node into it: the token\nloop is skipped, rb_link_node() links a node that is still in the old\ntree into the new one, and a second sock_hold() is taken where only one\nsock_put() will follow. The old group's terminator then keeps returning\nthat node from rb_first() and can kill a connection that now belongs to\nthe new group.\n\nsmc_lgr_cleanup_early() also starts a second termination of the link\ngroup that is already being terminated, which takes lock_sock() on the\nsocket the handshake worker holds; if the termination work wins the race\ninstead, it later kills the freed connection and aborts the clcsock of a\nsocket that has fallen back to TCP. Making the unregister unconditional\nalso lets smc_conn_free() reach the delayed free work on a claimed link\ngroup, where the lockless freeing check can arm it after the owner has\ncancelled it.\n\nAlways unregister the connection, claim a link group for termination\nonce under lgr_lock, keep the link group alive across the abort, and arm\nthe delayed free work only under the same lock and cancel it\nsynchronously before the teardown. Drop an already freed connection in\nsmc_conn_kill() without running the connection and socket teardown.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: hold server ref while queueing reconnect work\n\nWhen query_server_interfaces() returns -EOPNOTSUPP on a secondary\nchannel, smb2_reconnect() calls smb3_update_ses_channels() which for a\nchannel runs cifs_chan_skip_or_disable().  That clears the channel's\nslot in the session and calls cifs_put_tcp_session(), which can drop\nthe last reference of the channel and tear it down.\n\nsmb2_reconnect() then falls through to skip_add_channels and queues\nreconnect work on that server, using a server that may already be\nfreed.  The send path obtained the channel from cifs_pick_channel(),\nwhich does not take a reference, so the session's channel reference is\nthe only one.\n\nTake our own reference on the channel before calling\nsmb3_update_ses_channels() and drop it after the reconnect work has\nbeen queued, so the channel cannot be freed while it is still used.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: compare owner and group SIDs using their encoded lengths\n\npopulate_new_aces() compares owner and group SIDs over sizeof(struct\nsmb_sid), including storage for all 15 possible subauthorities. Received\nSIDs contain only their encoded subauthorities. The comparison can read\npast the security descriptor, as shown by the supplied KASAN report for\na 44-byte descriptor during chmod.\n\nThe input SIDs have already been checked by sid_from_sd(). Require equal\nsubauthority counts, then compare only the fixed SID header and the\nencoded subauthorities with memcmp(). The count check ensures that both\nvalidated SIDs contain the number of bytes being compared.\n\nThese issues were discovered and fixed by Qihoo 360's Tulongfeng\nmulti-agent system.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: evaluate the DACL in order for explicit access requests\n\nFor requests without MAXIMUM_ALLOWED, smb_check_perm_dacl() selects one\nACE instead of evaluating the DACL in order. When the selected ACE is a\ndeny ACE, the function grants the complement of its mask, and deny ACEs\nbefore it are ignored. The selected ACE can also be inherit-only,\nunsupported, or an NFS mode ACE.\n\nGuest and anonymous sessions also match Authenticated Users. These bugs\ncan grant read or write access that the stored DACL does not grant. For\nexample, a deny of FILE_READ_DATA grants FILE_WRITE_DATA, and guests can\nread files granted only to Authenticated Users.\n\nEvaluate explicit requests in DACL order. Use exact SID matching for the\ncaller, Everyone, Authenticated Users, OWNER RIGHTS and the caller's\ngroups. Match Authenticated Users only for authenticated sessions, and\nignore the NFS mode SID.\n\nAn Authenticated Users ACE must still prevent the POSIX ACL fallback\nfrom replacing the DACL result for guest and anonymous sessions. The ACE\ndoes not grant them access.\n\nKeep the existing single-ACE behavior when a non-inherit-only object\ndeny ACE is present because ksmbd does not parse those ACEs. Guest and\nanonymous sessions do not match Authenticated Users there either.\nMAXIMUM_ALLOWED behavior is unchanged.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: invalidate frag0 after a pull\n\nSince commit bd56a29c7a4e (\"net: gro: change skb_gro_network_header()\"),\nskb_gro_header_slow() no longer invalidates NAPI_GRO_CB(skb)->frag0\nafter pskb_may_pull(). skb_gro_may_pull() keeps comparing against the\nfrag0_len value set in skb_gro_reset_offset(), assuming that after a\nslow pull, all later accesses are beyond frag0_len.\n\nThis is not true:\n\n- udp4_gro_receive() and udp6_gro_receive() read the network header\n  with skb_gro_network_header() after udp_gro_udphdr() pulled the\n  UDP header.\n\n- vxlan_gro_receive() calls skb_gro_remcsum_cleanup() at a lower\n  offset after the inner handlers pulled their headers.\n\n- skb_gro_remcsum_process() can pull beyond the inner Ethernet header\n  before eth_gro_receive() reads it.\n\n- napi_frags_skb() calls __skb_pull(skb, ETH_HLEN) after a slow pull,\n  so frag0 still points to the Ethernet header.\n\nIf the pull consumed the first page fragment, __skb_pull_tail() released\nit. If the head had to grow, pskb_expand_head() freed the old one.\nThese reads, and the 2-byte write in skb_gro_remcsum_cleanup(), then\naccess memory the skb no longer holds a reference on.\n\nesp4_gro_receive(), esp6_gro_receive(), skb_gro_receive_list() and\nudp_gro_receive_segment() also pull directly and never invalidated\nfrag0.\n\nAdd skb_gro_frag0_invalidate(), which only clears frag0_len, and call\nit before each of these pulls. This is a single store in the slow path,\nand frag0 stays non NULL, so skb_gro_network_header() does not need\na NULL test.\n\nfrag0 must be invalidated even if the pull fails: __pskb_pull_tail()\ncan return NULL after pskb_expand_head() freed the old head, for\ninstance if a frag_list member has to be cloned or pulled.\n\nAs frag0 is now invalidated before a pull that can fail,\ngro_try_pull_from_frag0() can see an skb whose linear part does not\ncover skb_gro_offset() while frag0 still points to the start of the\npacket, for instance after skb_gro_remcsum_cleanup() pulled a shorter\nlength. Copying from frag0 would then corrupt the headers: only use\nfrag0 while frag0_len is not zero, and use pskb_may_pull() otherwise.\nIf this pull fails, for instance after a failed pskb_pull() in\nesp4_gro_receive(), do not hold the packet: later GRO lookups and\ngro_complete() handlers expect its headers in the linear part.\n\nThis was found by Taesoo Kim and Cen Zhang, using LLM assisted code\nanalysis, and confirmed with reproducers.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix request_sock use-after-free during Fast Open accept()\n\nCommit e3d95ad7da4f (\"inet: avoid fastopen lock for regular accept()\")\nmade inet_csk_accept() check tfo_listener before taking fastopenq.lock\nto avoid taking the lock for connections that did not use Fast Open.\n\nreqsk_fastopen_remove() clears tfo_listener while holding fastopenq.lock,\nthen reads req->sk. If inet_csk_accept() concurrently observes\ntfo_listener after it has been cleared, it skips fastopenq.lock and\ndrops the last reference to the request_sock. This can free the\nrequest_sock while reqsk_fastopen_remove() is still using it.\n\nIf the freed memory is reused for a new request_sock with req->sk ==\nNULL, the reset path in reqsk_fastopen_remove() can append the new\nrequest_sock to the original listener's list of requests that caused an\nRST. After the new request_sock is freed, the next append writes through\nthe stale rskq_rst_tail into freed memory.\n\nKASAN reported the following use-after-free when writing\nfastopenq->rskq_rst_tail->dl_next = req:\n\n  BUG: KASAN: slab-use-after-free in reqsk_fastopen_remove+0x142/0x210\n  Write of size 8 at addr ffff888108230688 by task swapper/5/0\n  ...\n  Call Trace:\n   <IRQ>\n   ...\n   reqsk_fastopen_remove+0x142/0x210\n   tcp_check_req+0x96f/0xdd0\n   ...\n   tcp_rcv_state_process+0x19c/0x26b0\n   ...\n   tcp_v4_do_rcv+0x16e/0x490\n   tcp_v4_rcv+0x14a0/0x1af0\n   ...\n   ip_protocol_deliver_rcu+0x39/0x1e0\n   ip_local_deliver_finish+0x124/0x1e0\n   ip_local_deliver+0xfb/0x1e0\n   ...\n   </IRQ>\n\nTo widen the race windows, mdelay(5) was added after newsk = req->sk,\nmdelay(20) after the if (req) reqsk_put(req) block, and mdelay(100)\nafter tcp_rsk(req)->tfo_listener = false. The KASAN report above was\nreproduced with this kernel.\n\nFor the lockless check, use tcp_sk(newsk)->syn_fastopen_child instead of\ntfo_listener, which reqsk_fastopen_remove() clears.\n\nsyn_fastopen_child is a field of the Fast Open child TCP socket\nreferenced by newsk, not of the request_sock. It is set before the child\nsocket is added to the accept queue. The paths that call\nreqsk_fastopen_remove() in response to a remote ACK or RST do not clear\nthis field.\n\ninet_csk_accept() uses this field to take fastopenq.lock only for Fast\nOpen child sockets and rechecks tfo_listener while holding the lock.\nConnections that did not use Fast Open continue to avoid the lock.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ni40e: xsk: fix multi-buffer XDP_PASS skb construction\n\nWhen AF_XDP ZC receives a multi-buffer frame and the XDP program\nreturns XDP_PASS, i40e_construct_skb_zc() copies frags into a new\nskb. The copy used skb_frag_page() as the memcpy source (page\nmetadata instead of packet data) and passed a virtual address to\n__skb_fill_page_desc_noacc(), which expects a struct page *.\n\nUse skb_frag_address() for the copy, attach frags with\nskb_add_rx_frag() so len/data_len/truesize are updated, and on\ndev_alloc_page() failure free the skb via the shared out path so\nxsk_buff_free() still runs and previously attached pages are\nreleased by kfree_skb.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nlibeth: xsk: do not free in-flight frags on XDP_TX completion\n\nlibeth_xsk_tx_queue_bulk() takes the frags of a multi-buffer frame off\npool->xskb_list but leaves XDP_FLAGS_HAS_FRAGS set on the head. When\nthe head completes, libeth_xsk_buff_free_slow() frees whatever is on\nthe list at that point.\n\nThe XDPSQ can be completed by a bulk flush while the frags of a frame\nare being queued, or by its cleanup timer while a partial Rx frame is\nstashed. Those frags are then freed while in use, and the frame being\nqueued is sent truncated.\n\nClear the flag on the head once all of its frags are queued.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nice: xsk: do not free in-flight frags on XDP_TX completion\n\nice_xmit_xdp_tx_zc() takes the frags of a multi-buffer frame off\npool->xskb_list but leaves XDP_FLAGS_HAS_FRAGS set on the head. When\nthe head completes, xsk_buff_free() frees whatever is on the list at\nthat point, which are the frags of a frame still being received.\n\nIf ice_xmit_xdp_tx_zc() completes such a head while cleaning the ring\nbefore sending another frame, xsk_buff_get_frag() returns NULL and\nxsk_buff_xdp_get_dma() dereferences it.\n\nClear the flag on the head once its frags are on the ring. As\nxdp_get_buff_len() then covers only the head, count Rx bytes before\nrunning the XDP program, like libeth does.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: ipv6: free ireq->ipv6_opt after an RCU grace period\n\nireq->ipv6_opt is only set by calipso_req_setattr(), when a CALIPSO\nNetLabel mapping is configured.\n\nRequest socket migration (net.ipv4.tcp_migrate_req=1, or a\nBPF_SK_REUSEPORT_SELECT_OR_MIGRATE program) clones the request\nsocket with inet_reqsk_clone(), so that the old request socket and\nits clone share the same ipv6_opt, then reqsk_migrate_reset() clears\nthe pointer in the old one.\n\nAnother cpu holding a reference on the old request socket can still\nbe using these options, sending a SYNACK from tcp_v6_send_synack()\nor creating a child in tcp_v6_syn_recv_sock(), when the clone\nis freed. tcp_v6_reqsk_destructor() frees ipv6_opt with a plain\nkfree(), leading to a use-after-free.\n\nBoth readers already run under RCU, like their IPv4 counterparts.\nUse kfree_rcu() in tcp_v6_reqsk_destructor(), as commit e3f33b0a1d89\n(\"ipv4: free inet_opt and ireq_opt after an RCU grace period\") did\nfor ireq_opt.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nipmr, ip6mr: queue netlink route queries out of band\n\nipmr_get_route() and ip6mr_get_route() queue synthetic skbs on the\nunresolved MFC entry to answer RTM_GETROUTE requests once the route\nis resolved. These skbs carry a fake IP header with version 0, and\nipmr_cache_resolve(), ipmr_destroy_unres(), ip6mr_cache_resolve()\nand ip6mr_destroy_unres() rely on this in-band tag to tell them\napart from regular packets queued by the input and output paths.\n\nThe IP version is only validated once, in ip_rcv_core() and\nip6_rcv_core(). A netfilter hook running later, for instance an\nnftables payload statement in a PREROUTING chain owned by an\nunprivileged user namespace, can rewrite the first header byte to\nzero. The SRv6 End.DX6 action also passes the decapsulated packet\nto ip6_mr_input() without checking that the inner header version\nis 6. If no MFC entry exists, the packet is queued and later handled\nas a netlink request: its payload is treated as an nlmsghdr and\nwritten to, mr_fill_mroute() may call skb_put() on a nonlinear skb\n(hitting SKB_LINEAR_ASSERT()), and the skb is unicast to a netlink\nportid taken from stale IPCB/IP6CB bytes in skb->cb[].\n\nipmr_cache_report() also relies on the same tag since\ncommit 94a6736bb5ab (\"ipmr: only copy pktinfo to cache reports\").\n\nStop trusting packet contents: queue route queries on a dedicated\nnl_queries list in the unresolved MFC entry, and pass an explicit\nnl_query flag from the callers.\n\nThe per-entry limit of four queued skbs now applies to both lists\ncombined, as before. The synthetic header keeps version 0, since it\nis copied into the NOCACHE report delivered to the mroute socket."
+    ]
+   }
+  },
+  {
    "id": "grp:AI 平台:2026-12-03",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "Langflow 遠端執行漏洞",
    "sub": "11 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -679,16 +1351,16 @@
    "cvss": 9.9,
    "published": "2026-12-03T03:18:39+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.9。",
-    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
+    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，**可讓已驗證攻擊者遠端執行任意程式碼或提權執行命令**。",
+    "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
@@ -701,6 +1373,16 @@
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host under the attacker's control, which could cause the server to send requests to internal services or to the attacker's host. These requests carried authentication headers and operator-configured environment secrets, which could be disclosed to the attacker. This could also allow reconnaissance of internal network services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality."
     ]
    }
@@ -708,7 +1390,7 @@
   {
    "id": "grp:Synology:2026-12-03",
    "kind": "group",
-   "title": "Synology 多個高風險漏洞",
+   "title": "Synology 套件嚴重漏洞",
    "sub": "10 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -735,12 +1417,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
-    "同日公布 10 個漏洞，最高 CVSS 10.0。",
-    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
+    "影響 Synology MailPlus Server 與 CMS 套件，**遠端攻擊者可任意讀寫檔案或發動阻斷服務**。",
+    "CVSS 10.0，涵蓋 10 個 CVE，包含未授權存取及 SQL 注入；目前尚未傳出遭利用或勒索軟體利用。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "MailPlus Server 升至 4.0.1-21663/31663；CMS 升至 2.1.5-0744/3.1.2-1025/3.2.1-1259",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
@@ -793,7 +1475,7 @@
   {
    "id": "CVE-2026-142184",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-142184",
+   "title": "Node.js 阻斷服務漏洞",
    "sub": "CVE-2026-142184 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -811,11 +1493,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142184",
    "pts": [
-    "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenti"
+    "Node.js 套件 Formidable 3.5.4 及以前版本存在低效正規表示式，**可阻斷事件迴圈導致阻斷服務**。",
+    "CVSS 8.7，遠端未經驗證攻擊者可藉由特製 Content-Disposition 標頭觸發並延遲所有請求，目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Formidable through 3.5.4 contains an inefficient regular expression vulnerability in IncomingForm._getFileName that allows remote unauthenticated attackers to cause denial of service via crafted Content-Disposition headers. Attackers can send multipart requests with long part headers containing many repeated filename= sequences to block the Node.js event loop and delay all other requests.",
     "refs": [
@@ -1279,7 +1962,7 @@
   {
    "id": "CVE-2026-13637",
    "kind": "cve",
-   "title": "Synology 漏洞 CVE-2026-13637",
+   "title": "Synology 溢位漏洞",
    "sub": "CVE-2026-13637 · CVSS 8.5",
    "sev": "high",
    "kev": false,
@@ -1297,11 +1980,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13637",
    "pts": [
-    "A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to r"
+    "DSM Secure SignIn Service 1.1.7-0455 前版本有堆疊緩衝區溢位，**可讀寫任意檔案或造成阻斷服務**。",
+    "CVSS 8.5，需遠端已驗證使用者且事先掌握行程記憶體配置才能利用，目前尚未遭利用或涉及勒索軟體。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to read or write arbitrary files  and conduct denial-of-service attacks in DSM with prior knowledge of the process memory layout.",
     "refs": [
@@ -1460,7 +2144,7 @@
    "cvss": 9.8,
    "published": "2026-12-01T20:18:08+00:00",
    "first_seen": "2026-12-02T16:13:18+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-04T09:42:16+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128050",
    "pts": [
@@ -1472,6 +2156,8 @@
    "ai_ver": 0,
    "raw": {
     "descs": [
+     "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
+     "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.",
      "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
      "If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine.",
      "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
@@ -6806,7 +7492,7 @@
   {
    "id": "grp:Linux:2026-11-20",
    "kind": "group",
-   "title": "Linux 核心多項子系統漏洞",
+   "title": "Linux 核心多項高風險漏洞",
    "sub": "11 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -6834,11 +7520,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99586",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: ceph: clamp the inline data length in ceph_fill_inline_data() The MDS de"
+    "Linux 核心 ceph、xfs、smb 等子系統存在 CVE-2026-99586 等 10 項漏洞，**最高 CVSS 達 9.8 分**。",
+    "問題涉及未設限資料解析、參考計數與檔案控制代碼異常，目前尚未遭利用或用於勒索軟體攻擊。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -26227,10 +26913,28 @@
   ],
   "CVE-2026-122088": [
    "AI 平台"
-  ]
+  ],
+  "CVE-2026-18168": [],
+  "CVE-2026-108183": [],
+  "CVE-2026-105103": [],
+  "CVE-2026-105104": [],
+  "CVE-2026-120353": [],
+  "CVE-2026-129817": [],
+  "CVE-2026-124294": [],
+  "CVE-2026-120362": [],
+  "CVE-2026-143152": [
+   "Linux",
+   "Synology"
+  ],
+  "CVE-2026-143156": [
+   "Linux"
+  ],
+  "CVE-2026-18155": [],
+  "CVE-2026-18158": [],
+  "CVE-2026-18160": []
  },
- "nvd_last": "2026-12-03T18:10:54+00:00",
- "kev_last": "2026-12-03T18:10:54+00:00",
+ "nvd_last": "2026-12-04T09:41:02+00:00",
+ "kev_last": "2026-12-04T09:41:02+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
