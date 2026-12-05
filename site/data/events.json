@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:04:33+00:00",
+ "generated": "2026-12-05T01:48:20+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -428,11 +428,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "OpenClaw 特定版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可未經核准變更設定或繞過封鎖**。",
-    "CVSS 8.7 分（CVE-2026-145073 等），尚未遭利用；需透過受限代理或 Superadmin 權限觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool "
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-144962",
@@ -2510,8 +2510,8 @@
    "id": "grp:Apache:2026-11-30",
    "kind": "group",
    "title": "Struts 注入與資源消耗",
-   "sub": "3 個 CVE · 最高 CVSS 8.8",
-   "sev": "high",
+   "sub": "7 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -2519,20 +2519,24 @@
    ],
    "cves": [
     "CVE-2026-133637",
+    "CVE-2026-133638",
     "CVE-2026-133640",
-    "CVE-2026-133641"
+    "CVE-2026-133641",
+    "CVE-2026-133642",
+    "CVE-2026-133644",
+    "CVE-2026-133649"
    ],
-   "cvss": 8.8,
+   "cvss": 9.8,
    "published": "2026-11-30T12:18:02+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "影響 Apache Struts，存在非對稱資源消耗與 EL 運算式注入漏洞，**可能遭運算式注入或消耗系統資源**。",
-    "CVSS 8.8 分（CVE-2026-133637 等 3 項），尚未遭利用；需用到 BigDecimal 或 Bean Validation。"
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
    ],
-   "fix": "",
-   "ai": true
+   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "tw:f406287fa3fd",

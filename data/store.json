@@ -114,20 +114,21 @@
    "cvss": 8.7,
    "published": "2026-12-04T17:19:39+00:00",
    "first_seen": "2026-12-04T19:10:10+00:00",
-   "updated": "2026-12-04T19:10:10+00:00",
+   "updated": "2026-12-05T01:53:57+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "OpenClaw 特定版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可未經核准變更設定或繞過封鎖**。",
-    "CVSS 8.7 分（CVE-2026-145073 等），尚未遭利用；需透過受限代理或 Superadmin 權限觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool "
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
      "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution.",
-     "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials."
+     "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials.",
+     "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution."
     ]
    }
   },
@@ -2946,8 +2947,8 @@
    "id": "grp:Apache:2026-11-30",
    "kind": "group",
    "title": "Struts 注入與資源消耗",
-   "sub": "3 個 CVE · 最高 CVSS 8.8",
-   "sev": "high",
+   "sub": "7 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -2955,28 +2956,36 @@
    ],
    "cves": [
     "CVE-2026-133637",
+    "CVE-2026-133638",
     "CVE-2026-133640",
-    "CVE-2026-133641"
+    "CVE-2026-133641",
+    "CVE-2026-133642",
+    "CVE-2026-133644",
+    "CVE-2026-133649"
    ],
-   "cvss": 8.8,
+   "cvss": 9.8,
    "published": "2026-11-30T12:18:02+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-01T19:19:46+00:00",
+   "updated": "2026-12-05T01:53:57+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "影響 Apache Struts，存在非對稱資源消耗與 EL 運算式注入漏洞，**可能遭運算式注入或消耗系統資源**。",
-    "CVSS 8.8 分（CVE-2026-133637 等 3 項），尚未遭利用；需用到 BigDecimal 或 Bean Validation。"
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
    ],
-   "fix": "",
-   "ai": true,
+   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
      "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7.4.0 does not cover all affected values. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered as text through the property tag or a form field, the framework can still produce a response many orders of magnitude larger than the request, allowing an unauthenticated remote attacker to exhaust server CPU and outbound network capacity with sustained low-volume traffic. Applications that do not bind request parameters to BigDecimal properties, or never render such a property as text through the property tag or a form field, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
      "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered through the number tag, or passed as an argument into a localized message, including the error message of a validator that rejects the value, the framework can build a string many orders of magnitude larger than the request that produced it. The string is built on the server whether or not it is sent to the client, allowing an unauthenticated remote attacker to exhaust server CPU and memory. Applications that do not bind request parameters to BigDecimal properties, or that neither render them with the number tag nor pass them into localized messages, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
      "Improper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts. If the application uses the Bean Validation plugin, a validation message that places the submitted value into its text could be evaluated as an expression rather than shown as text, which may lead to remote code execution. This can happen with validation constraints whose standard message already includes the value being validated. Struts 7 is affected only when the OGNL allowlist is disabled; it is enabled by default. Applications that do not use the Bean Validation plugin are not affected.\n\nThis issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
-     "Improper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts. If the application uses the Bean Validation plugin, a validation message that places the submitted value into its text could be evaluated as an expression rather than shown as text, which may lead to remote code execution. This can happen with validation constraints whose standard message already includes the value being validated. Struts 7 is affected only when the OGNL allowlist is disabled; it is enabled by default. Applications that do not use the Bean Validation plugin are not affected.\n\nThis issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
+     "Improper neutralization of special elements used in an expression language statement ('Expression Language Injection') vulnerability in Apache Struts. If the application uses the Bean Validation plugin, a validation message that places the submitted value into its text could be evaluated as an expression rather than shown as text, which may lead to remote code execution. This can happen with validation constraints whose standard message already includes the value being validated. Struts 7 is affected only when the OGNL allowlist is disabled; it is enabled by default. Applications that do not use the Bean Validation plugin are not affected.\n\nThis issue affects Apache Struts: from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+     "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to version 6.10.0, which fixes the issue.",
+     "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.",
+     "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+     "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
     ]
    }
   },
@@ -27157,10 +27166,93 @@
   "CVE-2026-142780": [],
   "CVE-2026-143959": [],
   "CVE-2026-143961": [],
-  "CVE-2026-143968": []
+  "CVE-2026-143968": [],
+  "CVE-2026-120361": [],
+  "CVE-2026-89194": [],
+  "CVE-2026-90625": [],
+  "CVE-2026-133649": [
+   "Apache"
+  ],
+  "CVE-2026-133644": [
+   "Apache"
+  ],
+  "CVE-2026-137097": [],
+  "CVE-2026-142399": [],
+  "CVE-2026-142408": [],
+  "CVE-2026-142409": [],
+  "CVE-2026-142410": [],
+  "CVE-2026-142414": [],
+  "CVE-2026-142418": [],
+  "CVE-2026-142420": [],
+  "CVE-2026-115523": [],
+  "CVE-2026-64883": [],
+  "CVE-2026-64884": [],
+  "CVE-2026-126099": [],
+  "CVE-2026-144884": [],
+  "CVE-2026-118323": [],
+  "CVE-2026-118325": [],
+  "CVE-2026-115977": [],
+  "CVE-2026-115991": [],
+  "CVE-2026-126106": [],
+  "CVE-2026-145359": [],
+  "CVE-2026-145360": [],
+  "CVE-2026-134747": [],
+  "CVE-2026-80334": [],
+  "CVE-2026-81037": [],
+  "CVE-2026-87728": [],
+  "CVE-2026-133642": [
+   "Apache"
+  ],
+  "CVE-2026-129978": [],
+  "CVE-2026-11705": [],
+  "CVE-2026-126111": [],
+  "CVE-2026-77471": [],
+  "CVE-2026-133117": [],
+  "CVE-2026-124298": [],
+  "CVE-2026-86549": [],
+  "CVE-2026-133638": [
+   "Apache"
+  ],
+  "CVE-2026-109102": [],
+  "CVE-2026-115992": [],
+  "CVE-2026-116973": [],
+  "CVE-2026-120099": [],
+  "CVE-2026-120103": [],
+  "CVE-2026-120104": [],
+  "CVE-2026-120105": [],
+  "CVE-2026-120762": [],
+  "CVE-2026-126098": [],
+  "CVE-2026-130019": [],
+  "CVE-2026-132098": [],
+  "CVE-2026-118324": [],
+  "CVE-2026-136123": [],
+  "CVE-2026-144590": [],
+  "CVE-2026-144337": [],
+  "CVE-2026-115524": [],
+  "CVE-2026-120093": [],
+  "CVE-2026-120094": [],
+  "CVE-2026-120098": [],
+  "CVE-2026-145259": [],
+  "CVE-2026-132115": [],
+  "CVE-2026-135760": [],
+  "CVE-2026-135761": [],
+  "CVE-2026-136120": [],
+  "CVE-2026-145088": [],
+  "CVE-2026-132116": [],
+  "CVE-2026-108367": [],
+  "CVE-2026-135295": [],
+  "CVE-2026-135433": [],
+  "CVE-2026-136128": [],
+  "CVE-2026-136160": [],
+  "CVE-2026-136167": [],
+  "CVE-2026-135485": [],
+  "CVE-2026-144447": [],
+  "CVE-2026-119001": [],
+  "CVE-2026-145061": [],
+  "CVE-2026-116974": []
  },
- "nvd_last": "2026-12-04T19:04:33+00:00",
- "kev_last": "2026-12-04T19:04:33+00:00",
+ "nvd_last": "2026-12-05T01:48:20+00:00",
+ "kev_last": "2026-12-05T01:48:20+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
