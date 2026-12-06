@@ -6,7 +6,7 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
    {
     "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
@@ -25,12 +25,12 @@
     "desc": "目前無已遭利用漏洞、無勒索軟體利用紀錄，亦無先行公開項目。"
    },
    {
-    "title": "Veeam 權限提升與命令執行",
-    "desc": "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+    "title": "AI 平台讀檔與認證繞過漏洞",
+    "desc": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上"
    },
    {
-    "title": "憑證/CA：Certifi 憑證信任與偽冒漏洞",
-    "desc": "更新 Certifi 至 2026.10.18 版本。"
+    "title": "Veeam 權限提升與命令執行",
+    "desc": "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
    }
   ],
   "ai": false
@@ -39,7 +39,7 @@
   {
    "id": "grp:AI 平台:2026-12-06",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台讀檔與認證繞過漏洞",
    "sub": "6 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -62,12 +62,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 10.0。",
-    "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file"
+    "影響 BerriAI LiteLLM 與 Obot 多個版本，可導致**未經認證讀取檔案**、繞過權限存取 MCP 與洩漏憑證。",
+    "CVSS 10.0，目前尚未發現遭利用；多數漏洞需已認證身分觸發，但企業版代理讀檔無需認證。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
@@ -82,7 +82,7 @@
   {
    "id": "grp:Linux:2026-12-05",
    "kind": "group",
-   "title": "Linux 核心邊界檢查漏洞",
+   "title": "Linux 核心多項驅動漏洞",
    "sub": "4 個 CVE · 最高 CVSS 8.4",
    "sev": "high",
    "kev": false,
@@ -103,11 +103,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143409",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 8.4。",
-    "In the Linux kernel, the following vulnerability has been resolved: sh: intc: Sort the prio and sense lists after filling them register_intc"
+    "影響 Linux 核心 intc、sprd 與 ste_dma40 等驅動，**含 4 個 CVE，涉及邊界與驗證檢查缺失**。",
+    "CVSS 8.4，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1472,7 +1472,7 @@
   {
    "id": "grp:Linux:2026-12-03",
    "kind": "group",
-   "title": "Linux 核心多項高風險漏洞",
+   "title": "Linux 核心認證繞過等漏洞",
    "sub": "21 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1511,11 +1511,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142938",
    "pts": [
-    "同日公布 21 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: tcp: fix authentication bypass via unsupported TCP auth options tcp_inbo"
+    "影響 Linux 核心 TCP、SMB 與 Wi-Fi 等模組，波及 Linux 與 Synology 產品，可導致**TCP 認證繞過**或釋放後使用。",
+    "CVSS 9.8，目前尚未發現遭利用；部分問題需特定連線狀態或硬體配置觸發，Linux 核心已修復。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1590,11 +1590,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.9。",
-    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
+    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，攻擊者可透過程式碼注入與沙盒繞過**遠端執行任意程式碼或提權指令**。",
+    "CVSS 9.9，目前尚未發現遭利用；需具備遠端已認證使用者權限，亦可造成資訊洩漏或阻斷服務。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1627,7 +1627,7 @@
   {
    "id": "grp:Synology:2026-12-03",
    "kind": "group",
-   "title": "Synology 套件嚴重漏洞",
+   "title": "Synology 套件讀寫檔案漏洞",
    "sub": "10 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -1654,11 +1654,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
-    "同日公布 10 個漏洞，最高 CVSS 10.0。",
-    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
+    "影響 Synology MailPlus Server 與 DSM CMS 套件，可導致**遠端讀寫任意檔案**及阻斷服務。",
+    "CVSS 10.0，目前尚未發現遭利用；MailPlus 漏洞可由遠端或鄰近攻擊者利用，CMS 則需已認證權限。"
    ],
-   "fix": "",
-   "ai": false,
+   "fix": "MailPlus Server 升級至 4.0.1-21663 或 4.0.1-31663 以上；CMS 升級至 2.1.5-0744、3.1.2-1025 或 3.2.1-1259 以上",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1685,7 +1685,7 @@
   {
    "id": "grp:Ivanti:2026-12-03",
    "kind": "group",
-   "title": "Ivanti 多個高風險漏洞",
+   "title": "GoAnywhere 提權漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1707,12 +1707,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18543",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.3。",
-    "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated"
+    "影響 GoAnywhere MFT 等元件（歸類於 Ivanti、SonicWall），可導致儲存型 XSS、刪除目錄或**以主程序最高權限執行任務**。",
+    "CVSS 9.3，目前尚未發現遭利用；XSS 可由未認證攻擊者觸發，其餘提權與目錄操作需具備 eauth 認證權限。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.",
@@ -2279,7 +2279,7 @@
   {
    "id": "CVE-2026-118856",
    "kind": "cve",
-   "title": "憑證機構 漏洞 CVE-2026-118856",
+   "title": "Semtech 弱憑證信任漏洞",
    "sub": "CVE-2026-118856 · CVSS 9.1",
    "sev": "crit",
    "kev": false,
@@ -2297,11 +2297,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118856",
    "pts": [
-    "Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority (CA) certificates whose private keys wer"
+    "影響 Semtech AOS（AirLink OS），因信任私鑰可被還原的 eMudhra 中繼憑證，可能遭**偽冒伺服器攔截流量或存取 AMM 設定**。",
+    "CVSS 9.1，目前尚未發現遭利用；需處於中間人網路位置才可觸發，且更新檔具獨立簽章故無法藉此安裝惡意軟體。"
    ],
-   "fix": "原文：Semtech AOS trusts root certificates that chain to eight eMudhra intermediate certificate authority (CA) certificates whose private keys were generated with insufficient entropy",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 AirLink OS 6.2.0 或修補版本 6.1.0.39 以上（已自 AMM CA 憑證束移除該根憑證）",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate authority (CA) certificates whose private keys were generated with\ninsufficient entropy and are publicly recoverable.  An attacker able to intercept or redirect the\nrouter’s network traffic could impersonate servers used for software updates,\ntelemetry, downloads, and container registry pulls, and interfere with those\nconnections; on routers in AMM mode, the attacker could also access the router’s\nconfiguration.  Software update packages\nare signed independently of the TLS connection, so an attacker impersonating an\nupdate server could block updates but could not install malicious software.  Exploitation requires an adversary in the\nmiddle network position.  The issue is fixed in AirLink OS 6.2.0 and backported to 6.1.0.39, which removes the root from the AMM CA bundle.",
     "refs": [
@@ -2312,7 +2313,7 @@
   {
    "id": "CVE-2026-139938",
    "kind": "cve",
-   "title": "PHP 漏洞 CVE-2026-139938",
+   "title": "PHP 反序列化執行漏洞",
    "sub": "CVE-2026-139938 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2330,11 +2331,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139938",
    "pts": [
-    "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize me"
+    "影響 HHVM 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9 前版本，**可導致執行程式碼**。",
+    "CVSS 9.8，目前未遭利用或遭勒索軟體利用；需能構造 unserialize 輸入並視環境可用類別與函式而定。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize method which would recursively unserialize and then iterate over provided data. That pattern potentially allowed an attacker with the ability to craft an input to unserialize to achieve code execution in the context of the running application, depending on the available classes / functions in the environment.",
     "refs": [
@@ -2346,7 +2348,7 @@
   {
    "id": "CVE-2026-58896",
    "kind": "cve",
-   "title": "Chrome 漏洞 CVE-2026-58896",
+   "title": "Chrome 遠端權限提升漏洞",
    "sub": "CVE-2026-58896 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2364,11 +2366,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58896",
    "pts": [
-    "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission bypass due to a logic error in the code. This coul"
+    "影響 Chrome 的 p_256_multprecision.cc 邏輯錯誤，**可能導致權限繞過與遠端權限提升**。",
+    "CVSS 9.8，目前未遭利用或遭勒索軟體利用；利用此漏洞不需額外執行權限，也不需使用者互動。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "In multiprecision_fast_mod_P256 of p_256_multprecision.cc, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
     "refs": [
@@ -2944,7 +2947,7 @@
   {
    "id": "grp:Linux:2026-11-30",
    "kind": "group",
-   "title": "Linux 核心記憶體與驗證漏洞",
+   "title": "Linux 核心多項安全漏洞",
    "sub": "39 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -3000,11 +3003,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
    "pts": [
-    "同日公布 39 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the la"
+    "影響 Linux 核心多個元件（rds、nvmet、rnbd-srv 等），**共 10 個 CVE，涉越界與釋放後使用等漏洞**。",
+    "CVSS 9.8，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -27699,10 +27702,47 @@
   ],
   "CVE-2026-143270": [
    "Linux"
+  ],
+  "CVE-2026-145755": [],
+  "CVE-2026-145649": [],
+  "CVE-2026-136104": [],
+  "CVE-2026-144007": [],
+  "CVE-2026-144008": [],
+  "CVE-2026-144009": [],
+  "CVE-2026-144026": [],
+  "CVE-2026-145801": [],
+  "CVE-2026-145669": [],
+  "CVE-2026-145797": [],
+  "CVE-2026-145796": [],
+  "CVE-2026-145800": [],
+  "CVE-2026-93466": [],
+  "CVE-2026-143993": [],
+  "CVE-2026-145667": [],
+  "CVE-2026-145803": [],
+  "CVE-2026-118203": [],
+  "CVE-2026-136895": [],
+  "CVE-2026-107469": [],
+  "CVE-2026-135978": [],
+  "CVE-2026-136102": [],
+  "CVE-2026-137890": [],
+  "CVE-2026-137891": [],
+  "CVE-2026-137892": [],
+  "CVE-2026-137983": [],
+  "CVE-2026-137984": [],
+  "CVE-2026-138323": [],
+  "CVE-2026-141090": [],
+  "CVE-2026-144002": [],
+  "CVE-2026-144016": [],
+  "CVE-2026-144021": [],
+  "CVE-2026-144030": [],
+  "CVE-2026-144031": [],
+  "CVE-2026-144180": [],
+  "CVE-2026-145604": [
+   "AI 平台"
   ]
  },
- "nvd_last": "2026-12-06T08:52:57+00:00",
- "kev_last": "2026-12-06T08:52:57+00:00",
+ "nvd_last": "2026-12-06T17:53:22+00:00",
+ "kev_last": "2026-12-06T17:53:22+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
