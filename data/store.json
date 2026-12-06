@@ -37,6 +37,45 @@
  },
  "events": [
   {
+   "id": "grp:Linux:2026-12-05",
+   "kind": "group",
+   "title": "Linux 核心邊界檢查漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 8.4",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-143409",
+    "CVE-2026-143437",
+    "CVE-2026-143442",
+    "CVE-2026-143443"
+   ],
+   "cvss": 8.4,
+   "published": "2026-12-05T03:19:51+00:00",
+   "first_seen": "2026-12-06T01:03:03+00:00",
+   "updated": "2026-12-06T01:03:03+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143409",
+   "pts": [
+    "影響 Linux 核心 intc、sprd 與 ste_dma40 驅動，**含邊界檢查、ID 驗證及排序錯誤**（CVSS 8.4）。",
+    "目前尚無遭利用或勒索軟體利用紀錄，相關漏洞已在 Linux 核心解決，影響範圍為上述驅動程式。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsh: intc: Sort the prio and sense lists after filling them\n\nregister_intc_controller() sorts d->prio and d->sense right after\nallocating them, with hw->nr_prio_regs and hw->nr_sense_regs as the\nelement count. The lists hold hw->nr_vectors entries and are only\nfilled later, by intc_register_irq().\n\nOn SH7785, sh7785-irq0123 and sh7785-irq4567 have four vectors but the\nSoC's eleven priority registers, so sort() swaps 88 bytes in a 32 byte\nkmalloc object at boot. slub_debug=FZPU reports \"Right Redzone\noverwritten\" in kmalloc-32, and v6.5 and v6.6 panic in\n__kmem_cache_alloc_node() while registering sh7785-irq0123.\n\nFound with a custom QEMU model of the SH7785LCR. On it, v6.4\nsh7785lcr_defconfig boots with SLAB, the defconfig default before v6.5,\nand hangs before the console is up when built with SLUB.\n\nSort the lists once all vectors are registered, with the number of\nentries that were added.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nthermal/drivers/sprd: validate the sensor id from the device tree\n\nsprd_thm_probe() reads each sensor child node's \"reg\" property into\nsen->id and uses it without validation: to compute the sensor's\nregister offsets in sprd_thm_sensor_init(), as the thermal zone id, and\nfinally as an index into thm->sensor[], which has SPRD_THM_MAX_SENSOR\n(8) entries:\n\n\tret = of_property_read_u32(sen_child, \"reg\", &sen->id);\n\t...\n\tthm->sensor[sen->id] = sen;\n\nOnly the number of sensor nodes is checked against SPRD_THM_MAX_SENSOR.\nA \"reg\" value of 8 or more, or one that is negative once stored in the\nint sen->id, makes the register offsets point outside the sensor range\nand the final store land outside thm->sensor[], overwriting the fields\nthat follow it in struct sprd_thermal_data or other memory.\n\nReject an out-of-range id right after reading it, before it is used.\n\nThis does not address sparse ids, such as a single sensor with id 7:\nthey leave holes in thm->sensor[] that the later loops over\n0..nr_sensors-1 dereference. That needs a separate fix.\n\nFound by static analysis tool CodeQL.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix event group bounds\n\nThe dev_type validation can allow values whose derived event group has no\nmatching physical channel pair. d40_allocate_channel() then indexes\nphy_res with j + event_group * 2, and __d40_set_prio_rt() uses the same\ngroup to select priority and realtime registers.\n\nThe physical-mode validation also compares dev_type with the number of\nphysical channels. However, dev_type identifies an event line: DB8500 has\neight physical channels but 64 source and 64 destination event lines. The\nevent group determines which physical channel pair can serve an event, so\nthe physical channel count is not a valid dev_type limit.\n\nReject dev_type values outside the hardware event-group range, remove the\nincorrect physical channel count limit, and stop the physical-channel\nsearch before a partial final channel group can index past phy_res.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix logical channel bounds check\n\nd40_validate_conf() checks the raw dev_type against num_log_chans,\nbut d40_allocate_channel() derives the lookup_log_chans index as either\n2 * dev_type or 2 * dev_type + 1.\n\nValidate the dev_type against the derived logical channel index limit so\nchannel allocation cannot write past lookup_log_chans."
+    ]
+   }
+  },
+  {
    "id": "tw:00b69f2388b7",
    "kind": "news",
    "title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
@@ -99,7 +138,7 @@
   {
    "id": "grp:AI 平台:2026-12-05",
    "kind": "group",
-   "title": "AI 平台授權繞過及請求偽造",
+   "title": "AI 平台繞過與 SSRF",
    "sub": "2 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -118,11 +157,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.7。",
-    "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool "
+    "OpenClaw 2026.9.2/2026.11.1 區間及 LaraDashboard 1.5.2 以下，**可繞過授權或 SSRF**。",
+    "尚無遭利用紀錄；受限代理可藉 openclaw 工具改設定，SSRF 需 Superadmin 權限與 IPv6 映射位址。"
    ],
-   "fix": "",
-   "ai": false,
+   "fix": "OpenClaw 升級至 2026.10.33 或 2026.11.4 以上；LaraDashboard 尚無修補資訊。",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1486,15 +1525,15 @@
    "cvss": 9.9,
    "published": "2026-12-03T03:18:39+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-04T09:42:16+00:00",
+   "updated": "2026-12-06T01:03:03+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，**可讓已驗證攻擊者遠端執行任意程式碼或提權執行命令**。",
-    "CVSS 9.9，涵蓋 10 個 CVE，需具備已驗證身分方可利用，目前尚未傳出遭利用或勒索軟體利用。"
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1518,6 +1557,8 @@
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality."
     ]
    }
@@ -1581,10 +1622,10 @@
    }
   },
   {
-   "id": "CVE-2026-18543",
-   "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-18543",
-   "sub": "CVE-2026-18543 · CVSS 9.3",
+   "id": "grp:Ivanti:2026-12-03",
+   "kind": "group",
+   "title": "Ivanti 多個高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1593,24 +1634,30 @@
     "SonicWall"
    ],
    "cves": [
-    "CVE-2026-18543"
+    "CVE-2026-18543",
+    "CVE-2026-41867",
+    "CVE-2026-47805",
+    "CVE-2026-47817"
    ],
    "cvss": 9.3,
    "published": "2026-12-02T19:18:05+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-03T18:16:32+00:00",
+   "updated": "2026-12-06T01:03:03+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-18543",
    "pts": [
+    "同日公布 4 個漏洞，最高 CVSS 9.3。",
     "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated"
    ],
    "fix": "",
    "ai": false,
    "ai_ver": 0,
    "raw": {
-    "desc": "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.",
-    "refs": [
-     "https://www.fortra.com/security/advisories/product-security/fi-2026-021"
+    "descs": [
+     "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.",
+     "clean_path() normalized paths before resolving symlinks, which let a symlink survive and bypass the directory boundary check. virtualenv.get_distribution_path() guarded its distribution parameter with a keyword blocklist that could be bypassed. An authenticated eauth user with permission to call virtualenv functions can inject and execute arbitrary Python code as the salt-minion process user.",
+     "The cache runner functions (store, fetch, list, flush) accepted caller-supplied bank and cachedir parameters with no path validation. An authenticated eauth user with any cache.* permission can read or forge eauth token data and delete arbitrary directories as the master process.",
+     "queue.insert_runner did not record who queued a job, and queue.process_runner ran queued jobs without checking the original requester's permissions. An eauth user with only queue.insert_runner permission can queue any runner function, which then runs with the master's full privileges."
     ]
    }
   },
@@ -2271,7 +2318,7 @@
   {
    "id": "grp:Ivanti:2026-12-02",
    "kind": "group",
-   "title": "Ivanti 多個高風險漏洞",
+   "title": "Ivanti 等反序列化漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2290,12 +2337,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128050",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricti"
+    "影響 Wren:AM 15.3.0 及以下與 Mirth Connect 等，**含未限制反序列化與預設密碼暴露風險**（CVSS 9.8）。",
+    "尚無遭利用紀錄；需渲染舊版 JATO 表單，或未改預設密碼且 Open Integration Engine 等 API 埠暴露。"
    ],
-   "fix": "升級至 15.3.1 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interface without restricting the classes that may be deserialized. The parameter is processed whenever a legacy JATO page renders a form, including the legacy password reset pages under /ui/, which are reachable without authentication. An unauthenticated remote attacker can make the server deserialize arbitrary Java objects, which, depending on the classes available on the server's classpath, can lead to remote code execution. The issue is fixed in 15.3.1.",
@@ -2946,7 +2993,7 @@
   {
    "id": "grp:Apache:2026-11-30",
    "kind": "group",
-   "title": "Struts 注入與資源消耗",
+   "title": "Struts 注入與授權漏洞",
    "sub": "7 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2970,11 +3017,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 9.8。",
-    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
+    "影響 Apache Struts，**含運算式語言注入、授權不當、資源耗盡、路徑衝突及 CSRF 漏洞**（CVSS 9.8）。",
+    "尚無遭利用紀錄；涉及 BigDecimal 渲染、Bean Validation 外掛、6.9.0 版或特定攔截器等條件。"
    ],
-   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
-   "ai": false,
+   "fix": "",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -27324,10 +27371,91 @@
   "CVE-2026-142194": [],
   "CVE-2026-142226": [],
   "CVE-2026-142253": [],
-  "CVE-2026-142271": []
+  "CVE-2026-142271": [],
+  "CVE-2026-41866": [],
+  "CVE-2026-41867": [
+   "Ivanti"
+  ],
+  "CVE-2026-47798": [],
+  "CVE-2026-47804": [],
+  "CVE-2026-47805": [
+   "Ivanti"
+  ],
+  "CVE-2026-47810": [],
+  "CVE-2026-47811": [
+   "Ivanti"
+  ],
+  "CVE-2026-47815": [],
+  "CVE-2026-47817": [
+   "Ivanti"
+  ],
+  "CVE-2026-59384": [],
+  "CVE-2026-129841": [],
+  "CVE-2026-133677": [],
+  "CVE-2026-133679": [],
+  "CVE-2026-133711": [],
+  "CVE-2026-133732": [],
+  "CVE-2026-81107": [],
+  "CVE-2026-143409": [
+   "Linux"
+  ],
+  "CVE-2026-143437": [
+   "Linux"
+  ],
+  "CVE-2026-143442": [
+   "Linux"
+  ],
+  "CVE-2026-143443": [
+   "Linux"
+  ],
+  "CVE-2026-18764": [],
+  "CVE-2026-120068": [
+   "AI 平台"
+  ],
+  "CVE-2026-47808": [],
+  "CVE-2026-59325": [],
+  "CVE-2026-47854": [],
+  "CVE-2026-47855": [
+   "Ivanti",
+   "VMware"
+  ],
+  "CVE-2026-143414": [
+   "Linux"
+  ],
+  "CVE-2026-143417": [
+   "Linux"
+  ],
+  "CVE-2026-143448": [
+   "Linux"
+  ],
+  "CVE-2026-120078": [
+   "AI 平台"
+  ],
+  "CVE-2026-47806": [],
+  "CVE-2026-141061": [],
+  "CVE-2026-143463": [
+   "Linux"
+  ],
+  "CVE-2026-143464": [
+   "Linux"
+  ],
+  "CVE-2026-47796": [],
+  "CVE-2026-47797": [],
+  "CVE-2026-47799": [],
+  "CVE-2026-81084": [],
+  "CVE-2026-81117": [],
+  "CVE-2026-143465": [
+   "Linux"
+  ],
+  "CVE-2026-136050": [],
+  "CVE-2026-141014": [],
+  "CVE-2026-76768": [],
+  "CVE-2026-139934": [],
+  "CVE-2026-87887": [],
+  "CVE-2026-65339": []
  },
- "nvd_last": "2026-12-05T19:15:24+00:00",
- "kev_last": "2026-12-05T19:15:24+00:00",
+ "nvd_last": "2026-12-06T00:59:42+00:00",
+ "kev_last": "2026-12-06T00:59:42+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -27385,6 +27513,18 @@
   "tw:9bfee0810286",
   "tw:197fe700f1b4",
   "tw:2f51258295d0",
-  "tw:d27342810642"
+  "tw:d27342810642",
+  "tw:3086959cd918",
+  "tw:b9fee226d75b",
+  "tw:6d09a9b98faa",
+  "tw:e46f875c0aac",
+  "tw:f751a2e4fba7",
+  "tw:f0e0c566efd5",
+  "tw:ae09dff0bc3c",
+  "tw:33419b384774",
+  "tw:7bc4398bbb3b",
+  "tw:1833632fc5f7",
+  "tw:9da613ee60cd",
+  "tw:6d3c4f078290"
  ]
 }
