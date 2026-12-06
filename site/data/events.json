@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:59:42+00:00",
+ "generated": "2026-12-06T08:52:57+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -362,6 +362,37 @@
  },
  "events": [
   {
+   "id": "grp:AI 平台:2026-12-06",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "6 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-145653",
+    "CVE-2026-145654",
+    "CVE-2026-145671",
+    "CVE-2026-145672",
+    "CVE-2026-145673",
+    "CVE-2026-145676"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-06T01:18:27+00:00",
+   "first_seen": "2026-12-06T08:58:33+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+   "pts": [
+    "同日公布 6 個漏洞，最高 CVSS 10.0。",
+    "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
    "id": "grp:Linux:2026-12-05",
    "kind": "group",
    "title": "Linux 核心邊界檢查漏洞",
@@ -384,11 +415,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143409",
    "pts": [
-    "影響 Linux 核心 intc、sprd 與 ste_dma40 驅動，**含邊界檢查、ID 驗證及排序錯誤**（CVSS 8.4）。",
-    "目前尚無遭利用或勒索軟體利用紀錄，相關漏洞已在 Linux 核心解決，影響範圍為上述驅動程式。"
+    "同日公布 4 個漏洞，最高 CVSS 8.4。",
+    "In the Linux kernel, the following vulnerability has been resolved: sh: intc: Sort the prio and sense lists after filling them register_intc"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:00b69f2388b7",
@@ -1444,11 +1475,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142938",
    "pts": [
-    "影響 Linux 核心及 Synology，涵蓋 **TCP 驗證繞過與記憶體釋放後使用等 10 項漏洞**。",
-    "CVSS 9.8，涵蓋網路、驅動程式與檔案系統元件，目前尚未傳出遭利用或勒索軟體利用。"
+    "同日公布 21 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: tcp: fix authentication bypass via unsupported TCP auth options tcp_inbo"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:AI 平台:2026-12-03",
@@ -2533,11 +2564,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
    "pts": [
-    "影響 Linux 核心 rds、nvmet、rnbd-srv 與 blk-mq 模組，**存在釋放後使用、越界存取與認證缺失漏洞**。",
-    "尚未遭利用，CVSS 最高 9.8；漏洞多發生於多連線處理或異常路徑下的競態條件與認證檢查疏漏。"
+    "同日公布 39 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the la"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Apache:2026-11-30",
@@ -6109,11 +6140,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99586",
    "pts": [
-    "Linux 核心 ceph、xfs、smb 等子系統存在 CVE-2026-99586 等 10 項漏洞，**最高 CVSS 達 9.8 分**。",
-    "問題涉及未設限資料解析、參考計數與檔案控制代碼異常，目前尚未遭利用或用於勒索軟體攻擊。"
+    "同日公布 11 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: ceph: clamp the inline data length in ceph_fill_inline_data() The MDS de"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:195ea95bb6de",
