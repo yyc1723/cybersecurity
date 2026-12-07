@@ -6,36 +6,259 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
    {
-    "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
-    "desc": "CVE-2026-139934 已確認遭實際利用，尚未發現勒索軟體利用情事，無先行公開項目。"
+    "title": "Microsoft Exchange Server Improper Neutr",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
+    "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
+    "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
     "title": "AI 平台讀檔與認證繞過漏洞",
-    "desc": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上"
+    "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106"
    },
    {
-    "title": "Veeam 權限提升與命令執行",
-    "desc": "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+    "title": "OpenSSL 漏洞 CVE-2026-120665",
+    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a cer"
    },
    {
-    "title": "憑證/CA：Certifi 憑證信任與偽冒漏洞",
-    "desc": "更新 Certifi 至 2026.10.18 版本。"
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive h"
    },
    {
-    "title": "Linux 核心多項驅動漏洞",
-    "desc": "CVSS 8.4，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
-   },
-   {
-    "title": "AI 平台繞過與 SSRF",
-    "desc": "OpenClaw 升級至 2026.10.33 或 2026.11.4 以上；LaraDashboard 尚無修補資訊。"
+    "title": "其他：台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
+    "desc": "12月6日中信金控（2891）於股市公開資訊觀測站發布重大訊息，子公司台灣人壽的行動投保建議書系統於12月4日遭未經授權查詢，已立即啟動相關防禦措施，並進行資安鑑識及通報主管機關。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:0c4021590499",
+   "kind": "news",
+   "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "updated": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181084",
+   "pts": [
+    "模型情境協定（Model Context Protocol，MCP）參考伺服器開發團隊發布2.7.0版，修補32項安全漏洞，包括5項重大及11項高風險漏洞。其中Git伺服器存在20項漏洞，涵蓋全部5項重大漏洞，攻擊者可能利用遭竄改的Git儲存庫組態，在AI代理人執行一般Git操作時，使伺服器執行未經"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+    "desc": "模型情境協定（Model Context Protocol，MCP）參考伺服器開發團隊發布2.7.0版，修補32項安全漏洞，包括5項重大及11項高風險漏洞。其中Git伺服器存在20項漏洞，涵蓋全部5項重大漏洞，攻擊者可能利用遭竄改的Git儲存庫組態，在AI代理人執行一般Git操作時，使伺服器執行未經授權的程式。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e220f2a8a3f4",
+   "kind": "news",
+   "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "updated": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181085",
+   "pts": [
+    "Windows免費工具Q-Dir及DesktopOK近日傳出遭遇軟體供應鏈攻擊的情況，微軟威脅情報團隊於12月2日公布調查結果，指出攻擊者藉由竄改官方管道提供的軟體安裝檔，散布以Python打造的遠端存取木馬（RAT）DeviceSync，並在部分受害電腦進一步植入另一種後門程式。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
+    "desc": "Windows免費工具Q-Dir及DesktopOK近日傳出遭遇軟體供應鏈攻擊的情況，微軟威脅情報團隊於12月2日公布調查結果，指出攻擊者藉由竄改官方管道提供的軟體安裝檔，散布以Python打造的遠端存取木馬（RAT）DeviceSync，並在部分受害電腦進一步植入另一種後門程式。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:5da78a27eecc",
+   "kind": "news",
+   "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "updated": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181081",
+   "pts": [
+    "提供電商數據分析及AI應用服務的美國業者Triple Whale於11月20日揭露發生資安事件，近兩週後，該公司進一步公布調查結果，指出駭客利用ARTEX框架的AI代理發動攻擊，約三分之一企業客戶受到不同程度的影響，涉及消費者個資及訂單資料，後續調查更發現，駭客可能取得多達7.4萬家商家的員工電子郵"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+    "desc": "提供電商數據分析及AI應用服務的美國業者Triple Whale於11月20日揭露發生資安事件，近兩週後，該公司進一步公布調查結果，指出駭客利用ARTEX框架的AI代理發動攻擊，約三分之一企業客戶受到不同程度的影響，涉及消費者個資及訂單資料，後續調查更發現，駭客可能取得多達7.4萬家商家的員工電子郵件地址。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:170224870c74",
+   "kind": "news",
+   "title": "Veeam修補備份軟體24個漏洞，包括可能讓遠端攻擊者取得備份管理員權限的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "updated": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181086",
+   "pts": [
+    "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評分達9.5，影響Windows版備份伺服器，當Veeam Backup Enterprise Manager註冊程序尚未"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Veeam修補備份軟體24個漏洞，包括可能讓遠端攻擊者取得備份管理員權限的重大漏洞",
+    "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評分達9.5，影響Windows版備份伺服器，當Veeam Backup Enterprise Manager註冊程序尚未完成時，未經驗證的遠端攻擊者可能利用憑證驗證機制缺陷，取得Backup Administrator權限。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e52ac1254821",
+   "kind": "news",
+   "title": "【資安日報】12月7日，上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "updated": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181076",
+   "pts": [
+    "本日新聞焦點 ● 上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求 ● 埃及、馬來西亞、巴西LED看板遭駭、駭客宣稱利用派送軟體漏洞 ● Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月7日，上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+    "desc": "本日新聞焦點 ● 上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求 ● 埃及、馬來西亞、巴西LED看板遭駭、駭客宣稱利用派送軟體漏洞 ● Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-104819",
+   "kind": "cve",
+   "title": "Excelize 阻斷服務漏洞",
+   "sub": "CVE-2026-104819 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Office"
+   ],
+   "cves": [
+    "CVE-2026-104819"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-07T21:17:40+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104819",
+   "pts": [
+    "Excelize 2.6.0 至 2.11.1 前版本未檢查負數索引，**開啟惡意 XLSX 檔可導致無法復原的阻斷服務**。",
+    "目前尚未遭利用；CVE-2026-104819（CVSS 7.5），於大檔案串流路徑處理惡意活頁簿時觸發。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. From 2.6.0 until 2.11.1, the large-file shared-string path calls getFromStringItem() in rows.go with an index parsed from an untrusted workbook, but checks only the upper bound before indexing sharedStringItem. A negative shared-string index therefore reaches sharedStringItem[-1] and causes a Go runtime panic while GetCellValue processes a workbook routed through the streaming path. Services that open attacker-controlled XLSX files can suffer an unrecoverable worker or process denial of service.",
+    "refs": [
+     "https://github.com/qax-os/excelize/commit/93f0b3caed37f21ef5079e3259c6c21dcfe68453",
+     "https://github.com/qax-os/excelize/commit/f98df08a8f6aed8bc3b193115d1abb5b1ea2e433",
+     "https://github.com/qax-os/excelize/pull/2366",
+     "https://github.com/qax-os/excelize/security/advisories/GHSA-48hm-4h8j-58fg"
+    ]
+   }
+  },
+  {
+   "id": "grp:Go:2026-12-07",
+   "kind": "group",
+   "title": "Go 驗證繞過與開放重導向漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Go"
+   ],
+   "cves": [
+    "CVE-2026-146633",
+    "CVE-2026-146636"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-07T15:22:51+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
+   "pts": [
+    "supertokens-golang 0.26.1 以前版本含驗證繞過與重導向漏洞，**可遭竊取 OAuth 憑證或繞過驗證**。",
+    "目前尚未遭利用；CVE-2026-146633 與 CVE-2026-146636（CVSS 8.6），可藉特製連結或權杖觸發。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "descs": [
+     "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
+     "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_token, then redeem the code at /auth/signinup to hijack accounts."
+    ]
+   }
+  },
   {
    "id": "tw:7743beba7d38",
    "kind": "news",
@@ -517,6 +740,91 @@
    }
   },
   {
+   "id": "grp:Linux:2026-12-07",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "9 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-143506",
+    "CVE-2026-143522",
+    "CVE-2026-143540",
+    "CVE-2026-143551",
+    "CVE-2026-143572",
+    "CVE-2026-143754",
+    "CVE-2026-143755",
+    "CVE-2026-143786",
+    "CVE-2026-145918"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-07T02:18:19+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
+   "pts": [
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: prevent receive header offset overflow during decapsulation\n\nRepeated decapsulation can leave skb->data far from skb->head while\nthe remaining packet data is still valid. Since the skb header positions\nare 16-bit offsets, a later header update can truncate and make header\naccess use unrelated bytes and eventually crash.\n\nLimit receive headroom to 32 KiB. This is well beyond the headroom of\nnormal packets while allowing the networking stack to pull enough\nheaders in a single pass without overflowing 16-bit header offsets.\n\nTunnel decapsulation re-enters __netif_receive_skb_core(), so its check\nprotects nested IPIP and GRE. FOU and GUE bypass receive core, so check\ntheir IPv4 and IPv6 resubmission paths too. Together, these checks\nprevent 16-bit header-offset truncation in cases of repeated\ndecapsulation.\n\nReport these rejections with the SKB_RX_HEADROOM drop reason.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bcm4908_enet: order the TX ring index accesses\n\nSince the TX interrupt was added, poll_tx() runs in its own NAPI and\ndoes not take the TX queue lock, so it and start_xmit() share the TX\nring with only the two indexes between them. Nothing orders the\naccesses around those indexes:\n\n- poll_tx() reads write_idx, then the descriptor and the slot. On arm64\n  the later loads may be satisfied first, so poll_tx() may see the new\n  write_idx together with the previous lap's descriptor, which has no\n  OWN, and the previous lap's slot. It would then unmap and free a\n  frame the DMA has not sent yet, or free the old skb a second time.\n- poll_tx() publishes read_idx once it is done with the slots it\n  freed, but that store is not ordered after its loads from those\n  slots, so start_xmit() may refill a slot before poll_tx() has read\n  it.\n\nPublish each index with smp_store_release() and read the other side's\nindex with smp_load_acquire() before touching the slots. start_xmit()\nnow publishes write_idx right after the descriptor, before the MMIO\nwrite that kicks the DMA rather than after it, which narrows the window\nin which the DMA can complete a frame that poll_tx() cannot see yet.\n\nSashiko's review of the previous version of this series pointed this\nout; I have not seen it on the hardware.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/srpt: widen the indirect RDMA context counters\n\nsrpt_send_ioctx::n_rdma and ::n_rw_ctx are u8, and neither of the values\nstored in them is bounded by 255.\n\nn_rw_ctx counts the INDIRECT descriptors a command carries, and the count\nguard in srpt_get_desc_tbl() admits data_out_desc_cnt plus\ndata_in_desc_cnt, so up to 510. At 256 descriptors n_rw_ctx wraps to\nzero, and srpt_release_cmd() frees the contexts only when it is non-zero,\nso every scatterlist and RDMA context the command allocated leaks.\n\nn_rdma is not a descriptor count at all. It is the sum of the\nrdma_rw_ctx_init() return values, which is the number of work requests\neach context needs, accumulated by ioctx->n_rdma += ret. A handful of\ndescriptors for large transfers can pass 255 on their own, with no\nunusual descriptor count involved. A wrapped n_rdma is then handed to\natomic_sub_return(ioctx->n_rdma, &ch->sq_wr_avail) and tested by\nWARN_ON(ioctx->n_rdma <= 0), so the send queue work request accounting\ndrifts too.\n\nMake both counters int, the type the values they accumulate already have.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: do not let the server grow a write subrequest\n\nsmb2_writev_callback() takes the byte count from the SMB2 WRITE\nresponse, masks it with 0xFFFF if it is larger than the request (for\nold OS/2 servers), and then copies it into wdata->subreq.len.  A server\ncan return a count that is still larger than the request after the\nmask, for example 0x8002 for a 5-byte write or 0xFFFF for a 4 KiB\nwrite, and the subrequest then covers data that was never sent.\n\nnetfs uses the subrequest length to decide how far the write collector\nmay advance.  With a grown subrequest the collector moves collected_to\npast the data that was issued: netfs_writeback_unlock_folios() walks\nfolio_queue slots that were never filled, and\nrolling_buffer_delete_spent() frees folio_queue segments that later\nin-flight subrequests still use.  This is a use-after-free that a\nmalicious or broken server triggers from an ordinary write:\n\n  BUG: KASAN: slab-use-after-free in netfs_limit_iter+0xed4/0x1040\n  Read of size 1 at addr ff11000010561511 by task kworker/u8:4/63\n  Workqueue: events_unbound netfs_write_collection_worker\n   netfs_limit_iter+0xed4/0x1040\n   netfs_retry_writes+0x1410/0x1e90\n   netfs_write_collection+0x2647/0x3880\n   netfs_write_collection_worker+0x1cd/0x3e0\n  Allocated by task 141:\n   netfs_folioq_alloc+0x39a/0x470\n   rolling_buffer_init+0x29/0xc0\n   netfs_create_write_req+0x12f/0x840\n  Freed by task 42:\n   rolling_buffer_delete_spent+0xb1/0x220\n   netfs_write_collection+0x1f62/0x3880\n\nNever change the subrequest length from the response.  If the count is\nstill larger than the request after the mask, fail the write with -EIO\nand record it with a new write_overlarge trace point, like the read\npath does with read_overlarge.  A short count still returns -ENOSPC as\nbefore.\n\nThe folio_queue form of the use-after-free exists since\ncommit cd0277ed0c18 (\"netfs: Use new folio_queue data type and\niterator instead of xarray iter\").",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: PPC: Book3S HV: Ensure that calls to idr_alloc are synchronized\n\nCalls to idr_alloc() in __prealloc_nested() are not currently synchronized.\nAccording to the documentation [1], the caller should provide their own\nlocking to prevent concurrent modifications to the idr to prevent bugs.\n\n__prealloc_nested() calls idr_alloc() with GFP_KERNEL which can\nsleep and mmu_lock is a spinlock. So idr_alloc() cannot be moved under\nmmu_lock. In such cases the idr Documentation says:\n    If you need to take a lock while allocating a new ID from the IDR,\n    you may need to pass a restrictive set of GFP flags, which can lead\n    to the IDR being unable to allocate memory.  To work around this,\n    you can call idr_preload() before taking the lock, and then\n    idr_preload_end() after the allocation.\n\nHence preload the idr memory with idr_preload() before taking mmu_lock,\nwhich allows us to use idr_alloc(..., GFP_NOWAIT) under the spinlock.\n\nThis also allows to kill __prealloc_nested() and __add_nested(), as they\nare not needed anymore with idr_preload().\n\n[1]: lib/idr.c",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: lpfc: Fix race conditions in ELS retry handling\n\nThis patch addresses a race condition in the lpfc driver's ELS retry event\nhandling that can lead to a use-after-free in the\nlpfc_cancel_retry_delay_tmo(), where the NLP_DELAY_TMO flag is cleared\nbefore acquiring the lock to check if the retry event is queued. This\ncreates a window where the timer can be rescheduled and fire, causing both\nthe cancel path and the worker thread to release the same reference,\nresulting in a double-put and use-after-free.\n\nMoved capture ndlp and clear evt_arg1 under hbalock while dequeuing\nLPFC_EVT_ELS_RETRY in lpfc_work_list_done().",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while CREATE uses its inode for permission, status,\nand ACL inheritance work. A remote SMB race with concurrent opener and\nmover connections on a writable KSMBD acl_xattr share triggered an\n8-byte slab-use-after-free read in get_cached_acl on tmpfs and ext4\nKASAN guests. With oops=panic, it also caused an Oops and kernel panic\non an ext4 guest.\n\nTake a parent dentry reference around each parent inode or ACL access\nin these paths and release it when the operation completes. Treat a\nnegative parent dentry as -ENOENT for the affected operation.\n\nOn a tmpfs KASAN QEMU guest, two 3,000-round reproducer instances\ncompleted without a KASAN report or Oops; SMB remained reachable. On\nan ext4 non-KASAN QEMU guest with oops=panic, a 2,000-operation no-race\ncontrol and two 5,000-round reproducer instances completed without an\nOops or panic. An SMB health probe still succeeded.\n\nOpenAI Codex assisted with finding the bug, generating the SMB race\nreproducer, drafting this fix and changelog, and running the tests.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: sd_zbc: Cap zone report count by buffer size\n\nsd_zbc_report_zones() limits descriptor parsing to the requested zone\ncount and the device-reported ZONE LIST LENGTH, but not to the number of\ndescriptors that fit in the allocated report buffer. A malicious or\nmalfunctioning device can report an oversized length and cause\nout-of-bounds reads while the descriptors are parsed:\n\n    BUG: KASAN: slab-out-of-bounds in sd_zbc_report_zones (drivers/scsi/sd_zbc.c:256)\n    Read of size 8 at addr ffff88802c8d2610 by task kworker/u8:2/37\n    Call Trace:\n     sd_zbc_report_zones (drivers/scsi/sd_zbc.c:256)\n     blk_revalidate_disk_zones (block/blk-zoned.c:2354)\n     sd_zbc_revalidate_zones (drivers/scsi/sd_zbc.c:566)\n     sd_revalidate_disk (drivers/scsi/sd.c:3898)\n     sd_probe (drivers/scsi/sd.c:4101)\n\nCap the descriptor count with min3() over the remaining requested zones,\nthe device-reported count, and max_in_buf derived from buflen. This\nmatches nvme_ns_report_zones() and preserves iteration over reports that\nrequire multiple commands. Use shared constants for the REPORT ZONES\nheader and zone descriptor sizes.\n\n[mkp: define constants]",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bcm4908_enet: publish the buffer address before OWN\n\nbcm4908_enet_dma_alloc_rx_buf() hands a descriptor to the DMA by\nwriting its control word, with DMA_CTL_STATUS_OWN, first and the new\nbuffer address second. If the DMA read the descriptor between the two\nstores, it would write the next frame into the old buffer, which\npoll_rx() is turning into an skb. start_xmit() writes the address\nfirst, but nothing orders the two stores, and the descriptors live in\ncoherent memory, where arm64 may make them visible in either order.\n\nWrite the address first on both paths and order it before the control\nword with dma_wmb(). In poll_rx(), read what the DMA wrote only after\nseeing OWN clear (dma_rmb()), as Documentation/memory-barriers.txt\ndescribes for descriptors shared with a device.\n\nFound by reading the code; I have no test that shows the DMA reading a\ndescriptor while it is being refilled."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-145693",
+   "kind": "cve",
+   "title": "Microsoft Exchange Server Improper Neutr",
+   "sub": "CVE-2026-145693 · CVSS 9.3",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Exchange",
+    "Office"
+   ],
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-07T22:59:36+00:00",
+   "updated": "2026-12-07T22:59:36+00:00",
+   "src": "CISA KEV",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+   "pts": [
+    "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An un",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+    "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "vendor": "Microsoft",
+    "product": "Exchange Server"
+   }
+  },
+  {
    "id": "grp:AI 平台:2026-12-06",
    "kind": "group",
    "title": "AI 平台讀檔與認證繞過漏洞",
@@ -538,18 +846,24 @@
    "cvss": 10.0,
    "published": "2026-12-06T01:18:27+00:00",
    "first_seen": "2026-12-06T08:58:33+00:00",
-   "updated": "2026-12-06T08:58:33+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
    "pts": [
-    "影響 BerriAI LiteLLM 與 Obot 多個版本，可導致**未經認證讀取檔案**、繞過權限存取 MCP 與洩漏憑證。",
-    "CVSS 10.0，目前尚未發現遭利用；多數漏洞需已認證身分觸發，但企業版代理讀檔無需認證。"
+    "同日公布 6 個漏洞，最高 CVSS 10.0。",
+    "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file"
    ],
-   "fix": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上",
-   "ai": true,
+   "fix": "",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
+     "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
+     "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
+     "BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x before 1.93.2, and 1.94.x before 1.94.3 lets authenticated users pass Vertex AI credentials in request_body to /utils/transform_request because the request-body blocklist omits vertex_ai_credentials (and before 1.85.0 did not inspect request_body). Attackers can supply a Google external_account credential to make the proxy read local files such as /proc/self/environ and send them to an attacker-controlled token_url, exposing master and provider keys, or execute commands when executable credential sources are allowed.",
+     "LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by replaying exposed unsalted SHA-256 password hashes. Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges.",
+     "BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authenticated user with access to an Azure model can set client_id to an environment variable reference in /v1/chat/completions or /v1/images/generations requests, leaking secrets such as LITELLM_MASTER_KEY via Entra error messages.",
      "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
      "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
      "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
@@ -663,7 +977,7 @@
   {
    "id": "grp:AI 平台:2026-12-05",
    "kind": "group",
-   "title": "AI 平台繞過與 SSRF",
+   "title": "AI 平台授權繞過與 SSRF",
    "sub": "2 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -678,21 +992,22 @@
    "cvss": 8.7,
    "published": "2026-12-04T17:19:39+00:00",
    "first_seen": "2026-12-04T19:10:10+00:00",
-   "updated": "2026-12-05T01:53:57+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "OpenClaw 2026.9.2/2026.11.1 區間及 LaraDashboard 1.5.2 以下，**可繞過授權或 SSRF**。",
-    "尚無遭利用紀錄；受限代理可藉 openclaw 工具改設定，SSRF 需 Superadmin 權限與 IPv6 映射位址。"
+    "OpenClaw 部分版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可擅改設定或繞過封鎖**。",
+    "尚未遭利用；CVE-2026-145073、CVE-2026-145077（CVSS 8.7），需受限代理或超級管理員權限。"
    ],
-   "fix": "OpenClaw 升級至 2026.10.33 或 2026.11.4 以上；LaraDashboard 尚無修補資訊。",
+   "fix": "",
    "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
      "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution.",
      "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials.",
-     "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution."
+     "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool that applies persistent configuration changes without approval even when tool policy denies execution and file writes. Restricted agents can exploit this to change configuration and enable host command execution.",
+     "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiContentGeneratorService sends requests to metadata services, exposing cloud instance credentials."
     ]
    }
   },
@@ -2066,15 +2381,15 @@
    "cvss": 9.9,
    "published": "2026-12-03T03:18:39+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-06T01:03:03+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，攻擊者可透過程式碼注入與沙盒繞過**遠端執行任意程式碼或提權指令**。",
-    "CVSS 9.9，目前尚未發現遭利用；需具備遠端已認證使用者權限，亦可造成資訊洩漏或阻斷服務。"
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -2100,6 +2415,17 @@
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to an in-process sandbox escape via AST filter bypass.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation during the import of arbitrary Python modules.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denylist bypass allowing code-as-data patterns to evade the check.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated user to execute arbitrary commands with elevated privileges on the system due to improper validation of user supplied input.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an expression evaluation.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with data, or cause a denial of service due to improper authorization controls leading to a namespace collision between user and flow storage.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host under the attacker's control, which could cause the server to send requests to internal services or to the attacker's host. These requests carried authentication headers and operator-configured environment secrets, which could be disclosed to the attacker. This could also allow reconnaissance of internal network services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality."
     ]
    }
@@ -3289,6 +3615,75 @@
    }
   },
   {
+   "id": "CVE-2026-120665",
+   "kind": "cve",
+   "title": "OpenSSL 漏洞 CVE-2026-120665",
+   "sub": "CVE-2026-120665 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSL"
+   ],
+   "cves": [
+    "CVE-2026-120665"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-01T17:17:20+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120665",
+   "pts": [
+    "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a certificate for a domain chosen by an attacker as val"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to\naccept a certificate for a domain chosen by an attacker as valid for the\nserver name the application requested.\n\nImpact summary: An attacker who can forge DNS responses to a client can\nimpersonate any server the client connects to using ECH. The client then sends\nits application data to the attacker and accepts the attacker's responses as\ncoming from the requested server.\n\nCWE: CWE-295: Improper Certificate Validation\n\nDescription: When ECH is rejected, a client verifies the server's certificate\nagainst the public name in the ECH configuration, so that it can obtain a\ncorrected configuration, and then aborts the handshake. The server's first\nmessage decides whether ECH was accepted. If that message is a\nHelloRetryRequest which rejects ECH, the OpenSSL client switches certificate\nverification to the public name but does not treat the rejection as final. A\nfollowing ServerHello which signals ECH acceptance then causes the client to\ncomplete the handshake and report ECH success, while the certificate is still\nchecked against the public name instead of the name the application set with\nSSL_set1_dnsname(), SSL_set1_host() or X509_VERIFY_PARAM_set1_host().\n\nECH configurations are normally obtained from DNS HTTPS records, which are not\nauthenticated unless DNSSEC is used. An attacker who can forge those records\ncan give the client an ECH configuration for which it holds the private key,\nwith a public name for a domain it controls and holds a valid certificate\nfor. The same forged DNS responses can direct the client to connect to the\nattacker's own server. That server can then send a HelloRetryRequest that\nrejects ECH followed by a ServerHello that accepts it, and the client will\naccept its certificate as authenticating the requested server. The same\napplies to a client-facing server in a split-mode ECH deployment, which holds\nthe ECH private key and a certificate for the public name but must not be able\nto impersonate the backend servers.\n\nOnly TLS clients that are configured to use ECH are affected. Clients that\nsend only GREASE ECH and servers are not affected. ECH support was added in\nOpenSSL 4.0, it must be explicitly configured by the application, and the\nattacker must be able to forge DNS responses to the client or otherwise supply\nit with an ECH configuration. For these reasons this issue was assessed as\nModerate severity.\n\nFIPS impact: no\nNo FIPS modules are affected by this issue as the affected code is outside\nthe OpenSSL FIPS module boundary.",
+    "refs": [
+     "https://github.com/openssl/openssl/commit/335f8ecac66d8fdb4104f94a41fb81c582cf2de2",
+     "https://github.com/openssl/openssl/commit/d04683cbb0b31c64674921d5eaee83bccd515144",
+     "https://openssl-library.org/news/secadv/20261201.txt"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-65427",
+   "kind": "cve",
+   "title": "SR Linux 權限提升漏洞",
+   "sub": "CVE-2026-65427 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-65427"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-01T13:17:16+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65427",
+   "pts": [
+    "SR Linux 部分系統檔案與目錄存在不當檔案權限漏洞，**已驗證使用者可修改系統檔案或執行指令以取得更高權限**。",
+    "目前尚未遭利用；CVE-2026-65427（CVSS 8.8），攻擊者需具存取 CLI 或其他管理路徑的已驗證身分。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Improper file permissions vulnerability was discovered in some system files and directories in SR Linux.  An authenticated user who can reach CLI or other management paths could potentially alter system files or invoke commands to gain elevated privileges.",
+    "refs": [
+     "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-65427/"
+    ]
+   }
+  },
+  {
    "id": "CVE-2026-138252",
    "kind": "cve",
    "title": "Windows Server 遠端執行漏洞",
@@ -3562,15 +3957,15 @@
    "cvss": 9.8,
    "published": "2026-11-30T12:18:02+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-05T01:53:57+00:00",
+   "updated": "2026-12-07T22:59:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "影響 Apache Struts，**含運算式語言注入、授權不當、資源耗盡、路徑衝突及 CSRF 漏洞**（CVSS 9.8）。",
-    "尚無遭利用紀錄；涉及 BigDecimal 渲染、Bean Validation 外掛、6.9.0 版或特定攔截器等條件。"
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
    ],
-   "fix": "",
-   "ai": true,
+   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -3581,7 +3976,9 @@
      "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to version 6.10.0, which fixes the issue.",
      "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.",
      "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
-     "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
+     "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+     "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.",
+     "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
     ]
    }
   },
@@ -24676,61 +25073,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-123551": [
-   "Ivanti"
-  ],
-  "CVE-2026-115252": [],
-  "CVE-2026-110468": [],
-  "CVE-2026-110469": [],
-  "CVE-2026-120017": [],
-  "CVE-2026-124600": [],
-  "CVE-2026-76964": [],
-  "CVE-2026-89103": [],
-  "CVE-2026-89126": [],
-  "CVE-2026-78162": [],
-  "CVE-2026-71495": [],
-  "CVE-2026-121351": [],
-  "CVE-2026-121352": [],
-  "CVE-2026-121353": [],
-  "CVE-2026-121356": [],
-  "CVE-2026-121889": [],
-  "CVE-2026-107331": [],
-  "CVE-2026-123800": [],
-  "CVE-2026-109795": [],
-  "CVE-2026-109803": [],
-  "CVE-2026-76965": [],
-  "CVE-2026-13312": [],
-  "CVE-2026-97693": [
-   "AI 平台"
-  ],
-  "CVE-2026-17410": [],
-  "CVE-2026-113579": [],
-  "CVE-2026-113580": [],
-  "CVE-2026-114371": [],
-  "CVE-2026-119017": [],
-  "CVE-2026-121354": [],
-  "CVE-2026-121887": [],
-  "CVE-2026-121892": [],
-  "CVE-2026-121894": [],
-  "CVE-2026-121896": [],
-  "CVE-2026-121898": [],
-  "CVE-2026-121906": [],
-  "CVE-2026-121908": [],
-  "CVE-2026-104014": [],
-  "CVE-2026-119075": [],
-  "CVE-2026-121265": [],
-  "CVE-2026-123776": [],
-  "CVE-2026-110963": [],
-  "CVE-2026-114432": [],
-  "CVE-2026-15266": [],
-  "CVE-2026-6715": [],
-  "CVE-2026-115213": [],
-  "CVE-2026-115237": [],
-  "CVE-2026-123751": [],
-  "CVE-2026-68982": [],
-  "CVE-2026-121685": [],
-  "CVE-2026-121686": [],
-  "CVE-2026-121687": [],
   "CVE-2026-123270": [],
   "CVE-2026-123807": [],
   "CVE-2026-125120": [],
@@ -28272,10 +28614,101 @@
    "Linux"
   ],
   "CVE-2026-58072": [],
-  "CVE-2026-58073": []
+  "CVE-2026-58073": [],
+  "CVE-2026-125690": [],
+  "CVE-2026-97388": [],
+  "CVE-2026-96783": [],
+  "CVE-2026-96784": [],
+  "CVE-2026-142118": [],
+  "CVE-2026-142119": [],
+  "CVE-2026-133538": [],
+  "CVE-2026-133539": [],
+  "CVE-2026-124048": [],
+  "CVE-2026-130001": [],
+  "CVE-2026-58922": [],
+  "CVE-2026-64854": [],
+  "CVE-2026-143522": [
+   "Linux"
+  ],
+  "CVE-2026-143754": [
+   "Linux"
+  ],
+  "CVE-2026-82401": [],
+  "CVE-2026-132192": [],
+  "CVE-2026-96781": [],
+  "CVE-2026-143551": [
+   "Linux"
+  ],
+  "CVE-2026-146463": [],
+  "CVE-2026-141995": [],
+  "CVE-2026-145892": [],
+  "CVE-2026-145893": [],
+  "CVE-2026-145894": [],
+  "CVE-2026-136379": [],
+  "CVE-2026-146430": [],
+  "CVE-2026-146610": [],
+  "CVE-2026-146751": [],
+  "CVE-2026-104088": [],
+  "CVE-2026-146756": [],
+  "CVE-2026-137399": [],
+  "CVE-2026-146607": [],
+  "CVE-2026-146758": [],
+  "CVE-2026-119327": [],
+  "CVE-2026-137701": [],
+  "CVE-2026-136384": [],
+  "CVE-2026-145890": [],
+  "CVE-2026-142121": [],
+  "CVE-2026-133540": [],
+  "CVE-2026-133541": [],
+  "CVE-2026-146603": [],
+  "CVE-2026-110781": [],
+  "CVE-2026-146750": [],
+  "CVE-2026-65152": [],
+  "CVE-2026-88991": [],
+  "CVE-2026-141203": [],
+  "CVE-2026-104883": [],
+  "CVE-2026-116304": [],
+  "CVE-2026-116306": [],
+  "CVE-2026-116309": [],
+  "CVE-2026-116317": [],
+  "CVE-2026-116319": [],
+  "CVE-2026-116328": [],
+  "CVE-2026-116335": [],
+  "CVE-2026-65427": [
+   "Ivanti"
+  ],
+  "CVE-2026-65429": [],
+  "CVE-2026-124158": [],
+  "CVE-2026-143506": [
+   "Linux"
+  ],
+  "CVE-2026-143572": [
+   "Linux"
+  ],
+  "CVE-2026-143786": [
+   "Linux"
+  ],
+  "CVE-2026-145918": [
+   "Linux"
+  ],
+  "CVE-2026-68597": [],
+  "CVE-2026-68599": [],
+  "CVE-2026-68620": [],
+  "CVE-2026-146432": [],
+  "CVE-2026-138024": [],
+  "CVE-2026-146602": [],
+  "CVE-2026-146604": [],
+  "CVE-2026-146608": [],
+  "CVE-2026-146655": [],
+  "CVE-2026-146658": [],
+  "CVE-2026-146666": [],
+  "CVE-2026-145373": [],
+  "CVE-2026-77245": [],
+  "CVE-2026-124050": [],
+  "CVE-2026-124053": []
  },
- "nvd_last": "2026-12-07T08:23:37+00:00",
- "kev_last": "2026-12-07T08:23:37+00:00",
+ "nvd_last": "2026-12-07T22:53:36+00:00",
+ "kev_last": "2026-12-07T22:53:36+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:23:37+00:00",
+ "generated": "2026-12-07T22:53:36+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,31 +324,31 @@
   }
  ],
  "todo": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
    {
-    "title": "Windows Server：Microsoft Dec-2026 例行安全更新",
-    "desc": "CVE-2026-139934 已確認遭實際利用，尚未發現勒索軟體利用情事，無先行公開項目。"
+    "title": "Microsoft Exchange Server Improper Neutr",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
+    "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
+    "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
     "title": "AI 平台讀檔與認證繞過漏洞",
-    "desc": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上"
+    "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106"
    },
    {
-    "title": "Veeam 權限提升與命令執行",
-    "desc": "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+    "title": "OpenSSL 漏洞 CVE-2026-120665",
+    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a cer"
    },
    {
-    "title": "憑證/CA：Certifi 憑證信任與偽冒漏洞",
-    "desc": "更新 Certifi 至 2026.10.18 版本。"
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive h"
    },
    {
-    "title": "Linux 核心多項驅動漏洞",
-    "desc": "CVSS 8.4，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
-   },
-   {
-    "title": "AI 平台繞過與 SSRF",
-    "desc": "OpenClaw 升級至 2026.10.33 或 2026.11.4 以上；LaraDashboard 尚無修補資訊。"
+    "title": "其他：台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
+    "desc": "12月6日中信金控（2891）於股市公開資訊觀測站發布重大訊息，子公司台灣人壽的行動投保建議書系統於12月4日遭未經授權查詢，已立即啟動相關防禦措施，並進行資安鑑識及通報主管機關。"
    }
   ],
   "ai": false
@@ -361,6 +361,175 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:0c4021590499",
+   "kind": "news",
+   "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181084",
+   "pts": [
+    "模型情境協定（Model Context Protocol，MCP）參考伺服器開發團隊發布2.7.0版，修補32項安全漏洞，包括5項重大及11項高風險漏洞。其中Git伺服器存在20項漏洞，涵蓋全部5項重大漏洞，攻擊者可能利用遭竄改的Git儲存庫組態，在AI代理人執行一般Git操作時，使伺服器執行未經"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e220f2a8a3f4",
+   "kind": "news",
+   "title": "Windows免費工具Q-Dir及DesktopOK遭供應鏈攻擊，微軟揭露駭客分階段部署兩種後門程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181085",
+   "pts": [
+    "Windows免費工具Q-Dir及DesktopOK近日傳出遭遇軟體供應鏈攻擊的情況，微軟威脅情報團隊於12月2日公布調查結果，指出攻擊者藉由竄改官方管道提供的軟體安裝檔，散布以Python打造的遠端存取木馬（RAT）DeviceSync，並在部分受害電腦進一步植入另一種後門程式。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5da78a27eecc",
+   "kind": "news",
+   "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181081",
+   "pts": [
+    "提供電商數據分析及AI應用服務的美國業者Triple Whale於11月20日揭露發生資安事件，近兩週後，該公司進一步公布調查結果，指出駭客利用ARTEX框架的AI代理發動攻擊，約三分之一企業客戶受到不同程度的影響，涉及消費者個資及訂單資料，後續調查更發現，駭客可能取得多達7.4萬家商家的員工電子郵"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:170224870c74",
+   "kind": "news",
+   "title": "Veeam修補備份軟體24個漏洞，包括可能讓遠端攻擊者取得備份管理員權限的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181086",
+   "pts": [
+    "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評分達9.5，影響Windows版備份伺服器，當Veeam Backup Enterprise Manager註冊程序尚未"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e52ac1254821",
+   "kind": "news",
+   "title": "【資安日報】12月7日，上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T22:59:39+00:00",
+   "first_seen": "2026-12-07T22:59:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181076",
+   "pts": [
+    "本日新聞焦點 ● 上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求 ● 埃及、馬來西亞、巴西LED看板遭駭、駭客宣稱利用派送軟體漏洞 ● Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-104819",
+   "kind": "cve",
+   "title": "Excelize 阻斷服務漏洞",
+   "sub": "CVE-2026-104819 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Office"
+   ],
+   "cves": [
+    "CVE-2026-104819"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-07T21:17:40+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104819",
+   "pts": [
+    "Excelize 2.6.0 至 2.11.1 前版本未檢查負數索引，**開啟惡意 XLSX 檔可導致無法復原的阻斷服務**。",
+    "目前尚未遭利用；CVE-2026-104819（CVSS 7.5），於大檔案串流路徑處理惡意活頁簿時觸發。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:Go:2026-12-07",
+   "kind": "group",
+   "title": "Go 驗證繞過與開放重導向漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Go"
+   ],
+   "cves": [
+    "CVE-2026-146633",
+    "CVE-2026-146636"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-07T15:22:51+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
+   "pts": [
+    "supertokens-golang 0.26.1 以前版本含驗證繞過與重導向漏洞，**可遭竊取 OAuth 憑證或繞過驗證**。",
+    "目前尚未遭利用；CVE-2026-146633 與 CVE-2026-146636（CVSS 8.6），可藉特製連結或權杖觸發。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:7743beba7d38",
    "kind": "news",
@@ -730,6 +899,67 @@
    "ai": true
   },
   {
+   "id": "grp:Linux:2026-12-07",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "9 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-143506",
+    "CVE-2026-143522",
+    "CVE-2026-143540",
+    "CVE-2026-143551",
+    "CVE-2026-143572",
+    "CVE-2026-143754",
+    "CVE-2026-143755",
+    "CVE-2026-143786",
+    "CVE-2026-145918"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-07T02:18:19+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
+   "pts": [
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-145693",
+   "kind": "cve",
+   "title": "Microsoft Exchange Server Improper Neutr",
+   "sub": "CVE-2026-145693 · CVSS 9.3",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Exchange",
+    "Office"
+   ],
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-07T00:00:00+00:00",
+   "first_seen": "2026-12-07T22:59:36+00:00",
+   "src": "CISA KEV",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
+   "pts": [
+    "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An un",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
    "id": "grp:AI 平台:2026-12-06",
    "kind": "group",
    "title": "AI 平台讀檔與認證繞過漏洞",
@@ -754,11 +984,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
    "pts": [
-    "影響 BerriAI LiteLLM 與 Obot 多個版本，可導致**未經認證讀取檔案**、繞過權限存取 MCP 與洩漏憑證。",
-    "CVSS 10.0，目前尚未發現遭利用；多數漏洞需已認證身分觸發，但企業版代理讀檔無需認證。"
+    "同日公布 6 個漏洞，最高 CVSS 10.0。",
+    "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file"
    ],
-   "fix": "LiteLLM 升級至 1.106.9、1.108.6、1.109.1 或 1.110.0-rc.2 以上；Obot 升級至 0.28.2 以上",
-   "ai": true
+   "fix": "",
+   "ai": false
   },
   {
    "id": "grp:Linux:2026-12-05",
@@ -838,7 +1068,7 @@
   {
    "id": "grp:AI 平台:2026-12-05",
    "kind": "group",
-   "title": "AI 平台繞過與 SSRF",
+   "title": "AI 平台授權繞過與 SSRF",
    "sub": "2 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -856,10 +1086,10 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "OpenClaw 2026.9.2/2026.11.1 區間及 LaraDashboard 1.5.2 以下，**可繞過授權或 SSRF**。",
-    "尚無遭利用紀錄；受限代理可藉 openclaw 工具改設定，SSRF 需 Superadmin 權限與 IPv6 映射位址。"
+    "OpenClaw 部分版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可擅改設定或繞過封鎖**。",
+    "尚未遭利用；CVE-2026-145073、CVE-2026-145077（CVSS 8.7），需受限代理或超級管理員權限。"
    ],
-   "fix": "OpenClaw 升級至 2026.10.33 或 2026.11.4 以上；LaraDashboard 尚無修補資訊。",
+   "fix": "",
    "ai": true
   },
   {
@@ -1879,11 +2109,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，攻擊者可透過程式碼注入與沙盒繞過**遠端執行任意程式碼或提權指令**。",
-    "CVSS 9.9，目前尚未發現遭利用；需具備遠端已認證使用者權限，亦可造成資訊洩漏或阻斷服務。"
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Synology:2026-12-03",
@@ -2777,6 +3007,57 @@
    "ai": true
   },
   {
+   "id": "CVE-2026-120665",
+   "kind": "cve",
+   "title": "OpenSSL 漏洞 CVE-2026-120665",
+   "sub": "CVE-2026-120665 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSL"
+   ],
+   "cves": [
+    "CVE-2026-120665"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-01T17:17:20+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120665",
+   "pts": [
+    "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a certificate for a domain chosen by an attacker as val"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-65427",
+   "kind": "cve",
+   "title": "SR Linux 權限提升漏洞",
+   "sub": "CVE-2026-65427 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-65427"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-01T13:17:16+00:00",
+   "first_seen": "2026-12-07T22:59:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65427",
+   "pts": [
+    "SR Linux 部分系統檔案與目錄存在不當檔案權限漏洞，**已驗證使用者可修改系統檔案或執行指令以取得更高權限**。",
+    "目前尚未遭利用；CVE-2026-65427（CVSS 8.8），攻擊者需具存取 CLI 或其他管理路徑的已驗證身分。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
    "id": "CVE-2026-138252",
    "kind": "cve",
    "title": "Windows Server 遠端執行漏洞",
@@ -2967,11 +3248,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
-    "影響 Apache Struts，**含運算式語言注入、授權不當、資源耗盡、路徑衝突及 CSRF 漏洞**（CVSS 9.8）。",
-    "尚無遭利用紀錄；涉及 BigDecimal 渲染、Bean Validation 外掛、6.9.0 版或特定攔截器等條件。"
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7."
    ],
-   "fix": "",
-   "ai": true
+   "fix": "升級至 6.13.0、7.5.0 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "tw:f406287fa3fd",
