@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:14:17+00:00",
+ "generated": "2026-12-07T08:23:37+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -361,6 +361,374 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:7743beba7d38",
+   "kind": "news",
+   "title": "台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:25:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181080",
+   "pts": [
+    "12月6日中信金控（2891）於股市公開資訊觀測站發布重大訊息，子公司台灣人壽的行動投保建議書系統於12月4日遭未經授權查詢，已立即啟動相關防禦措施，並進行資安鑑識及通報主管機關。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9de16870fd94",
+   "kind": "news",
+   "title": "台灣永生委外電子發票廠商PayNow遭駭，涉及消費者資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:25:36+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181078",
+   "pts": [
+    "以臍帶血資源及細胞治療為核心業務的生技公司永笙-KY（4178）於12月3日，在股市公開資訊觀測站發布重大訊息，經營臍帶血儲存與細胞治療的子公司台灣永生，11月23日接獲電子發票委外服務廠商PayNow立吉富線上金流通知，因該公司的系統遭外部異常存取，導致部分台灣永生的消費者資料受到影響。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7525afcb2707",
+   "kind": "news",
+   "title": "數字科技網站出現異常流量，疑有資料遭異常讀取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:25:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181077",
+   "pts": [
+    "網路交易及資訊媒合平臺為主要業務的資訊服務公司數字科技（5287）於12月3日，在股市公開資訊觀測站發布重大訊息，旗下其中一個網站於11月29日至12月2日，部分系統出現異常流量，正進一步清查是否涉及資料遭異常讀取，目前尚未確認實際影響範圍。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:bc9fac9f6608",
+   "kind": "news",
+   "title": "以太坊基金會示警零知識證明恐遭偽造，籲Tornado Cash使用者提領資產",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:25:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181067",
+   "pts": [
+    "以太坊基金會發布安全警告，指出用於零知識證明的BN254橢圓曲線已不具備足夠的安全性，即使攻擊者未使用量子電腦，也可能偽造相關證明。基金會建議加密貨幣混幣協定Tornado Cash的使用者在未來數周內將存入的資產提領至自己控制的錢包，以降低資產遭竊的風險。 各區塊鏈上採用BN254零知識證明的第二"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ffece3ca02cc",
+   "kind": "news",
+   "title": "美國CISA警告Azure API管理服務漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:25:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181068",
+   "pts": [
+    "12月4日美國網路安全與基礎設施安全局（CISA）發布公告，指出有3個漏洞遭到積極利用，已將其加入已知遭利用漏洞名單（KEV），並要求聯邦民事行政部門（FCEB）機關在期限內完成修補。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d80c9e6beca1",
+   "kind": "news",
+   "title": "反擊惡意AI代理入侵!ArtexPot蜜罐反制工具利用ARTEX漏洞，反向入侵攻擊環境",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181064",
+   "pts": [
+    "資安業者NebuSec於11月28日公布開源蜜罐工具ArtexPot，展示如何利用AI滲透測試框架ARTEX的設計弱點，反向駭入發動攻擊的AI代理執行環境。一般蜜罐是透過偽裝成真實系統誘捕攻擊者，ArtexPot則進一步在誘餌中設計陷阱，當ARTEX代理處理特定資料或使用工具時，便可能觸發程式碼執行"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:182d37250b99",
+   "kind": "news",
+   "title": "埃及、馬來西亞、巴西大型LED看板接連遭駭、播放不雅影片，駭客宣稱利用內容派送軟體漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:12+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181060",
+   "pts": [
+    "數位部資安署近日（12月4日）公布電子看板資安管理四大重點，並鼓勵民間業者參考採行，共同強化公共場域的資安防護。事實上，其他國家也發生多起與這類設備有關的資安事件，例如，今年10月底，埃及、馬來西亞及巴西等國便接連傳出大型LED電子看板遭駭、播放不雅影片的事件。值得注意的是，其中有部分事件涉及第三方"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e20d473517fb",
+   "kind": "news",
+   "title": "FBI示警AI代理加速網路攻擊，呼籲企業導入自動化防禦機制",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:18+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181061",
+   "pts": [
+    "美國聯邦調查局（FBI）於12月5日發布公告，示警駭客正利用ARTEX等AI自主代理框架，自動化執行網路入侵活動，至少自今年10月起，攻擊者已利用這類技術對全球政府機關、執法單位及多個關鍵基礎設施產業發動攻擊。FBI 呼籲防禦方也應採用自動化事件應變流程，以跟上這些攻擊的速度。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e680d25b63e2",
+   "kind": "news",
+   "title": "CODESYS工控系統存在一系列漏洞PLC2Shell，恐影響逾1,000萬臺裝置",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:24+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181059",
+   "pts": [
+    "鎖定關鍵基礎設施及其工業控制系統（ICS）的攻擊活動頻傳，相關設備的漏洞研究，有不少資安廠商投入。最近奧地利資安公司Limes Security啟動PLC2Shell專案，針對Controller Development System（CODESYS）工控系統著手調查，並揭露一系列漏洞，由於該廠牌元"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:85ca92da5b5b",
+   "kind": "news",
+   "title": "Inception駭客宣稱取得AstraZeneca 75萬、Delta航空43萬筆資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181058",
+   "pts": [
+    "Cybernews報導，勒索軟體駭客組織Inception上週先後公布受害企業名單，宣稱取得藥廠阿斯特捷利康（AstraZeneca）及達美航空（Delta Air Lines）各超過75萬和43萬筆資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2f21f8b0a757",
+   "kind": "news",
+   "title": "強化公共場域電子看板資安，資安署公布四大管理重點，鼓勵民間業者採行",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181055",
+   "pts": [
+    "電子看板的資安問題持續受到關注，為強化這類設備的防護，數位部約3個月前針對公務機關訂定《電子看板資通安全管理須知》，考量公共場域的電子看板也涉及民間業者的建置及維運，資安署近日（12月4日）進一步對外公布電子看板資安管理的四大重點，並鼓勵民間業者參考採行，共同強化公共場域的資安防護。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:36098b8cb7a7",
+   "kind": "news",
+   "title": "pCloud證實駭客存取加密密碼庫，使用者資料仍受加密保護",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181056",
+   "pts": [
+    "瑞士雲端服務商pCloud上週證實其密碼管理器pCloud Pass遭到網路攻擊，部分使用者電子郵件地址外洩，攻擊者也曾嘗試登入帳戶。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:30cd6dbd6ef4",
+   "kind": "news",
+   "title": "加拿大警告Veeam多租戶管理平臺漏洞遭實際利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Veeam"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:26:54+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181053",
+   "pts": [
+    "12月2日加拿大網路安全中心（Canadian Centre for Cyber Security，CCCS）更新一則資安公告內容，今年8月Veeam修補及公布的重大漏洞CVE-2026-58072、CVE-2026-58073（CVSS v4.0評分為9.0、9.5），已被用於實際攻擊活動，呼籲多"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:0f1e42abef77",
+   "kind": "news",
+   "title": "Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:27:17+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181051",
+   "pts": [
+    "美國兩大AI模型開發商Anthropic與OpenAI周六（12/5）發布聯合聲明，證實兩家公司分別利用尚未發布的AI模型，發現部分用來保護網際網路安全的密碼學技術存在數學上的弱點，但並未影響後量子密碼學標準，也未對公眾構成立即威脅。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7c3997b4137b",
+   "kind": "news",
+   "title": "F5預測2027年資安趨勢，AI代理行為管控、密碼學敏捷性與預測式虛擬修補成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:27:26+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181048",
+   "pts": [
+    "AI已從實驗階段快速走向正式部署，並逐漸成為企業核心營運的一環。資安業者F5發布2027年資安趨勢預測，認為企業既有的資安防護及治理機制將面臨新的挑戰，其中，AI代理的自主行為管控、密碼學敏捷性與預測式虛擬修補將成為重要議題。 F5最新的應用程式策略研究顯示，AI推論已成為企業核心營運的一環。平均而"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ef8bbdae8bd5",
+   "kind": "news",
+   "title": "Deloitte預測自動化防禦、AI代理安全及整合式資安平臺成2027資安投資重點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-07T08:25:27+00:00",
+   "first_seen": "2026-12-07T08:27:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181045",
+   "pts": [
+    "國際專業服務機構Deloitte發布2027年科技、媒體與電信產業趨勢預測，"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "grp:AI 平台:2026-12-06",
    "kind": "group",
