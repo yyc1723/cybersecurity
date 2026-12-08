@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T22:53:36+00:00",
+ "generated": "2026-12-08T08:13:08+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,20 +335,20 @@
     "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
-    "title": "AI 平台讀檔與認證繞過漏洞",
-    "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106"
-   },
-   {
-    "title": "OpenSSL 漏洞 CVE-2026-120665",
-    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a cer"
+    "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
+    "desc": "12月6日微軟揭露可被用於欺騙的重大漏洞CVE-2026-145693，此弱點存在於郵件伺服器Exchange Server的網頁收信介面Outlook Web Access（OW"
    },
    {
     "title": "Linux 核心 多個高風險漏洞",
     "desc": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive h"
    },
    {
-    "title": "其他：台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識",
-    "desc": "12月6日中信金控（2891）於股市公開資訊觀測站發布重大訊息，子公司台灣人壽的行動投保建議書系統於12月4日遭未經授權查詢，已立即啟動相關防禦措施，並進行資安鑑識及通報主管機關。"
+    "title": "AI 平台讀檔與認證繞過漏洞",
+    "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106"
+   },
+   {
+    "title": "OpenSSL 漏洞 CVE-2026-120665",
+    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a cer"
    }
   ],
   "ai": false
@@ -361,6 +361,492 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:a5bb4c21f165",
+   "kind": "news",
+   "title": "韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:18:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181102",
+   "pts": [
+    "全球主要電動車電池製造商之一的韓國LG新能源（LG Energy Solution，LGES），於12月7日透過韓國交易所發布重大訊息，揭露該公司遭到網路攻擊，為防止損害擴大而暫停全球所有生產設施運作。根據韓國媒體報導，此次停工涉及6個國家共15處生產據點，截至8日上午已有13處恢復生產。值得注意的"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:fafafce3c9b4",
+   "kind": "news",
+   "title": "韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:18:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181117",
+   "pts": [
+    "韓國雲端服務公司NHN Cloud於12月6日發布資安公告，證實旗下雲端服務遭到外部人士未經授權存取，並被植入惡意程式。這起事件發生於光州（Gwangju）區域，攻擊者首次嘗試入侵發生在11月29日上午5時25分，根據初步調查結果，駭客疑似利用Nvidia GPU驅動程式漏洞（未公布漏洞編號）入侵容"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:570886623b30",
+   "kind": "news",
+   "title": "多家機械鍵盤品牌共用的第三方設定軟體傳出漏洞，駭客恐藉由惡意網頁植入巨集",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:18:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181113",
+   "pts": [
+    "多家機械鍵盤品牌共用的第三方設定軟體傳出資安漏洞！資安研究人員Elvin Latifli（網路代號RickiDevs）近日於GitHub揭露，中國電腦周邊設備OEM／ODM業者深圳市榕源科技（RongYuan Technology）開發的鍵盤設定軟體存在安全設計缺失，攻擊者可能藉由惡意網頁竄改鍵盤設"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:af10f8878e2e",
+   "kind": "news",
+   "title": "印度駭客Patchwork鎖定123個組織，使用後門BadNews從事網路間諜活動",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:18:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181114",
+   "pts": [
+    "近日威脅情報公司Group-IB揭露印度駭客組織Patchwork最新一波網路間諜活動，他們一共鎖定123家企業組織，其中超過100家位於巴基斯坦，但在中國與斯里蘭卡也有企業組織被鎖定。從產業類型來看，約有五分之三是聯邦政府或省政府機關、四分之一為私人企業，其餘為網際網路服務供應商（ISP）與電信公"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:eeb9291d46cf",
+   "kind": "news",
+   "title": "TeamCity重大漏洞公開僅一天便出現攻擊活動，攻擊者可冒充建置代理程式",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:18:57+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181111",
+   "pts": [
+    "JetBrains揭露持續整合與交付（CI/CD）平臺TeamCity自行部署版本的重大安全漏洞CVE-2026-136858，CVSS風險評分為9.1分。攻擊者無須通過身分驗證，便可能冒充已獲授權的建置代理程式，竊取建置過程使用的憑證及竄改建置產物。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:07e3c586b29d",
+   "kind": "news",
+   "title": "金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:04+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181094",
+   "pts": [
+    "面對近期重大資安事件接連發生，加上AI技術發展使網路攻擊速度加快，金管會於11月26日公布金融業資安防護強化措施，要求金融機構於年底前完成14項自評，並提報最近一次董事會審議。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:4a4f1fcebaca",
+   "kind": "news",
+   "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:04+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181106",
+   "pts": [
+    "OpenSSL專案於12月1日發布4.1.1版，修補16個資安漏洞，包括3個中等程度與13個低風險等級漏洞。其中相對較嚴重的是涉及TLS交握期間記憶體管理問題的CVE-2026-123780，CVSS評分達7.5分，攻擊者可透過反覆傳送ClientHello訊息，使伺服器持續累積交握資料，最終耗盡記"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-123780",
+   "kind": "cve",
+   "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+   "sub": "CVE-2026-123780 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSL"
+   ],
+   "cves": [
+    "CVE-2026-123780"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:11+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181106",
+   "pts": [
+    "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "tw:44d02fcf701c",
+   "kind": "news",
+   "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181104",
+   "pts": [
+    "12月7日資安公司CrowdStrike揭露一起利用大型語言模型（LLM）輔助執行的網路攻擊活動，駭客在10月4日至9日連續入侵3家企業，包括一家美國物流公司及兩家保險公司，入侵這些企業的開源單一登入（SSO）系統Apereo Central Authentication Service（CAS），"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:bf9b0b4c26fc",
+   "kind": "news",
+   "title": "HashiCorp軟體簽章與發布憑證疑遭竊，官方籲暫停自動升級",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181099",
+   "pts": [
+    "HashiCorp發布安全公告，指出該公司於12月5日發現持續整合系統出現疑似惡意活動，正調查軟體建置、簽章及散布所使用的憑證是否遭竊。HashiCorp目前尚未發現已發布的社群版或企業版軟體遭到竄改的證據，但為防止攻擊者利用相關憑證發布惡意軟體，已限制新版軟體發布，並建議使用者暫停自動升級Terr"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b3fee60c7c7e",
+   "kind": "news",
+   "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181103",
+   "pts": [
+    "11月27日Apache軟體基金會（ASF）指出，旗下已終止維護的端對端機器學習平臺Submarine存在重大漏洞CVE-2026-129817，此弱點涉及身分驗證不當，攻擊者有機會繞過API上的授權規則，CVSS嚴重程度評分為9.8，影響所有版本的Submarine。值得留意的是，由於該專案停止支"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:155f2cb52d64",
+   "kind": "news",
+   "title": "微軟Active Directory重大權限提升漏洞CVE-2026-118148出現公開PoC",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:18+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181101",
+   "pts": [
+    "微軟於11月10日修補的Active Directory網域服務（AD DS）權限提升漏洞CVE-2026-118148，近日在GitHub出現公開概念驗證程式（PoC）。此漏洞源於存取控制驗證不當，CVSS嚴重性評分為8.8分，可能導致擁有低權限帳號攻擊者取得SYSTEM權限。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d1f8b47307ca",
+   "kind": "news",
+   "title": "Nvidia再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發資訊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:44+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181100",
+   "pts": [
+    "上個月勒索軟體組織The Gentlemen宣稱取得Nvidia內部資料後，本月又有另一勒索軟體組織INC Ransom號稱取得了這家AI晶片龍頭將近650GB的資料，包括最新一代Vera Rubin運算平臺的內部研發文件、資料中心擴建計畫及與客戶的合作專案資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2273f84ae08d",
+   "kind": "news",
+   "title": "全球332個存在高風險漏洞的Jira Data Center執行個體暴露於公開網路",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:44+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181097",
+   "pts": [
+    "Atlassian於11月17日修補軟體開發與專案管理平臺Jira Software Data Center兩個路徑遍歷漏洞，分別為CVE-2026-21606與CVE-2026-21607，兩者CVSS 4.0評分均為8.7分，可能導致未經驗證的遠端攻擊者讀取原本受保護的Web應用程式檔案，造成敏"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5afea5ee5bba",
+   "kind": "news",
+   "title": "TeamViewer發布電腦版與行動裝置版用戶端更新，修補滿分重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:44+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181096",
+   "pts": [
+    "12月7日TeamViewer發布資安公告，旗下遠端監控與管理（RMM）產品的用戶端程式存在重大漏洞CVE-2026-125690，CVSS嚴重程度評分達到滿分10分，影響TeamViewer Remote、TeamViewer Tensor，以及整合式IT管理平臺TeamViewer ONE等產品"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8080307d0f87",
+   "kind": "news",
+   "title": "DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181093",
+   "pts": [
+    "美國外送服務業者DoorDash上周四（12/3）揭露，駭客利用自動化AI工具入侵該公司系統並竊取用戶資料，而資料外洩查詢平臺Have I Been Pwned（HIBP）周一（12/7）表示，此次事件疑似造成2.74億個電子郵件地址外洩。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:570f1bffc868",
+   "kind": "news",
+   "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange",
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181092",
+   "pts": [
+    "12月6日微軟揭露可被用於欺騙的重大漏洞CVE-2026-145693，此弱點存在於郵件伺服器Exchange Server的網頁收信介面Outlook Web Access（OWA）元件，CVSS嚴重程度為9.3分，影響Exchange Server訂閱版（SE），以及2016、2019等內部建置"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5aecffef7cff",
+   "kind": "news",
+   "title": "OpenText將出售Webroot等SMB、消費性安全產品",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181090",
+   "pts": [
+    "資料管理及資安軟體商OpenText宣布，將以8億美元代價，出售非核心的中小企業和消費性網路安全產品線給資安業者Securonix。 在這項交易下，Securonix將取得OpenText的SMB、消費性業務，包括Carbonite/Webroot與Zix，交易內容涵括軟體、客戶合約、相關服務及員工"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a14ad1125899",
+   "kind": "news",
+   "title": "澳洲零售巨擘Woolworths遭駭，暗網兜售疑似1,030萬名客戶個資",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181088",
+   "pts": [
+    "澳洲及紐西蘭最大連鎖超市業者Woolworths Group於12月4日向澳洲證券交易所（ASX）揭露資安事件，存有約1,400萬筆澳洲會員及客戶紀錄的資料庫遭駭。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ad6081019e5c",
+   "kind": "news",
+   "title": "預知2027年身分安全態勢，SailPoint點出AI代理治理缺口、機器憑證攻擊成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181079",
+   "pts": [
+    "企業加快部署AI代理，身分安全治理卻未能跟上。身分安全業者SailPoint發布2027年身分安全趨勢預測，認為企業將結束缺乏治理的AI實驗，開始要求AI代理創造實際效益，並明確界定責任歸屬，資安防護重點也將從登入時的身分驗證，轉向持續管控AI代理代表人類執行的操作。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7241d1ca30ff",
+   "kind": "news",
+   "title": "分析明年資安威脅發展趨勢，Flashpoint警示AI加速攻擊鏈並改變網路犯罪模式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T08:18:57+00:00",
+   "first_seen": "2026-12-08T08:19:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181065",
+   "pts": [
+    "威脅情報業者Flashpoint公布2027年資安威脅預測，指出駭客已逐漸將AI融入網路攻擊流程。2026年已有駭客利用代理式AI框架（Agentic AI Framework），將目標偵察、漏洞利用及憑證測試等工作自動化。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:0c4021590499",
    "kind": "news",
@@ -1086,11 +1572,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "OpenClaw 部分版本與 LaraDashboard 1.5.2 以下含授權繞過及 SSRF，**可擅改設定或繞過封鎖**。",
-    "尚未遭利用；CVE-2026-145073、CVE-2026-145077（CVSS 8.7），需受限代理或超級管理員權限。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool "
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-144962",
@@ -1529,11 +2015,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
    "pts": [
-    "影響 Veeam Backup & Replication 及 Veeam ONE，**未經驗證即可遠端取得管理員權限**或執行任意命令。",
-    "CVSS 9.5，涵蓋 10 個 CVE，部分需特定角色權限或特定註冊狀態；目前尚未傳出遭利用或勒索軟體利用。"
+    "同日公布 18 個漏洞，最高 CVSS 9.5。",
+    "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windo"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-144304",
