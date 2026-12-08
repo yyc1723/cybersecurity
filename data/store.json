@@ -6,19 +6,19 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
    {
     "title": "Microsoft Exchange Server Improper Neutr",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
    {
-    "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
-    "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
-   },
-   {
     "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
     "desc": "12月6日微軟揭露可被用於欺騙的重大漏洞CVE-2026-145693，此弱點存在於郵件伺服器Exchange Server的網頁收信介面Outlook Web Access（OW"
+   },
+   {
+    "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
+    "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
     "title": "Linux 核心 多個高風險漏洞",
@@ -36,6 +36,272 @@
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:97ba7aa7d95a",
+   "kind": "news",
+   "title": "英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T20:35:03+00:00",
+   "first_seen": "2026-12-08T20:35:03+00:00",
+   "updated": "2026-12-08T20:35:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181135",
+   "pts": [
+    "英國就業及退休金部（DWP）疑似遭遇AI驅動網路攻擊，該部門於11月26日偵測到系統內有可疑活動，隨即關閉部分對外服務，以降低民眾個資遭存取的風險。英國政府於11月27日首度對外公布事件，並由國家網路安全中心等單位協助調查，稍後在11月29日更新的訊息中，表示尚無證據顯示民眾個資遭竊。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "英國就業及退休金部遭疑似AI驅動網攻，造成部分線上服務中斷",
+    "desc": "英國就業及退休金部（DWP）疑似遭遇AI驅動網路攻擊，該部門於11月26日偵測到系統內有可疑活動，隨即關閉部分對外服務，以降低民眾個資遭存取的風險。英國政府於11月27日首度對外公布事件，並由國家網路安全中心等單位協助調查，稍後在11月29日更新的訊息中，表示尚無證據顯示民眾個資遭竊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b817760594eb",
+   "kind": "news",
+   "title": "SAP發布12月例行更新，修補兩個滿分重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T20:35:03+00:00",
+   "first_seen": "2026-12-08T20:35:03+00:00",
+   "updated": "2026-12-08T20:35:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181120",
+   "pts": [
+    "12月8日SAP發布2026年12月例行更新（Security Patch Day），一共發布34則公告（有兩則於GitHub發布），並更新4則公告的內容。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "SAP發布12月例行更新，修補兩個滿分重大漏洞",
+    "desc": "12月8日SAP發布2026年12月例行更新（Security Patch Day），一共發布34則公告（有兩則於GitHub發布），並更新4則公告的內容。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:522b4b98272b",
+   "kind": "news",
+   "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T20:35:03+00:00",
+   "first_seen": "2026-12-08T20:35:03+00:00",
+   "updated": "2026-12-08T20:35:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181119",
+   "pts": [
+    "韓國大型網路服務業者NHN集團重大資安事件的影響範圍持續擴大，旗下電子支付服務業者NHN PAYCO於12月8日揭露，因所使用的基礎設施服務遭駭，導致逾600萬會員的資料外洩。根據韓聯社報導，NHN集團相關人士證實，這起資料外洩事件源於日前NHN Cloud遭駭，至於是否還有其他客戶受害，目前仍在調"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "韓國NHN Cloud遭駭波及同集團支付服務PAYCO，逾600萬會員資料外洩",
+    "desc": "韓國大型網路服務業者NHN集團重大資安事件的影響範圍持續擴大，旗下電子支付服務業者NHN PAYCO於12月8日揭露，因所使用的基礎設施服務遭駭，導致逾600萬會員的資料外洩。根據韓聯社報導，NHN集團相關人士證實，這起資料外洩事件源於日前NHN Cloud遭駭，至於是否還有其他客戶受害，目前仍在調查。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b073ffcc9157",
+   "kind": "news",
+   "title": "【資安日報】12月8日，金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-08T20:35:03+00:00",
+   "first_seen": "2026-12-08T20:35:03+00:00",
+   "updated": "2026-12-08T20:35:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181115",
+   "pts": [
+    "本日新聞焦點 ● 金管會促金融業明年第1季底逐步汰除網銀非約定轉帳簡訊OTP ● 韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工 ● AI衝擊現行公鑰密碼學，專家研判P-256等256位元ECC恐已遭破解"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月8日，金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP",
+    "desc": "本日新聞焦點 ● 金管會促金融業明年第1季底逐步汰除網銀非約定轉帳簡訊OTP ● 韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工 ● AI衝擊現行公鑰密碼學，專家研判P-256等256位元ECC恐已遭破解",
+    "summarize": true
+   }
+  },
+  {
+   "id": "grp:SonicWall:2026-12-09",
+   "kind": "group",
+   "title": "SonicWall 多個高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-103599",
+    "CVE-2026-129184",
+    "CVE-2026-142510",
+    "CVE-2026-93887"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-08T17:17:22+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103599",
+   "pts": [
+    "同日公布 4 個漏洞，最高 CVSS 9.3。",
+    "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated atta"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker who has a copy of a trusted peer's certificate to bypass IKEv1 peer authentication and impersonate that peer by sending a specially crafted IKEv1 authentication message.",
+     "A heap overflow vulnerability in Fireware OS's IKEv2 EAP-MSCHAPv2 authentication process allows a remote, unauthenticated attacker to execute arbitrary code by sending specially crafted network traffic.",
+     "A stack-based buffer overflow vulnerability in Fireware OS's SIP proxy allows a remote, unauthenticated attacker to crash the proxy by sending a specially crafted SIP message through a policy that uses the SIP proxy.",
+     "A missing input validation vulnerability in Fireware OS's FTP proxy allows a remote, unauthenticated attacker operating a malicious FTP server to redirect the proxy's data channel to an internal network address by returning a specially crafted response, provided a client behind the firewall connects to the attacker's server."
+    ]
+   }
+  },
+  {
+   "id": "grp:Ivanti:2026-12-09",
+   "kind": "group",
+   "title": "Ivanti 多個高風險漏洞",
+   "sub": "5 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-126124",
+    "CVE-2026-126125",
+    "CVE-2026-126126",
+    "CVE-2026-126127",
+    "CVE-2026-141275"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-08T16:17:56+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
+   "pts": [
+    "同日公布 5 個漏洞，最高 CVSS 10.0。",
+    "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) befo"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
+     "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.",
+     "SQL injection in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote authenticated attacker to execute arbitrary SQL statements.",
+     "SQL injection in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote authenticated attacker to execute arbitrary SQL statements.",
+     "SQL injection in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote authenticated attacker to execute arbitrary SQL statements."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-126260",
+   "kind": "cve",
+   "title": "Fortinet 漏洞 CVE-2026-126260",
+   "sub": "CVE-2026-126260 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-126260"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-08T15:17:44+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
+   "pts": [
+    "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 t"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an attacker that can reach the oftp port to execute requests server side via crafted OFTP packets.",
+    "refs": [
+     "https://fortiguard.fortinet.com/psirt/FG-IR-26-274"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-147264",
+   "kind": "cve",
+   "title": "PHP 漏洞 CVE-2026-147264",
+   "sub": "CVE-2026-147264 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [
+    "CVE-2026-147264"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-08T13:19:13+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147264",
+   "pts": [
+    "MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjson_plus JSON decoder (version 1.0.0) and the fork"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjson_plus JSON decoder (version 1.0.0) and the fork it derives from (JakubOnderka/simdjson_php). The decoder resolves object keys using a hand-written hash chain walk that reads every entry's key as a string, while numeric keys are stored without one. When a JSON object contains numeric and string keys that collide in the hash chain, the decoder reads a NULL pointer and crashes the PHP-FPM worker.\n\nPreconditions:\n- The vulnerable decoder build (simdjson_plus or its fork) is installed and in use\n- The attacker can send JSON request bodies to MISP, including to anonymous endpoints such as the CSP report endpoint\n\nImpact:\n- An unauthenticated attacker can crash PHP-FPM workers by sending a small crafted JSON request\n- Repeated exploitation can exhaust the worker pool, causing a denial of service\n\nAffected versions: MISP before 2.5.54.",
+    "refs": [
+     "https://github.com/MISP/MISP/commit/73d38fbb3213219ea65d66888d4b222bc545b84c"
+    ]
+   }
+  },
   {
    "id": "tw:a5bb4c21f165",
    "kind": "news",
@@ -875,18 +1141,20 @@
    "cvss": 8.6,
    "published": "2026-12-07T15:22:51+00:00",
    "first_seen": "2026-12-07T22:59:29+00:00",
-   "updated": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "supertokens-golang 0.26.1 以前版本含驗證繞過與重導向漏洞，**可遭竊取 OAuth 憑證或繞過驗證**。",
-    "目前尚未遭利用；CVE-2026-146633 與 CVE-2026-146636（CVSS 8.6），可藉特製連結或權杖觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 8.6。",
+    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
+     "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_token, then redeem the code at /auth/signinup to hijack accounts.",
      "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
      "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_token, then redeem the code at /auth/signinup to hijack accounts."
     ]
@@ -1479,7 +1747,7 @@
    "cvss": 10.0,
    "published": "2026-12-06T01:18:27+00:00",
    "first_seen": "2026-12-06T08:58:33+00:00",
-   "updated": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
    "pts": [
@@ -1500,6 +1768,10 @@
      "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
      "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
      "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual server profiles, and API key scopes.",
+     "BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x before 1.93.2, and 1.94.x before 1.94.3 lets authenticated users pass Vertex AI credentials in request_body to /utils/transform_request because the request-body blocklist omits vertex_ai_credentials (and before 1.85.0 did not inspect request_body). Attackers can supply a Google external_account credential to make the proxy read local files such as /proc/self/environ and send them to an attacker-controlled token_url, exposing master and provider keys, or execute commands when executable credential sources are allowed.",
+     "LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by replaying exposed unsalted SHA-256 password hashes. Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges.",
+     "BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authenticated user with access to an Azure model can set client_id to an environment variable reference in /v1/chat/completions or /v1/images/generations requests, leaking secrets such as LITELLM_MASTER_KEY via Entra error messages.",
+     "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
      "BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x before 1.93.2, and 1.94.x before 1.94.3 lets authenticated users pass Vertex AI credentials in request_body to /utils/transform_request because the request-body blocklist omits vertex_ai_credentials (and before 1.85.0 did not inspect request_body). Attackers can supply a Google external_account credential to make the proxy read local files such as /proc/self/environ and send them to an attacker-controlled token_url, exposing master and provider keys, or execute commands when executable credential sources are allowed.",
      "LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by replaying exposed unsalted SHA-256 password hashes. Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges.",
      "BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authenticated user with access to an Azure model can set client_id to an environment variable reference in /v1/chat/completions or /v1/images/generations requests, leaking secrets such as LITELLM_MASTER_KEY via Entra error messages."
@@ -2168,6 +2440,39 @@
     "refs": [
      "https://gitlab.com/hermine-project/hermine/-/merge_requests/775",
      "https://gitlab.com/hermine-project/hermine/-/releases/v0.7.1"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-133741",
+   "kind": "cve",
+   "title": "Apache 漏洞 CVE-2026-133741",
+   "sub": "CVE-2026-133741 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-133741"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-03T20:17:37+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133741",
+   "pts": [
+    "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already"
+   ],
+   "fix": "升級至 24.09.09 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (security.login.tomcat.sso=true, off by default) behind a container realm, to log in to OFBiz as any other user, including an administrator, via the user name submitted to the login request. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
+    "refs": [
+     "https://lists.apache.org/thread.html/8s8jf9kgtncwdnoqdmyw4m2yhnrgog98"
     ]
    }
   },
@@ -3105,15 +3410,15 @@
    "cvss": 10.0,
    "published": "2026-12-03T02:18:49+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-04T19:10:10+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
-    "影響 Synology MailPlus Server 與 DSM CMS 套件，可導致**遠端讀寫任意檔案**及阻斷服務。",
-    "CVSS 10.0，目前尚未發現遭利用；MailPlus 漏洞可由遠端或鄰近攻擊者利用，CMS 則需已認證權限。"
+    "同日公布 10 個漏洞，最高 CVSS 10.0。",
+    "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to r"
    ],
-   "fix": "MailPlus Server 升級至 4.0.1-21663 或 4.0.1-31663 以上；CMS 升級至 2.1.5-0744、3.1.2-1025 或 3.2.1-1259 以上",
-   "ai": true,
+   "fix": "",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -3133,7 +3438,10 @@
      "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
      "A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.",
      "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files."
+     "An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files.",
+     "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM."
     ]
    }
   },
@@ -4606,7 +4914,7 @@
    "cvss": 9.8,
    "published": "2026-11-30T12:18:02+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133637",
    "pts": [
@@ -4627,7 +4935,9 @@
      "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
      "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
      "Incorrect authorization vulnerability in Apache Struts. An action can restrict which HTTP methods it accepts with the HTTP method annotations such as @HttpPost. When the annotation is placed on the action's default method and the action mapping does not name that method explicitly, the restriction is not enforced and the action can be invoked with any HTTP method. Applications that do not use these annotations are not affected. Actions that carry the annotation on the action class enforce the restriction as documented.\n\nThis issue affects Apache Struts: from 6.2.0 through 6.13.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 7.5.0, which fixes the issue. The 6.x maintenance line does not carry the fix; on 6.x, declare the restriction on the action class instead of on the method.",
-     "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
+     "Interpretation conflict vulnerability in Apache Struts. When deciding which action a request invokes, Struts derived the path from the request as it was received rather than from the path the servlet container had already decoded and normalised. The two can differ, so a request can be authorized by the container, by a filter or by a reverse proxy under one path and executed by Struts as a different action. Where access to actions is restricted by URL pattern in front of Struts, such as a security-constraint, a URL-pattern filter or a proxy rule, that restriction can be bypassed. For the same reason, a request could be handled by Struts although its path matched struts.action.excludePattern. Applications that enforce authorization inside Struts, for example with an interceptor on the action, apply it to the action that actually runs and are not affected by the bypass.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+     "Incorrect authorization vulnerability in Apache Struts. Struts can restrict an action to a set of HTTP methods through annotations declared either on the action class or on the action method. In Struts 6.9.0 a restriction declared only on the action class is not enforced when the action configuration names the method to be invoked, so a request that uses a method the application intended to reject is accepted and the action runs. Applications that do not use these annotations are not affected. Neither are applications that declare the restriction on the invoked method, nor actions left to the default method. Struts 6.8.0 and earlier are not affected, and no release on the 7.x maintenance line is affected.\n\nThis issue affects Apache Struts: 6.9.0.\n\nUsers are recommended to upgrade to version 6.10.0, which fixes the issue.",
+     "Cross-site request forgery (CSRF) vulnerability in Apache Struts. If the application uses the Execute and Wait Interceptor, a request to such an action could cause the Token Interceptor and the Token Session Interceptor to accept a token the application never issued, so a cross-site request could defeat the protection these interceptors give against cross-site request forgery. Applications that do not use the Execute and Wait Interceptor, or that do not rely on the Token Interceptor or the Token Session Interceptor, are not affected.\n\nThis issue affects Apache Struts: from 2.1.2 through 2.3.37, from 2.5.0 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue."
     ]
    }
   },
@@ -9971,7 +10281,7 @@
    "cvss": 9.8,
    "published": "2026-11-19T15:17:42+00:00",
    "first_seen": "2026-11-22T15:20:54+00:00",
-   "updated": "2026-11-29T01:17:53+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99322",
    "pts": [
@@ -9979,7 +10289,7 @@
     "含 10 項漏洞（CVSS 9.8），目前尚無遭利用或勒索軟體利用紀錄，涉及網路檔案協定與虛擬化驅動等元件。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10021,6 +10331,7 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: fix OOB read and cross-share confusion in ksmbd_validate_name_reconnect()\n\nksmbd_validate_name_reconnect() indexes\nab_pathname[share->path_sz + 1] without checking that the path is\nlonger than share->path_sz + 1 (d_path() fills the buffer from the\nend). A durable fp is not bound to its original share, so a client\ncan preserve a file from a short-path share and reconnect it on a\nlong-path share, making strcmp() read past the PATH_MAX buffer -\nwith a long enough share path this oopses the kernel, and on a\nmapped page it also gives a byte-equality oracle on adjacent heap\n(the reconnect succeeds exactly when the out-of-bounds string\nequals the requested name). A same-share variant with the durable\nfp at the share root reads 1 byte past the buffer\n(strlen(ab_pathname) == share->path_sz).\n\nCheck before comparing: the path must be longer than share->path_sz,\nit must start with share->path, and the next character must be '/'.\nThe share root itself is accepted only for an empty name.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nSUNRPC: fix oversized GSS proxy token copy\n\ngss_read_proxy_verf() allocates one page per token chunk, but it copies the\nentire linear head of an RPC request into in_token->pages[0]. A UDP datagram\ncan leave more than PAGE_SIZE bytes in the linear head, so a large\nRPCSEC_GSS INIT token overwrites following pages.\n\nCopy the linear head in page-sized chunks before switching to the request\npage array. The linear head itself can span multiple pages.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: hold MP_JOIN msk ref when cloning reqsk\n\nTCP request migration clones pending request sockets with\ninet_reqsk_clone().  For MPTCP MP_JOIN requests this byte-copies\nsubflow_req->msk, but the clone does not own a reference.\n\nThe original and cloned requests can consequently drop the same msk\nreference, leaving one request with a dangling pointer.  This manifests as\na KASAN slab-use-after-free in subflow_req_destructor():\n\n  BUG: KASAN: slab-use-after-free in subflow_req_destructor (net/mptcp/subflow.c:45)\n  Write of size 4 at addr ff1100010e008d40 by task swapper/0/0\n  CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Not tainted 7.2.0-rc5-00353-gc27e36054537 #10 PREEMPT(full)\n\n  Call Trace:\n   subflow_req_destructor (net/mptcp/subflow.c:45)\n   subflow_v4_req_destructor (net/mptcp/subflow.c:694)\n   __reqsk_free (net/ipv4/inet_connection_sock.c:906)\n   reqsk_timer_handler (include/net/request_sock.h:137 net/ipv4/inet_connection_sock.c:1147)\n\n  Allocated by task 10014:\n   sk_prot_alloc (net/core/sock.c:2246)\n   sk_clone (net/core/sock.c:2488)\n   mptcp_sk_clone_init (include/net/sock.h:1848 net/mptcp/protocol.c:3564)\n   subflow_syn_recv_sock (net/mptcp/subflow.c:883)\n   tcp_check_req (net/ipv4/tcp_minisocks.c:934)\n\n  Freed by task 0:\n   slab_free_after_rcu_debug (include/linux/kasan.h:235 mm/slub.c:2677 mm/slub.c:6439)\n   rcu_core (kernel/rcu/tree.c:2645 kernel/rcu/tree.c:2897)\n\n  Last potentially related work creation:\n   kmem_cache_free (mm/slub.c:2638 mm/slub.c:6377 mm/slub.c:6504)\n   __sk_destruct (net/core/sock.c:2289 net/core/sock.c:2391)\n   sk_destruct (net/core/sock.c:2419)\n   __sk_free (net/core/sock.c:2430)\n   sk_free (net/core/sock.c:2441)\n   mptcp_close (include/net/sock.h:2020 net/mptcp/protocol.c:3399)\n   inet_release (net/ipv4/af_inet.c:442)\n\n  The buggy address belongs to the cache MPTCP of size 2968\n  The buggy address is 128 bytes inside a freed 2968-byte region\n\nA non-NULL subflow_req->msk means that the request owns one reference. The\nthird ACK can concurrently transfer the original request reference to the\nchild and release it, so taking an unconditional hold on the copied pointer\nis unsafe.\n\nMPTCP sockets use SLAB_TYPESAFE_BY_RCU and all current inet_reqsk_clone()\ncallers run in an RCU read-side critical section. Document and\nlockdep-check that calling-context requirement.  Read the pointer from the\noriginal request and acquire a reference only if it is still live.  Use\nrefcount_inc_not_zero_acquire() so the subsequent ownership validation\ncannot be reordered before the try-get, then re-read the original request\nto verify that it still owns the same msk. If either check fails, clear the\nclone pointer; otherwise its normal destructor balances the new reference.\nMark the ownership-transfer store with WRITE_ONCE() to match the lockless\nreads.\n\nThe following patch completes the clone fixup for MP_CAPABLE token\nownership. Both patches carry the same Fixes tag and are required for\nstable backports.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that follows.\nnfsd4_encode_operation() returns without running\nnfsd4_encode_sequence(), so cstate.data_offset stays zero. It leaves\nop->status at nfs_ok as well, so the COMPOUND is treated as having\nsucceeded.\n\nnfsd4_store_cache_entry() declines to cache a lone SEQUENCE that\nreturned an error. That test reads the status the operation\nreported, so it passes here. The copy starts at offset zero and\ntakes the whole reply, RPC and COMPOUND headers included, into the\nzero-length sl_data[]. The COMPOUND tag is copied along with it, so\nthe client picks most of the bytes written past the end of the slot:\n\n  BUG: KASAN: slab-out-of-bounds in read_bytes_from_xdr_buf+0x1bc/0x390\n  Write of size 80 at addr ffff888003a549cd by task kunit_try_catch/24\n   __asan_memcpy+0x38/0x60\n   read_bytes_from_xdr_buf+0x1bc/0x390\n   nfsd4_sequence_done+0x5b0/0x810\n   nfs4svc_encode_compoundres+0x1bf/0x240\n\nCheck that the fixed-size SEQUENCE result, plus room for a following\noperation's error status, fits the negotiated limit before narrowing\nthe buffer and consuming the slot seqid. The slot and its reply\ncache are left unchanged, as RFC 8881 Section 2.10.6.1.2 requires of\nan error returned from SEQUENCE.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that follows.\nnfsd4_encode_operation() returns without running\nnfsd4_encode_sequence(), so cstate.data_offset stays zero. It leaves\nop->status at nfs_ok as well, so the COMPOUND is treated as having\nsucceeded.\n\nnfsd4_store_cache_entry() declines to cache a lone SEQUENCE that\nreturned an error. That test reads the status the operation\nreported, so it passes here. The copy starts at offset zero and\ntakes the whole reply, RPC and COMPOUND headers included, into the\nzero-length sl_data[]. The COMPOUND tag is copied along with it, so\nthe client picks most of the bytes written past the end of the slot:\n\n  BUG: KASAN: slab-out-of-bounds in read_bytes_from_xdr_buf+0x1bc/0x390\n  Write of size 80 at addr ffff888003a549cd by task kunit_try_catch/24\n   __asan_memcpy+0x38/0x60\n   read_bytes_from_xdr_buf+0x1bc/0x390\n   nfsd4_sequence_done+0x5b0/0x810\n   nfs4svc_encode_compoundres+0x1bf/0x240\n\nCheck that the fixed-size SEQUENCE result, plus room for a following\noperation's error status, fits the negotiated limit before narrowing\nthe buffer and consuming the slot seqid. The slot and its reply\ncache are left unchanged, as RFC 8881 Section 2.10.6.1.2 requires of\nan error returned from SEQUENCE.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nnfsd: preflight SEQUENCE replies before accepting a slot\n\nnfsd4_sequence() narrows the reply buffer to the session's cached\nreply limit before it accepts the slot seqid. A client may negotiate\nca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and\nnfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A\nCOMPOUND tag can fill that narrowed buffer until it holds the\nSEQUENCE opcode but not the status word that follows.\nnfsd4_encode_operation() returns without running\nnfsd4_encode_sequence(), so cstate.data_offset stays zero. It leaves\nop->status at nfs_ok as well, so the COMPOUND is treated as having\nsucceeded.\n\nnfsd4_store_cache_entry() declines to cache a lone SEQUENCE that\nreturned an error. That test reads the status the operation\nreported, so it passes here. The copy starts at offset zero and\ntakes the whole reply, RPC and COMPOUND headers included, into the\nzero-length sl_data[]. The COMPOUND tag is copied along with it, so\nthe client picks most of the bytes written past the end of the slot:\n\n  BUG: KASAN: slab-out-of-bounds in read_bytes_from_xdr_buf+0x1bc/0x390\n  Write of size 80 at addr ffff888003a549cd by task kunit_try_catch/24\n   __asan_memcpy+0x38/0x60\n   read_bytes_from_xdr_buf+0x1bc/0x390\n   nfsd4_sequence_done+0x5b0/0x810\n   nfs4svc_encode_compoundres+0x1bf/0x240\n\nCheck that the fixed-size SEQUENCE result, plus room for a following\noperation's error status, fits the negotiated limit before narrowing\nthe buffer and consuming the slot seqid. The slot and its reply\ncache are left unchanged, as RFC 8881 Section 2.10.6.1.2 requires of\nan error returned from SEQUENCE."
     ]
@@ -10866,7 +11177,7 @@
    "cvss": 9.2,
    "published": "2026-11-18T16:17:59+00:00",
    "first_seen": "2026-11-18T22:03:25+00:00",
-   "updated": "2026-11-24T21:18:07+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113425",
    "pts": [
@@ -10874,7 +11185,7 @@
     "最高 CVSS 9.2，需啟用 HTTP/2、HTTP/3、TLSv1.3 或郵件代理等組態；目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10914,7 +11225,8 @@
      "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\nImpact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\n\n\n\nImpact:\n\n\n\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR.\n\nImpact: \nAn attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or perform remote code execution (RCE)\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-     "In Eclipse Ditto versions 1.1.0 to 3.9.8, when pre-authentication is enabled, the gateway service accepts the pre-authenticated subject not only from the `x-ditto-pre-authenticated` HTTP header set by a trusted reverse proxy, but also from an undocumented `x-ditto-pre-authenticated` URL query parameter that a client can set. A reverse proxy that only overwrites the header therefore does not stop clients from supplying their own subject. With the default configuration of the Ditto Helm chart (`global.jwtOnly: false`, which implicitly enables pre-authentication), the bundled nginx skips HTTP Basic authentication for any request with an `Authorization: Bearer` header and forwards it without the pre-authentication header. An unauthenticated remote attacker can send an invalid Bearer token together with the query parameter to authenticate as any chosen policy subject. Pre-authentication succeeds before the JWT is validated, so the attacker can read and modify Things and Policies with that subject's permissions. As a mitigation, disable pre-authentication in the gateway (`ENABLE_PRE_AUTHENTICATION=false`) or, when using the Helm chart, configure `global.jwtOnly: true`."
+     "In Eclipse Ditto versions 1.1.0 to 3.9.8, when pre-authentication is enabled, the gateway service accepts the pre-authenticated subject not only from the `x-ditto-pre-authenticated` HTTP header set by a trusted reverse proxy, but also from an undocumented `x-ditto-pre-authenticated` URL query parameter that a client can set. A reverse proxy that only overwrites the header therefore does not stop clients from supplying their own subject. With the default configuration of the Ditto Helm chart (`global.jwtOnly: false`, which implicitly enables pre-authentication), the bundled nginx skips HTTP Basic authentication for any request with an `Authorization: Bearer` header and forwards it without the pre-authentication header. An unauthenticated remote attacker can send an invalid Bearer token together with the query parameter to authenticate as any chosen policy subject. Pre-authentication succeeds before the JWT is validated, so the attacker can read and modify Things and Policies with that subject's permissions. As a mitigation, disable pre-authentication in the gateway (`ENABLE_PRE_AUTHENTICATION=false`) or, when using the Helm chart, configure `global.jwtOnly: true`.",
+     "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\n\n\n\nImpact:\n\n\n\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
     ]
    }
   },
@@ -13517,7 +13829,7 @@
    "id": "grp:GitLab:2026-11-17",
    "kind": "group",
    "title": "GitLab 指令碼與存取漏洞",
-   "sub": "3 個 CVE · 最高 CVSS 8.7",
+   "sub": "5 個 CVE · 最高 CVSS 8.8",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -13527,12 +13839,14 @@
    "cves": [
     "CVE-2026-105739",
     "CVE-2026-108153",
-    "CVE-2026-18241"
+    "CVE-2026-129252",
+    "CVE-2026-18241",
+    "CVE-2026-85778"
    ],
-   "cvss": 8.7,
+   "cvss": 8.8,
    "published": "2026-11-17T05:18:29+00:00",
    "first_seen": "2026-11-17T14:32:21+00:00",
-   "updated": "2026-11-18T14:06:32+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105739",
    "pts": [
@@ -13540,7 +13854,7 @@
     "包含 3 項 CVE，最高 CVSS 8.7，目前尚未遭利用，亦無勒索軟體利用紀錄，須登入且符合特定條件才會觸發。"
    ],
    "fix": "升級 GitLab CE/EE 至 19.3.9、19.4.8 或 19.5.6 以上版本。",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -13553,7 +13867,9 @@
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.2 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing a wiki page due to improper sanitization of user input.",
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to execute arbitrary JavaScript in the browser of users viewing Error Tracking pages due to improper sanitization of user input.",
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization.",
-     "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization."
+     "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization.",
+     "GitLab has remediated an issue in GitLab CE/EE affecting all versions before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user with an unconfirmed email address to be automatically granted Group Owner-level membership during a group import operation, due to insufficient email verification enforcement in the member identity mapping process.",
+     "GitLab has remediated an issue in GitLab EE affecting all versions from 19.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to run code in protected pipelines through a scheduled pipeline execution policy after the policy had been unassigned due to incorrect authorization checks."
     ]
    }
   },
@@ -13978,7 +14294,7 @@
    "cvss": 8.7,
    "published": "2026-11-16T15:17:26+00:00",
    "first_seen": "2026-11-16T22:09:24+00:00",
-   "updated": "2026-11-18T22:03:25+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129877",
    "pts": [
@@ -13986,12 +14302,14 @@
     "另有 SSRF 漏洞供註冊使用者外洩伺服器端權杖；目前尚未遭利用或用於勒索軟體，CVSS 8.7。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
      "DeepAudit 2.0.0-beta.1 through 3.8.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve server secrets through the /api/v1/config/defaults endpoint. Attackers can send a GET request to obtain the operator's LLM provider API keys and GitHub or GitLab tokens, then abuse those services and accessible repositories.",
      "DeepAudit 2.0.0-beta.5 through 3.8.0 contains a server-side request forgery vulnerability that allows registered users to leak server-wide GitLab or Gitea tokens via repository_url. Attackers can create a gitlab or gitea project pointing to a controlled host and request its branches to capture the operator's token and reach internal hosts.",
+     "DeepAudit 2.0.0-beta.5 through 3.8.0 contains a server-side request forgery vulnerability that allows registered users to leak server-wide GitLab or Gitea tokens via repository_url. Attackers can create a gitlab or gitea project pointing to a controlled host and request its branches to capture the operator's token and reach internal hosts.",
+     "DeepAudit 2.0.0-beta.1 through 3.8.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve server secrets through the /api/v1/config/defaults endpoint. Attackers can send a GET request to obtain the operator's LLM provider API keys and GitHub or GitLab tokens, then abuse those services and accessible repositories.",
      "DeepAudit 2.0.0-beta.5 through 3.8.0 contains a server-side request forgery vulnerability that allows registered users to leak server-wide GitLab or Gitea tokens via repository_url. Attackers can create a gitlab or gitea project pointing to a controlled host and request its branches to capture the operator's token and reach internal hosts."
     ]
    }
@@ -14963,6 +15281,41 @@
     "title": "【資安週報】1109～1113，Cyberbiz事件擴大、多家上市櫃公司接連公告，資安救火人力不足恐浮現",
     "desc": "回顧2026年11月第二週的資安動態，委外服務業者的資安風暴延燒並占據大量新聞版面。放眼世界各國，日本郵件服務商Arara遭駭，逾8,100萬筆資訊可能外洩，影響超過380家企業客戶，包括摩斯漢堡、BIC Camera及SEGA等知名業者；西班牙的航空訂位系統供應商Amadeus遭駭事件持續延燒，已波及10多家航空公司，最新包括泰國航空、芬蘭航空公布旅客資料受影響。臺灣也出現多家第三方業者遭駭，導致其服務的企業客戶必須公開說明其受到影響。",
     "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2024-58406",
+   "kind": "cve",
+   "title": "Apache 漏洞 CVE-2024-58406",
+   "sub": "CVE-2024-58406 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2024-58406"
+   ],
+   "cvss": 8.7,
+   "published": "2026-11-13T16:17:18+00:00",
+   "first_seen": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58406",
+   "pts": [
+    "Huatian Dynamic OA8000 collaborative office system contains an unauthenticated path traversal vulnerability in /OAapp/jsp/trace/ntkodownload"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Huatian Dynamic OA8000 collaborative office system contains an unauthenticated path traversal vulnerability in /OAapp/jsp/trace/ntkodownload.jsp, where the filename request parameter is used to locate a file without restricting access to an intended directory or rejecting traversal sequences. Attackers can supply ../ sequences to read arbitrary files from the server, such as the Tomcat configuration at ROOT/WEB-INF/web.xml, exposing sensitive configuration, source, and credential material that can enable further compromise. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-11-20.",
+    "refs": [
+     "https://cn-sec.com/archives/2540697.html",
+     "https://www.oa8000.com/",
+     "https://www.vulncheck.com/advisories/huatian-oa8000-path-traversal-via-ntkodownload-jsp"
+    ]
    }
   },
   {
@@ -16428,7 +16781,7 @@
    "id": "grp:Fortinet:2026-11-12",
    "kind": "group",
    "title": "Fortinet指令注入等漏洞",
-   "sub": "24 個 CVE · 最高 CVSS 9.8",
+   "sub": "26 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -16458,13 +16811,15 @@
     "CVE-2026-126217",
     "CVE-2026-126229",
     "CVE-2026-126240",
+    "CVE-2026-126253",
+    "CVE-2026-126254",
     "CVE-2026-126257",
     "CVE-2026-126259"
    ],
    "cvss": 9.8,
    "published": "2026-11-11T22:17:11+00:00",
    "first_seen": "2026-11-16T11:22:42+00:00",
-   "updated": "2026-11-24T21:18:07+00:00",
+   "updated": "2026-12-08T20:35:00+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121528",
    "pts": [
@@ -16472,7 +16827,7 @@
     "含 CVE-2026-121528 等 10 項漏洞（CVSS 9.8），目前尚未遭利用，多數無須驗證即可遠端利用。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -16512,7 +16867,11 @@
      "A improper neutralization of special elements used in an os command ('os command injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.4, FortiMail 7.4.0 through 7.4.6, FortiMail 7.2 all versions, FortiRecorder 7.6.0 through 7.6.2, FortiRecorder 7.2.0 through 7.2.12, FortiRecorder 7.0.0 through 7.0.6 may allow an authenticated attacker to execute unauthorized code or commands via specifically crafted HTTP requests.",
      "A authentication bypass by spoofing vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiAnalyzer-BigData 7.6.0 through 7.6.2, FortiAnalyzer-BigData 7.4.0 through 7.4.6, FortiAnalyzer-BigData 7.2.0 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an attacker to disrupt the HA state.",
      "A authentication bypass by spoofing vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiAnalyzer-BigData 7.6.0 through 7.6.2, FortiAnalyzer-BigData 7.4.0 through 7.4.6, FortiAnalyzer-BigData 7.2.0 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an attacker to disrupt the HA state.",
-     "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager Cloud 8.0.0 through 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11 may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands."
+     "A improper neutralization of special elements used in a template engine vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager Cloud 8.0.0 through 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11 may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands.",
+     "A missing authentication for critical function vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13, FortiOS 7.0 all versions may allow an unauthenticated attacker with HA FGSP + standalone-config-sync, or autoscale to execute command as super admin via crafted HA packets.",
+     "A numeric truncation error vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow a configured ibgp neighbor to send malicious/malformed attributes to all connected routers via a specially crafted request",
+     "A authentication bypass by primary weakness vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow an unauthenticated attacker to broadcast LSA via specially crafted request",
+     "A improper certificate validation vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2.0 through 7.2.13, FortiOS 7.0 all versions, FortiOS 6.4 all versions may allow a remote and unauthenticated attacker to perform a Man-in-the-Middle attack on the communication channel between the SSLVPN web portal and the backend destination website."
     ]
    }
   },
@@ -25722,91 +26081,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-129451": [],
-  "CVE-2026-129453": [],
-  "CVE-2026-129452": [],
-  "CVE-2026-125832": [],
-  "CVE-2026-124561": [],
-  "CVE-2026-125780": [],
-  "CVE-2026-125799": [],
-  "CVE-2026-125771": [],
-  "CVE-2026-124254": [],
-  "CVE-2026-124259": [],
-  "CVE-2026-124270": [],
-  "CVE-2026-124995": [],
-  "CVE-2026-125443": [],
-  "CVE-2026-125764": [],
-  "CVE-2026-125775": [],
-  "CVE-2026-125789": [],
-  "CVE-2026-125790": [],
-  "CVE-2026-125791": [],
-  "CVE-2026-125813": [],
-  "CVE-2026-125828": [],
-  "CVE-2026-125447": [],
-  "CVE-2026-125733": [],
-  "CVE-2026-125765": [],
-  "CVE-2026-125793": [],
-  "CVE-2026-128893": [],
-  "CVE-2026-129493": [],
-  "CVE-2026-129494": [],
-  "CVE-2026-129540": [],
-  "CVE-2026-129091": [],
-  "CVE-2026-125823": [],
-  "CVE-2026-125760": [],
-  "CVE-2026-125798": [],
-  "CVE-2026-125804": [],
-  "CVE-2026-125817": [],
-  "CVE-2026-125818": [],
-  "CVE-2026-125822": [],
-  "CVE-2026-125830": [],
-  "CVE-2026-129539": [],
-  "CVE-2026-82156": [],
-  "CVE-2026-129784": [],
-  "CVE-2026-97361": [],
-  "CVE-2026-105925": [],
-  "CVE-2026-129703": [],
-  "CVE-2026-102448": [],
-  "CVE-2026-124672": [],
-  "CVE-2026-63245": [],
-  "CVE-2026-129606": [],
-  "CVE-2026-97358": [],
-  "CVE-2026-6460": [],
-  "CVE-2026-93664": [],
-  "CVE-2026-53998": [
-   "AI 平台"
-  ],
-  "CVE-2026-19732": [],
-  "CVE-2026-77033": [],
-  "CVE-2026-12591": [],
-  "CVE-2026-111264": [],
-  "CVE-2026-87756": [],
-  "CVE-2026-111240": [
-   "Apache"
-  ],
-  "CVE-2026-111244": [],
-  "CVE-2026-111245": [],
-  "CVE-2026-111250": [],
-  "CVE-2026-111256": [],
-  "CVE-2026-97880": [],
-  "CVE-2026-97888": [],
-  "CVE-2026-126673": [],
-  "CVE-2026-126173": [],
-  "CVE-2026-127048": [],
-  "CVE-2026-117868": [],
-  "CVE-2026-124855": [],
-  "CVE-2026-107412": [
-   "Citrix"
-  ],
-  "CVE-2026-120699": [],
-  "CVE-2026-17409": [],
-  "CVE-2026-18838": [],
-  "CVE-2026-121683": [
-   "Ivanti"
-  ],
-  "CVE-2026-126087": [],
-  "CVE-2026-102166": [
-   "Cisco"
-  ],
   "CVE-2026-118965": [],
   "CVE-2026-120495": [],
   "CVE-2026-121374": [],
@@ -29360,10 +29634,97 @@
   "CVE-2026-129582": [],
   "CVE-2026-123983": [],
   "CVE-2026-146836": [],
-  "CVE-2026-146733": []
+  "CVE-2026-146733": [],
+  "CVE-2026-146998": [],
+  "CVE-2026-126124": [
+   "Ivanti"
+  ],
+  "CVE-2026-103934": [],
+  "CVE-2026-129311": [],
+  "CVE-2026-85282": [],
+  "CVE-2026-85283": [],
+  "CVE-2026-130526": [],
+  "CVE-2026-114765": [],
+  "CVE-2026-133354": [],
+  "CVE-2026-76112": [],
+  "CVE-2026-142511": [],
+  "CVE-2026-141373": [],
+  "CVE-2026-114747": [],
+  "CVE-2026-114748": [],
+  "CVE-2026-114771": [],
+  "CVE-2026-24224": [],
+  "CVE-2026-141275": [
+   "Ivanti"
+  ],
+  "CVE-2026-141271": [],
+  "CVE-2026-114766": [],
+  "CVE-2026-147030": [],
+  "CVE-2026-147065": [],
+  "CVE-2026-147068": [],
+  "CVE-2026-132152": [],
+  "CVE-2026-132183": [],
+  "CVE-2026-132184": [],
+  "CVE-2026-132186": [],
+  "CVE-2026-132187": [],
+  "CVE-2026-129183": [],
+  "CVE-2026-129189": [],
+  "CVE-2026-115306": [],
+  "CVE-2026-115666": [],
+  "CVE-2026-146996": [],
+  "CVE-2026-147170": [],
+  "CVE-2026-146765": [],
+  "CVE-2026-129112": [],
+  "CVE-2026-129165": [],
+  "CVE-2026-113473": [],
+  "CVE-2026-137830": [],
+  "CVE-2026-143944": [],
+  "CVE-2026-121879": [],
+  "CVE-2026-147374": [],
+  "CVE-2026-146763": [],
+  "CVE-2026-146764": [],
+  "CVE-2026-129093": [],
+  "CVE-2026-129184": [
+   "SonicWall"
+  ],
+  "CVE-2026-133164": [],
+  "CVE-2026-147502": [],
+  "CVE-2026-147524": [],
+  "CVE-2026-76636": [],
+  "CVE-2026-93887": [
+   "SonicWall"
+  ],
+  "CVE-2026-147579": [],
+  "CVE-2026-110796": [],
+  "CVE-2026-138008": [],
+  "CVE-2026-129483": [],
+  "CVE-2026-147017": [],
+  "CVE-2026-113479": [],
+  "CVE-2026-103596": [],
+  "CVE-2026-142510": [
+   "SonicWall"
+  ],
+  "CVE-2026-76638": [],
+  "CVE-2026-144499": [],
+  "CVE-2026-144500": [],
+  "CVE-2026-113476": [],
+  "CVE-2026-147279": [],
+  "CVE-2026-86558": [],
+  "CVE-2026-136785": [],
+  "CVE-2026-136790": [],
+  "CVE-2026-133110": [],
+  "CVE-2026-103599": [
+   "SonicWall"
+  ],
+  "CVE-2026-114750": [],
+  "CVE-2026-114751": [],
+  "CVE-2026-114753": [],
+  "CVE-2026-114755": [],
+  "CVE-2026-114760": [],
+  "CVE-2026-114764": [],
+  "CVE-2026-114772": []
  },
- "nvd_last": "2026-12-08T08:13:08+00:00",
- "kev_last": "2026-12-08T08:13:08+00:00",
+ "nvd_last": "2026-12-08T20:29:21+00:00",
+ "kev_last": "2026-12-08T20:29:21+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
