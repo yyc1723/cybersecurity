@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:48:36+00:00",
+ "generated": "2026-12-09T21:02:01+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,11 +324,19 @@
   }
  ],
  "todo": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
    {
-    "title": "Microsoft Exchange Server Improper Neutr",
+    "title": "Exchange XSS 漏洞",
+    "desc": "依原廠公告套用緩解措施並遵循 CISA BOD 26-04 指引與鑑識分流要求，無緩解措施時停用該產品。"
+   },
+   {
+    "title": "ASP.NET：Microsoft .NET Framework Code In",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
+    "title": "SQL Server：微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時",
+    "desc": "12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Window"
    },
    {
     "title": "微軟揭露Exchange Server遭利用的零時差漏洞",
@@ -339,16 +347,8 @@
     "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
-    "title": "SQL Server：微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時",
-    "desc": "12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Window"
-   },
-   {
     "title": "SonicWall 多個高風險漏洞",
     "desc": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE d"
-   },
-   {
-    "title": "Ivanti 多個高風險漏洞",
-    "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1."
    }
   ],
   "ai": false
@@ -361,6 +361,497 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:6405313f72c0",
+   "kind": "news",
+   "title": "AWS要為AI代理改造IT基礎架構（上）：升級算力與網路，用DuckDB重整分析核心",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T21:08:01+00:00",
+   "first_seen": "2026-12-09T21:08:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181169",
+   "pts": [
+    "用一句話形容今年re:Invent大會：AWS要為Agent打造新一代的IT基礎架構。 AWS執行長Matt Garman在主題演講中強調，過去是人和軟體的互動，未來是人、Agent和軟體的交互作用，更出現了新型態的超級使用者，帶來的流量模式和工作負載，是現有公雲服務從來沒有考慮過的需求。「軟體基礎"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1553b2d9e0b6",
+   "kind": "news",
+   "title": "雀巢傳出遭到入侵，勒索軟體駭客聲稱竊得近100萬筆員工紀錄",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T21:08:01+00:00",
+   "first_seen": "2026-12-09T21:08:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181167",
+   "pts": [
+    "知名食品公司雀巢近日傳出疑似遭到入侵，駭客聲稱竊得內部資料並索討高額贖金。根據法國資安新聞網站Cyberattaque報導，勒索軟體駭客組織Emperador於12月6日將雀巢列為受害者，號稱握有該公司數十萬份內部檔案，要求以比特幣或門羅幣支付8,000萬美元贖金，換取資料不被公開。若是雀巢不予理會"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f7da6e694ffb",
+   "kind": "news",
+   "title": "Fortra遭遇AI驅動的攻擊事件，緊急停用Cobalt Strike下載服務並撤銷授權金鑰",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T21:08:01+00:00",
+   "first_seen": "2026-12-09T21:08:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181162",
+   "pts": [
+    "以打造滲透測試工具Cobalt Strike的資安公司Fortra揭露近日發生的資安事故，該公司在偵測到異常活動後，於11月30日緊急關閉Cobalt Strike下載伺服器，並暫時停用多項產品的部分對外服務。Fortra強調，這是一起以AI驅動的資安事故（AI-driven cybersecuri"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b0e1a02b6778",
+   "kind": "news",
+   "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T21:08:01+00:00",
+   "first_seen": "2026-12-09T21:08:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181161",
+   "pts": [
+    "本日新聞焦點 ● 韓國雲端運算公司NHN Cloud遭駭，駭客疑利用Nvidia驅動程式弱點 ● 英國就業及退休金部遭疑似AI驅動網攻，部分線上服務中斷 ● 微軟發布12月例行更新修補1,329個漏洞，另揭露4個零時差漏洞"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9332334b62af",
+   "kind": "news",
+   "title": "Mozilla發布Firefox 162，修補114個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Java"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T21:08:01+00:00",
+   "first_seen": "2026-12-09T21:08:08+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181155",
+   "pts": [
+    "12月8日Mozilla基金會發布Firefox大改版162，總共修補114個漏洞，其中61個存在高風險、33個有中度風險，以及20個有低風險。此次修補範圍涵蓋瀏覽器多個核心元件，包括圖形處理、JavaScript引擎、網頁排版、網路通訊及DOM等，部分漏洞可能導致權限提升、同源政策繞過，甚至突破瀏"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-21614",
+   "kind": "cve",
+   "title": "Atlassian 漏洞 CVE-2026-21614",
+   "sub": "CVE-2026-21614 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Atlassian"
+   ],
+   "cves": [
+    "CVE-2026-21614"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-09T20:25:08+00:00",
+   "first_seen": "2026-12-09T21:07:39+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21614",
+   "pts": [
+    "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. This Improper Au"
+   ],
+   "fix": "原文：Atlassian recommends that Bamboo Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versi",
+   "ai": false
+  },
+  {
+   "id": "grp:nginx:2026-12-09",
+   "kind": "group",
+   "title": "nginx 多個高風險漏洞",
+   "sub": "3 個 CVE · 最高 CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "nginx"
+   ],
+   "cves": [
+    "CVE-2026-129557",
+    "CVE-2026-133570",
+    "CVE-2026-144316"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-09T15:56:10+00:00",
+   "first_seen": "2026-12-09T21:07:39+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557",
+   "pts": [
+    "同日公布 3 個漏洞，最高 CVSS 8.7。",
+    "Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespa"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-147680",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-147680",
+   "sub": "CVE-2026-147680 · CVSS 8.9",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-147680"
+   ],
+   "cvss": 8.9,
+   "published": "2026-12-09T07:22:43+00:00",
+   "first_seen": "2026-12-09T21:07:39+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+   "pts": [
+    "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared d"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Chrome:2026-12-09",
+   "kind": "group",
+   "title": "Chrome 多個高風險漏洞",
+   "sub": "273 個 CVE · 最高 CVSS 9.6",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-141680",
+    "CVE-2026-141682",
+    "CVE-2026-141683",
+    "CVE-2026-141685",
+    "CVE-2026-141686",
+    "CVE-2026-141687",
+    "CVE-2026-141689",
+    "CVE-2026-141690",
+    "CVE-2026-141691",
+    "CVE-2026-141692",
+    "CVE-2026-141693",
+    "CVE-2026-141695",
+    "CVE-2026-141697",
+    "CVE-2026-141698",
+    "CVE-2026-141700",
+    "CVE-2026-141701",
+    "CVE-2026-141702",
+    "CVE-2026-141703",
+    "CVE-2026-141705",
+    "CVE-2026-141707",
+    "CVE-2026-141708",
+    "CVE-2026-141709",
+    "CVE-2026-141710",
+    "CVE-2026-141711",
+    "CVE-2026-141712",
+    "CVE-2026-141714",
+    "CVE-2026-141715",
+    "CVE-2026-141716",
+    "CVE-2026-141717",
+    "CVE-2026-141718",
+    "CVE-2026-141719",
+    "CVE-2026-141720",
+    "CVE-2026-141721",
+    "CVE-2026-141722",
+    "CVE-2026-141724",
+    "CVE-2026-141725",
+    "CVE-2026-141727",
+    "CVE-2026-141728",
+    "CVE-2026-141729",
+    "CVE-2026-141732",
+    "CVE-2026-141733",
+    "CVE-2026-141735",
+    "CVE-2026-141736",
+    "CVE-2026-141738",
+    "CVE-2026-141741",
+    "CVE-2026-141742",
+    "CVE-2026-141743",
+    "CVE-2026-141746",
+    "CVE-2026-141747",
+    "CVE-2026-141748",
+    "CVE-2026-141749",
+    "CVE-2026-141750",
+    "CVE-2026-141752",
+    "CVE-2026-141753",
+    "CVE-2026-141754",
+    "CVE-2026-141755",
+    "CVE-2026-141757",
+    "CVE-2026-141758",
+    "CVE-2026-141760",
+    "CVE-2026-141761",
+    "CVE-2026-141764",
+    "CVE-2026-141765",
+    "CVE-2026-141766",
+    "CVE-2026-141767",
+    "CVE-2026-141768",
+    "CVE-2026-141769",
+    "CVE-2026-141770",
+    "CVE-2026-141772",
+    "CVE-2026-141773",
+    "CVE-2026-141774",
+    "CVE-2026-141776",
+    "CVE-2026-141777",
+    "CVE-2026-141778",
+    "CVE-2026-141780",
+    "CVE-2026-141781",
+    "CVE-2026-141782",
+    "CVE-2026-141783",
+    "CVE-2026-141784",
+    "CVE-2026-141785",
+    "CVE-2026-141786",
+    "CVE-2026-141789",
+    "CVE-2026-141790",
+    "CVE-2026-141791",
+    "CVE-2026-141792",
+    "CVE-2026-141793",
+    "CVE-2026-141794",
+    "CVE-2026-141795",
+    "CVE-2026-141796",
+    "CVE-2026-141797",
+    "CVE-2026-141798",
+    "CVE-2026-141800",
+    "CVE-2026-141801",
+    "CVE-2026-141803",
+    "CVE-2026-141804",
+    "CVE-2026-141805",
+    "CVE-2026-141806",
+    "CVE-2026-141808",
+    "CVE-2026-141809",
+    "CVE-2026-141812",
+    "CVE-2026-141813",
+    "CVE-2026-141814",
+    "CVE-2026-141817",
+    "CVE-2026-141819",
+    "CVE-2026-141820",
+    "CVE-2026-141822",
+    "CVE-2026-141823",
+    "CVE-2026-141825",
+    "CVE-2026-141828",
+    "CVE-2026-141829",
+    "CVE-2026-141830",
+    "CVE-2026-141831",
+    "CVE-2026-141835",
+    "CVE-2026-141836",
+    "CVE-2026-141837",
+    "CVE-2026-141838",
+    "CVE-2026-141839",
+    "CVE-2026-141840",
+    "CVE-2026-141841",
+    "CVE-2026-141842",
+    "CVE-2026-141843",
+    "CVE-2026-141844",
+    "CVE-2026-141846",
+    "CVE-2026-141847",
+    "CVE-2026-141848",
+    "CVE-2026-141850",
+    "CVE-2026-141852",
+    "CVE-2026-141855",
+    "CVE-2026-141856",
+    "CVE-2026-141857",
+    "CVE-2026-141858",
+    "CVE-2026-141859",
+    "CVE-2026-141860",
+    "CVE-2026-141861",
+    "CVE-2026-141862",
+    "CVE-2026-141863",
+    "CVE-2026-141867",
+    "CVE-2026-141868",
+    "CVE-2026-141869",
+    "CVE-2026-141870",
+    "CVE-2026-141872",
+    "CVE-2026-141873",
+    "CVE-2026-141874",
+    "CVE-2026-141875",
+    "CVE-2026-141876",
+    "CVE-2026-141877",
+    "CVE-2026-141878",
+    "CVE-2026-141879",
+    "CVE-2026-141881",
+    "CVE-2026-141882",
+    "CVE-2026-141883",
+    "CVE-2026-141884",
+    "CVE-2026-141885",
+    "CVE-2026-141886",
+    "CVE-2026-141887",
+    "CVE-2026-141888",
+    "CVE-2026-141889",
+    "CVE-2026-141893",
+    "CVE-2026-141895",
+    "CVE-2026-141896",
+    "CVE-2026-141897",
+    "CVE-2026-141898",
+    "CVE-2026-141899",
+    "CVE-2026-141902",
+    "CVE-2026-141903",
+    "CVE-2026-141908",
+    "CVE-2026-147852",
+    "CVE-2026-147855",
+    "CVE-2026-147862",
+    "CVE-2026-147868",
+    "CVE-2026-147870",
+    "CVE-2026-147875",
+    "CVE-2026-147879",
+    "CVE-2026-147880",
+    "CVE-2026-147881",
+    "CVE-2026-147883",
+    "CVE-2026-147885",
+    "CVE-2026-147890",
+    "CVE-2026-147891",
+    "CVE-2026-147895",
+    "CVE-2026-147896",
+    "CVE-2026-147897",
+    "CVE-2026-147902",
+    "CVE-2026-147905",
+    "CVE-2026-147906",
+    "CVE-2026-147909",
+    "CVE-2026-147910",
+    "CVE-2026-147911",
+    "CVE-2026-147913",
+    "CVE-2026-147914",
+    "CVE-2026-147916",
+    "CVE-2026-147920",
+    "CVE-2026-147927",
+    "CVE-2026-147929",
+    "CVE-2026-147931",
+    "CVE-2026-147933",
+    "CVE-2026-147937",
+    "CVE-2026-147938",
+    "CVE-2026-147939",
+    "CVE-2026-147941",
+    "CVE-2026-147945",
+    "CVE-2026-147950",
+    "CVE-2026-147952",
+    "CVE-2026-147954",
+    "CVE-2026-147955",
+    "CVE-2026-147956",
+    "CVE-2026-147960",
+    "CVE-2026-147962",
+    "CVE-2026-147963",
+    "CVE-2026-147964",
+    "CVE-2026-147965",
+    "CVE-2026-147966",
+    "CVE-2026-147967",
+    "CVE-2026-147970",
+    "CVE-2026-147972",
+    "CVE-2026-147973",
+    "CVE-2026-147982",
+    "CVE-2026-147984",
+    "CVE-2026-147987",
+    "CVE-2026-147989",
+    "CVE-2026-147996",
+    "CVE-2026-147998",
+    "CVE-2026-148002",
+    "CVE-2026-148005",
+    "CVE-2026-148012",
+    "CVE-2026-148017",
+    "CVE-2026-148023",
+    "CVE-2026-148024",
+    "CVE-2026-148027",
+    "CVE-2026-148028",
+    "CVE-2026-148029",
+    "CVE-2026-148031",
+    "CVE-2026-148033",
+    "CVE-2026-148034",
+    "CVE-2026-148036",
+    "CVE-2026-148037",
+    "CVE-2026-148039",
+    "CVE-2026-148044",
+    "CVE-2026-148045",
+    "CVE-2026-148047",
+    "CVE-2026-148048",
+    "CVE-2026-148049",
+    "CVE-2026-148050",
+    "CVE-2026-148051",
+    "CVE-2026-148052",
+    "CVE-2026-148058",
+    "CVE-2026-148059",
+    "CVE-2026-148060",
+    "CVE-2026-148064",
+    "CVE-2026-148065",
+    "CVE-2026-148066",
+    "CVE-2026-148068",
+    "CVE-2026-148071",
+    "CVE-2026-148077",
+    "CVE-2026-148079",
+    "CVE-2026-148080",
+    "CVE-2026-148083",
+    "CVE-2026-148084",
+    "CVE-2026-148085",
+    "CVE-2026-148086",
+    "CVE-2026-148089",
+    "CVE-2026-148091",
+    "CVE-2026-148093",
+    "CVE-2026-148098",
+    "CVE-2026-148100",
+    "CVE-2026-148103",
+    "CVE-2026-148105",
+    "CVE-2026-148106",
+    "CVE-2026-148107",
+    "CVE-2026-148114",
+    "CVE-2026-148115",
+    "CVE-2026-148117",
+    "CVE-2026-148121",
+    "CVE-2026-148124"
+   ],
+   "cvss": 9.6,
+   "published": "2026-12-09T07:21:15+00:00",
+   "first_seen": "2026-12-09T21:07:39+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
+   "pts": [
+    "同日公布 273 個漏洞，最高 CVSS 9.6。",
+    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:1b065dce99c9",
    "kind": "news",
@@ -614,6 +1105,85 @@
    ],
    "fix": "",
    "ai": true
+  },
+  {
+   "id": "CVE-2026-52910",
+   "kind": "cve",
+   "title": "Linux Kernel BPF Reuseport Race Conditio",
+   "sub": "CVE-2026-52910 · CVSS 7.8",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-52910"
+   ],
+   "cvss": 7.8,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-09T21:07:45+00:00",
+   "src": "CISA KEV",
+   "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+   "pts": [
+    "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while ",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-142748",
+   "kind": "cve",
+   "title": "Microsoft .NET Framework Code Injection ",
+   "sub": "CVE-2026-142748 · CVSS 9.8",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-09T21:07:52+00:00",
+   "src": "CISA KEV",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+   "pts": [
+    "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated ",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-131530",
+   "kind": "cve",
+   "title": "Cisco Secure Email Gateway Improper Neut",
+   "sub": "CVE-2026-131530 · CVSS 6.5",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Cisco"
+   ],
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "cvss": 6.5,
+   "published": "2026-12-09T00:00:00+00:00",
+   "first_seen": "2026-12-09T21:07:59+00:00",
+   "src": "CISA KEV",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+   "pts": [
+    "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulner",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
   },
   {
    "id": "CVE-2026-141618",
@@ -873,7 +1443,7 @@
   {
    "id": "CVE-2026-126260",
    "kind": "cve",
-   "title": "Fortinet 漏洞 CVE-2026-126260",
+   "title": "Fortinet SSRF漏洞",
    "sub": "CVE-2026-126260 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -890,10 +1460,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126260",
    "pts": [
-    "A server-side request forgery (ssrf) vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 t"
+    "FortiAnalyzer/FortiManager 7.4.0-7.4.11、7.6.0-7.6.7、8.0.0 可被執行伺服器端請求。",
+    "CVSS 9.8，尚未遭利用；**可達 OFTP 埠的攻擊者可藉特製 OFTP 封包於伺服器端執行請求**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-147264",
@@ -1947,7 +2518,7 @@
   {
    "id": "grp:Linux:2026-12-07",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心多項漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1972,16 +2543,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
+    "影響 Linux 核心網路、SMB、ksmbd、RDMA、KVM 及 SCSI 等子系統，含**記憶體釋放後使用與溢位風險**。",
+    "共 9 個 CVE，CVSS 9.8，目前尚未遭利用，上述漏洞已於 Linux 核心修復。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-145693",
    "kind": "cve",
-   "title": "Microsoft Exchange Server Improper Neutr",
+   "title": "Exchange XSS 漏洞",
    "sub": "CVE-2026-145693 · CVSS 9.3",
    "sev": "crit",
    "kev": true,
@@ -1999,16 +2570,16 @@
    "src": "CISA KEV",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
    "pts": [
-    "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An un",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Microsoft Exchange Server（OWA），使用者檢視特製郵件會執行腳本，冒用身分讀取或寄送郵件。",
+    "CVSS 9.3，**已遭實際利用**；未經驗證攻擊者只需寄送特製郵件，待使用者於 OWA 開啟即觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用緩解措施並遵循 CISA BOD 26-04 指引與鑑識分流要求，無緩解措施時停用該產品。",
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-06",
    "kind": "group",
-   "title": "AI 平台讀檔與認證繞過漏洞",
+   "title": "LiteLLM與Obot漏洞",
    "sub": "6 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -2030,11 +2601,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 10.0。",
-    "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file"
+    "影響 BerriAI LiteLLM 與 Obot 多個版本，**可致未經驗證讀取檔案、驗證與授權繞過**。",
+    "共 6 個 CVE，CVSS 10.0，尚未遭利用；含 Proxy 未經驗證讀取檔案、重放雜湊及繞過 MCP 存取控制。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Linux:2026-12-05",
@@ -2061,6 +2632,33 @@
    "pts": [
     "影響 Linux 核心 intc、sprd 與 ste_dma40 等驅動，**含 4 個 CVE，涉及邊界與驗證檢查缺失**。",
     "CVSS 8.4，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:PHP:2026-12-05",
+   "kind": "group",
+   "title": "HHVM 記憶體安全漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [
+    "CVE-2026-139939",
+    "CVE-2026-144445"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-05T03:19:46+00:00",
+   "first_seen": "2026-12-09T21:07:39+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
+   "pts": [
+    "影響 1735d29efa5896352c357bdbf3ba54f471d5a0ef 前 HHVM，**可致釋放後使用與越界寫入**。",
+    "共 2 個 CVE，CVSS 9.8，尚未遭利用；對攻擊者可控資料執行 unserialize 或緩衝區大小超過上限時觸發。"
    ],
    "fix": "",
    "ai": true
@@ -2566,7 +3164,7 @@
   {
    "id": "grp:Veeam:2026-12-04",
    "kind": "group",
-   "title": "Veeam 權限提升與命令執行",
+   "title": "Veeam 權限與執行漏洞",
    "sub": "18 個 CVE · 最高 CVSS 9.5",
    "sev": "crit",
    "kev": false,
@@ -2600,11 +3198,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
    "pts": [
-    "同日公布 18 個漏洞，最高 CVSS 9.5。",
-    "A vulnerability in Veeam Backup & Replication allows an unauthenticated remote attacker to obtain Backup Administrator privileges on a Windo"
+    "影響 Veeam Backup & Replication、Veeam ONE 等，**可致權限提升、任意命令執行與寫入檔案**。",
+    "共 10 個 CVE，CVSS 9.5，尚未遭利用；含未經驗證遠端取得管理員權限，及低權限或特定角色執行命令。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-144304",
@@ -8190,7 +8788,7 @@
     "CVSS 9.9，目前尚未遭利用；部分漏洞無須驗證即可讀寫叢集設定或執行 SPL 查詢，部分需特定角色權限。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Apache:2026-11-20",
@@ -10302,7 +10900,7 @@
    "id": "grp:GitLab:2026-11-17",
    "kind": "group",
    "title": "GitLab 指令碼與存取漏洞",
-   "sub": "5 個 CVE · 最高 CVSS 8.8",
+   "sub": "6 個 CVE · 最高 CVSS 8.8",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -10314,7 +10912,8 @@
     "CVE-2026-108153",
     "CVE-2026-129252",
     "CVE-2026-18241",
-    "CVE-2026-85778"
+    "CVE-2026-85778",
+    "CVE-2026-97187"
    ],
    "cvss": 8.8,
    "published": "2026-11-17T05:18:29+00:00",
