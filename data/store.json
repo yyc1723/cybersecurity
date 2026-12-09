@@ -21,21 +21,421 @@
     "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
    },
    {
-    "title": "Linux 核心 多個高風險漏洞",
-    "desc": "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive h"
+    "title": "SQL Server：微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時",
+    "desc": "12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Window"
    },
    {
-    "title": "AI 平台讀檔與認證繞過漏洞",
-    "desc": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106"
+    "title": "SonicWall 多個高風險漏洞",
+    "desc": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE d"
    },
    {
-    "title": "OpenSSL 漏洞 CVE-2026-120665",
-    "desc": "Issue summary: A TLS client using Encrypted Client Hello (ECH) can be made to accept a cer"
+    "title": "Ivanti 多個高風險漏洞",
+    "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1."
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:1b065dce99c9",
+   "kind": "news",
+   "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:16+00:00",
+   "updated": "2026-12-09T05:54:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181156",
+   "pts": [
+    "Nvidia於12月8日修補量子運算開發平臺CUDA-Quantum重大漏洞CVE-2026-24224，CVSS 3.1評分達9.8分。CUDA-Quantum是支援Python及C++的量子運算開發工具，讓開發人員能在同一程式整合中央處理器（CPU）、GPU及量子處理器（QPU）資源，開發混合式"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Nvidia修補量子運算開發平臺CUDA-Quantum重大指令注入漏洞",
+    "desc": "Nvidia於12月8日修補量子運算開發平臺CUDA-Quantum重大漏洞CVE-2026-24224，CVSS 3.1評分達9.8分。CUDA-Quantum是支援Python及C++的量子運算開發工具，讓開發人員能在同一程式整合中央處理器（CPU）、GPU及量子處理器（QPU）資源，開發混合式量子運算應用。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e60e075c3fd0",
+   "kind": "news",
+   "title": "歐盟CRA全面適用倒數一年，東擎宣布取得安全開發與漏洞處理程序第三方驗證，為正式符合性評鑑做準備",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:23+00:00",
+   "updated": "2026-12-09T05:54:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181149",
+   "pts": [
+    "距離歐盟《網路韌性法案》（Cyber Resilience Act，CRA）於2027年12月11日全面適用僅剩約一年，國內資通訊產品製造商的合規準備工作也有新進展。工業電腦業者東擎科技於12月8日宣布，攜手工研院及臺灣檢驗科技（SGS），完成CRA產品安全開發與漏洞處理程序的合規評估，並率先取得S"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "歐盟CRA全面適用倒數一年，東擎宣布取得安全開發與漏洞處理程序第三方驗證，為正式符合性評鑑做準備",
+    "desc": "距離歐盟《網路韌性法案》（Cyber Resilience Act，CRA）於2027年12月11日全面適用僅剩約一年，國內資通訊產品製造商的合規準備工作也有新進展。工業電腦業者東擎科技於12月8日宣布，攜手工研院及臺灣檢驗科技（SGS），完成CRA產品安全開發與漏洞處理程序的合規評估，並率先取得SGS核發的合規驗證（Verification of Compliance，VoC）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a3c2cb2ebe69",
+   "kind": "news",
+   "title": "PHP2Shell漏洞揭露逾一個月，調查發現94％企業仍面臨直接供應商曝險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:23+00:00",
+   "updated": "2026-12-09T05:54:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181144",
+   "pts": [
+    "今年10月揭露的PHP重大資安漏洞PHP2Shell，儘管修補程式已發布逾一個月，企業供應鏈的曝險情況仍不容忽視。成立於2016年、專精於第三方資安風險管理的以色列資安業者Panorays，針對此一漏洞對企業供應鏈的影響，於12月7日公布調查結果，指出企業供應鏈中存在曝險的供應商數量雖已減少58％，"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "PHP2Shell漏洞揭露逾一個月，調查發現94％企業仍面臨直接供應商曝險",
+    "desc": "今年10月揭露的PHP重大資安漏洞PHP2Shell，儘管修補程式已發布逾一個月，企業供應鏈的曝險情況仍不容忽視。成立於2016年、專精於第三方資安風險管理的以色列資安業者Panorays，針對此一漏洞對企業供應鏈的影響，於12月7日公布調查結果，指出企業供應鏈中存在曝險的供應商數量雖已減少58％，但至少有一家直接簽約的供應商暴露於這項漏洞風險的企業，比例高達94％，此一比例與一個月前相同。這也代表，整體供應鏈曝險雖已大幅改善，多數企業仍難以擺脫直接供應商的漏洞曝險問題。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e798e5a74f2a",
+   "kind": "news",
+   "title": "Red Hat揭露OpenShift重大權限提升漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:23+00:00",
+   "updated": "2026-12-09T05:54:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181154",
+   "pts": [
+    "Red Hat於12月8日揭露OpenShift容器平臺重大權限提升漏洞CVE-2026-133354，CVSS 3.1評分達9.9分，影響OpenShift Container Platform 4及5。漏洞存在於負責管理Operator生命週期的元件Operator Lifecycle Mana"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Red Hat揭露OpenShift重大權限提升漏洞",
+    "desc": "Red Hat於12月8日揭露OpenShift容器平臺重大權限提升漏洞CVE-2026-133354，CVSS 3.1評分達9.9分，影響OpenShift Container Platform 4及5。漏洞存在於負責管理Operator生命週期的元件Operator Lifecycle Manager（OLM），其自動聚合角色權限的機制，未適當限制Operator自訂資源的存取權限。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:72bee5893b05",
+   "kind": "news",
+   "title": "Google發布Chrome 159，修補273個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181153",
+   "pts": [
+    "12月8日Google推出Chrome穩定版大改版159，總共修補273個漏洞，其中6個有重大風險、100個有高風險、100個有中度風險，其餘67個有低風險。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Google發布Chrome 159，修補273個漏洞",
+    "desc": "12月8日Google推出Chrome穩定版大改版159，總共修補273個漏洞，其中6個有重大風險、100個有高風險、100個有中度風險，其餘67個有低風險。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:eb7d6138c0d4",
+   "kind": "news",
+   "title": "Adobe修補ColdFusion滿分漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181143",
+   "pts": [
+    "12月8日Adobe發布本月份上半的例行更新，總共為旗下10款應用系統修補116個漏洞，並將ColdFusion、Adobe Experience Manager（AEM），以及"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Adobe修補ColdFusion滿分漏洞",
+    "desc": "12月8日Adobe發布本月份上半的例行更新，總共為旗下10款應用系統修補116個漏洞，並將ColdFusion、Adobe Experience Manager（AEM），以及",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1ef4e147095c",
+   "kind": "news",
+   "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181148",
+   "pts": [
+    "Anthropic周二（12/8）更新使用政策及擴大資安防護機制，明文禁止用戶利用Claude研發或改進破解主流密碼技術的方法，或求解這些密碼技術賴以確保安全性的數學難題，新規定適用於所有用戶。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Anthropic更新使用政策，明文禁止利用Claude破解主流密碼技術",
+    "desc": "Anthropic周二（12/8）更新使用政策及擴大資安防護機制，明文禁止用戶利用Claude研發或改進破解主流密碼技術的方法，或求解這些密碼技術賴以確保安全性的數學難題，新規定適用於所有用戶。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0a7100024481",
+   "kind": "news",
+   "title": "Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181145",
+   "pts": [
+    "Dell於12月4日修補容器儲存模組（Container Storage Modules，CSM）多個資安漏洞。CSM是Dell為Kubernetes環境提供的容器儲存整合模組，負責連接Dell儲存設備與Kubernetes平臺，讓管理者能在容器化環境中配置、管理及監控儲存資源。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Dell修補Container Storage Modules 14個漏洞，含兩個CVSS 9.9分重大漏洞",
+    "desc": "Dell於12月4日修補容器儲存模組（Container Storage Modules，CSM）多個資安漏洞。CSM是Dell為Kubernetes環境提供的容器儲存整合模組，負責連接Dell儲存設備與Kubernetes平臺，讓管理者能在容器化環境中配置、管理及監控儲存資源。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fee0731701e8",
+   "kind": "news",
+   "title": "歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181132",
+   "pts": [
+    "全球資安漏洞識別及管理體系出現重要變化，通用漏洞與揭露（CVE）計畫官網於12月3日發布公告，歐盟網路安全局（ENISA）正式成為該計畫第三個、也是首個美國以外的頂層根機構（TL-Root），與美國網路安全暨基礎設施安全局（CISA）、MITRE並列。此外，ENISA也取得最終受理CVE編號核發機構"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "歐盟網路安全局ENISA成為CVE計畫第三個頂層根機構，與美國CISA、MITRE並列",
+    "desc": "全球資安漏洞識別及管理體系出現重要變化，通用漏洞與揭露（CVE）計畫官網於12月3日發布公告，歐盟網路安全局（ENISA）正式成為該計畫第三個、也是首個美國以外的頂層根機構（TL-Root），與美國網路安全暨基礎設施安全局（CISA）、MITRE並列。此外，ENISA也取得最終受理CVE編號核發機構（CNA-LR）的資格。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:be2a4f003e9f",
+   "kind": "news",
+   "title": "微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server",
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181141",
+   "pts": [
+    "12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Windows漏洞，有811個，其次是Office和SQL Server，分別有220與104個。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時差漏洞",
+    "desc": "12月8日微軟發布2026年12月例行更新（Patch Tuesday），總共公布1,329個新漏洞，較上個月1,094個增加約兩成。從漏洞存在的產品來看，近三分之二為Windows漏洞，有811個，其次是Office和SQL Server，分別有220與104個。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:240307554c6e",
+   "kind": "news",
+   "title": "Woolworths資安事件擴大，暫停澳洲及紐西蘭線上購物服務",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-09T05:54:16+00:00",
+   "first_seen": "2026-12-09T05:54:29+00:00",
+   "updated": "2026-12-09T05:54:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181139",
+   "pts": [
+    "澳洲零售巨擘Woolworths Group繼日前揭露客戶資料庫遭駭後，12月8日再度向澳洲證券交易所（ASX）發布公告，指出在其他系統也發現疑似駭客入侵的跡象，為防範風險，已隔離受影響的系統，並暫停澳洲及紐西蘭的線上購物服務。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Woolworths資安事件擴大，暫停澳洲及紐西蘭線上購物服務",
+    "desc": "澳洲零售巨擘Woolworths Group繼日前揭露客戶資料庫遭駭後，12月8日再度向澳洲證券交易所（ASX）發布公告，指出在其他系統也發現疑似駭客入侵的跡象，為防範風險，已隔離受影響的系統，並暫停澳洲及紐西蘭的線上購物服務。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-141618",
+   "kind": "cve",
+   "title": "MongoDB 授權邏輯漏洞",
+   "sub": "CVE-2026-141618 · CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-141618"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-08T21:21:38+00:00",
+   "first_seen": "2026-12-09T05:54:13+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141618",
+   "pts": [
+    "MongoDB Server 授權元件未套用角色連線來源限制，**恐致資料遭未授權存取或竄改**。",
+    "目前尚未遭利用；持有受信任 CA 簽發且含該角色用戶端憑證者，可繞過網路位置限制使用該角色。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored account. A party that holds a client certificate and key issued by a certificate authority the server trusts, where the certificate names such a role, may therefore use that role and any roles it inherits from network locations the restriction was meant to exclude. This may result in unintended access to or unintended modification of data governed by those roles.",
+    "refs": [
+     "https://jira.mongodb.org/browse/SERVER-136662",
+     "https://jira.mongodb.org/browse/SERVER-137797"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-136811",
+   "kind": "cve",
+   "title": "VeloCloud命令執行漏洞",
+   "sub": "CVE-2026-136811 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SD-WAN"
+   ],
+   "cves": [
+    "CVE-2026-136811"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-08T21:21:23+00:00",
+   "first_seen": "2026-12-09T05:54:13+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136811",
+   "pts": [
+    "VeloCloud Edge 遠端診斷輸入驗證不當，**攻擊者可完全控制設備**並讀取敏感資料或中斷服務。",
+    "目前尚未遭利用；可透過 API 或 Orchestrator GUI 存取遠端診斷的已驗證使用者，可發送特製請求執行任意系統命令。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "On affected VeloCloud Edge software, Remote Diagnostics does not correctly validate the input of certain remote diagnostic tests. An authenticated user with access to Remote Diagnostics either via API calls or VeloCloud Orchestrator GUI can send a specially crafted request to execute arbitrary operating-system commands on the affected Edge device. Successful exploitation gives the attacker full control of the targeted Edge, including the ability to read sensitive data, modify software and configuration, intercept or redirect network traffic, and disrupt Edge availability.",
+    "refs": [
+     "https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236"
+    ]
+   }
+  },
   {
    "id": "tw:97ba7aa7d95a",
    "kind": "news",
@@ -157,6 +557,81 @@
    }
   },
   {
+   "id": "CVE-2026-81173",
+   "kind": "cve",
+   "title": "Hookshot 阻斷服務漏洞",
+   "sub": "CVE-2026-81173 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab",
+    "Atlassian"
+   ],
+   "cves": [
+    "CVE-2026-81173"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-08T20:18:38+00:00",
+   "first_seen": "2026-12-09T05:54:13+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81173",
+   "pts": [
+    "matrix-hookshot 7.4.3 以前版本缺乏檢查機制，**可導致 Hookshot 服務崩潰**並造成阻斷服務。",
+    "目前尚未遭利用；僅於設定支援 Jira、GitHub 或 OpenProject 時受影響。"
+   ],
+   "fix": "請升級至 matrix-hookshot 7.4.3 或以上版本。",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and more. Prior to 7.4.3, when matrix-hookshot is configured with Jira, GitHub, or OpenProject support, a missing check can cause the Hookshot service to crash, resulting in a denial of service. This issue is fixed in version 7.4.3.",
+    "refs": [
+     "https://github.com/matrix-org/matrix-hookshot/commit/9f9ba24c342622f4985fba5e8428baf4e610e8f0",
+     "https://github.com/matrix-org/matrix-hookshot/pull/1356",
+     "https://github.com/matrix-org/matrix-hookshot/releases/tag/7.4.3",
+     "https://github.com/matrix-org/matrix-hookshot/security/advisories/GHSA-77cp-42c4-85vm"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-77595",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-77595",
+   "sub": "CVE-2026-77595 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-77595"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-08T20:18:37+00:00",
+   "first_seen": "2026-12-09T05:54:13+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77595",
+   "pts": [
+    "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when "
+   ],
+   "fix": "升級至 1.1.3 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when it handles either deeply nested flat SQL expressions or deeply nested JSON supplied to JSON functions. Flat infix and prefix operator chains can create a left-deep abstract syntax tree whose evaluation or destruction exhausts a worker thread stack, while JSON_VALID, JSON_EXTRACT, and JSON_TYPE can recurse through JSON parsing and value destruction with the same result. The issue is exploitable without authentication in the default open-auth development mode and by any authenticated user when authentication is configured; committed data remains intact after restart, so the impact is availability only. This issue is fixed in version 1.1.3.",
+    "refs": [
+     "https://github.com/kwhorne/ElyraSQL/commit/94d8bc4849c6cb63025020e991f6306a887c5eeb",
+     "https://github.com/kwhorne/ElyraSQL/commit/b6718143a7a5374332b85d017bb8f97dd84ede01",
+     "https://github.com/kwhorne/ElyraSQL/commit/ef191caf4f1c5d1dd86675bf405e123c58b20b32",
+     "https://github.com/kwhorne/ElyraSQL/releases/tag/v1.1.1",
+     "https://github.com/kwhorne/ElyraSQL/releases/tag/v1.1.3"
+    ]
+   }
+  },
+  {
    "id": "grp:SonicWall:2026-12-09",
    "kind": "group",
    "title": "SonicWall 多個高風險漏洞",
@@ -272,7 +747,7 @@
   {
    "id": "CVE-2026-147264",
    "kind": "cve",
-   "title": "PHP 漏洞 CVE-2026-147264",
+   "title": "MISP 阻斷服務漏洞",
    "sub": "CVE-2026-147264 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -290,11 +765,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147264",
    "pts": [
-    "MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjson_plus JSON decoder (version 1.0.0) and the fork"
+    "MISP 2.5.54 以前版本因 simdjson_plus 1.0.0 記憶體安全漏洞，**可致 PHP-FPM 崩潰並引發阻斷服務**。",
+    "目前尚未遭利用；系統若使用該解碼器，未經驗證攻擊者可向匿名端點發送特製 JSON 請求觸發。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "MISP contains a denial of service vulnerability caused by a memory safety bug in the simdjson_plus JSON decoder (version 1.0.0) and the fork it derives from (JakubOnderka/simdjson_php). The decoder resolves object keys using a hand-written hash chain walk that reads every entry's key as a string, while numeric keys are stored without one. When a JSON object contains numeric and string keys that collide in the hash chain, the decoder reads a NULL pointer and crashes the PHP-FPM worker.\n\nPreconditions:\n- The vulnerable decoder build (simdjson_plus or its fork) is installed and in use\n- The attacker can send JSON request bodies to MISP, including to anonymous endpoints such as the CSP report endpoint\n\nImpact:\n- An unauthenticated attacker can crash PHP-FPM workers by sending a small crafted JSON request\n- Repeated exploitation can exhaust the worker pool, causing a denial of service\n\nAffected versions: MISP before 2.5.54.",
     "refs": [
@@ -1126,7 +1602,7 @@
   {
    "id": "grp:Go:2026-12-07",
    "kind": "group",
-   "title": "Go 驗證繞過與開放重導向漏洞",
+   "title": "Go 驗證繞過與重導漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -1145,11 +1621,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.6。",
-    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
+    "supertokens-golang 0.26.1 前版本含驗證繞過與開放重導漏洞，**可致驗證遭繞過或 OAuth 憑證遭竊**。",
+    "目前尚未遭利用；未經身分驗證的攻擊者可提交受害者 id_token，或發送特製 Apple 登入連結進行攻擊。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1901,11 +2377,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.7。",
-    "OpenClaw 2026.9.2 before 2026.10.33 and 2026.11.1 before 2026.11.4 contains an authorization bypass in delegation through the openclaw tool "
+    "OpenClaw 2026.9.2 至 2026.10.33 前、2026.11.1 至 2026.11.4 前及 LaraDashboard 1.5.2 以下含授權繞過與 SSRF 漏洞，**可竄改持久設定或繞過雲端中繼資料封鎖**。",
+    "目前尚未遭利用；受限代理可透過 openclaw 工具濫用委派，Superadmin 則可用 IPv4-mapped IPv6 位址設定 Ollama URL 觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -2510,7 +2986,7 @@
    "cvss": 9.5,
    "published": "2026-12-03T19:17:13+00:00",
    "first_seen": "2026-12-04T09:42:16+00:00",
-   "updated": "2026-12-08T08:18:55+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105479",
    "pts": [
@@ -2554,7 +3030,8 @@
      "A vulnerability allowing a low-privileged local user to execute arbitrary code with the privileges of the Veeam ONE Analytics Service account. The satellite package integrity check accepts unsigned files whose names do not match a limited set of patterns, allowing a DLL planted in a user-writable satellite directory to be loaded by a privileged satellite process.",
      "A vulnerability in Veeam Backup & Replication allows an authenticated user with a low-privileged role, such as Backup Operator or Security Administrator, to execute arbitrary operating system commands on managed Linux hosts that are accessed over SSH without a deployed Data Mover, with the privileges of the stored SSH credential, which is often root. Several file commander methods of the backup service do not enforce authorization and pass caller-supplied paths and user names into shell commands without sanitization.",
      "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Viewer role to coerce the backup service to authenticate to an attacker-controlled SMB server. The backup metadata test operation accepts an arbitrary UNC path and accesses it in the service context, disclosing the NTLMv2 hash of the backup server machine account for use in relay or offline cracking attacks.",
-     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup server authenticate to an attacker-controlled host using any stored credential, exposing its NTLM challenge-response. The captured material can be cracked offline to recover the plaintext passwords of credentials stored in the configuration database."
+     "A vulnerability in Veeam Backup & Replication allows an authenticated user with the Backup Operator role to make the backup server authenticate to an attacker-controlled host using any stored credential, exposing its NTLM challenge-response. The captured material can be cracked offline to recover the plaintext passwords of credentials stored in the configuration database.",
+     "A vulnerability in the Mount Service of Veeam Backup & Replication allows an authenticated user with any role, including the Backup Viewer role, to replace the antivirus scanner configuration used by Secure Restore and, during an active file-level restore session, to execute an arbitrary binary with attacker-supplied arguments on the mount server under the Mount Service account. The network interface of the Mount Service does not enforce per-method authorization."
     ]
    }
   },
@@ -3145,6 +3622,40 @@
    }
   },
   {
+   "id": "CVE-2026-116375",
+   "kind": "cve",
+   "title": "OpenSSL 漏洞 CVE-2026-116375",
+   "sub": "CVE-2026-116375 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSL"
+   ],
+   "cves": [
+    "CVE-2026-116375"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-03T11:17:21+00:00",
+   "first_seen": "2026-12-09T05:54:13+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116375",
+   "pts": [
+    "TLS 1.3 HRR can bypass SNI-based client authentication"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "TLS 1.3 HRR can bypass SNI-based client authentication",
+    "refs": [
+     "https://github.com/Mbed-TLS/mbedtls",
+     "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-tls-1-3-hrr-can-bypass-sni/"
+    ]
+   }
+  },
+  {
    "id": "CVE-2026-47811",
    "kind": "cve",
    "title": "salt-ssh 指令執行漏洞",
@@ -3410,7 +3921,7 @@
    "cvss": 10.0,
    "published": "2026-12-03T02:18:49+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-08T20:35:00+00:00",
+   "updated": "2026-12-09T05:54:13+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-15660",
    "pts": [
@@ -3441,7 +3952,8 @@
      "An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files.",
      "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
      "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
-     "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM."
+     "A use of cryptographically weak pseudo-random number generator (PRNG) in the redis of Synology MailPlus Server before 4.0.0-21657 and 4.0.0-31657 allows adjacent attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+     "An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM."
     ]
    }
   },
@@ -26081,101 +26593,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-118965": [],
-  "CVE-2026-120495": [],
-  "CVE-2026-121374": [],
-  "CVE-2026-129550": [],
-  "CVE-2026-129552": [],
-  "CVE-2026-111559": [],
-  "CVE-2026-129941": [],
-  "CVE-2026-129952": [],
-  "CVE-2026-129955": [],
-  "CVE-2026-116606": [],
-  "CVE-2026-17329": [],
-  "CVE-2026-17344": [],
-  "CVE-2026-126797": [],
-  "CVE-2026-90908": [],
-  "CVE-2026-124004": [],
-  "CVE-2026-120868": [
-   "Citrix"
-  ],
-  "CVE-2026-107407": [
-   "Citrix"
-  ],
-  "CVE-2026-107408": [
-   "Citrix"
-  ],
-  "CVE-2026-107409": [
-   "Citrix"
-  ],
-  "CVE-2026-107410": [
-   "Citrix"
-  ],
-  "CVE-2026-107415": [
-   "Citrix"
-  ],
-  "CVE-2026-111334": [
-   "Citrix"
-  ],
-  "CVE-2026-120864": [
-   "Citrix"
-  ],
-  "CVE-2026-126269": [],
-  "CVE-2026-126274": [],
-  "CVE-2026-129110": [],
-  "CVE-2026-63079": [],
-  "CVE-2026-104840": [],
-  "CVE-2026-126325": [],
-  "CVE-2026-127016": [],
-  "CVE-2026-127046": [],
-  "CVE-2026-124012": [],
-  "CVE-2026-126273": [],
-  "CVE-2026-126953": [],
-  "CVE-2026-75491": [],
-  "CVE-2026-75495": [],
-  "CVE-2026-129126": [],
-  "CVE-2026-124020": [],
-  "CVE-2026-124021": [],
-  "CVE-2026-117691": [],
-  "CVE-2026-111243": [],
-  "CVE-2026-111249": [],
-  "CVE-2026-111259": [
-   "Apache"
-  ],
-  "CVE-2026-111260": [],
-  "CVE-2026-111261": [],
-  "CVE-2026-86336": [],
-  "CVE-2026-97849": [],
-  "CVE-2026-97870": [],
-  "CVE-2026-97874": [],
-  "CVE-2026-79614": [],
-  "CVE-2026-130070": [],
-  "CVE-2026-130071": [],
-  "CVE-2026-130320": [],
-  "CVE-2026-130327": [],
-  "CVE-2026-120869": [
-   "Citrix"
-  ],
-  "CVE-2026-130366": [],
-  "CVE-2026-130369": [],
-  "CVE-2026-130371": [],
-  "CVE-2026-130380": [],
-  "CVE-2026-63477": [],
-  "CVE-2026-120698": [],
-  "CVE-2026-130072": [],
-  "CVE-2026-106152": [],
-  "CVE-2026-122044": [],
-  "CVE-2026-125423": [],
-  "CVE-2026-118389": [],
-  "CVE-2026-91115": [],
-  "CVE-2026-57150": [],
-  "CVE-2026-76823": [],
-  "CVE-2026-120697": [],
-  "CVE-2026-130081": [],
-  "CVE-2026-130082": [],
-  "CVE-2026-68934": [],
-  "CVE-2026-130361": [],
-  "CVE-2026-130382": [],
   "CVE-2026-119741": [],
   "CVE-2026-96414": [],
   "CVE-2026-100307": [],
@@ -29721,10 +30138,87 @@
   "CVE-2026-114755": [],
   "CVE-2026-114760": [],
   "CVE-2026-114764": [],
-  "CVE-2026-114772": []
+  "CVE-2026-114772": [],
+  "CVE-2026-141501": [],
+  "CVE-2026-79765": [],
+  "CVE-2026-48742": [],
+  "CVE-2026-116375": [
+   "OpenSSL"
+  ],
+  "CVE-2026-129475": [],
+  "CVE-2026-141165": [],
+  "CVE-2026-132874": [],
+  "CVE-2026-147356": [],
+  "CVE-2026-147357": [],
+  "CVE-2026-147358": [],
+  "CVE-2026-147359": [],
+  "CVE-2026-136774": [],
+  "CVE-2026-136463": [],
+  "CVE-2026-136464": [],
+  "CVE-2026-136465": [],
+  "CVE-2026-136466": [],
+  "CVE-2026-136467": [],
+  "CVE-2026-136468": [],
+  "CVE-2026-136469": [],
+  "CVE-2026-136470": [],
+  "CVE-2026-141168": [],
+  "CVE-2026-141475": [],
+  "CVE-2026-77631": [],
+  "CVE-2026-129245": [],
+  "CVE-2026-141488": [],
+  "CVE-2026-110801": [],
+  "CVE-2024-35233": [],
+  "CVE-2025-3274": [],
+  "CVE-2026-136805": [],
+  "CVE-2026-115493": [],
+  "CVE-2026-116462": [],
+  "CVE-2026-141500": [],
+  "CVE-2026-138263": [],
+  "CVE-2026-146623": [],
+  "CVE-2026-121277": [],
+  "CVE-2026-121279": [],
+  "CVE-2026-132886": [],
+  "CVE-2026-133508": [],
+  "CVE-2026-133509": [],
+  "CVE-2026-136471": [],
+  "CVE-2026-132868": [],
+  "CVE-2026-132869": [],
+  "CVE-2026-136472": [],
+  "CVE-2026-136473": [],
+  "CVE-2026-135522": [],
+  "CVE-2026-135575": [],
+  "CVE-2026-133741": [],
+  "CVE-2026-135076": [],
+  "CVE-2026-105101": [],
+  "CVE-2026-147027": [],
+  "CVE-2026-147029": [],
+  "CVE-2026-147032": [],
+  "CVE-2026-147033": [],
+  "CVE-2026-147035": [],
+  "CVE-2026-147036": [],
+  "CVE-2026-147038": [],
+  "CVE-2026-147039": [],
+  "CVE-2026-147040": [],
+  "CVE-2026-147046": [],
+  "CVE-2026-147048": [],
+  "CVE-2026-147050": [],
+  "CVE-2026-147051": [],
+  "CVE-2026-147053": [],
+  "CVE-2026-147054": [],
+  "CVE-2026-147056": [],
+  "CVE-2026-147060": [],
+  "CVE-2026-147061": [],
+  "CVE-2026-147066": [],
+  "CVE-2026-147067": [],
+  "CVE-2026-147069": [],
+  "CVE-2026-147070": [],
+  "CVE-2026-147071": [],
+  "CVE-2026-147072": [],
+  "CVE-2026-147074": [],
+  "CVE-2026-147075": []
  },
- "nvd_last": "2026-12-08T20:29:21+00:00",
- "kev_last": "2026-12-08T20:29:21+00:00",
+ "nvd_last": "2026-12-09T05:48:36+00:00",
+ "kev_last": "2026-12-09T05:48:36+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
