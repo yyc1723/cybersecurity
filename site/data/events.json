@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:02:01+00:00",
+ "generated": "2026-12-10T09:40:32+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -327,12 +327,16 @@
   "date": "2026-12-10",
   "items": [
    {
+    "title": "ASP.NET：Microsoft .NET Framework Code In",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "Exchange XSS 漏洞",
     "desc": "依原廠公告套用緩解措施並遵循 CISA BOD 26-04 指引與鑑識分流要求，無緩解措施時停用該產品。"
    },
    {
-    "title": "ASP.NET：Microsoft .NET Framework Code In",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "Windows Server：Windows 漏洞 CVE-2026-14809",
+    "desc": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed"
    },
    {
     "title": "SQL Server：微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時",
@@ -345,10 +349,6 @@
    {
     "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
     "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
-   },
-   {
-    "title": "SonicWall 多個高風險漏洞",
-    "desc": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE d"
    }
   ],
   "ai": false
@@ -361,6 +361,473 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:530776cfffd5",
+   "kind": "news",
+   "title": "微軟修補Windows漏洞iis2bleed，研究人員警告恐導致遠端程式碼執行，嚴重程度遭低估",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181207",
+   "pts": [
+    "微軟本週發布12月例行安全性更新，當中揭露與修補的幾個新漏洞，遭到攻擊者利用的風險在24小時內迅速升溫，首當其衝的是別名為NemesIIS的CVE-2026-142748，另一個則是別名為iis2bleed的"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:743db16e022b",
+   "kind": "news",
+   "title": "HashiCorp資安事件延燒至雲端，HCP Terraform遭未經授權存取並暫停服務",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181201",
+   "pts": [
+    "HashiCorp資安事件出現新進展，繼日前因持續整合（CI）系統出現惡意活動而限制新版軟體發布後，該公司於12月9日更新安全公告，確認旗下雲端基礎設施管理服務HCP Terraform遭未經授權存取，並已暫停服務。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:3c80b69aa9a2",
+   "kind": "news",
+   "title": "FBI示警NemesIIS漏洞遭迅速利用，建議無法即時修補的IIS伺服器暫時下線",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181203",
+   "pts": [
+    "美國聯邦調查局（FBI）網路部門主管Brett Leatherman於12月9日示警，駭客已迅速利用ASP.NET"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d572f7f74da8",
+   "kind": "news",
+   "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181200",
+   "pts": [
+    "針對正在全球範圍遭到大規模利用的微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），資安公司Huntress於12月9日陸續公布最新觀察結果，截至12月10日2時30分UTC，已觀察到2,261臺主機、2,064個組織受到攻擊活動影響，相較於該公司稍早於12月9日21時UT"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:407e2470670f",
+   "kind": "news",
+   "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181199",
+   "pts": [
+    "總部位於日本大阪的生活雜貨品牌3COINS營運商PAL公司12月8日公告，旗下電商平臺PAL CLOSET遭駭，約有960萬筆會員資料外洩。 PAL於12月2日首次公告，該公司前一天發現PAL CLOSET遭第三方未經授權存取，隨即將網站關閉，並展開調查。在最新公告中，業者公布，儲存於伺服器的會員資"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:31ee1972a033",
+   "kind": "news",
+   "title": "CrowdStrike示警NemesIIS漏洞利用肆虐全球，駭客藉此竊取ASP.NET機器金鑰",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181195",
+   "pts": [
+    "資安廠商CrowdStrike於12月9日示警，駭客正利用微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），在全球多個產業及地區發動大規模機會式攻擊。該公司威脅獵捕團隊與事件應變服務當天已處理多起入侵事件，距離微軟公開漏洞及修補僅一天。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7525b1eddb89",
+   "kind": "news",
+   "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏洞威脅",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange",
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181192",
+   "pts": [
+    "近期微軟揭露已被利用的零時差漏洞CVE-2026-145693，對Exchange Server帶來重大威脅，資安研究機構Censys於12月7日發布針對全球Exchange Server的掃描結果，發現網際網路上約有21.2萬個公開的Exchange Server網頁收信介面OWA（Outlook"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2cf0b047ce19",
+   "kind": "news",
+   "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181191",
+   "pts": [
+    "數位發展部資通安全署（資安署）於12月9日提出警告，微軟在12月8日公布及修補的IIS重大漏洞NemesIIS（CVE-2026-142748）相當危險，其利用門檻極低，且對外網站的暴露面廣泛，各政府機關、關鍵基礎設施，以及企業的IT人員應採取行動，立即盤點內外部IIS網站伺服器，依照微軟12月安全"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e2577f7d4325",
+   "kind": "news",
+   "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣也有559臺",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181190",
+   "pts": [
+    "針對微軟於12月6日揭露的Exchange Server零時差漏洞CVE-2026-145693，資安監測機構Shadowserver於"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:fec294589675",
+   "kind": "news",
+   "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181189",
+   "pts": [
+    "12月9日美國網路安全與基礎設施安全局（CISA）表示，已掌握6個新漏洞遭積極利用的證據，將其列入已知遭利用漏洞（KEV）名單，這些漏洞影響微軟IIS伺服器、思科郵件安全閘道Secure Email Gateway、WhatsApp、Linux核心，以及F5旗下的BIG-IP APM、AI Guar"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:174f4dea90cf",
+   "kind": "news",
+   "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181179",
+   "pts": [
+    "美國影像及工業製造業者柯達（Kodak）周二（12/8）宣布恢復微縮膠卷（Microfilm）生產，以因應日益嚴峻的網路攻擊威脅，以及市場對類比與數位混合儲存的需求，新一代微縮膠卷在符合典藏標準的沖洗及儲存條件下，保存期限可達500年，預計於2027年在全球上市。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7db38f858b4a",
+   "kind": "news",
+   "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181175",
+   "pts": [
+    "12月8日資安公司Searchlight Cyber發布部落格文章指出，他們借助OpenAI的Daybreak模型分析微軟IIS伺服器，找到遠端程式碼執行（RCE）漏洞NemesIIS，此弱點同時影響IIS與ASP.NET Framework，CVSS嚴重程度評為9.8分，屬重大等級。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8d6696d04239",
+   "kind": "news",
+   "title": "SANS示警工控環境防禦AI攻擊仍有缺口，近六成受訪者觀測到企圖規避偵測的自適應惡意程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181137",
+   "pts": [
+    "資安研究與教育機構SANS Institute公布針對工控專業人員進行的營運技術（OT）與工業控制系統（ICS）AI資安威脅調查。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:397cc68decfb",
+   "kind": "news",
+   "title": "Method Security獲1.4億美元B輪融資，加速自主化AI資安平臺開發與部署",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181112",
+   "pts": [
+    "美國AI資安新創業者Method Security於12月3日宣布完成1.4億美元B輪融資，公司估值達14億美元。該公司將運用這筆資金持續開發AI資安平臺，鎖定大型企業、政府及關鍵基礎設施的資安防護需求。 Method Security成立於2023年，創辦團隊曾在資料分析及軟體平臺業者Palant"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-138613",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-138613",
+   "sub": "CVE-2026-138613 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-138613"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-10T01:17:36+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138613",
+   "pts": [
+    "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by suppl"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-0342",
+   "kind": "cve",
+   "title": "Palo Alto 漏洞 CVE-2026-0342",
+   "sub": "CVE-2026-0342 · CVSS 8.3",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Palo Alto"
+   ],
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "cvss": 8.3,
+   "published": "2026-12-09T23:17:06+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "pts": [
+    "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated use"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Fortinet:2026-12-10",
+   "kind": "group",
+   "title": "Fortinet 多個高風險漏洞",
+   "sub": "8 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-142383",
+    "CVE-2026-142386",
+    "CVE-2026-142388",
+    "CVE-2026-147577",
+    "CVE-2026-149135",
+    "CVE-2026-149136",
+    "CVE-2026-149137",
+    "CVE-2026-149138"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-09T22:17:45+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "pts": [
+    "同日公布 8 個漏洞，最高 CVSS 9.8。",
+    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-109113",
+   "kind": "cve",
+   "title": "GitLab 漏洞 CVE-2026-109113",
+   "sub": "CVE-2026-109113 · CVSS 8.5",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-109113"
+   ],
+   "cvss": 8.5,
+   "published": "2026-12-09T22:17:42+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
+   "pts": [
+    "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 "
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-96632",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-96632",
+   "sub": "CVE-2026-96632 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-96632"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-09T21:41:55+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96632",
+   "pts": [
+    "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Conne"
+   ],
+   "fix": "升級至 5.5.1 以上（依原文擷取）",
+   "ai": false
+  },
   {
    "id": "tw:6405313f72c0",
    "kind": "news",
@@ -502,6 +969,38 @@
    "ai": false
   },
   {
+   "id": "grp:AI 平台:2026-12-10",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "7 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-133994",
+    "CVE-2026-133995",
+    "CVE-2026-149027",
+    "CVE-2026-149091",
+    "CVE-2026-149106",
+    "CVE-2026-149140",
+    "CVE-2026-42330"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-09T20:24:53+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133994",
+   "pts": [
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrar"
+   ],
+   "fix": "升級至 4.18.0 以上（依原文擷取）",
+   "ai": false
+  },
+  {
    "id": "grp:nginx:2026-12-09",
    "kind": "group",
    "title": "nginx 多個高風險漏洞",
@@ -525,6 +1024,32 @@
    "pts": [
     "同日公布 3 個漏洞，最高 CVSS 8.7。",
     "Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespa"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-148093",
+   "kind": "cve",
+   "title": "Windows 漏洞 CVE-2026-148093",
+   "sub": "CVE-2026-148093 · CVSS 9.6",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-148093"
+   ],
+   "cvss": 9.6,
+   "published": "2026-12-09T07:23:34+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148093",
+   "pts": [
+    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
    "ai": false
@@ -2657,11 +3182,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "影響 1735d29efa5896352c357bdbf3ba54f471d5a0ef 前 HHVM，**可致釋放後使用與越界寫入**。",
-    "共 2 個 CVE，CVSS 9.8，尚未遭利用；對攻擊者可控資料執行 unserialize 或緩衝區大小超過上限時觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:00b69f2388b7",

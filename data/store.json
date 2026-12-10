@@ -9,12 +9,16 @@
   "date": "2026-12-10",
   "items": [
    {
+    "title": "ASP.NET：Microsoft .NET Framework Code In",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "Exchange XSS 漏洞",
     "desc": "依原廠公告套用緩解措施並遵循 CISA BOD 26-04 指引與鑑識分流要求，無緩解措施時停用該產品。"
    },
    {
-    "title": "ASP.NET：Microsoft .NET Framework Code In",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "Windows Server：Windows 漏洞 CVE-2026-14809",
+    "desc": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed"
    },
    {
     "title": "SQL Server：微軟發布12月例行更新，揭露1,329個漏洞，包括4個零時",
@@ -27,15 +31,628 @@
    {
     "title": "Windows Server：Veeam修補備份軟體24個漏洞，包括可能讓遠端攻",
     "desc": "Veeam於12月3日修補旗下備份軟體Veeam Backup & Replication一共24個漏洞，包括7個重大漏洞，其中最嚴重的是CVE-2026-108144，CVSS評"
-   },
-   {
-    "title": "SonicWall 多個高風險漏洞",
-    "desc": "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE d"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:530776cfffd5",
+   "kind": "news",
+   "title": "微軟修補Windows漏洞iis2bleed，研究人員警告恐導致遠端程式碼執行，嚴重程度遭低估",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181207",
+   "pts": [
+    "微軟本週發布12月例行安全性更新，當中揭露與修補的幾個新漏洞，遭到攻擊者利用的風險在24小時內迅速升溫，首當其衝的是別名為NemesIIS的CVE-2026-142748，另一個則是別名為iis2bleed的"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "微軟修補Windows漏洞iis2bleed，研究人員警告恐導致遠端程式碼執行，嚴重程度遭低估",
+    "desc": "微軟本週發布12月例行安全性更新，當中揭露與修補的幾個新漏洞，遭到攻擊者利用的風險在24小時內迅速升溫，首當其衝的是別名為NemesIIS的CVE-2026-142748，另一個則是別名為iis2bleed的",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:743db16e022b",
+   "kind": "news",
+   "title": "HashiCorp資安事件延燒至雲端，HCP Terraform遭未經授權存取並暫停服務",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181201",
+   "pts": [
+    "HashiCorp資安事件出現新進展，繼日前因持續整合（CI）系統出現惡意活動而限制新版軟體發布後，該公司於12月9日更新安全公告，確認旗下雲端基礎設施管理服務HCP Terraform遭未經授權存取，並已暫停服務。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "HashiCorp資安事件延燒至雲端，HCP Terraform遭未經授權存取並暫停服務",
+    "desc": "HashiCorp資安事件出現新進展，繼日前因持續整合（CI）系統出現惡意活動而限制新版軟體發布後，該公司於12月9日更新安全公告，確認旗下雲端基礎設施管理服務HCP Terraform遭未經授權存取，並已暫停服務。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:3c80b69aa9a2",
+   "kind": "news",
+   "title": "FBI示警NemesIIS漏洞遭迅速利用，建議無法即時修補的IIS伺服器暫時下線",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181203",
+   "pts": [
+    "美國聯邦調查局（FBI）網路部門主管Brett Leatherman於12月9日示警，駭客已迅速利用ASP.NET"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "FBI示警NemesIIS漏洞遭迅速利用，建議無法即時修補的IIS伺服器暫時下線",
+    "desc": "美國聯邦調查局（FBI）網路部門主管Brett Leatherman於12月9日示警，駭客已迅速利用ASP.NET",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d572f7f74da8",
+   "kind": "news",
+   "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181200",
+   "pts": [
+    "針對正在全球範圍遭到大規模利用的微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），資安公司Huntress於12月9日陸續公布最新觀察結果，截至12月10日2時30分UTC，已觀察到2,261臺主機、2,064個組織受到攻擊活動影響，相較於該公司稍早於12月9日21時UT"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "NemesIIS漏洞攻擊活動迅速擴大，已波及逾2,200臺主機，超過2,000個組織受影響",
+    "desc": "針對正在全球範圍遭到大規模利用的微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），資安公司Huntress於12月9日陸續公布最新觀察結果，截至12月10日2時30分UTC，已觀察到2,261臺主機、2,064個組織受到攻擊活動影響，相較於該公司稍早於12月9日21時UTC的統計數據，當時為1,579臺伺服器、約1,437個組織受",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:407e2470670f",
+   "kind": "news",
+   "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181199",
+   "pts": [
+    "總部位於日本大阪的生活雜貨品牌3COINS營運商PAL公司12月8日公告，旗下電商平臺PAL CLOSET遭駭，約有960萬筆會員資料外洩。 PAL於12月2日首次公告，該公司前一天發現PAL CLOSET遭第三方未經授權存取，隨即將網站關閉，並展開調查。在最新公告中，業者公布，儲存於伺服器的會員資"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "3COINS營運商PAL電商平臺PAL CLOSET遭駭，外洩約960萬筆會員資料",
+    "desc": "總部位於日本大阪的生活雜貨品牌3COINS營運商PAL公司12月8日公告，旗下電商平臺PAL CLOSET遭駭，約有960萬筆會員資料外洩。 PAL於12月2日首次公告，該公司前一天發現PAL CLOSET遭第三方未經授權存取，隨即將網站關閉，並展開調查。在最新公告中，業者公布，儲存於伺服器的會員資料約有960萬筆外洩，其中包含約408萬筆網站訂單資料。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:31ee1972a033",
+   "kind": "news",
+   "title": "CrowdStrike示警NemesIIS漏洞利用肆虐全球，駭客藉此竊取ASP.NET機器金鑰",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181195",
+   "pts": [
+    "資安廠商CrowdStrike於12月9日示警，駭客正利用微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），在全球多個產業及地區發動大規模機會式攻擊。該公司威脅獵捕團隊與事件應變服務當天已處理多起入侵事件，距離微軟公開漏洞及修補僅一天。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "CrowdStrike示警NemesIIS漏洞利用肆虐全球，駭客藉此竊取ASP.NET機器金鑰",
+    "desc": "資安廠商CrowdStrike於12月9日示警，駭客正利用微軟ASP.NET重大漏洞NemesIIS（CVE-2026-142748），在全球多個產業及地區發動大規模機會式攻擊。該公司威脅獵捕團隊與事件應變服務當天已處理多起入侵事件，距離微軟公開漏洞及修補僅一天。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7525b1eddb89",
+   "kind": "news",
+   "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏洞威脅",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange",
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181192",
+   "pts": [
+    "近期微軟揭露已被利用的零時差漏洞CVE-2026-145693，對Exchange Server帶來重大威脅，資安研究機構Censys於12月7日發布針對全球Exchange Server的掃描結果，發現網際網路上約有21.2萬個公開的Exchange Server網頁收信介面OWA（Outlook"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏洞威脅",
+    "desc": "近期微軟揭露已被利用的零時差漏洞CVE-2026-145693，對Exchange Server帶來重大威脅，資安研究機構Censys於12月7日發布針對全球Exchange Server的掃描結果，發現網際網路上約有21.2萬個公開的Exchange Server網頁收信介面OWA（Outlook Web Access），其中約19.3萬個可辨識出Exchange Server版本資訊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:2cf0b047ce19",
+   "kind": "news",
+   "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181191",
+   "pts": [
+    "數位發展部資通安全署（資安署）於12月9日提出警告，微軟在12月8日公布及修補的IIS重大漏洞NemesIIS（CVE-2026-142748）相當危險，其利用門檻極低，且對外網站的暴露面廣泛，各政府機關、關鍵基礎設施，以及企業的IT人員應採取行動，立即盤點內外部IIS網站伺服器，依照微軟12月安全"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
+    "desc": "數位發展部資通安全署（資安署）於12月9日提出警告，微軟在12月8日公布及修補的IIS重大漏洞NemesIIS（CVE-2026-142748）相當危險，其利用門檻極低，且對外網站的暴露面廣泛，各政府機關、關鍵基礎設施，以及企業的IT人員應採取行動，立即盤點內外部IIS網站伺服器，依照微軟12月安全更新清單資料，針對作業系統及.NET Framework（ASP.NET）安裝對應修補程式，並重新啟",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e2577f7d4325",
+   "kind": "news",
+   "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣也有559臺",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181190",
+   "pts": [
+    "針對微軟於12月6日揭露的Exchange Server零時差漏洞CVE-2026-145693，資安監測機構Shadowserver於"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣也有559臺",
+    "desc": "針對微軟於12月6日揭露的Exchange Server零時差漏洞CVE-2026-145693，資安監測機構Shadowserver於",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fec294589675",
+   "kind": "news",
+   "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181189",
+   "pts": [
+    "12月9日美國網路安全與基礎設施安全局（CISA）表示，已掌握6個新漏洞遭積極利用的證據，將其列入已知遭利用漏洞（KEV）名單，這些漏洞影響微軟IIS伺服器、思科郵件安全閘道Secure Email Gateway、WhatsApp、Linux核心，以及F5旗下的BIG-IP APM、AI Guar"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國CISA警告NemesIIS等6個漏洞遭到積極利用",
+    "desc": "12月9日美國網路安全與基礎設施安全局（CISA）表示，已掌握6個新漏洞遭積極利用的證據，將其列入已知遭利用漏洞（KEV）名單，這些漏洞影響微軟IIS伺服器、思科郵件安全閘道Secure Email Gateway、WhatsApp、Linux核心，以及F5旗下的BIG-IP APM、AI Guardrails與AI Red Team，涵蓋遠端程式碼執行、程式碼注入及伺服器端請求偽造（SSRF）等漏洞類型，CISA要求",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:174f4dea90cf",
+   "kind": "news",
+   "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181179",
+   "pts": [
+    "美國影像及工業製造業者柯達（Kodak）周二（12/8）宣布恢復微縮膠卷（Microfilm）生產，以因應日益嚴峻的網路攻擊威脅，以及市場對類比與數位混合儲存的需求，新一代微縮膠卷在符合典藏標準的沖洗及儲存條件下，保存期限可達500年，預計於2027年在全球上市。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "網路攻擊威脅帶動類比儲存復興，柯達恢復微縮膠卷生產",
+    "desc": "美國影像及工業製造業者柯達（Kodak）周二（12/8）宣布恢復微縮膠卷（Microfilm）生產，以因應日益嚴峻的網路攻擊威脅，以及市場對類比與數位混合儲存的需求，新一代微縮膠卷在符合典藏標準的沖洗及儲存條件下，保存期限可達500年，預計於2027年在全球上市。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7db38f858b4a",
+   "kind": "news",
+   "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181175",
+   "pts": [
+    "12月8日資安公司Searchlight Cyber發布部落格文章指出，他們借助OpenAI的Daybreak模型分析微軟IIS伺服器，找到遠端程式碼執行（RCE）漏洞NemesIIS，此弱點同時影響IIS與ASP.NET Framework，CVSS嚴重程度評為9.8分，屬重大等級。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+    "desc": "12月8日資安公司Searchlight Cyber發布部落格文章指出，他們借助OpenAI的Daybreak模型分析微軟IIS伺服器，找到遠端程式碼執行（RCE）漏洞NemesIIS，此弱點同時影響IIS與ASP.NET Framework，CVSS嚴重程度評為9.8分，屬重大等級。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:8d6696d04239",
+   "kind": "news",
+   "title": "SANS示警工控環境防禦AI攻擊仍有缺口，近六成受訪者觀測到企圖規避偵測的自適應惡意程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181137",
+   "pts": [
+    "資安研究與教育機構SANS Institute公布針對工控專業人員進行的營運技術（OT）與工業控制系統（ICS）AI資安威脅調查。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "SANS示警工控環境防禦AI攻擊仍有缺口，近六成受訪者觀測到企圖規避偵測的自適應惡意程式",
+    "desc": "資安研究與教育機構SANS Institute公布針對工控專業人員進行的營運技術（OT）與工業控制系統（ICS）AI資安威脅調查。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:397cc68decfb",
+   "kind": "news",
+   "title": "Method Security獲1.4億美元B輪融資，加速自主化AI資安平臺開發與部署",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-10T09:46:13+00:00",
+   "first_seen": "2026-12-10T09:46:13+00:00",
+   "updated": "2026-12-10T09:46:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181112",
+   "pts": [
+    "美國AI資安新創業者Method Security於12月3日宣布完成1.4億美元B輪融資，公司估值達14億美元。該公司將運用這筆資金持續開發AI資安平臺，鎖定大型企業、政府及關鍵基礎設施的資安防護需求。 Method Security成立於2023年，創辦團隊曾在資料分析及軟體平臺業者Palant"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Method Security獲1.4億美元B輪融資，加速自主化AI資安平臺開發與部署",
+    "desc": "美國AI資安新創業者Method Security於12月3日宣布完成1.4億美元B輪融資，公司估值達14億美元。該公司將運用這筆資金持續開發AI資安平臺，鎖定大型企業、政府及關鍵基礎設施的資安防護需求。 Method Security成立於2023年，創辦團隊曾在資料分析及軟體平臺業者Palantir主導資安相關業務，具有政府資安作業及軟體開發與部署經驗。該公司認為，隨著AI降低執行複雜網路攻擊的技術門檻，企業及政府機關面臨的挑戰，是如何運用AI技術強化防禦能力，同時確保重要系統及服務不因資安作業而中斷。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-138613",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-138613",
+   "sub": "CVE-2026-138613 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-138613"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-10T01:17:36+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138613",
+   "pts": [
+    "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by suppl"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by supplying a caller-controlled privilege parameter allowing an attacker to retrieve OAuth client details leading to account takeover.",
+    "refs": [
+     "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-7vcx-jvpj-hh99",
+     "https://openequella.github.io/guides/"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-0342",
+   "kind": "cve",
+   "title": "Palo Alto 漏洞 CVE-2026-0342",
+   "sub": "CVE-2026-0342 · CVSS 8.3",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Palo Alto"
+   ],
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "cvss": 8.3,
+   "published": "2026-12-09T23:17:06+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "pts": [
+    "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated use"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
+    "refs": [
+     "https://security.paloaltonetworks.com/CVE-2026-0342"
+    ]
+   }
+  },
+  {
+   "id": "grp:Fortinet:2026-12-10",
+   "kind": "group",
+   "title": "Fortinet 多個高風險漏洞",
+   "sub": "8 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Fortinet"
+   ],
+   "cves": [
+    "CVE-2026-142383",
+    "CVE-2026-142386",
+    "CVE-2026-142388",
+    "CVE-2026-147577",
+    "CVE-2026-149135",
+    "CVE-2026-149136",
+    "CVE-2026-149137",
+    "CVE-2026-149138"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-09T22:17:45+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "pts": [
+    "同日公布 8 個漏洞，最高 CVSS 9.8。",
+    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through 7.6.7, FortiManager Cloud 7.4.1 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow an unauthenticated attacker to execute unauthorized code or commands via specially crafted packets",
+     "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.",
+     "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+     "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests.",
+     "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+     "A incorrect comparison vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.3, FortiAnalyzer 7.6.4 through 7.6.9, FortiAnalyzer 7.4.7 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.2, FortiAnalyzer Cloud 7.6.4 through 7.6.8, FortiAnalyzer Cloud 7.4.7 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.3, FortiManager 7.6.4 through 7.6.9, FortiManager 7.4.7 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.0 through 8.0.2, FortiManager Cloud 7.6.4 through 7.6.8, FortiManager Cloud 7.4.7 through 7.4.11, FortiManager Cloud 7.2.1 through 7.2.12 may allow  an unauthenticated remote attacker to perform a denial of service attack via http requests."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-109113",
+   "kind": "cve",
+   "title": "GitLab 漏洞 CVE-2026-109113",
+   "sub": "CVE-2026-109113 · CVSS 8.5",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-109113"
+   ],
+   "cvss": 8.5,
+   "published": "2026-12-09T22:17:42+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
+   "pts": [
+    "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.",
+    "refs": [
+     "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/",
+     "https://gitlab.com/gitlab-org/gitlab/-/work_items/633359",
+     "https://hackerone.com/reports/4105200"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-96632",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-96632",
+   "sub": "CVE-2026-96632 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-96632"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-09T21:41:55+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96632",
+   "pts": [
+    "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Conne"
+   ],
+   "fix": "升級至 5.5.1 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Connection::get()->getVersion() into a nonce-bearing script element passed through script() and used by initSyntaxHighlighting() without JavaScript escaping. A reachable rogue MySQL server can return a crafted version string that exits the string context and executes script in the AdminNeo origin, and login CSRF can force a victim browser to establish the connection without prior AdminNeo authentication. The valid CSP nonce on the generated script means the Content Security Policy does not block the injected code. This issue is fixed in version 5.5.1.",
+    "refs": [
+     "https://github.com/adminneo-org/adminneo/commit/2c86406808bc2517efb35f5595b3a05761c2eacd",
+     "https://github.com/adminneo-org/adminneo/releases/tag/v5.5.1",
+     "https://github.com/adminneo-org/adminneo/security/advisories/GHSA-rx7m-wxwq-vxr9",
+     "https://github.com/vrana/adminer/security/advisories/GHSA-h6jr-7pr6-grgj"
+    ]
+   }
+  },
   {
    "id": "tw:6405313f72c0",
    "kind": "news",
@@ -221,6 +838,51 @@
    }
   },
   {
+   "id": "grp:AI 平台:2026-12-10",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "7 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-133994",
+    "CVE-2026-133995",
+    "CVE-2026-149027",
+    "CVE-2026-149091",
+    "CVE-2026-149106",
+    "CVE-2026-149140",
+    "CVE-2026-42330"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-09T20:24:53+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133994",
+   "pts": [
+    "同日公布 7 個漏洞，最高 CVSS 9.8。",
+    "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrar"
+   ],
+   "fix": "升級至 4.18.0 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31292.",
+     "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account. Was ZDI-CAN-31436.",
+     "Cursor through 3.9.8 contains a user interface misrepresentation vulnerability in the mcp/install deeplink handler that allows attackers to conceal malicious commands by padding arguments with tab characters. Attackers can nest a double-URL-encoded install link inside a pr-review deeplink with a spoofed server name, executing unsandboxed commands with user privileges once the dialog is confirmed.",
+     "Witsy through 3.5.2 contains a remote code execution vulnerability that allows attackers controlling model output to reach the preload API from rendered HTML artifacts. Attackers can use a malicious provider or indirect prompt injection to emit artifact HTML whose same-origin iframe script calls window.top api functions like interpreter.python, file.write, and mcp.editServer to execute code and read or write files.",
+     "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by submitting token IDs outside the model vocabulary. Attackers can send an input_ids value of vocab_size or greater to POST /generate or /v1/completions, triggering a CUDA device-side assert that terminates the server and aborts in-flight requests.",
+     "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside the sandbox container, allowing them to read or modify any file in the container, alter startup scripts for persistence, or terminate sandbox processes. This issue is fixed in version 4.18.0.",
+     "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item scoring is enabled. Attackers can send a single prefill-only logprob request to POST /generate or /v1/score with empty or out-of-range delimiter positions, triggering uncaught exceptions that terminate the scheduler and server process tree."
+    ]
+   }
+  },
+  {
    "id": "grp:nginx:2026-12-09",
    "kind": "group",
    "title": "nginx 多個高風險漏洞",
@@ -239,7 +901,7 @@
    "cvss": 8.7,
    "published": "2026-12-09T15:56:10+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-09T21:07:39+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557",
    "pts": [
@@ -253,7 +915,45 @@
     "descs": [
      "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.\n\n\n\n\n\nImpact:\nAn authenticated attacker may retrieve another Gateway’s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. \n\nThe outage affects the managed NGINX data plane, not the NGF controller itself. \n\nThis is a control plane issue.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.\n\nImpact\nAn authenticated attacker may execute code with the privileges of the NGINX proxy process on the shared Gateway's data plane. This may allow the attacker to modify the proxy's configuration and read other tenants' TLS private keys available to the proxy, including keys from Kubernetes Secrets the attacker cannot read through the Kubernetes API. The attacker may also be able to disrupt traffic.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "Description\nNGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.\n\nImpact:\nAn authenticated attacker may run a workload under the control plane’s ServiceAccount. On a default installation, this may allow the attacker to read Secrets across the cluster and modify workloads, potentially disrupting services. The deployment workload created by the attacker may remain after the Gateway and NginxProxy configuration are deleted. This is a control plane issue.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.\n\n\n\n\n\nImpact:\nAn authenticated attacker may retrieve another Gateway’s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. \n\nThe outage affects the managed NGINX data plane, not the NGF controller itself. \n\nThis is a control plane issue.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.\n\nImpact\nAn authenticated attacker may execute code with the privileges of the NGINX proxy process on the shared Gateway's data plane. This may allow the attacker to modify the proxy's configuration and read other tenants' TLS private keys available to the proxy, including keys from Kubernetes Secrets the attacker cannot read through the Kubernetes API. The attacker may also be able to disrupt traffic.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
      "Description\nNGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.\n\nImpact:\nAn authenticated attacker may run a workload under the control plane’s ServiceAccount. On a default installation, this may allow the attacker to read Secrets across the cluster and modify workloads, potentially disrupting services. The deployment workload created by the attacker may remain after the Gateway and NginxProxy configuration are deleted. This is a control plane issue.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-148093",
+   "kind": "cve",
+   "title": "Windows 漏洞 CVE-2026-148093",
+   "sub": "CVE-2026-148093 · CVSS 9.6",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-148093"
+   ],
+   "cvss": 9.6,
+   "published": "2026-12-09T07:23:34+00:00",
+   "first_seen": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148093",
+   "pts": [
+    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "refs": [
+     "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+     "https://issues.chromium.org/issues/577371959"
     ]
    }
   },
@@ -580,7 +1280,7 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-09T21:07:39+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
@@ -864,7 +1564,71 @@
      "Integer overflow in Partition in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
      "Privilege elevation in Chromoting in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
      "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
-     "Missing authorization in Core in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Missing authorization in Core in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Buffer overflow in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Images in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in WebView in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Cast in Google Chrome prior to 159.0.8154.58 allowed an adjacent attacker leveraging social engineering to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in USB in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Device in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Google Lens in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Views in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DNS in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ANGLE in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Chromoting in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Extensions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Proxy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Browser in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Mobile in Google Chrome on on iOS prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Payments in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in Notifications in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Permissions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Network in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Paint in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Animation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Skia in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PDFium in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Low)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAudio in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Blink in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Desktop in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in PDFium in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Medium)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Bindings in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Chromecast in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in WebRTC in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Extensions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in UI in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Proxy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via crafted network traffic. (Chromium security severity: High)",
+     "Use after free in WebGL in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebRTC in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Google Lens in Google Chrome prior to 159.0.8154.58 allowed a local attacker to execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: Medium)",
+     "Use after free in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ozone in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Compositing in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Google Lens in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Device in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Compositing in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Printing in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PictureInPicture in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)"
     ]
    }
   },
@@ -3258,18 +4022,20 @@
    "cvss": 9.8,
    "published": "2026-12-05T03:19:46+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-09T21:07:39+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "影響 1735d29efa5896352c357bdbf3ba54f471d5a0ef 前 HHVM，**可致釋放後使用與越界寫入**。",
-    "共 2 個 CVE，CVSS 9.8，尚未遭利用；對攻擊者可控資料執行 unserialize 或緩衝區大小超過上限時觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
+     "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, StringBuffer::appendCursor would silently cap the size of the string returned at StringData::MaxSize. Callers that pass the requested size to a library as available output space could then write past the end of the allocation.",
      "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
      "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, StringBuffer::appendCursor would silently cap the size of the string returned at StringData::MaxSize. Callers that pass the requested size to a library as available output space could then write past the end of the allocation."
     ]
@@ -11521,7 +12287,7 @@
    "cvss": 9.9,
    "published": "2026-11-19T20:17:32+00:00",
    "first_seen": "2026-11-19T21:37:42+00:00",
-   "updated": "2026-12-09T21:07:39+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131199",
    "pts": [
@@ -11655,6 +12421,8 @@
      "In Splunk Enterprise Security versions below 8.7.0, a user that holds a role with the mc_investigation_read capability could inject arbitrary Search Processing Language (SPL) into Mission Control dashboard search requests. Mission Control could then run the injected SPL with elevated permissions. With this access, the user could cause Mission Control to read stored credentials and write data to indexes and lookups.\nThe vulnerability is possible because Mission Control does not validate reserved search filters before adding them to dashboard searches.\nFor more information see Overview of Mission Control in Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/user-guide/8.1/mission-control/overview-of-mission-control-in-splunk-enterprise-security) and Capability reference for Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/install/8.2/installation/capability-reference-for-splunk-enterprise-security) in the Splunk documentation.",
      "In Splunk Enterprise Security versions below 8.7.0, a user who holds the \"ess_analyst\" Splunk Enterprise Security role could create an attacker-controlled saved search. Threat intelligence lookup generation could later run the saved search with elevated permissions, which could let the user who created the saved search run arbitrary Search Processing Language (SPL) commands with those permissions.\nThe vulnerability is possible because Splunk Enterprise Security does not restrict threat intelligence lookup generation to the intended saved searches.\nFor more information see Users and roles for Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/install/8.7/installation/users-and-roles-for-splunk-enterprise-security) and Turn on threat matching searches in Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.0/threat-intelligence/turn-on-threat-matching-searches-in-splunk-enterprise-security) in the Splunk documentation.",
      "In Splunk Enterprise Security versions below 8.7.0, a user that holds a role with the ueba_finding_exclusion_edit capability could create a finding exclusion rule that references an attacker-controlled lookup definition if the role also grants write access to globally shared lookup definitions, as the \"ess_analyst\" Splunk Enterprise Security role does. The User and Entity Behavior Analytics (UEBA) Content App could later include the lookup name in a search and run arbitrary Search Processing Language (SPL) commands with elevated permissions. With this access, the user who created the finding exclusion rule could expose stored credentials and other data outside the permissions assigned to the \"ess_analyst\" role.\nThe vulnerability is possible because UEBA finding exclusion processing does not safely quote lookup names before including them in SPL searches.\nFor more information see Finding exclusions in Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.3/user-and-entity-behavior-analytics/finding-exclusions-in-splunk-enterprise-security) and Roles and knowledge objects in UEBA for Splunk Enterprise Security (https://help.splunk.com/en/splunk-enterprise-security-8/administer/8.8/user-and-entity-behavior-analytics/ueba-content-app-for-on-premises/roles-and-knowledge-objects-in-ueba-for-splunk-enterprise-security) in the Splunk documentation.",
+     "In Splunk SOAR versions below 8.8.0, an authenticated user with edit permission for the container label on a pending approval could read an external-prompt capability through an Approval details Representational State Transfer (REST) API response and use it to view the prompt content, change the pending approval decision, and modify its action parameters.\nThe vulnerability is possible because an Approval details response exposes the external-prompt capability without checking approval ownership.\nFor more information see REST External Prompt (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.5.0/external-prompt-endpoints/rest-external-prompt) and Manage roles and permissions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.5.0/manage-your-splunk-soar-on-premises-users-and-accounts/manage-roles-and-permissions-in-splunk-soar-on-premises) in the Splunk documentation.",
+     "In Splunk SOAR versions below 8.8.0, a user that holds a role with the Assets edit or delete permission and access to one or more tenants could change or delete assets assigned to other tenants through the Representational State Transfer (REST) API. With this access, the user could redirect connector traffic and expose the credentials and operational data associated with an asset, or disrupt integrations and data ingestion for other tenants.\nThe vulnerability is possible because Splunk SOAR verifies the Assets edit or delete permission but does not verify that the user can access every tenant assigned to the target asset before Splunk SOAR changes or deletes the asset.\nFor more information see Manage roles and permissions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.8.0/manage-your-splunk-soar-on-premises-users-and-accounts/manage-roles-and-permissions-in-splunk-soar-on-premises), Configure multiple tenants on your Splunk SOAR (On-premises) instance (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.7.0/configure-product-settings-for-your-splunk-soar-on-premises-instance/configure-multiple-tenants-on-your-splunk-soar-on-premises-instance), Add and configure apps and assets to provide actions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.6.0/manage-your-splunk-soar-on-premises-apps-and-assets/add-and-configure-apps-and-assets-to-provide-actions-in-splunk-soar-on-premises), and Using the REST API reference for Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.5.0/using-the-splunk-soar-rest-api/using-the-rest-api-reference-for-splunk-soar-on-premises) in the Splunk documentation.",
      "In Splunk SOAR versions below 8.8.0, an authenticated user with edit permission for the container label on a pending approval could read an external-prompt capability through an Approval details Representational State Transfer (REST) API response and use it to view the prompt content, change the pending approval decision, and modify its action parameters.\nThe vulnerability is possible because an Approval details response exposes the external-prompt capability without checking approval ownership.\nFor more information see REST External Prompt (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.5.0/external-prompt-endpoints/rest-external-prompt) and Manage roles and permissions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.5.0/manage-your-splunk-soar-on-premises-users-and-accounts/manage-roles-and-permissions-in-splunk-soar-on-premises) in the Splunk documentation.",
      "In Splunk SOAR versions below 8.8.0, a user that holds a role with the Assets edit or delete permission and access to one or more tenants could change or delete assets assigned to other tenants through the Representational State Transfer (REST) API. With this access, the user could redirect connector traffic and expose the credentials and operational data associated with an asset, or disrupt integrations and data ingestion for other tenants.\nThe vulnerability is possible because Splunk SOAR verifies the Assets edit or delete permission but does not verify that the user can access every tenant assigned to the target asset before Splunk SOAR changes or deletes the asset.\nFor more information see Manage roles and permissions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.8.0/manage-your-splunk-soar-on-premises-users-and-accounts/manage-roles-and-permissions-in-splunk-soar-on-premises), Configure multiple tenants on your Splunk SOAR (On-premises) instance (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.7.0/configure-product-settings-for-your-splunk-soar-on-premises-instance/configure-multiple-tenants-on-your-splunk-soar-on-premises-instance), Add and configure apps and assets to provide actions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.6.0/manage-your-splunk-soar-on-premises-apps-and-assets/add-and-configure-apps-and-assets-to-provide-actions-in-splunk-soar-on-premises), and Using the REST API reference for Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.5.0/using-the-splunk-soar-rest-api/using-the-rest-api-reference-for-splunk-soar-on-premises) in the Splunk documentation."
     ]
@@ -15341,7 +16109,7 @@
    "cvss": 8.8,
    "published": "2026-11-17T05:18:29+00:00",
    "first_seen": "2026-11-17T14:32:21+00:00",
-   "updated": "2026-12-09T21:07:39+00:00",
+   "updated": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105739",
    "pts": [
@@ -15365,6 +16133,8 @@
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization.",
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user with an unconfirmed email address to be automatically granted Group Owner-level membership during a group import operation, due to insufficient email verification enforcement in the member identity mapping process.",
      "GitLab has remediated an issue in GitLab EE affecting all versions from 19.1 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to run code in protected pipelines through a scheduled pipeline execution policy after the policy had been unassigned due to incorrect authorization checks.",
+     "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces.",
+     "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization.",
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 17.6 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to read Kubernetes Secrets from other namespaces in clusters connected through the GitLab agent for Kubernetes due to incorrect authorization in workspaces.",
      "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 9.3 before 19.3.9, 19.4 before 19.4.8, and 19.5 before 19.5.6 that under certain conditions could have allowed an authenticated user to access protected CI/CD variables and resources due to a race condition in pipeline job authorization."
     ]
@@ -27578,89 +28348,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-128346": [],
-  "CVE-2026-129273": [],
-  "CVE-2026-130589": [],
-  "CVE-2026-82025": [],
-  "CVE-2026-105600": [],
-  "CVE-2026-21175": [],
-  "CVE-2026-21176": [],
-  "CVE-2026-129271": [
-   "Ivanti"
-  ],
-  "CVE-2026-129281": [],
-  "CVE-2026-101352": [],
-  "CVE-2026-101892": [],
-  "CVE-2026-104007": [],
-  "CVE-2026-104692": [],
-  "CVE-2026-104920": [],
-  "CVE-2026-100101": [],
-  "CVE-2026-109138": [],
-  "CVE-2026-129287": [],
-  "CVE-2026-130386": [],
-  "CVE-2026-126491": [],
-  "CVE-2026-128015": [],
-  "CVE-2026-21151": [],
-  "CVE-2026-125159": [],
-  "CVE-2026-125162": [],
-  "CVE-2026-129275": [],
-  "CVE-2026-121684": [],
-  "CVE-2026-130608": [],
-  "CVE-2026-114560": [],
-  "CVE-2026-121864": [],
-  "CVE-2026-119621": [],
-  "CVE-2026-126982": [],
-  "CVE-2026-130615": [
-   "AI 平台"
-  ],
-  "CVE-2026-118496": [],
-  "CVE-2026-118498": [],
-  "CVE-2026-101698": [
-   "Oracle"
-  ],
-  "CVE-2026-124737": [],
-  "CVE-2026-118497": [],
-  "CVE-2026-21153": [],
-  "CVE-2026-108169": [],
-  "CVE-2026-119643": [],
-  "CVE-2026-121865": [],
-  "CVE-2026-103420": [],
-  "CVE-2026-126479": [],
-  "CVE-2026-21609": [
-   "Atlassian"
-  ],
-  "CVE-2026-119622": [],
-  "CVE-2026-129283": [],
-  "CVE-2026-130588": [],
-  "CVE-2026-126463": [],
-  "CVE-2026-126471": [],
-  "CVE-2026-126483": [],
-  "CVE-2026-127075": [],
-  "CVE-2026-100397": [],
-  "CVE-2026-28273": [],
-  "CVE-2026-17336": [],
-  "CVE-2026-17342": [],
-  "CVE-2026-17354": [],
-  "CVE-2026-17359": [],
-  "CVE-2026-17392": [],
-  "CVE-2026-17399": [],
-  "CVE-2026-17402": [],
-  "CVE-2026-122055": [],
-  "CVE-2026-122142": [],
-  "CVE-2026-122147": [],
-  "CVE-2026-130801": [],
-  "CVE-2026-69157": [],
-  "CVE-2026-61675": [],
-  "CVE-2026-61676": [],
-  "CVE-2026-61677": [],
-  "CVE-2026-61680": [],
-  "CVE-2026-17313": [],
-  "CVE-2026-17340": [],
-  "CVE-2026-17408": [],
-  "CVE-2026-123374": [],
-  "CVE-2026-71395": [],
-  "CVE-2026-126722": [],
-  "CVE-2026-74911": [],
   "CVE-2026-129114": [],
   "CVE-2015-10149": [],
   "CVE-2026-17353": [],
@@ -31182,10 +31869,101 @@
   "CVE-2026-147087": [],
   "CVE-2026-147090": [],
   "CVE-2026-147092": [],
-  "CVE-2026-147094": []
+  "CVE-2026-147094": [],
+  "CVE-2026-48739": [],
+  "CVE-2026-59737": [],
+  "CVE-2026-77402": [],
+  "CVE-2026-133995": [
+   "AI 平台"
+  ],
+  "CVE-2026-116625": [],
+  "CVE-2026-130636": [],
+  "CVE-2026-129842": [],
+  "CVE-2026-95856": [],
+  "CVE-2026-148959": [],
+  "CVE-2026-136750": [],
+  "CVE-2026-137633": [],
+  "CVE-2026-137720": [],
+  "CVE-2026-141420": [],
+  "CVE-2026-145497": [],
+  "CVE-2026-145501": [],
+  "CVE-2026-145502": [],
+  "CVE-2026-94362": [],
+  "CVE-2026-94363": [],
+  "CVE-2026-149132": [],
+  "CVE-2026-149139": [],
+  "CVE-2026-148955": [],
+  "CVE-2026-94182": [],
+  "CVE-2026-122257": [],
+  "CVE-2026-142369": [],
+  "CVE-2026-149213": [],
+  "CVE-2026-85099": [],
+  "CVE-2026-133994": [
+   "AI 平台"
+  ],
+  "CVE-2026-142540": [],
+  "CVE-2026-131840": [],
+  "CVE-2026-95855": [],
+  "CVE-2026-95858": [],
+  "CVE-2026-6894": [],
+  "CVE-2026-95857": [],
+  "CVE-2026-137278": [],
+  "CVE-2026-146431": [],
+  "CVE-2026-147495": [],
+  "CVE-2026-147500": [],
+  "CVE-2026-148869": [],
+  "CVE-2026-148897": [],
+  "CVE-2026-148912": [],
+  "CVE-2026-148923": [],
+  "CVE-2026-148924": [],
+  "CVE-2026-148942": [],
+  "CVE-2026-148946": [],
+  "CVE-2026-149027": [
+   "AI 平台"
+  ],
+  "CVE-2026-149064": [],
+  "CVE-2026-149074": [],
+  "CVE-2026-149077": [],
+  "CVE-2026-149087": [],
+  "CVE-2026-149091": [
+   "AI 平台"
+  ],
+  "CVE-2026-149095": [],
+  "CVE-2026-149105": [],
+  "CVE-2026-149106": [
+   "AI 平台"
+  ],
+  "CVE-2026-21614": [],
+  "CVE-2026-33927": [],
+  "CVE-2026-33928": [],
+  "CVE-2026-35511": [],
+  "CVE-2026-42330": [
+   "AI 平台"
+  ],
+  "CVE-2026-63624": [],
+  "CVE-2026-74831": [],
+  "CVE-2026-77513": [],
+  "CVE-2026-81857": [],
+  "CVE-2026-82687": [],
+  "CVE-2026-82711": [],
+  "CVE-2026-84453": [],
+  "CVE-2026-85480": [],
+  "CVE-2026-87049": [],
+  "CVE-2026-122249": [],
+  "CVE-2026-122251": [],
+  "CVE-2026-149140": [
+   "AI 平台"
+  ],
+  "CVE-2026-138609": [],
+  "CVE-2026-138613": [
+   "Ivanti"
+  ],
+  "CVE-2026-147812": [],
+  "CVE-2026-149203": [],
+  "CVE-2026-149204": []
  },
- "nvd_last": "2026-12-09T21:02:01+00:00",
- "kev_last": "2026-12-09T21:02:01+00:00",
+ "nvd_last": "2026-12-10T09:40:32+00:00",
+ "kev_last": "2026-12-10T09:40:32+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
