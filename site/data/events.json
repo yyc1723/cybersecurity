@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T03:30:32+00:00",
+ "generated": "2026-12-11T20:55:23+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,10 +324,10 @@
   }
  ],
  "todo": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
    {
-    "title": "ASP.NET：Microsoft .NET Framework Code In",
+    "title": "IIS：Microsoft Windows Improper Resolutio",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
    {
@@ -335,20 +335,20 @@
     "desc": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed"
    },
    {
-    "title": "IIS：Microsoft Windows Improper Resolutio",
+    "title": "ASP.NET：Microsoft .NET Framework Code In",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
+    "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
+    "desc": "微軟於12月10日緊急發布IIS更新，修補重大等級的CVE-2026-105519， 由於該漏洞已遭用於實際攻擊，因此微軟決定提前發布修補程式。"
+   },
+   {
+    "title": "【資安日報】12月10日，IIS伺服器存在重大漏洞NemesIIS，Window",
+    "desc": "本日新聞焦點 ● IIS重大漏洞NemesIIS影響Windows Server 2012到2025所有版本 ● 全球逾3.4萬臺執行個體暴露於Exchange Server零時差"
    },
    {
     "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏",
     "desc": "近期微軟揭露已被利用的零時差漏洞CVE-2026-145693，對Exchange Server帶來重大威脅，資安研究機構Censys於12月7日發布針對全球Exchange Se"
-   },
-   {
-    "title": "資安署呼籲儘速修補IIS重大漏洞NemesIIS",
-    "desc": "數位發展部資通安全署（資安署）於12月9日提出警告，微軟在12月8日公布及修補的IIS重大漏洞NemesIIS（CVE-2026-142748）相當危險，其利用門檻極低，且對外網站"
-   },
-   {
-    "title": "全球逾3.4萬臺執行個體暴露於Exchange Server零時差漏洞威脅，臺灣",
-    "desc": "針對微軟於12月6日揭露的Exchange Server零時差漏洞CVE-2026-145693，資安監測機構Shadowserver於"
    }
   ],
   "ai": false
@@ -361,6 +361,289 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:769455b6bdef",
+   "kind": "news",
+   "title": "奧義智慧祭出兩大因應自主AI攻擊肆虐的方案，以地端AI在2天內產生鑑識報告，並以受控ARTEX AI預先找出破口",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181243",
+   "pts": [
+    "自主AI攻擊不僅加劇企業遭駭風險，也使國內外資安服務市場面臨事件應變（IR）人力吃緊、服務量能不足的窘境。奧義智慧於12月9日揭露近期開源自主AI滲透測試框架ARTEX遭駭客濫用的攻擊態勢之餘，也提出兩項因應方案，一是提供AI快速鑑識服務，加速企業遭駭後的事件調查；另一是運用特製且落地受控的ARTE"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d198f1d02757",
+   "kind": "news",
+   "title": "【資安週報】1207～1211，Chrome、Edge明年3月停止信任P-256 CA憑證，NemesIIS漏洞攻擊席捲全球",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181237",
+   "pts": [
+    "繼上週AI研究引發密碼學安全疑慮，如今已有專家研判，相關研究成果若涉及質數域上的橢圓曲線離散對數問題（ECDLP），P-256、比特幣採用的secp256k1，以及Curve25519相關的X25519、Ed25519都可能受到衝擊。受到這個因素的影響，Google與微軟率先宣布，Chrome及Ed"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e92e1f2b33c3",
+   "kind": "news",
+   "title": "康和證券遭未經授權存取，部分客戶反映收到詐騙郵件",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181246",
+   "pts": [
+    "證券公司康和綜合證券（6016）於12月10日，在股市公開資訊觀測站發布重大訊息，指出接獲部分客戶反映收到詐騙郵件，經分析後發現，該公司系統遭到未經授權存取。康和證券已啟動相關防禦措施，並向主管機關進行初步通報，同時展開資安鑑識，以釐清事件原因及影響範圍。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f6bcaf5550da",
+   "kind": "news",
+   "title": "睿禾金碳ERP系統遭攻擊，緊急隔離主機並暫停服務",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181245",
+   "pts": [
+    "12月10日再生能源整合廠商睿禾金碳（7944）於股市公開資訊觀測站發布重大訊息，表示他們接獲委外MDR廠商的通報，發現針對ERP相關應用系統的攻擊活動，睿禾金碳隨即啟動資安事件應變、防禦及復原機制，阻斷相關網路連線、隔離受影響主機，並暫停ERP相關系統服務，以防止攻擊活動進一步擴大。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1a3308a15d54",
+   "kind": "news",
+   "title": "好樂迪部分資訊系統遭駭客入侵，門市營運不受影響，初步未發現會員個資外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181244",
+   "pts": [
+    "連鎖KTV業者好樂迪（9943）於12月9日在股市公開資訊觀測站發布重大訊息，該公司資訊單位在例行性維護期間，偵測到部分內部資訊系統遭駭客入侵，隨即啟動資安防禦及緊急應變機制，阻斷受影響主機與內部、外部網路的連線，並進行系統隔離及全面掃描清查。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:eadd6bff6e24",
+   "kind": "news",
+   "title": "國科會遭駭後正重建資訊系統，吳誠文：資料未遭竊或遺失",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181236",
+   "pts": [
+    "國科會於11月28日偵測到對外服務應用系統遭駭客攻擊，主要影響專題研究計畫管理系統，雖然已於12月3日恢復學術研發服務網對外服務，但部分研究人員發現可以看到他人的資料，也有部分資料未能正常顯示。國科會主委吳誠文表示，國科會目前正在重建資訊系統，確認系統安全後，再逐步還原資料，並強調資料並未遭竊、外洩"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d2861934b4c6",
+   "kind": "news",
+   "title": "政府擴大資安情資通報，2027年起透過公協會通知企業，並導入AI健檢",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181241",
+   "pts": [
+    "政府發布重大資安警訊時，公務機關有既有通報管道，金融業則有產業資安情資分享機制，一般企業若未加入相關分享網路，通常只能自行查閱公開資訊。 為擴大資安情資的傳遞範圍，行政院副院長鄭麗君日前主持國家資通安全會報第2次委員會議，通過數位發展部提案，由各目的事業主管機關與數發部共同建立公協會聯絡清單。 自2"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b68bb2a638bf",
+   "kind": "news",
+   "title": "【資安日報】12月11日，中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大至近300個組織",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181240",
+   "pts": [
+    "資安新聞焦點 ● 中國駭客Vapor Panda濫用AI滲透測試框架ARTEX的攻擊規模擴大 ● 微軟緊急修補已遭利用的新IIS零時差漏洞 ● 衛福部揭醫療資安韌性轉型4大布局，目標是停機4週也能持續營運"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:6024c758a9a4",
+   "kind": "news",
+   "title": "中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大，近300個組織受害，其中包括臺灣半導體與航運公司",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181231",
+   "pts": [
+    "中國駭客組織Vapor Panda自10月下旬利用AI滲透測試工具ARTEX從事全球網路間諜活動，如今大幅擴張其攻擊範圍，涵蓋包含臺灣在內的近60個國家及地區，約有290個組織受害，揭露及持續追蹤這些駭客活動的資安公司CrowdStrike指出，此為目前規模最大的AI自主攻擊活動之一。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d2dbb10e9f30",
+   "kind": "news",
+   "title": "F5修補已遭利用的BIG-IP APM重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T21:01:03+00:00",
+   "first_seen": "2026-12-11T21:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181227",
+   "pts": [
+    "F5於12月9日揭露及修補BIG-IP Access Policy Manager（APM）重大漏洞CVE-2026-145717，並警告該漏洞已遭利用，呼籲用戶應套用更新或採取緩解措施，並根據入侵指標等相關資訊確認系統是否遭到攻擊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-150301",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-150301",
+   "sub": "CVE-2026-150301 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-150301"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-11T20:18:14+00:00",
+   "first_seen": "2026-12-11T21:01:01+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150301",
+   "pts": [
+    "Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter,"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "tw:0fb779476ab1",
+   "kind": "news",
+   "title": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "ASP.NET",
+    ".NET",
+    "Exchange",
+    "Office"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-11T04:57:00+00:00",
+   "first_seen": "2026-12-11T21:01:03+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11575-fc726-1.html",
+   "pts": [
+    "微軟於2026年12月8日例行安全性更新中，修補網站伺服器IIS相關之CVE-2026-142748（NemesIIS）及CVE-2026-145705（IIS2Bleed）漏洞，並於12月10日發布頻外（out-of-band）安全性更新，修補CVE-2026-105519漏洞。其中CVE-202"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:cbd08c9b288b",
    "kind": "news",
@@ -1580,7 +1863,7 @@
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
    "title": "Windows 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.6",
+   "sub": "3 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1589,6 +1872,7 @@
     "Chrome"
    ],
    "cves": [
+    "CVE-2026-147965",
     "CVE-2026-148077",
     "CVE-2026-148093"
    ],
@@ -1596,9 +1880,9 @@
    "published": "2026-12-09T07:23:31+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148077",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147965",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.6。",
+    "同日公布 3 個漏洞，最高 CVSS 9.6。",
     "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
