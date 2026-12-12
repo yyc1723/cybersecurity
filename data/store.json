@@ -13,12 +13,12 @@
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
    {
-    "title": "Windows Server：Windows 多個高風險漏洞",
-    "desc": "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed"
+    "title": "Windows Server：Chrome 越界寫入漏洞",
+    "desc": "共 3 個高風險 CVE（CVSS 9.6 分），目前尚無遭利用情事；遠端攻擊者可透過特製 HTML 網頁觸發漏洞。"
    },
    {
-    "title": "ASP.NET：Microsoft .NET Framework Code In",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "ASP.NET：.NET 程式碼注入漏洞",
+    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
    },
    {
     "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
@@ -36,6 +36,118 @@
   "ai": false
  },
  "events": [
+  {
+   "id": "CVE-2026-62261",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-62261",
+   "sub": "CVE-2026-62261 · CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-62261"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-11T23:17:53+00:00",
+   "first_seen": "2026-12-12T11:13:58+00:00",
+   "updated": "2026-12-12T11:13:58+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
+   "pts": [
+    "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-tim"
+   ],
+   "fix": "升級至 16.1.2 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply. CompilerConfiguration lacks a SecureASTCustomizer and does not reject these transformations. An authenticated user with script validation or creation rights in any realm, including a delegated realm administrator authorized through realm MODIFY delegation at /json/{realm}/scripts, can execute operating-system commands as the OpenAM JVM user and compromise the entire instance and every hosted realm or tenant. Validation alone triggers compilation, without persisting or executing the script through a scripting flow. The SecurityManager backstop is ineffective on modern JDKs and returns null on JDK 24 and later. This issue is fixed in version 16.1.2.",
+    "refs": [
+     "https://github.com/OpenIdentityPlatform/OpenAM/commit/57a39069631f4c79d7d21b86cf244fcfc650ba1a",
+     "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
+     "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-5hgj-6j53-p729"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-150442",
+   "kind": "cve",
+   "title": "tedious 阻斷服務漏洞",
+   "sub": "CVE-2026-150442 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server",
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-150442"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-11T21:20:42+00:00",
+   "first_seen": "2026-12-12T11:13:58+00:00",
+   "updated": "2026-12-12T11:13:58+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150442",
+   "pts": [
+    "影響 Node.js 套件 tedious 0.0.5 至 20.4.1 前版本，**惡意伺服器可致無窮迴圈與阻斷服務**。",
+    "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token. Attackers impersonating a SQL Server can send a packet size of 8 or less during login, so the loop in OutgoingMessageStream._write() never ends. This blocks the Node.js event loop or exhausts the heap, denying service to the client process.",
+    "refs": [
+     "https://github.com/tediousjs/tedious/blob/v20.4.0/src/outgoing-message-stream.ts#L29-L43",
+     "https://github.com/tediousjs/tedious/commit/4bbdac8934156cc974d7685609b499ef0e5676a5",
+     "https://github.com/tediousjs/tedious/releases/tag/v20.4.1",
+     "https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg",
+     "https://www.vulncheck.com/advisories/tedious-from-0.0.5-before-20.4.1-infinite-loop-via-envchange-packet-size"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-150357",
+   "kind": "cve",
+   "title": "53AIHub 權限提升漏洞",
+   "sub": "CVE-2026-150357 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150357"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-11T21:20:40+00:00",
+   "first_seen": "2026-12-12T11:13:58+00:00",
+   "updated": "2026-12-12T11:13:58+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150357",
+   "pts": [
+    "影響 53AIHub 0.5.5 及以下版本，缺乏授權驗證，**一般使用者可升為租戶管理員並竊取或竄改資料**。",
+    "CVSS 8.7，須已認證使用者呼叫 /api/users 端點觸發；目前未遭利用。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "53AIHub through 0.5.5 contains a missing authorization vulnerability that allows authenticated common users to call administrator-only tenant user-management endpoints under /api/users. Attackers can send PUT /api/users/batch/admin with their own user_id to become tenant administrator, read other users' AI conversations, or modify and delete tenant users.",
+    "refs": [
+     "https://github.com/53AI/53AIHub/blob/v0.5.5/api/controller/conversation.go#L359-L380",
+     "https://github.com/53AI/53AIHub/blob/v0.5.5/api/controller/user.go#L938-L1022",
+     "https://github.com/53AI/53AIHub/blob/v0.5.5/api/middleware/auth.go#L238-L242",
+     "https://github.com/53AI/53AIHub/blob/v0.5.5/api/router/api.go#L381-L397",
+     "https://github.com/53AI/53AIHub/issues/112"
+    ]
+   }
+  },
   {
    "id": "tw:769455b6bdef",
    "kind": "news",
@@ -340,7 +452,7 @@
   {
    "id": "CVE-2026-150301",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-150301",
+   "title": "Hono 原型污染漏洞",
    "sub": "CVE-2026-150301 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -358,11 +470,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150301",
    "pts": [
-    "Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter,"
+    "影響 Hono 3.11.7 起至 4.1.2 前等多個版本，TrieRouter 存在原型污染，**可致後續回應失敗**。",
+    "CVSS 8.2，無需認證即可經 HTTP/2 或中介軟體發動單一請求攻擊；目前未遭利用。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter, which looks up route handlers by HTTP method name on a plain object, allowing a __proto__ method to add an enumerable property to Object.prototype. Unauthenticated attackers can send a single request with __proto__ as the method over HTTP/2 on Node.js or through the Method Override Middleware to make later responses, including JSON responses, fail until the process restarts.",
     "refs": [
@@ -830,7 +943,7 @@
    "id": "grp:AI 平台:2026-12-11",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.9",
+   "sub": "3 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -838,17 +951,18 @@
     "AI 平台"
    ],
    "cves": [
+    "CVE-2026-149682",
     "CVE-2026-63631",
     "CVE-2026-96779"
    ],
    "cvss": 9.9,
    "published": "2026-12-10T19:21:56+00:00",
    "first_seen": "2026-12-11T03:36:13+00:00",
-   "updated": "2026-12-11T21:01:01+00:00",
+   "updated": "2026-12-12T11:13:58+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63631",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.9。",
+    "同日公布 3 個漏洞，最高 CVSS 9.9。",
     "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Pri"
    ],
    "fix": "原文：This issue is fixed in0.3.11.",
@@ -859,7 +973,8 @@
      "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
      "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in src/dashboard/routes/auth.ts with an HMAC key that falls back to a publicly known value when the DASHBOARD_PASSWORD environment variable is not set. Earlier source revisions used an empty key even when a password was configured through the web UI, and version 2.0.0 used a hardcoded fallback key when authentication was enabled without a stored password hash. A remote attacker who can reach the dashboard can forge a bearer or cookie token that authMiddleware accepts and access protected configuration, maintenance, restart, chat, trace, memory, and tool metadata routes. This issue is fixed in version 2.0.1.",
      "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
-     "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in src/dashboard/routes/auth.ts with an HMAC key that falls back to a publicly known value when the DASHBOARD_PASSWORD environment variable is not set. Earlier source revisions used an empty key even when a password was configured through the web UI, and version 2.0.0 used a hardcoded fallback key when authentication was enabled without a stored password hash. A remote attacker who can reach the dashboard can forge a bearer or cookie token that authMiddleware accepts and access protected configuration, maintenance, restart, chat, trace, memory, and tool metadata routes. This issue is fixed in version 2.0.1."
+     "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in src/dashboard/routes/auth.ts with an HMAC key that falls back to a publicly known value when the DASHBOARD_PASSWORD environment variable is not set. Earlier source revisions used an empty key even when a password was configured through the web UI, and version 2.0.0 used a hardcoded fallback key when authentication was enabled without a stored password hash. A remote attacker who can reach the dashboard can forge a bearer or cookie token that authMiddleware accepts and access protected configuration, maintenance, restart, chat, trace, memory, and tool metadata routes. This issue is fixed in version 2.0.1.",
+     "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request."
     ]
    }
   },
@@ -951,7 +1066,7 @@
   {
    "id": "CVE-2026-149505",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-149505",
+   "title": "SvelteKit 阻斷服務",
    "sub": "CVE-2026-149505 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -969,11 +1084,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149505",
    "pts": [
-    "SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to "
+    "影響 @sveltejs/adapter-node 6.0.0-next.12 至 6.0.6 前版本，**無效標頭異常可致伺服器終止**。",
+    "CVSS 8.7，遠端攻擊者請求含非 Latin-1 字元且無結尾斜線路徑即可觸發；目前未遭利用。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to crash the server by triggering an invalid Location header. Attackers can request a prerendered page path containing non-Latin-1 characters without its trailing slash, causing an uncaught Node.js exception that terminates the server process.",
     "refs": [
@@ -1535,7 +1651,7 @@
   {
    "id": "CVE-2026-138613",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-138613",
+   "title": "Ivanti 權限繞過漏洞",
    "sub": "CVE-2026-138613 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -1553,11 +1669,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138613",
    "pts": [
-    "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by suppl"
+    "影響 Ivanti openEQUELLA，REST API 授權不當，**可存取 OAuth 資訊並導致帳號遭接管**。",
+    "CVSS 8.7，須已認證使用者透過可控權限參數繞過存取控制；目前未遭利用。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level access controls by supplying a caller-controlled privilege parameter allowing an attacker to retrieve OAuth client details leading to account takeover.",
     "refs": [
@@ -1605,7 +1722,7 @@
   {
    "id": "CVE-2026-0342",
    "kind": "cve",
-   "title": "Palo Alto 漏洞 CVE-2026-0342",
+   "title": "PAN-OS 驗證機制漏洞",
    "sub": "CVE-2026-0342 · CVSS 8.3",
    "sev": "crit",
    "kev": true,
@@ -1623,12 +1740,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
    "pts": [
-    "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated use",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 PA-Series、VM-Series 及 Panorama 的 PAN-OS（不含 Cloud NGFW），可導致阻斷服務、重開機或未授權內部請求。",
+    "**此漏洞已遭實際利用**，未經身分驗證的攻擊者可透過特製 SAML 回應觸發（CVSS 8.3）。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品；可將管理介面及 User-ID Authentication Portal 限縮為僅限信任的內部 IP 存取。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
     "refs": [
@@ -1643,7 +1760,7 @@
   {
    "id": "grp:Fortinet:2026-12-10",
    "kind": "group",
-   "title": "Fortinet 多個高風險漏洞",
+   "title": "Fortinet 多項產品漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1669,12 +1786,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.8。",
-    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
+    "影響 FortiWeb、FortiAnalyzer、FortiManager 等產品，含路徑遍歷與命令注入等漏洞，可致驗證繞過或執行程式碼。",
+    "共 9 個 CVE，最高 **CVSS 9.8 分**，目前尚未傳出遭利用；部分漏洞無須身分驗證即可遠端發動攻擊，其餘需經身分驗證。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
@@ -1963,7 +2080,7 @@
   {
    "id": "grp:AI 平台:2026-12-10",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台多項高風險漏洞",
    "sub": "7 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1983,16 +2100,16 @@
    "cvss": 9.8,
    "published": "2026-12-09T20:24:53+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-11T21:01:01+00:00",
+   "updated": "2026-12-12T11:13:58+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133994",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 9.8。",
-    "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrar"
+    "影響 LM Studio、Cursor、Witsy、SGLang 及 FastGPT，**可致遠端執行程式碼、任意建立檔案或伺服器當機**。",
+    "共 7 個 CVE（最高 CVSS 9.8 分），目前尚無遭利用情事；部分無須驗證即可遠端觸發，其餘需經驗證、提示詞注入或介面誤導。"
    ],
-   "fix": "升級至 4.18.0 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31292.",
@@ -2007,7 +2124,8 @@
      "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside the sandbox container, allowing them to read or modify any file in the container, alter startup scripts for persistence, or terminate sandbox processes. This issue is fixed in version 4.18.0.",
      "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server by supplying unvalidated multi_item_delimiter_indices when multi-item scoring is enabled. Attackers can send a single prefill-only logprob request to POST /generate or /v1/score with empty or out-of-range delimiter positions, triggering uncaught exceptions that terminate the scheduler and server process tree.",
      "LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the context of the service account. Was ZDI-CAN-31292.",
-     "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account. Was ZDI-CAN-31436."
+     "LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability. This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.\n\nThe specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account. Was ZDI-CAN-31436.",
+     "Witsy through 3.5.2 contains a remote code execution vulnerability that allows attackers controlling model output to reach the preload API from rendered HTML artifacts. Attackers can use a malicious provider or indirect prompt injection to emit artifact HTML whose same-origin iframe script calls window.top api functions like interpreter.python, file.write, and mcp.editServer to execute code and read or write files."
     ]
    }
   },
@@ -2057,7 +2175,7 @@
   {
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
-   "title": "Windows 多個高風險漏洞",
+   "title": "Chrome 越界寫入漏洞",
    "sub": "3 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -2078,12 +2196,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147965",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.6。",
-    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
+    "影響 Windows 版 Google Chrome 159.0.8154.58 以前版本，ANGLE 與 Tint 越界寫入**可致沙盒外遠端執行程式碼**。",
+    "共 3 個高風險 CVE（CVSS 9.6 分），目前尚無遭利用情事；遠端攻擊者可透過特製 HTML 網頁觸發漏洞。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
@@ -2129,7 +2247,7 @@
   {
    "id": "grp:Chrome:2026-12-09",
    "kind": "group",
-   "title": "Chrome 多個高風險漏洞",
+   "title": "Chrome 多項高風險漏洞",
    "sub": "274 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -2420,12 +2538,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "同日公布 274 個漏洞，最高 CVSS 9.6。",
-    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
+    "影響 Google Chrome 158.0.8127.107 以前版本，因釋放後使用與越界寫入漏洞，**可致沙盒外遠端執行程式碼**。",
+    "共 10 個 CVE（最高 CVSS 9.6 分），目前尚無遭利用情事；可透過特製網頁、網路流量或擴充功能觸發，部分需社交工程。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
@@ -3196,7 +3314,7 @@
   {
    "id": "CVE-2026-52910",
    "kind": "cve",
-   "title": "Linux Kernel BPF Reuseport Race Conditio",
+   "title": "Linux 核心競爭條件漏洞",
    "sub": "CVE-2026-52910 · CVSS 7.8",
    "sev": "crit",
    "kev": true,
@@ -3214,12 +3332,12 @@
    "src": "CISA KEV",
    "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
    "pts": [
-    "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while ",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Linux Kernel BPF reuseport 機制，cBPF 分離時同步不當產生競爭條件，可致釋放後使用與記憶體損毀。",
+    "**此漏洞已遭實際利用**，具本機存取權限的攻擊者可藉此提升權限，進而取得 root 層級執行權限（CVSS 7.8）。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
     "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
@@ -3231,7 +3349,7 @@
   {
    "id": "CVE-2026-142748",
    "kind": "cve",
-   "title": "Microsoft .NET Framework Code Injection ",
+   "title": ".NET 程式碼注入漏洞",
    "sub": "CVE-2026-142748 · CVSS 9.8",
    "sev": "crit",
    "kev": true,
@@ -3250,12 +3368,12 @@
    "src": "CISA KEV",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
    "pts": [
-    "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated ",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Microsoft .NET Framework 的 ASP.NET 動態編譯管道，**可讓未經驗證的攻擊者遠端執行任意程式碼**。",
+    "CVSS 9.8 分，目前已遭實際利用，無勒索軟體利用紀錄；攻擊者透過特製 HTTP 請求路徑即可觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Microsoft .NET Framework Code Injection Vulnerability",
     "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
@@ -3267,7 +3385,7 @@
   {
    "id": "CVE-2026-131530",
    "kind": "cve",
-   "title": "Cisco Secure Email Gateway Improper Neut",
+   "title": "Cisco 郵件閘道執行漏洞",
    "sub": "CVE-2026-131530 · CVSS 6.5",
    "sev": "crit",
    "kev": true,
@@ -3285,12 +3403,12 @@
    "src": "CISA KEV",
    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
    "pts": [
-    "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulner",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Cisco Secure Email Gateway 的 AsyncOS 防垃圾郵件引擎，**可導致作業系統層級 root 權限指令執行**。",
+    "CVSS 6.5 分，目前已遭實際利用，無勒索軟體利用紀錄；未經驗證的遠端攻擊者可透過特製 SMTP 標頭郵件觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
     "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
@@ -3566,7 +3684,7 @@
   {
    "id": "grp:SonicWall:2026-12-09",
    "kind": "group",
-   "title": "SonicWall 多個高風險漏洞",
+   "title": "SonicWall 多重漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -3587,12 +3705,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103599",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.3。",
-    "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated atta"
+    "影響 SonicWall Fireware OS 的 IKE、SIP 與 FTP 元件，**可導致遠端執行任意程式碼**、繞過驗證、服務崩潰或重導向內網連線。",
+    "最高 CVSS 9.3 分，目前無遭利用或勒索軟體利用紀錄；部分漏洞無需身分驗證，可由遠端傳送特製封包觸發。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "An improper verification of cryptographic signature vulnerability in the Fireware OS IKE daemon (iked) allows a remote, unauthenticated attacker who has a copy of a trusted peer's certificate to bypass IKEv1 peer authentication and impersonate that peer by sending a specially crafted IKEv1 authentication message.",
@@ -3606,7 +3724,7 @@
   {
    "id": "grp:Ivanti:2026-12-09",
    "kind": "group",
-   "title": "Ivanti 多個高風險漏洞",
+   "title": "Ivanti 多重嚴重漏洞",
    "sub": "5 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -3628,12 +3746,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
    "pts": [
-    "同日公布 5 個漏洞，最高 CVSS 10.0。",
-    "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) befo"
+    "影響 Ivanti ITSM 與 Virtual Traffic Manager，**可繞過驗證取得管理權限**、反序列化、SQL 注入。",
+    "最高 CVSS 10.0 分，目前無遭利用或勒索軟體利用紀錄；包含未經驗證及需驗證的遠端攻擊漏洞。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "Ivanti ITSM 升至 2026.3.1.3、VTM 升至 22.9R7；On-Prem 套用 Nov 2026 Security Patch",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
@@ -5063,7 +5181,7 @@
   {
    "id": "grp:Linux:2026-12-07",
    "kind": "group",
-   "title": "Linux 核心多項漏洞",
+   "title": "Linux 核心多重漏洞",
    "sub": "11 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -5091,11 +5209,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
+    "影響 Linux 核心網路、RDMA、SMB、KVM 及 SCSI 等元件，**存在釋放後使用、溢位與競爭條件等漏洞**。",
+    "最高 CVSS 9.8 分，目前無遭利用或勒索軟體利用紀錄；涵蓋十項 CVE 漏洞，核心原始碼已發布修復。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -5246,7 +5364,7 @@
   {
    "id": "grp:PHP:2026-12-05",
    "kind": "group",
-   "title": "HHVM 記憶體安全漏洞",
+   "title": "PHP HHVM 多重漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -5265,11 +5383,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
+    "影響 HHVM 反序列化與 StringBuffer 元件，**可導致堆積釋放後使用或越界寫入記憶體**。",
+    "最高 CVSS 9.8 分，目前無遭利用或勒索軟體利用紀錄；攻擊者可透過可控資料呼叫 unserialize 等方式觸發。"
    ],
-   "fix": "",
-   "ai": false,
+   "fix": "升級 HHVM 至 1735d29efa5896352c357bdbf3ba54f471d5a0ef 以上版本",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -6609,7 +6727,7 @@
   {
    "id": "CVE-2026-116375",
    "kind": "cve",
-   "title": "OpenSSL 漏洞 CVE-2026-116375",
+   "title": "OpenSSL 認證繞過漏洞",
    "sub": "CVE-2026-116375 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -6627,11 +6745,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116375",
    "pts": [
-    "TLS 1.3 HRR can bypass SNI-based client authentication"
+    "影響 OpenSSL，**TLS 1.3 HRR 可繞過基於 SNI 的用戶端認證**。",
+    "CVSS 9.8，目前未發現遭利用或勒索軟體利用情事。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "TLS 1.3 HRR can bypass SNI-based client authentication",
     "refs": [
@@ -29541,149 +29660,10 @@
      "https://git.kernel.org/stable/c/95a8c8fa9f27dce64c40c41c062de7728bf34ab5"
     ]
    }
-  },
-  {
-   "id": "msrc:2026-Oct",
-   "kind": "msrc",
-   "title": "Microsoft 10 月例行安全更新",
-   "sub": "3228 個 CVE · 1 個已遭利用 · 228 個重大",
-   "sev": "crit",
-   "kev": true,
-   "ransomware": false,
-   "products": [
-    "Windows Server",
-    "ASP.NET",
-    ".NET",
-    "SQL Server",
-    "Exchange",
-    "Office"
-   ],
-   "cves": [
-    "CVE-2026-96951"
-   ],
-   "cvss": null,
-   "published": "2026-10-13T07:00:00+00:00",
-   "first_seen": "2026-10-27T08:02:59+00:00",
-   "updated": "2026-10-27T08:02:59+00:00",
-   "src": "Microsoft MSRC",
-   "url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Oct",
-   "pts": [
-    "涵蓋 Windows Server 與 Office 等產品，共發布 3228 個漏洞修補，包含 228 個重大漏洞。",
-    "**CVE-2026-96951 已遭利用**；CVE-2026-108398、CVE-2026-111497 及 CVE-2026-92707 已先行公開。"
-   ],
-   "ai": true,
-   "raw": {
-    "id": "2026-Oct",
-    "total": 3228,
-    "critical": 228,
-    "exploited": [
-     [
-      "CVE-2026-96951",
-      "Windows Shell Security Feature Bypass Vulnerability"
-     ]
-    ],
-    "public": [
-     [
-      "CVE-2026-108398",
-      ".NET Framework Security Feature Bypass Vulnerability"
-     ],
-     [
-      "CVE-2026-111497",
-      "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder"
-     ],
-     [
-      "CVE-2026-92707",
-      "MessagePack-CSharp Denial of Service Vulnerability"
-     ]
-    ]
-   },
-   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
-   "ai_ver": 2
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-130733": [],
-  "CVE-2026-130735": [],
-  "CVE-2026-129171": [],
-  "CVE-2026-130747": [],
-  "CVE-2026-109857": [],
-  "CVE-2026-129125": [],
-  "CVE-2026-129167": [],
-  "CVE-2026-95643": [],
-  "CVE-2026-95645": [],
-  "CVE-2026-111508": [],
-  "CVE-2026-5765": [],
-  "CVE-2025-2235": [],
-  "CVE-2026-125820": [],
-  "CVE-2026-113497": [],
-  "CVE-2026-130677": [],
-  "CVE-2026-130685": [
-   "AI 平台"
-  ],
-  "CVE-2026-130686": [
-   "AI 平台"
-  ],
-  "CVE-2026-130689": [],
-  "CVE-2026-130690": [],
-  "CVE-2026-130692": [],
-  "CVE-2026-130702": [],
-  "CVE-2026-130704": [],
-  "CVE-2026-130708": [],
-  "CVE-2026-130709": [],
-  "CVE-2026-130718": [],
-  "CVE-2026-130723": [],
-  "CVE-2026-130727": [],
-  "CVE-2026-130729": [],
-  "CVE-2026-130732": [],
-  "CVE-2026-130736": [],
-  "CVE-2026-130739": [],
-  "CVE-2026-130740": [],
-  "CVE-2026-130741": [],
-  "CVE-2026-130742": [],
-  "CVE-2026-130743": [],
-  "CVE-2026-130744": [],
-  "CVE-2026-130748": [],
-  "CVE-2026-130749": [],
-  "CVE-2026-107518": [],
-  "CVE-2026-109861": [],
-  "CVE-2026-127142": [],
-  "CVE-2026-63151": [],
-  "CVE-2026-128126": [],
-  "CVE-2026-130700": [],
-  "CVE-2026-130737": [],
-  "CVE-2026-130738": [],
-  "CVE-2026-82952": [],
-  "CVE-2026-87789": [],
-  "CVE-2026-87790": [],
-  "CVE-2026-132121": [],
-  "CVE-2026-130728": [],
-  "CVE-2026-63167": [],
-  "CVE-2026-118900": [],
-  "CVE-2026-130724": [],
-  "CVE-2026-95787": [],
-  "CVE-2026-130778": [],
-  "CVE-2026-71499": [],
-  "CVE-2026-75521": [],
-  "CVE-2026-132231": [],
-  "CVE-2026-132232": [],
-  "CVE-2026-132233": [],
-  "CVE-2026-132234": [],
-  "CVE-2026-110009": [],
-  "CVE-2026-110811": [],
-  "CVE-2026-116446": [],
-  "CVE-2026-116448": [],
-  "CVE-2026-116443": [],
-  "CVE-2026-116449": [],
-  "CVE-2026-124990": [],
-  "CVE-2026-63189": [
-   "AI 平台"
-  ],
-  "CVE-2026-73969": [],
-  "CVE-2026-130020": [],
-  "CVE-2026-129892": [],
-  "CVE-2026-127021": [],
-  "CVE-2026-116441": [],
   "CVE-2026-55506": [],
   "CVE-2026-128662": [],
   "CVE-2026-128666": [],
@@ -33229,10 +33209,91 @@
   "CVE-2026-137167": [],
   "CVE-2026-141676": [],
   "CVE-2026-11955": [],
-  "CVE-2026-12368": []
+  "CVE-2026-12368": [],
+  "CVE-2026-137009": [],
+  "CVE-2026-84979": [],
+  "CVE-2026-84981": [],
+  "CVE-2026-84984": [],
+  "CVE-2026-62261": [
+   "Ivanti"
+  ],
+  "CVE-2026-84976": [],
+  "CVE-2026-86037": [],
+  "CVE-2025-8387": [],
+  "CVE-2026-121855": [],
+  "CVE-2026-77279": [],
+  "CVE-2026-150514": [],
+  "CVE-2026-150443": [],
+  "CVE-2026-97386": [],
+  "CVE-2026-150504": [],
+  "CVE-2026-102348": [],
+  "CVE-2026-84980": [],
+  "CVE-2026-84982": [],
+  "CVE-2026-84983": [],
+  "CVE-2026-150494": [],
+  "CVE-2026-150496": [],
+  "CVE-2026-142606": [],
+  "CVE-2026-149811": [],
+  "CVE-2026-150357": [
+   "AI 平台"
+  ],
+  "CVE-2026-150360": [],
+  "CVE-2026-150447": [],
+  "CVE-2026-68542": [],
+  "CVE-2026-68544": [],
+  "CVE-2026-149916": [],
+  "CVE-2026-150127": [],
+  "CVE-2026-150505": [],
+  "CVE-2026-150511": [],
+  "CVE-2026-147264": [],
+  "CVE-2026-146768": [],
+  "CVE-2026-147590": [],
+  "CVE-2026-147655": [],
+  "CVE-2026-147656": [],
+  "CVE-2026-147657": [],
+  "CVE-2026-147661": [],
+  "CVE-2026-147670": [],
+  "CVE-2026-147671": [],
+  "CVE-2026-147674": [],
+  "CVE-2026-147675": [],
+  "CVE-2026-147843": [],
+  "CVE-2026-147844": [],
+  "CVE-2026-147845": [],
+  "CVE-2026-107184": [],
+  "CVE-2026-123639": [],
+  "CVE-2026-147793": [],
+  "CVE-2026-148830": [],
+  "CVE-2026-147801": [],
+  "CVE-2026-147802": [],
+  "CVE-2026-149205": [],
+  "CVE-2026-149209": [],
+  "CVE-2026-149211": [],
+  "CVE-2026-149215": [],
+  "CVE-2026-149219": [],
+  "CVE-2026-121807": [],
+  "CVE-2026-149409": [],
+  "CVE-2026-149410": [],
+  "CVE-2026-149464": [],
+  "CVE-2026-149465": [],
+  "CVE-2026-149505": [],
+  "CVE-2026-149681": [],
+  "CVE-2026-149682": [
+   "AI 平台"
+  ],
+  "CVE-2026-149957": [],
+  "CVE-2026-111052": [],
+  "CVE-2026-146491": [],
+  "CVE-2026-84977": [],
+  "CVE-2026-97382": [],
+  "CVE-2026-63488": [],
+  "CVE-2026-150513": [],
+  "CVE-2026-150515": [],
+  "CVE-2026-150516": [],
+  "CVE-2026-100984": [],
+  "CVE-2026-136543": []
  },
- "nvd_last": "2026-12-11T20:55:23+00:00",
- "kev_last": "2026-12-11T20:55:23+00:00",
+ "nvd_last": "2026-12-12T11:08:21+00:00",
+ "kev_last": "2026-12-12T11:08:21+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
