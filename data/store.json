@@ -6,19 +6,19 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
    {
-    "title": "IIS：Microsoft Windows Improper Resolutio",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "IIS 遠端執行程式碼漏洞",
+    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
    },
    {
     "title": "Windows Server：Chrome 越界寫入漏洞",
     "desc": "共 3 個高風險 CVE（CVSS 9.6 分），目前尚無遭利用情事；遠端攻擊者可透過特製 HTML 網頁觸發漏洞。"
    },
    {
-    "title": "ASP.NET：.NET 程式碼注入漏洞",
-    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
+    "title": "SQL Server：tedious 阻斷服務漏洞",
+    "desc": "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
    },
    {
     "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
@@ -37,9 +37,45 @@
  },
  "events": [
   {
+   "id": "CVE-2026-150649",
+   "kind": "cve",
+   "title": "Letta 遠端命令執行漏洞",
+   "sub": "CVE-2026-150649 · CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150649"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-12T17:19:23+00:00",
+   "first_seen": "2026-12-13T03:02:09+00:00",
+   "updated": "2026-12-13T03:02:09+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+   "pts": [
+    "Letta 0.16.8 及先前版本預設暴露 5432 埠並使用預設帳密，可導致所有租戶資料遭讀取修改及系統命令執行。",
+    "目前尚未遭利用，但**遠端未經身分驗證即可登入並影響所有租戶**，CVSS 達 9.3。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
+    "refs": [
+     "https://github.com/letta-ai/letta/blob/1131535716e8a31c9a437f8695e25ac98f203a24/compose.yaml#L17",
+     "https://www.lasso.security/vulnerability-database/cve-2026-77936",
+     "https://www.vulncheck.com/advisories/letta-through-0.16.8-default-postgresql-superuser-credentials-exposed-via-compose-yaml"
+    ]
+   }
+  },
+  {
    "id": "CVE-2026-62261",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-62261",
+   "title": "OpenAM 遠端執行程式碼漏洞",
    "sub": "CVE-2026-62261 · CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -57,11 +93,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
    "pts": [
-    "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-tim"
+    "OpenAM 16.1.2 以前版本在編譯 Groovy 指令碼時未過濾轉換，可導致任意程式碼及作業系統命令執行。",
+    "目前尚未遭利用，但**具備指令碼驗證或建立權限的登入帳號即可觸發，並接管整個執行個體與所有租戶**。"
    ],
-   "fix": "升級至 16.1.2 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 OpenAM 16.1.2 以上版本",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply. CompilerConfiguration lacks a SecureASTCustomizer and does not reject these transformations. An authenticated user with script validation or creation rights in any realm, including a delegated realm administrator authorized through realm MODIFY delegation at /json/{realm}/scripts, can execute operating-system commands as the OpenAM JVM user and compromise the entire instance and every hosted realm or tenant. Validation alone triggers compilation, without persisting or executing the script through a scripting flow. The SecurityManager backstop is ineffective on modern JDKs and returns null on JDK 24 and later. This issue is fixed in version 16.1.2.",
     "refs": [
@@ -942,7 +979,7 @@
   {
    "id": "grp:AI 平台:2026-12-11",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台元件多項安全漏洞",
    "sub": "3 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -962,12 +999,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.9。",
-    "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Pri"
+    "Kubeflow Model Registry 0.3.11 前與 NewClaw 2.0.1 前含租戶隔離及已知金鑰漏洞。",
+    "LocalAI 4.2.0 至 5.2.0 含範本注入漏洞，攻擊者可透過惡意模型觸發，**尚未遭利用，最高 CVSS 9.9**。"
    ],
-   "fix": "原文：This issue is fixed in0.3.11.",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
@@ -1016,7 +1053,7 @@
   {
    "id": "grp:Citrix:2026-12-11",
    "kind": "group",
-   "title": "Citrix 多個高風險漏洞",
+   "title": "Citrix 多項越界讀寫漏洞",
    "sub": "8 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
@@ -1041,12 +1078,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141116",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.4。",
-    "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36."
+    "Citrix NetScaler Console 14.1-74.36 前、ADC 及 Gateway 含越界讀取與越界寫入等 8 項漏洞。",
+    "ADC/Gateway 14.1-73.64、13.1-64.43、FIPS/NDcPP 舊版受影響，**尚未遭利用，CVSS 9.4**。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
@@ -1101,7 +1138,7 @@
   {
    "id": "grp:Citrix:2026-12-10",
    "kind": "group",
-   "title": "Citrix 多個高風險漏洞",
+   "title": "Citrix 多項越界寫入漏洞",
    "sub": "7 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
@@ -1125,12 +1162,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 9.4。",
-    "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
+    "NetScaler SVM、ADC、Gateway 14.1-73.64 與 13.1-64.43 等前版含越界寫入等漏洞。",
+    "SecurAccess Client 與 Linux EPA Clients 舊版亦受影響，**目前尚未遭利用，CVSS 9.4**。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
@@ -1150,7 +1187,7 @@
   {
    "id": "grp:Apache:2026-12-10",
    "kind": "group",
-   "title": "Apache 多個高風險漏洞",
+   "title": "Apache 遠端執行程式碼漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1169,12 +1206,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated "
+    "Apache HTTP Server 2.4.17-2.4.71 的 mod_ssl/mod_http2 漏洞可致崩潰或遠端執行程式碼。",
+    "目前尚未遭利用，**遠端未經身分驗證即可透過特定 HTTP/2 請求在全平台觸發，CVSS 9.8**。"
    ],
-   "fix": "升級至 2.4.72 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
@@ -1686,7 +1723,7 @@
   {
    "id": "CVE-2026-105519",
    "kind": "cve",
-   "title": "Microsoft Windows Improper Resolution of",
+   "title": "IIS 遠端執行程式碼漏洞",
    "sub": "CVE-2026-105519 · CVSS 8.1",
    "sev": "crit",
    "kev": true,
@@ -1705,12 +1742,12 @@
    "src": "CISA KEV",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
    "pts": [
-    "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unaut",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Microsoft Windows IIS，路徑等效處理不當可致未經身分驗證攻擊者遠端執行程式碼。",
+    "**此漏洞已遭利用**；須應用程式於受保護端點使用 ASP.NET Forms 驗證與組態存取限制方能觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
     "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
@@ -1825,7 +1862,7 @@
   {
    "id": "CVE-2026-109113",
    "kind": "cve",
-   "title": "GitLab 漏洞 CVE-2026-109113",
+   "title": "GitLab 授權檢查不當漏洞",
    "sub": "CVE-2026-109113 · CVSS 8.5",
    "sev": "high",
    "kev": false,
@@ -1843,11 +1880,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
    "pts": [
-    "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 "
+    "影響 GitLab CE/EE 18.1 至 19.4.12、19.5 至 19.5.10、19.6 至 19.6.3 前版本，**可執行程式碼並存取機密**。",
+    "目前尚未遭利用，需已通過身分驗證的使用者於特定條件下，在合併請求管線觸發授權檢查不當。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級 GitLab CE/EE 至 19.4.12、19.5.10 或 19.6.3 以上版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 that under certain conditions could have allowed an authenticated user to run code in merge request pipelines with access to secrets and runners reserved for protected branches due to incorrect authorization checks.",
     "refs": [
@@ -1860,7 +1898,7 @@
   {
    "id": "CVE-2026-96632",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-96632",
+   "title": "AdminNeo 指令碼漏洞",
    "sub": "CVE-2026-96632 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -1878,11 +1916,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96632",
    "pts": [
-    "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Conne"
+    "影響 AdminNeo 5.5.1 前版本，惡意 MySQL 伺服器可回傳特製版本字串，**繞過 CSP 執行指令碼**。",
+    "目前尚未遭利用；攻擊者可透過登入 CSRF 誘使受害者瀏覽器連線，無需事先通過 AdminNeo 驗證。"
    ],
-   "fix": "升級至 5.5.1 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級 AdminNeo 至 5.5.1 以上版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Connection::get()->getVersion() into a nonce-bearing script element passed through script() and used by initSyntaxHighlighting() without JavaScript escaping. A reachable rogue MySQL server can return a crafted version string that exits the string context and executes script in the AdminNeo origin, and login CSRF can force a victim browser to establish the connection without prior AdminNeo authentication. The valid CSP nonce on the generated script means the Content Security Policy does not block the injected code. This issue is fixed in version 5.5.1.",
     "refs": [
@@ -2046,7 +2085,7 @@
   {
    "id": "CVE-2026-21614",
    "kind": "cve",
-   "title": "Atlassian 漏洞 CVE-2026-21614",
+   "title": "Bamboo 不當授權漏洞",
    "sub": "CVE-2026-21614 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -2064,11 +2103,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21614",
    "pts": [
-    "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. This Improper Au"
+    "影響 Bamboo Data Center 12.1.0 與 13.0.1 起版本，**可致未預期存取、洩漏敏感資訊或執行任意程式碼**。",
+    "目前尚未遭利用，需由已通過身分驗證的攻擊者觸發；此漏洞經由滲透測試計畫通報。"
    ],
-   "fix": "原文：Atlassian recommends that Bamboo Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versi",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級 Bamboo Data Center 至最新版本，或升級至 12.1.15 以上、13.0.3 以上版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. \n\t\n\tThis Improper Authorization vulnerability, with a CVSS Score of 8.7, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary code. \n\t\n\tAtlassian recommends that Bamboo Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\n\t\t\n\t\t* Bamboo Data Center 12.1: Upgrade to a release greater than or equal to 12.1.15\n\t\t\n\t\t* Bamboo Data Center 13.0: Upgrade to a release greater than or equal to 13.0.3\n\t\t\n\t\t\n\t\n\tSee the release notes (https://confluence.atlassian.com/bambooreleases/bamboo-release-notes-1189793869.html). You can download the latest version of Bamboo Data Center from the download center (https://www.atlassian.com/software/bamboo/download-archives). \n\t\n\tThis vulnerability was reported via our Penetration Testing program.",
     "refs": [
@@ -2132,7 +2172,7 @@
   {
    "id": "grp:nginx:2026-12-09",
    "kind": "group",
-   "title": "nginx 多個高風險漏洞",
+   "title": "NGINX 權限越界與注入漏洞",
    "sub": "3 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -2152,12 +2192,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 8.7。",
-    "Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespa"
+    "影響 NGINX Gateway Fabric（含 3 個 CVE），**可偽冒跨命名空間代理、突破邊界或注入任意指令**。",
+    "目前尚未遭利用，均需具特定命名空間權限（如建立 Gateway、HTTPRoute 或 NginxProxy）的已驗證攻擊者觸發。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Description\nA vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.\n\n\n\n\n\nImpact:\nAn authenticated attacker may retrieve another Gateway’s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. \n\nThe outage affects the managed NGINX data plane, not the NGF controller itself. \n\nThis is a control plane issue.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
@@ -2213,7 +2253,7 @@
   {
    "id": "CVE-2026-147680",
    "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-147680",
+   "title": "LiteLLM 流量重導向漏洞",
    "sub": "CVE-2026-147680 · CVSS 8.9",
    "sev": "high",
    "kev": false,
@@ -2231,11 +2271,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
    "pts": [
-    "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared d"
+    "影響 LiteLLM proxy 1.63.2 至 1.103.0 前版本，**可重導向他人流量並竊取提示詞與營運商 API 金鑰**。",
+    "目前尚未遭利用，需已通過身分驗證的攻擊者提供特製 api_key、api_base 或 base_url 參數觸發。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared deployment list. Authenticated attackers can redirect other users' traffic to attacker-controlled servers, capturing prompts and the operator's provider API key or forcing usage of their own keys.",
     "refs": [
@@ -3647,7 +3688,7 @@
   {
    "id": "CVE-2026-77595",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-77595",
+   "title": "ElyraSQL 阻斷服務漏洞",
    "sub": "CVE-2026-77595 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -3665,11 +3706,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77595",
    "pts": [
-    "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when "
+    "影響 1.1.3 前版本 ElyraSQL，深層巢狀 SQL 或 JSON 函式可耗盡執行緒堆疊致**伺服器異常中止**。",
+    "尚無遭利用紀錄；預設開放驗證開發模式免驗證即可觸發，啟用驗證時任何已驗證使用者皆可利用。"
    ],
-   "fix": "升級至 1.1.3 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 ElyraSQL 1.1.3 版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when it handles either deeply nested flat SQL expressions or deeply nested JSON supplied to JSON functions. Flat infix and prefix operator chains can create a left-deep abstract syntax tree whose evaluation or destruction exhausts a worker thread stack, while JSON_VALID, JSON_EXTRACT, and JSON_TYPE can recurse through JSON parsing and value destruction with the same result. The issue is exploitable without authentication in the default open-auth development mode and by any authenticated user when authentication is configured; committed data remains intact after restart, so the impact is availability only. This issue is fixed in version 1.1.3.",
     "refs": [
@@ -4053,7 +4095,7 @@
   {
    "id": "CVE-2026-123780",
    "kind": "cve",
-   "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+   "title": "OpenSSL記憶體耗盡漏洞",
    "sub": "CVE-2026-123780 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -4071,11 +4113,12 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181106",
    "pts": [
-    "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to"
+    "影響預設組態 OpenSSL 伺服器（含僅 TLS 1.2），反覆傳送 ClientHello 可**耗盡記憶體致服務中斷**。",
+    "尚無遭利用紀錄，未經驗證的遠端連線端即可於單一連線重複觸發，無放大效應，連線釋放後即釋放記憶體。"
    ],
-   "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 OpenSSL 4.1.1 版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "OpenSSL發布4.1.1版，修補16個漏洞",
     "desc": "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process\nrepeated ClientHellos on the same connection, causes the server to append\nevery message to a per-connection buffer without any limit. This happens even\nif the server does not use ECH (Encrypted Client Hello) support.\n\nImpact summary: An unauthenticated peer can exhaust a server's memory by\nsending ClientHellos that the server retains, causing Denial of Service.\nServers in their default configuration are affected, including TLS 1.2 only\nservers. The attacker must send as much data as is retained, and the memory is\nreleased when the connection is freed.\n\nCWE: CWE-770: Allocation of Resources Without Limits or Throttling\n\nDescription: OpenSSL keeps a per-connection copy of the inner ClientHello so\nthat ECH (Encrypted Client Hello) can confirm the handshake. However,\nthe server appends every ClientHello carrying an encrypted_client_hello\nextension of type inner to that copy, including ones the server goes on\nto refuse, and the copy is only freed with the connection.\nAlthough ECH is only defined for TLS 1.3, this code runs for every ClientHello\na server receives, whether or not the server has an ECH configuration and\nwhether or not it supports TLS 1.3. ECH support is built in by default.\n\nAny peer that can make a server read one ClientHello after another on the same\nconnection therefore controls how much memory that connection holds. By\ndefault a TLS 1.2 or DTLS 1.2 server refuses a client-initiated renegotiation\nwith a warning alert and keeps the connection open, so a client that has\ncompleted a handshake can repeat this indefinitely. A DTLS server doing cookie\nexchange (as openssl s_server -dtls does, and as a DTLS listener created with\nSSL_new_listener() does by default in OpenSSL 4.1) reads ClientHellos the same\nway before the peer's address is validated, as does a TLS 1.3 server that\ncalls SSL_stateless() repeatedly on one SSL object. Servers using\nDTLSv1_listen() are not affected by the cookie exchange path, but are affected\nthrough renegotiation.\n\nEach ClientHello can add up to about 128 KB. The attacker must send as much\ndata as the server retains, so there is no amplification, and the memory is\nfreed when the application frees the connection. Because a single connection\ncan grow without limit and servers in their default configuration are\naffected, this issue was assessed as Moderate severity.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
@@ -6025,7 +6068,7 @@
   {
    "id": "CVE-2026-133741",
    "kind": "cve",
-   "title": "Apache 漏洞 CVE-2026-133741",
+   "title": "OFBiz 驗證繞過漏洞",
    "sub": "CVE-2026-133741 · CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -6043,11 +6086,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133741",
    "pts": [
-    "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already"
+    "影響全平台 Apache OFBiz 24.09 至 24.09.09 前版本，可讓使用者**以管理員等任意身分登入系統**。",
+    "尚無遭利用紀錄，需已通過容器驗證且啟用預設關閉的 Tomcat SSO 功能方能觸發。"
    ],
-   "fix": "升級至 24.09.09 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 Apache OFBiz 24.09.09 版本。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (security.login.tomcat.sso=true, off by default) behind a container realm, to log in to OFBiz as any other user, including an administrator, via the user name submitted to the login request. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
     "refs": [
@@ -18926,7 +18970,7 @@
   {
    "id": "CVE-2024-58406",
    "kind": "cve",
-   "title": "Apache 漏洞 CVE-2024-58406",
+   "title": "OA8000 路徑遍歷漏洞",
    "sub": "CVE-2024-58406 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -18944,11 +18988,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58406",
    "pts": [
-    "Huatian Dynamic OA8000 collaborative office system contains an unauthenticated path traversal vulnerability in /OAapp/jsp/trace/ntkodownload"
+    "影響 Huatian Dynamic OA8000，攻擊者可利用路徑遍歷**讀取伺服器任意檔案與憑證**。",
+    "無須身分驗證即可透過 filename 參數觸發；Shadowserver Foundation 於 2024-11-20 曾觀測到利用證據。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Huatian Dynamic OA8000 collaborative office system contains an unauthenticated path traversal vulnerability in /OAapp/jsp/trace/ntkodownload.jsp, where the filename request parameter is used to locate a file without restricting access to an intended directory or rejecting traversal sequences. Attackers can supply ../ sequences to read arbitrary files from the server, such as the Tomcat configuration at ROOT/WEB-INF/web.xml, exposing sensitive configuration, source, and credential material that can enable further compromise. Exploitation evidence was first observed by the Shadowserver Foundation on 2024-11-20.",
     "refs": [
@@ -29664,95 +29709,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-55506": [],
-  "CVE-2026-128662": [],
-  "CVE-2026-128666": [],
-  "CVE-2026-128668": [],
-  "CVE-2026-130156": [],
-  "CVE-2026-130759": [],
-  "CVE-2026-130773": [],
-  "CVE-2026-130780": [],
-  "CVE-2026-130784": [],
-  "CVE-2026-130786": [],
-  "CVE-2026-55508": [],
-  "CVE-2012-20007": [],
-  "CVE-2018-25443": [],
-  "CVE-2019-25782": [],
-  "CVE-2021-48023": [],
-  "CVE-2021-48025": [],
-  "CVE-2022-51027": [],
-  "CVE-2023-54419": [],
-  "CVE-2023-54422": [],
-  "CVE-2026-116953": [],
-  "CVE-2026-120285": [],
-  "CVE-2026-120292": [],
-  "CVE-2026-120722": [],
-  "CVE-2026-121805": [],
-  "CVE-2026-123637": [],
-  "CVE-2026-126752": [],
-  "CVE-2026-126755": [],
-  "CVE-2026-132208": [],
-  "CVE-2026-132209": [],
-  "CVE-2026-130754": [],
-  "CVE-2026-130756": [],
-  "CVE-2026-130774": [],
-  "CVE-2026-130783": [],
-  "CVE-2026-76807": [],
-  "CVE-2026-77296": [],
-  "CVE-2026-77297": [],
-  "CVE-2026-109445": [],
-  "CVE-2016-20105": [],
-  "CVE-2026-113425": [
-   "nginx"
-  ],
-  "CVE-2026-120718": [],
-  "CVE-2026-121810": [
-   "nginx"
-  ],
-  "CVE-2026-123007": [
-   "nginx"
-  ],
-  "CVE-2026-123633": [
-   "nginx"
-  ],
-  "CVE-2026-123634": [
-   "nginx"
-  ],
-  "CVE-2026-130770": [],
-  "CVE-2026-126377": [],
-  "CVE-2026-129124": [],
-  "CVE-2026-130154": [
-   "AI 平台"
-  ],
-  "CVE-2026-130757": [],
-  "CVE-2026-55171": [],
-  "CVE-2026-17332": [],
-  "CVE-2026-17333": [],
-  "CVE-2026-126280": [],
-  "CVE-2026-61532": [],
-  "CVE-2026-129987": [],
-  "CVE-2026-129316": [],
-  "CVE-2026-129986": [],
-  "CVE-2026-129989": [],
-  "CVE-2026-129991": [],
-  "CVE-2026-63411": [],
-  "CVE-2026-63412": [],
-  "CVE-2026-63413": [],
-  "CVE-2026-131914": [],
-  "CVE-2026-123965": [],
-  "CVE-2026-76913": [],
-  "CVE-2026-77283": [],
-  "CVE-2026-17158": [],
-  "CVE-2026-17172": [],
-  "CVE-2026-127222": [
-   "AI 平台"
-  ],
-  "CVE-2026-130092": [],
-  "CVE-2026-73967": [],
-  "CVE-2026-77295": [],
-  "CVE-2026-129985": [],
-  "CVE-2026-126091": [],
-  "CVE-2026-130753": [],
   "CVE-2026-130761": [],
   "CVE-2026-132139": [],
   "CVE-2026-132141": [],
@@ -33290,10 +33246,87 @@
   "CVE-2026-150515": [],
   "CVE-2026-150516": [],
   "CVE-2026-100984": [],
-  "CVE-2026-136543": []
+  "CVE-2026-136543": [],
+  "CVE-2026-130877": [],
+  "CVE-2026-123146": [],
+  "CVE-2026-128884": [],
+  "CVE-2026-132151": [],
+  "CVE-2026-124957": [],
+  "CVE-2026-150683": [],
+  "CVE-2026-150684": [],
+  "CVE-2026-150428": [],
+  "CVE-2026-150703": [],
+  "CVE-2026-150421": [],
+  "CVE-2026-150649": [
+   "AI 平台"
+  ],
+  "CVE-2026-150454": [],
+  "CVE-2026-150458": [],
+  "CVE-2026-150674": [],
+  "CVE-2026-150675": [],
+  "CVE-2026-144982": [],
+  "CVE-2026-150681": [],
+  "CVE-2026-150682": [],
+  "CVE-2026-148723": [],
+  "CVE-2026-148733": [],
+  "CVE-2026-148820": [],
+  "CVE-2026-9020": [],
+  "CVE-2026-148730": [],
+  "CVE-2026-150640": [],
+  "CVE-2026-150650": [],
+  "CVE-2026-150652": [],
+  "CVE-2026-150653": [],
+  "CVE-2026-150669": [],
+  "CVE-2026-150671": [],
+  "CVE-2026-150677": [],
+  "CVE-2026-150680": [],
+  "CVE-2026-150705": [],
+  "CVE-2026-150730": [],
+  "CVE-2026-150644": [],
+  "CVE-2026-150711": [],
+  "CVE-2026-150663": [],
+  "CVE-2026-150664": [],
+  "CVE-2026-150665": [],
+  "CVE-2026-150712": [],
+  "CVE-2026-150457": [],
+  "CVE-2026-126307": [],
+  "CVE-2026-150666": [],
+  "CVE-2026-120972": [],
+  "CVE-2026-150654": [],
+  "CVE-2026-140329": [],
+  "CVE-2026-121654": [],
+  "CVE-2026-130644": [],
+  "CVE-2026-150288": [],
+  "CVE-2026-150420": [],
+  "CVE-2026-150685": [],
+  "CVE-2026-150670": [],
+  "CVE-2026-134320": [],
+  "CVE-2026-150603": [],
+  "CVE-2026-92614": [],
+  "CVE-2026-132253": [],
+  "CVE-2026-150678": [],
+  "CVE-2026-151019": [],
+  "CVE-2026-151021": [],
+  "CVE-2026-151025": [],
+  "CVE-2026-151029": [],
+  "CVE-2026-151034": [],
+  "CVE-2026-151035": [],
+  "CVE-2026-151036": [],
+  "CVE-2026-151040": [],
+  "CVE-2026-151041": [],
+  "CVE-2026-151042": [],
+  "CVE-2026-150761": [],
+  "CVE-2026-148855": [],
+  "CVE-2026-144121": [],
+  "CVE-2026-144123": [],
+  "CVE-2026-148655": [],
+  "CVE-2026-148658": [],
+  "CVE-2026-148661": [],
+  "CVE-2026-150561": [],
+  "CVE-2026-150602": []
  },
- "nvd_last": "2026-12-12T11:08:21+00:00",
- "kev_last": "2026-12-12T11:08:21+00:00",
+ "nvd_last": "2026-12-13T02:56:32+00:00",
+ "kev_last": "2026-12-13T02:56:32+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

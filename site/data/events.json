@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:08:21+00:00",
+ "generated": "2026-12-13T02:56:32+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,19 +324,19 @@
   }
  ],
  "todo": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
    {
-    "title": "IIS：Microsoft Windows Improper Resolutio",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "IIS 遠端執行程式碼漏洞",
+    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
    },
    {
     "title": "Windows Server：Chrome 越界寫入漏洞",
     "desc": "共 3 個高風險 CVE（CVSS 9.6 分），目前尚無遭利用情事；遠端攻擊者可透過特製 HTML 網頁觸發漏洞。"
    },
    {
-    "title": "ASP.NET：.NET 程式碼注入漏洞",
-    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
+    "title": "SQL Server：tedious 阻斷服務漏洞",
+    "desc": "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
    },
    {
     "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
@@ -362,9 +362,35 @@
  },
  "events": [
   {
+   "id": "CVE-2026-150649",
+   "kind": "cve",
+   "title": "Letta 遠端命令執行漏洞",
+   "sub": "CVE-2026-150649 · CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150649"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-12T17:19:23+00:00",
+   "first_seen": "2026-12-13T03:02:09+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+   "pts": [
+    "Letta 0.16.8 及先前版本預設暴露 5432 埠並使用預設帳密，可導致所有租戶資料遭讀取修改及系統命令執行。",
+    "目前尚未遭利用，但**遠端未經身分驗證即可登入並影響所有租戶**，CVSS 達 9.3。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
    "id": "CVE-2026-62261",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-62261",
+   "title": "OpenAM 遠端執行程式碼漏洞",
    "sub": "CVE-2026-62261 · CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -381,10 +407,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
    "pts": [
-    "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-tim"
+    "OpenAM 16.1.2 以前版本在編譯 Groovy 指令碼時未過濾轉換，可導致任意程式碼及作業系統命令執行。",
+    "目前尚未遭利用，但**具備指令碼驗證或建立權限的登入帳號即可觸發，並接管整個執行個體與所有租戶**。"
    ],
-   "fix": "升級至 16.1.2 以上（依原文擷取）",
-   "ai": false
+   "fix": "升級至 OpenAM 16.1.2 以上版本",
+   "ai": true
   },
   {
    "id": "CVE-2026-150442",
@@ -1049,7 +1076,7 @@
   {
    "id": "grp:AI 平台:2026-12-11",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台元件多項安全漏洞",
    "sub": "3 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -1068,11 +1095,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.9。",
-    "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Pri"
+    "Kubeflow Model Registry 0.3.11 前與 NewClaw 2.0.1 前含租戶隔離及已知金鑰漏洞。",
+    "LocalAI 4.2.0 至 5.2.0 含範本注入漏洞，攻擊者可透過惡意模型觸發，**尚未遭利用，最高 CVSS 9.9**。"
    ],
-   "fix": "原文：This issue is fixed in0.3.11.",
-   "ai": false
+   "fix": "",
+   "ai": true
   },
   {
    "id": "grp:nginx:2026-12-11",
@@ -1104,7 +1131,7 @@
   {
    "id": "grp:Citrix:2026-12-11",
    "kind": "group",
-   "title": "Citrix 多個高風險漏洞",
+   "title": "Citrix 多項越界讀寫漏洞",
    "sub": "8 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
@@ -1128,11 +1155,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141116",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.4。",
-    "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36."
+    "Citrix NetScaler Console 14.1-74.36 前、ADC 及 Gateway 含越界讀取與越界寫入等 8 項漏洞。",
+    "ADC/Gateway 14.1-73.64、13.1-64.43、FIPS/NDcPP 舊版受影響，**尚未遭利用，CVSS 9.4**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-149505",
@@ -1163,7 +1190,7 @@
   {
    "id": "grp:Citrix:2026-12-10",
    "kind": "group",
-   "title": "Citrix 多個高風險漏洞",
+   "title": "Citrix 多項越界寫入漏洞",
    "sub": "7 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
@@ -1186,16 +1213,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 9.4。",
-    "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
+    "NetScaler SVM、ADC、Gateway 14.1-73.64 與 13.1-64.43 等前版含越界寫入等漏洞。",
+    "SecurAccess Client 與 Linux EPA Clients 舊版亦受影響，**目前尚未遭利用，CVSS 9.4**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Apache:2026-12-10",
    "kind": "group",
-   "title": "Apache 多個高風險漏洞",
+   "title": "Apache 遠端執行程式碼漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1213,11 +1240,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated "
+    "Apache HTTP Server 2.4.17-2.4.71 的 mod_ssl/mod_http2 漏洞可致崩潰或遠端執行程式碼。",
+    "目前尚未遭利用，**遠端未經身分驗證即可透過特定 HTTP/2 請求在全平台觸發，CVSS 9.8**。"
    ],
-   "fix": "升級至 2.4.72 以上（依原文擷取）",
-   "ai": false
+   "fix": "",
+   "ai": true
   },
   {
    "id": "tw:0f41960723ca",
@@ -1607,7 +1634,7 @@
   {
    "id": "CVE-2026-105519",
    "kind": "cve",
-   "title": "Microsoft Windows Improper Resolution of",
+   "title": "IIS 遠端執行程式碼漏洞",
    "sub": "CVE-2026-105519 · CVSS 8.1",
    "sev": "crit",
    "kev": true,
@@ -1625,11 +1652,11 @@
    "src": "CISA KEV",
    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
    "pts": [
-    "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unaut",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Microsoft Windows IIS，路徑等效處理不當可致未經身分驗證攻擊者遠端執行程式碼。",
+    "**此漏洞已遭利用**；須應用程式於受保護端點使用 ASP.NET Forms 驗證與組態存取限制方能觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true
   },
   {
    "id": "CVE-2026-0342",
@@ -1694,7 +1721,7 @@
   {
    "id": "CVE-2026-109113",
    "kind": "cve",
-   "title": "GitLab 漏洞 CVE-2026-109113",
+   "title": "GitLab 授權檢查不當漏洞",
    "sub": "CVE-2026-109113 · CVSS 8.5",
    "sev": "high",
    "kev": false,
@@ -1711,15 +1738,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109113",
    "pts": [
-    "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.1 before 19.4.12, 19.5 before 19.5.10, and 19.6 before 19.6.3 "
+    "影響 GitLab CE/EE 18.1 至 19.4.12、19.5 至 19.5.10、19.6 至 19.6.3 前版本，**可執行程式碼並存取機密**。",
+    "目前尚未遭利用，需已通過身分驗證的使用者於特定條件下，在合併請求管線觸發授權檢查不當。"
    ],
-   "fix": "",
-   "ai": false
+   "fix": "升級 GitLab CE/EE 至 19.4.12、19.5.10 或 19.6.3 以上版本。",
+   "ai": true
   },
   {
    "id": "CVE-2026-96632",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-96632",
+   "title": "AdminNeo 指令碼漏洞",
    "sub": "CVE-2026-96632 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -1736,10 +1764,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96632",
    "pts": [
-    "AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Conne"
+    "影響 AdminNeo 5.5.1 前版本，惡意 MySQL 伺服器可回傳特製版本字串，**繞過 CSP 執行指令碼**。",
+    "目前尚未遭利用；攻擊者可透過登入 CSRF 誘使受害者瀏覽器連線，無需事先通過 AdminNeo 驗證。"
    ],
-   "fix": "升級至 5.5.1 以上（依原文擷取）",
-   "ai": false
+   "fix": "升級 AdminNeo 至 5.5.1 以上版本。",
+   "ai": true
   },
   {
    "id": "tw:6405313f72c0",
@@ -1859,7 +1888,7 @@
   {
    "id": "CVE-2026-21614",
    "kind": "cve",
-   "title": "Atlassian 漏洞 CVE-2026-21614",
+   "title": "Bamboo 不當授權漏洞",
    "sub": "CVE-2026-21614 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -1876,10 +1905,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-21614",
    "pts": [
-    "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. This Improper Au"
+    "影響 Bamboo Data Center 12.1.0 與 13.0.1 起版本，**可致未預期存取、洩漏敏感資訊或執行任意程式碼**。",
+    "目前尚未遭利用，需由已通過身分驗證的攻擊者觸發；此漏洞經由滲透測試計畫通報。"
    ],
-   "fix": "原文：Atlassian recommends that Bamboo Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versi",
-   "ai": false
+   "fix": "升級 Bamboo Data Center 至最新版本，或升級至 12.1.15 以上、13.0.3 以上版本。",
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-10",
@@ -1916,7 +1946,7 @@
   {
    "id": "grp:nginx:2026-12-09",
    "kind": "group",
-   "title": "nginx 多個高風險漏洞",
+   "title": "NGINX 權限越界與注入漏洞",
    "sub": "3 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -1935,11 +1965,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129557",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 8.7。",
-    "Description A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespa"
+    "影響 NGINX Gateway Fabric（含 3 個 CVE），**可偽冒跨命名空間代理、突破邊界或注入任意指令**。",
+    "目前尚未遭利用，均需具特定命名空間權限（如建立 Gateway、HTTPRoute 或 NginxProxy）的已驗證攻擊者觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Windows Server:2026-12-09",
@@ -1973,7 +2003,7 @@
   {
    "id": "CVE-2026-147680",
    "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-147680",
+   "title": "LiteLLM 流量重導向漏洞",
    "sub": "CVE-2026-147680 · CVSS 8.9",
    "sev": "high",
    "kev": false,
@@ -1990,10 +2020,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
    "pts": [
-    "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared d"
+    "影響 LiteLLM proxy 1.63.2 至 1.103.0 前版本，**可重導向他人流量並竊取提示詞與營運商 API 金鑰**。",
+    "目前尚未遭利用，需已通過身分驗證的攻擊者提供特製 api_key、api_base 或 base_url 參數觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Chrome:2026-12-09",
@@ -2801,7 +2832,7 @@
   {
    "id": "CVE-2026-77595",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-77595",
+   "title": "ElyraSQL 阻斷服務漏洞",
    "sub": "CVE-2026-77595 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -2818,10 +2849,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77595",
    "pts": [
-    "ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when "
+    "影響 1.1.3 前版本 ElyraSQL，深層巢狀 SQL 或 JSON 函式可耗盡執行緒堆疊致**伺服器異常中止**。",
+    "尚無遭利用紀錄；預設開放驗證開發模式免驗證即可觸發，啟用驗證時任何已驗證使用者皆可利用。"
    ],
-   "fix": "升級至 1.1.3 以上（依原文擷取）",
-   "ai": false
+   "fix": "升級至 ElyraSQL 1.1.3 版本。",
+   "ai": true
   },
   {
    "id": "grp:SonicWall:2026-12-09",
@@ -3098,7 +3130,7 @@
   {
    "id": "CVE-2026-123780",
    "kind": "cve",
-   "title": "OpenSSL發布4.1.1版，修補16個漏洞",
+   "title": "OpenSSL記憶體耗盡漏洞",
    "sub": "CVE-2026-123780 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -3115,10 +3147,11 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181106",
    "pts": [
-    "Issue summary: A peer that can make an OpenSSL TLS or DTLS server process repeated ClientHellos on the same connection, causes the server to"
+    "影響預設組態 OpenSSL 伺服器（含僅 TLS 1.2），反覆傳送 ClientHello 可**耗盡記憶體致服務中斷**。",
+    "尚無遭利用紀錄，未經驗證的遠端連線端即可於單一連線重複觸發，無放大效應，連線釋放後即釋放記憶體。"
    ],
-   "fix": "",
-   "ai": false
+   "fix": "升級至 OpenSSL 4.1.1 版本。",
+   "ai": true
   },
   {
    "id": "tw:44d02fcf701c",
@@ -4583,7 +4616,7 @@
   {
    "id": "CVE-2026-133741",
    "kind": "cve",
-   "title": "Apache 漏洞 CVE-2026-133741",
+   "title": "OFBiz 驗證繞過漏洞",
    "sub": "CVE-2026-133741 · CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -4600,10 +4633,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133741",
    "pts": [
-    "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already"
+    "影響全平台 Apache OFBiz 24.09 至 24.09.09 前版本，可讓使用者**以管理員等任意身分登入系統**。",
+    "尚無遭利用紀錄，需已通過容器驗證且啟用預設關閉的 Tomcat SSO 功能方能觸發。"
    ],
-   "fix": "升級至 24.09.09 以上（依原文擷取）",
-   "ai": false
+   "fix": "升級至 Apache OFBiz 24.09.09 版本。",
+   "ai": true
   },
   {
    "id": "grp:Veeam:2026-12-04",
@@ -13444,7 +13478,7 @@
   {
    "id": "CVE-2024-58406",
    "kind": "cve",
-   "title": "Apache 漏洞 CVE-2024-58406",
+   "title": "OA8000 路徑遍歷漏洞",
    "sub": "CVE-2024-58406 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -13461,10 +13495,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58406",
    "pts": [
-    "Huatian Dynamic OA8000 collaborative office system contains an unauthenticated path traversal vulnerability in /OAapp/jsp/trace/ntkodownload"
+    "影響 Huatian Dynamic OA8000，攻擊者可利用路徑遍歷**讀取伺服器任意檔案與憑證**。",
+    "無須身分驗證即可透過 filename 參數觸發；Shadowserver Foundation 於 2024-11-20 曾觀測到利用證據。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-11-13",
