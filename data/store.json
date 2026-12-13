@@ -6,15 +6,11 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
    {
     "title": "IIS 遠端執行程式碼漏洞",
     "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
-   },
-   {
-    "title": "Windows Server：Chrome 越界寫入漏洞",
-    "desc": "共 3 個高風險 CVE（CVSS 9.6 分），目前尚無遭利用情事；遠端攻擊者可透過特製 HTML 網頁觸發漏洞。"
    },
    {
     "title": "SQL Server：tedious 阻斷服務漏洞",
@@ -29,13 +25,119 @@
     "desc": "本日新聞焦點 ● IIS重大漏洞NemesIIS影響Windows Server 2012到2025所有版本 ● 全球逾3.4萬臺執行個體暴露於Exchange Server零時差"
    },
    {
-    "title": "全球逾13.9萬臺已終止支援的舊版Exchange暴露於公開網路，可能受零時差漏",
-    "desc": "近期微軟揭露已被利用的零時差漏洞CVE-2026-145693，對Exchange Server帶來重大威脅，資安研究機構Censys於12月7日發布針對全球Exchange Se"
+    "title": "AI 平台：Letta 遠端命令執行漏洞",
+    "desc": "目前尚未遭利用，但遠端未經身分驗證即可登入並影響所有租戶，CVSS 達 9.3。"
+   },
+   {
+    "title": "Ivanti：OpenAM 遠端執行程式碼漏洞",
+    "desc": "升級至 OpenAM 16.1.2 以上版本"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:9c65c1198007",
+   "kind": "news",
+   "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-13T17:49:08+00:00",
+   "first_seen": "2026-12-13T17:49:21+00:00",
+   "updated": "2026-12-13T17:49:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181251",
+   "pts": [
+    "AI能力提高與普及，促使全球資安態勢更險峻，對於現行防護方式，以及威脅處理的規模與速度，也帶來重大挑戰，前者使得AI紅隊演練（AI Red Teaming）成為近年來多家資安新創公司主攻的市場，也刺激既有資安廠商拓展這類型解決方案；後者則促使資安廠商不能只是以AI強化預防、偵測與應變的效率，也必須化"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+    "desc": "AI能力提高與普及，促使全球資安態勢更險峻，對於現行防護方式，以及威脅處理的規模與速度，也帶來重大挑戰，前者使得AI紅隊演練（AI Red Teaming）成為近年來多家資安新創公司主攻的市場，也刺激既有資安廠商拓展這類型解決方案；後者則促使資安廠商不能只是以AI強化預防、偵測與應變的效率，也必須化被動為主動，善用AI協助企業及早掌握自身弱點，盡可能縮小可攻擊面（attack surface）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "grp:GitLab:2026-12-14",
+   "kind": "group",
+   "title": "GitLab 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-114465",
+    "CVE-2026-126603"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-13T17:18:11+00:00",
+   "first_seen": "2026-12-13T17:49:05+00:00",
+   "updated": "2026-12-13T17:49:05+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114465",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 8.2。",
+    "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated atta"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform scheduled server task modification via improper API permissions validation.",
+     "An insecure direct object reference vulnerability in the Webhook API component of Crafty Controller allows a remote, authenticated attacker to perform webhook task modification via improper API permissions validation."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-151063",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-151063",
+   "sub": "CVE-2026-151063 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-151063"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-13T16:17:48+00:00",
+   "first_seen": "2026-12-13T17:49:05+00:00",
+   "updated": "2026-12-13T17:49:05+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151063",
+   "pts": [
+    "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a malicious web page to execute Python code becau"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a malicious web page to execute Python code because the unauthenticated API lacks Origin checks. Attackers can send a cross-site multipart POST to /sdapi/v1/upload writing a .py file into the scripts folder, then POST to /sdapi/v1/restart to run it as the SD.Next user.",
+    "refs": [
+     "https://github.com/vladmandic/sdnext/blob/2026-12-01/modules/api/middleware.py#L74-L95",
+     "https://github.com/vladmandic/sdnext/blob/2026-12-01/modules/api/server.py#L154-L157",
+     "https://github.com/vladmandic/sdnext/blob/2026-12-01/modules/api/upload.py#L34-L88",
+     "https://github.com/vladmandic/sdnext/commit/6fbc136312036455e8862544fcd119a33777ce03",
+     "https://github.com/vladmandic/sdnext/security/advisories/GHSA-4jm9-cxc8-rx8r"
+    ]
+   }
+  },
   {
    "id": "CVE-2026-150649",
    "kind": "cve",
@@ -553,6 +655,39 @@
     "title": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
     "desc": "微軟於2026年12月8日例行安全性更新中，修補網站伺服器IIS相關之CVE-2026-142748（NemesIIS）及CVE-2026-145705（IIS2Bleed）漏洞，並於12月10日發布頻外（out-of-band）安全性更新，修補CVE-2026-105519漏洞。其中CVE-2026-142748及CVE-2026-105519已遭攻擊利用，並列入美國網路安全暨基礎設施安全局（CISA）已知遭利用漏洞（KEV）目錄。由於修補涉及Windows及.NET Framework兩類安全性更新，籲請相關單位儘速確認並完成更新。 漏洞說明 CVE編號 受影響元件 漏洞類型 修補發布日期 CVSS 3.1 微軟評等 CISA KEV CVE-2026-142748 （NemesIIS） ASP.NET （.NET Framework） 遠端程式碼執行 12月8日 9.8 重大 是（12月9日） CVE-2026-145705 （IIS2Bleed） HTTP.sys 資訊洩漏 12月8日 7.5 重要 否 CVE-2026-105519 IIS 遠端程式碼執行 12月10日 （頻外更新） 8.1 重大 是（12月10日） 表1、微軟2026年12月修補之IIS相關漏洞 (資料來源：Microsoft MSRC、CISA) CVE-2026-142748 （NemesIIS） 為ASP.NET執行時編譯流程中的程式碼注入漏洞（CWE-94），攻擊者可透過特製HTTP請求，以網站應用程式的權限執行程式碼。啟用ASP.NET的IIS預設安裝環境及使用該編譯流程的第三方應用程式皆可能受影響，涉及.NET Framework 3.5、4.6.2至4.8.1，涵蓋Windows 10、Windows 11及受支援的Windows Server 2016至2025。使用ASP.NET（.NET Framework）平台的Exchange Server與SharePoint Server亦應確認已完成相關更新；ASP.NET Core則不受此漏洞影響。 CVE-2026-105519 為IIS的路徑等價解析不當漏洞（CWE-41），影響使用ASP.NET表單驗證（Forms authentication）及組態式存取限制的應用程式。攻擊者可透過特製網路請求繞過存取限制，視應用程式設定而定，可能造成資訊洩漏、未經授權的功能存取、阻斷服務或遠端程式碼執行。依CERT-EU公告，受影響產品包含Windows 10、Windows 11、Windows Server 2022及2025。 CVE-2026-145705 （IIS2Bleed） 為Windows核心HTTP驅動程式HTTP.sys處理HTTP/2與HTTP/3範圍請求（range request）時的越界讀取漏",
     "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-145705",
+   "kind": "cve",
+   "title": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
+   "sub": "CVE-2026-145705 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS",
+    "Windows Server"
+   ],
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-11T04:57:00+00:00",
+   "first_seen": "2026-12-13T17:49:15+00:00",
+   "updated": "2026-12-13T17:49:15+00:00",
+   "src": "TWCERT 報導",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11575-fc726-1.html",
+   "pts": [
+    "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
+    "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+    "news": "微軟於2026年12月8日例行安全性更新中，修補網站伺服器IIS相關之CVE-2026-142748（NemesIIS）及CVE-2026-145705（IIS2Bleed）漏洞，並於12月10日發布頻外（out-of-band）安全性更新，修補CVE-2026-105519漏洞。其中CVE-2026-142748及CVE-2026-105519已遭攻擊利用，並列入美國網路安全暨基礎設施安全局（CISA）已知遭利用漏洞（KEV）目錄。由於修補涉及Windows及.NET Framework兩類安全性更新，籲請相關單位儘速確認並完成更新。 漏洞說明 CVE編號 受影響元件 漏洞類型 修補發布日期 CVSS 3.1 微軟評等 CISA KEV CVE-2026-142748 （NemesIIS） ASP.NET （.NET Framework） 遠端程式碼執行 12月8日 9.8 重大 是（12月9日） CVE-2026-145705 （IIS2Bleed） HTTP.sys 資訊洩漏 12月8日 7.5 重要 否 CVE-2026-105519 IIS 遠端程式碼執行 12月10日 （頻外更新） 8.1 重大 是（12月10日） 表1、微軟2026年12月修補之IIS相關漏洞 (資料來源：Microsoft MSRC、CISA) CVE-2026-142748 （NemesIIS） "
    }
   },
   {
@@ -29709,45 +29844,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-130761": [],
-  "CVE-2026-132139": [],
-  "CVE-2026-132141": [],
-  "CVE-2026-132143": [],
-  "CVE-2026-132748": [],
-  "CVE-2026-121720": [],
-  "CVE-2026-132142": [],
-  "CVE-2026-129315": [],
-  "CVE-2026-132751": [],
-  "CVE-2026-132756": [],
-  "CVE-2026-55169": [],
-  "CVE-2026-106094": [],
-  "CVE-2026-130785": [],
-  "CVE-2026-132144": [],
-  "CVE-2026-129990": [],
-  "CVE-2026-109858": [],
-  "CVE-2026-109860": [],
-  "CVE-2026-76100": [],
-  "CVE-2026-59961": [],
-  "CVE-2026-76007": [],
-  "CVE-2026-132244": [],
-  "CVE-2026-132229": [],
-  "CVE-2026-73971": [],
-  "CVE-2026-82171": [],
-  "CVE-2026-62964": [],
-  "CVE-2026-129246": [],
-  "CVE-2026-130893": [],
-  "CVE-2026-132140": [],
-  "CVE-2026-13451": [
-   "AI 平台"
-  ],
-  "CVE-2026-114585": [],
-  "CVE-2026-59975": [],
-  "CVE-2026-75522": [],
-  "CVE-2026-76088": [],
-  "CVE-2026-75612": [],
-  "CVE-2026-76818": [],
-  "CVE-2026-123123": [],
-  "CVE-2026-111513": [],
   "CVE-2026-111514": [],
   "CVE-2026-111520": [],
   "CVE-2026-130089": [],
@@ -33323,10 +33419,53 @@
   "CVE-2026-148658": [],
   "CVE-2026-148661": [],
   "CVE-2026-150561": [],
-  "CVE-2026-150602": []
+  "CVE-2026-150602": [],
+  "CVE-2026-151073": [],
+  "CVE-2026-151064": [],
+  "CVE-2026-148743": [],
+  "CVE-2026-148749": [],
+  "CVE-2026-148761": [],
+  "CVE-2026-148795": [],
+  "CVE-2026-148796": [],
+  "CVE-2026-148797": [],
+  "CVE-2026-148799": [],
+  "CVE-2026-148803": [],
+  "CVE-2026-148818": [],
+  "CVE-2026-148819": [],
+  "CVE-2026-151066": [],
+  "CVE-2026-151059": [],
+  "CVE-2026-151063": [
+   "AI 平台"
+  ],
+  "CVE-2026-151067": [],
+  "CVE-2026-150724": [],
+  "CVE-2026-151061": [],
+  "CVE-2026-151068": [],
+  "CVE-2026-111176": [],
+  "CVE-2026-150725": [],
+  "CVE-2026-151062": [],
+  "CVE-2026-151060": [],
+  "CVE-2026-150763": [],
+  "CVE-2026-150765": [],
+  "CVE-2026-136086": [],
+  "CVE-2026-141003": [],
+  "CVE-2026-148745": [],
+  "CVE-2026-148756": [],
+  "CVE-2026-148775": [],
+  "CVE-2026-148777": [],
+  "CVE-2026-150717": [],
+  "CVE-2026-144105": [],
+  "CVE-2026-148781": [],
+  "CVE-2026-150723": [],
+  "CVE-2026-148787": [],
+  "CVE-2026-134923": [],
+  "CVE-2026-145705": [
+   "Windows Server",
+   "IIS"
+  ]
  },
- "nvd_last": "2026-12-13T02:56:32+00:00",
- "kev_last": "2026-12-13T02:56:32+00:00",
+ "nvd_last": "2026-12-13T17:46:23+00:00",
+ "kev_last": "2026-12-13T17:46:23+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -33402,6 +33541,20 @@
   "tw:f616d1a2b480",
   "tw:01a4b01b3a1c",
   "tw:b9b74b4e8415",
-  "tw:44cb3bd8682f"
+  "tw:44cb3bd8682f",
+  "tw:61464c2699e0",
+  "tw:949942cee2ab",
+  "tw:d13452922379",
+  "tw:710c4ac63b1c",
+  "tw:1d4622bc1307",
+  "tw:8fc3aac7cd6a",
+  "tw:0c485b44c0b5",
+  "tw:d0b0c8cadac5",
+  "tw:e46337f2d441",
+  "tw:74e7ffc5dc29",
+  "tw:81b09a1fcec6",
+  "tw:8b6f8ee11b8d",
+  "tw:1ef38e1d1809",
+  "tw:1ef4df56174e"
  ]
 }
