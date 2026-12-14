@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:46:23+00:00",
+ "generated": "2026-12-14T07:56:19+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -327,20 +327,8 @@
   "date": "2026-12-14",
   "items": [
    {
-    "title": "IIS 遠端執行程式碼漏洞",
-    "desc": "依原廠公告套用修補或緩解措施，無法修補時停用該產品"
-   },
-   {
     "title": "SQL Server：tedious 阻斷服務漏洞",
     "desc": "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
-   },
-   {
-    "title": "微軟緊急修補已遭利用的新IIS零時差漏洞",
-    "desc": "微軟於12月10日緊急發布IIS更新，修補重大等級的CVE-2026-105519， 由於該漏洞已遭用於實際攻擊，因此微軟決定提前發布修補程式。"
-   },
-   {
-    "title": "【資安日報】12月10日，IIS伺服器存在重大漏洞NemesIIS，Window",
-    "desc": "本日新聞焦點 ● IIS重大漏洞NemesIIS影響Windows Server 2012到2025所有版本 ● 全球逾3.4萬臺執行個體暴露於Exchange Server零時差"
    },
    {
     "title": "AI 平台：Letta 遠端命令執行漏洞",
@@ -349,6 +337,18 @@
    {
     "title": "Ivanti：OpenAM 遠端執行程式碼漏洞",
     "desc": "升級至 OpenAM 16.1.2 以上版本"
+   },
+   {
+    "title": "GitLab 多個高風險漏洞",
+    "desc": "An insecure direct object reference vulnerability in the Server Tasks API component of Cra"
+   },
+   {
+    "title": "AI 平台 漏洞 CVE-2026-151063",
+    "desc": "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows"
+   },
+   {
+    "title": "AI 平台：53AIHub 權限提升漏洞",
+    "desc": "CVSS 8.7，須已認證使用者呼叫 /api/users 端點觸發；目前未遭利用。"
    }
   ],
   "ai": false
@@ -361,6 +361,259 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:86dd4f697040",
+   "kind": "news",
+   "title": "健策部分資訊系統遭攻擊，駭客組織宣稱取得資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:58:44+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181285",
+   "pts": [
+    "12月11日散熱零組件廠健策精密（3653）在股市公開資訊觀測站發布重大訊息，證實部分資訊系統遭到攻擊，健策已隔離並恢復受影響系統，目前資訊服務正常，公司評估財務及業務不受影響。該公司特別提及，事故發生後有駭客組織在暗網宣稱竊得公司部分資料。不過，健策並未說明是否有發生資料外洩的情形。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:499b295e069f",
+   "kind": "news",
+   "title": "美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因服務商資安事件而停擺",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:05+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181280",
+   "pts": [
+    "美國多個州政府近日接連發生失業保險系統遭遇網路攻擊，以及委外財務與付款系統服務中斷事件。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5833615b1d19",
+   "kind": "news",
+   "title": "資安院揭AI漏洞挖掘成果，64次實測發現逾2千個嚴重及高風險漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181277",
+   "pts": [
+    "因應先進AI模型降低網路攻擊門檻、加速資安漏洞遭惡意利用，數位發展部資通安全署於今年9月4日公布「政府因應先進AI資安風險政策」，除了積極爭取使用國際先進AI模型，也將建立我國自主AI資安防禦能力列為重要工作。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:241ee26f8f84",
+   "kind": "news",
+   "title": "美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:17+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181278",
+   "pts": [
+    "美國網路司令部（USCYBERCOM）據報近期遭外國駭客入侵，NBC News於12月10日引述知情人士消息指出，攻擊者成功取得該司令部兩個內部網路的存取權，但目前尚不清楚入侵造成的影響，以及是否有資料遭竊，由於網路司令部負責協調美軍網路作戰及防禦國防部網路環境，因而這次事件也引發外界對美國軍事網路"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:590be9e9776d",
+   "kind": "news",
+   "title": "中國駭客於北美和歐洲從事網路間諜活動，在Citrix NetScaler植入惡意開機啟動工具建立長期存取管道",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Citrix"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181276",
+   "pts": [
+    "中國駭客組織Plume Castle（UNC6851）從2025年7月至今年7月發動最新一波網路間諜行動，於北美及歐洲的電信、航太等組織竊取包含智慧財產在內的機敏資料，揭露此事的Google感脅情報團隊（GTIG）與Mandiant指出，這些駭客自行打造跨平臺的惡意"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5534e3cf2154",
+   "kind": "news",
+   "title": "前端建置工具Vite重大漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181273",
+   "pts": [
+    "12月11日美國網路安全與基礎設施安全局（CISA）表示，他們掌握重大漏洞CVE-2026-140097遭積極利用的證據，將其列入已知遭利用漏洞名單（KEV），呼籲前端建置工具Vite的用戶應儘速採取行動因應，聯邦行政部門機關（FCEB）必須"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8064395692b5",
+   "kind": "news",
+   "title": "葡萄牙全國人口資訊疑被放上網兜售",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181272",
+   "pts": [
+    "一名駭客近日上網兜售號稱是葡萄牙全國人口的1,100萬筆資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:4c2611bbe829",
+   "kind": "news",
+   "title": "新加坡樟宜機場雲端運算環境遭駭，護照資訊外洩波及約170萬旅客",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T07:59:51+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181268",
+   "pts": [
+    "亞洲重要航空樞紐之一的新加坡樟宜機場傳出重大個資外洩事件，負責營運該機場的樟宜機場集團（Changi Airport Group，CAG）於12月10日發布資安事件"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2c9f61114e04",
+   "kind": "news",
+   "title": "研究人員揭露6國出入境與簽證系統漏洞，數百萬筆資料曝險，包括奧特曼、比爾蓋茲、歐洲王室成員、政治領導人",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T08:00:00+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181269",
+   "pts": [
+    "美國資安研究員Eaton Zveare上週在倫敦舉行的資安大會Black Hat Europe上揭露，他利用六個國家的出入境與簽證系統漏洞成功存取數百萬筆護照與簽證資料，其中包括OpenAI執行長奧特曼（Sam Altman）、英國哈利王子夫婦、政界人士及影視名人資訊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:136972715aa7",
+   "kind": "news",
+   "title": "AI自主防禦恐造成重大營運中斷，Forescout預測2027年網路戰將轉向干擾民眾日常生活",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T08:00:15+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181204",
+   "pts": [
+    "企業利用AI加快資安應變速度，卻也可能因AI判斷錯誤而導致營運中斷。資安業者Forescout公布2027年資安趨勢預測，該公司執行長Barry Mainz認為，2027年最嚴重的資安相關營運中斷事件，可能不是駭客攻擊所致，而是企業或機構自行部署的AI資安防禦系統做出錯誤決策。當AI有權自主處置資安"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ebdc421ec796",
+   "kind": "news",
+   "title": "TLS金鑰建立已可導入PQC，傳統數位憑證仍面臨潛在量子威脅，企業須規畫PKI轉型",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-14T07:58:41+00:00",
+   "first_seen": "2026-12-14T08:00:21+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181140",
+   "pts": [
+    "即使企業已在TLS連線導入抗量子金鑰建立機制，數位憑證及身分驗證機制仍可能仰賴傳統公鑰密碼演算法，面臨未來量子電腦破解的風險。資安業者Red Sift於12月7日針對數位憑證的後量子密碼學（Post-Quantum Cryptography，PQC）轉型提出實務建議，企業應分別推動金鑰建立及數位簽章"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:9c65c1198007",
    "kind": "news",
