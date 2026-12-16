@@ -6,36 +6,1433 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
    {
-    "title": "SQL Server：tedious 阻斷服務漏洞",
-    "desc": "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
+    "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
+    "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
     "title": "AI 平台：Letta 遠端命令執行漏洞",
     "desc": "目前尚未遭利用，但遠端未經身分驗證即可登入並影響所有租戶，CVSS 達 9.3。"
    },
    {
-    "title": "Ivanti：OpenAM 遠端執行程式碼漏洞",
-    "desc": "升級至 OpenAM 16.1.2 以上版本"
+    "title": "SonicWall 漏洞 CVE-2025-33021",
+    "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vu"
    },
    {
-    "title": "其他：健策部分資訊系統遭攻擊，駭客組織宣稱取得資料",
-    "desc": "12月11日散熱零組件廠健策精密（3653）在股市公開資訊觀測站發布重大訊息，證實部分資訊系統遭到攻擊，健策已隔離並恢復受影響系統，目前資訊服務正常，公司評估財務及業務不受影響。該"
+    "title": "Cisco 多個高風險漏洞",
+    "desc": "The alternative login for the factory reset accepts a fixed response outside the reset win"
    },
    {
-    "title": "其他：美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因",
-    "desc": "美國多個州政府近日接連發生失業保險系統遭遇網路攻擊，以及委外財務與付款系統服務中斷事件。"
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
    },
    {
-    "title": "其他：美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
-    "desc": "美國網路司令部（USCYBERCOM）據報近期遭外國駭客入侵，NBC News於12月10日引述知情人士消息指出，攻擊者成功取得該司令部兩個內部網路的存取權，但目前尚不清楚入侵造成"
+    "title": "其他：第三方支付平臺Apexx遭駭，波及Ryanair、Jet2及維珍大西洋航空",
+    "desc": "支付平臺Apexx遭駭客入侵，波及多家使用其系統的航空公司，包含Ryanair、英國航空公司Jet2及維珍大西洋航空。另外，匈牙利及波蘭的航空公司則因不同原因被竊取資料。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:c25482612b41",
+   "kind": "news",
+   "title": "因應AI助長網路攻擊威脅，美國白宮要求聯邦文職機關30天內盤點對外IT及OT系統",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181343",
+   "pts": [
+    "因應AI助長的網路攻擊威脅，美國白宮12月11日發布第19號國家安全總統備忘錄（NSPM-19），要求聯邦文職機關加快資安防護工作，在30天內盤點所有對外資訊科技（IT）及營運技術（OT）系統，並於90天內完成全面風險評估。白宮也要求各機關在適當且有效的情況下，運用經授權的AI模型及工具強化資安防禦"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "因應AI助長網路攻擊威脅，美國白宮要求聯邦文職機關30天內盤點對外IT及OT系統",
+    "desc": "因應AI助長的網路攻擊威脅，美國白宮12月11日發布第19號國家安全總統備忘錄（NSPM-19），要求聯邦文職機關加快資安防護工作，在30天內盤點所有對外資訊科技（IT）及營運技術（OT）系統，並於90天內完成全面風險評估。白宮也要求各機關在適當且有效的情況下，運用經授權的AI模型及工具強化資安防禦。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:4ca90c96eaa7",
+   "kind": "news",
+   "title": "PQC導入TLS恐延長交握時間，憑證壓縮與連線管理有助降低延遲",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181263",
+   "pts": [
+    "隨著後量子密碼學（PQC）逐步應用於TLS連線，交握期間需要傳輸的資料量也可能增加，進而延長連線建立時間。資安業者Red Sift發布技術分析，探討如何縮減單次TLS交握的資料量，以及減少完整交握次數，以降低PQC帶來的網路傳輸負擔。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "PQC導入TLS恐延長交握時間，憑證壓縮與連線管理有助降低延遲",
+    "desc": "隨著後量子密碼學（PQC）逐步應用於TLS連線，交握期間需要傳輸的資料量也可能增加，進而延長連線建立時間。資安業者Red Sift發布技術分析，探討如何縮減單次TLS交握的資料量，以及減少完整交握次數，以降低PQC帶來的網路傳輸負擔。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c99edf3ac438",
+   "kind": "news",
+   "title": "ISC2調查揭AI雖能加速資安事件處理，卻也增加人工驗證負擔",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181261",
+   "pts": [
+    "國際資安專業認證非營利組織ISC2發布2026年資安人力研究，調查全球超過1.7萬名資安從業人員及決策者，發現AI雖能協助資安人員加速處理資安警示及事件，卻也增加審查及驗證AI產出內容的工作負擔。另一方面，企業資安人力不足的問題仍普遍存在，AI的發展也讓企業更難確定資安人員需要具備哪些技能。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "ISC2調查揭AI雖能加速資安事件處理，卻也增加人工驗證負擔",
+    "desc": "國際資安專業認證非營利組織ISC2發布2026年資安人力研究，調查全球超過1.7萬名資安從業人員及決策者，發現AI雖能協助資安人員加速處理資安警示及事件，卻也增加審查及驗證AI產出內容的工作負擔。另一方面，企業資安人力不足的問題仍普遍存在，AI的發展也讓企業更難確定資安人員需要具備哪些技能。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b38beccc2449",
+   "kind": "news",
+   "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181346",
+   "pts": [
+    "微軟公布一起軟體供應鏈攻擊的調查結果，研判駭客利用AI代理攻擊框架（Agentic Offensive Framework，AOF），透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
+    "desc": "微軟公布一起軟體供應鏈攻擊的調查結果，研判駭客利用AI代理攻擊框架（Agentic Offensive Framework，AOF），透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7eb4ddefc526",
+   "kind": "news",
+   "title": "日本電商資安服務商Akuru資料分析系統遭駭，波及帳號冒用及惡意搶購防範服務，客戶個資恐外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181345",
+   "pts": [
+    "日本最近傳出電商資安服務供應商遭駭的消息，而受到波及的航空、零售等產業的多家企業也陸續發布資安公告。專精於電商及支付交易安全的業者Akuru（アクル），於12月3日公告客戶個資可能外洩的情況，指出該公司使用的資料分析系統遭第三方未經授權存取，涉及旗下兩項資安服務，分別為ASUKA Account P"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本電商資安服務商Akuru資料分析系統遭駭，波及帳號冒用及惡意搶購防範服務，客戶個資恐外洩",
+    "desc": "日本最近傳出電商資安服務供應商遭駭的消息，而受到波及的航空、零售等產業的多家企業也陸續發布資安公告。專精於電商及支付交易安全的業者Akuru（アクル），於12月3日公告客戶個資可能外洩的情況，指出該公司使用的資料分析系統遭第三方未經授權存取，涉及旗下兩項資安服務，分別為ASUKA Account Protection及Chant。 其中，「ASUKA Account Protection」主要用於偵測及阻擋會員註冊、登入及會員資料變更等環節的不法行為，另一服務「Chant」則是協助電商業者防範商品遭惡意搶購及轉售。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:679f2ad8575a",
+   "kind": "news",
+   "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181350",
+   "pts": [
+    "企業用來集中管理SaaS應用程式的雲端服務遭駭，恐衍生連鎖入侵事件！日本上市軟體業者Oro（オロ）於12月7日揭露，旗下SaaS管理雲端服務applog遭駭，並於12月9日公布進一步調查結果，指出共有261家企業受到影響，其中109家為目前仍使用該服務的"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
+    "desc": "企業用來集中管理SaaS應用程式的雲端服務遭駭，恐衍生連鎖入侵事件！日本上市軟體業者Oro（オロ）於12月7日揭露，旗下SaaS管理雲端服務applog遭駭，並於12月9日公布進一步調查結果，指出共有261家企業受到影響，其中109家為目前仍使用該服務的",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d5f4ca2f64c3",
+   "kind": "news",
+   "title": "寶齡富錦資訊系統遭攻擊，部分檔案無法使用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181349",
+   "pts": [
+    "12月14日傍晚生技製藥公司寶齡富錦（1760）於股市公開資訊觀測站發布重大訊息，當天發現部分資訊系統遭受駭客網路攻擊，造成部分系統及檔案無法正常使用，寶齡富錦發現異常後立即啟動資安應變機制，採取網路隔離等防護措施，並委請外部資安專家協助調查及處理，同時保全相關紀錄，以供後續分析。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "寶齡富錦資訊系統遭攻擊，部分檔案無法使用",
+    "desc": "12月14日傍晚生技製藥公司寶齡富錦（1760）於股市公開資訊觀測站發布重大訊息，當天發現部分資訊系統遭受駭客網路攻擊，造成部分系統及檔案無法正常使用，寶齡富錦發現異常後立即啟動資安應變機制，採取網路隔離等防護措施，並委請外部資安專家協助調查及處理，同時保全相關紀錄，以供後續分析。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:6427f662328a",
+   "kind": "news",
+   "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181347",
+   "pts": [
+    "12月14日水處理工程公司惠民實業（6971）於股市公開資訊觀測站發布重大訊息，該公司資訊系統遭到網路攻擊，其中部分主機與電腦受到病毒攻擊。惠民實業已立即啟動資安防禦機制及備援作業，並與外部資訊技術專業人員合作處理，初步檢視尚未發現資料外洩或營運受到重大影響的跡象，後續將持續加強資安監控與管理。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+    "desc": "12月14日水處理工程公司惠民實業（6971）於股市公開資訊觀測站發布重大訊息，該公司資訊系統遭到網路攻擊，其中部分主機與電腦受到病毒攻擊。惠民實業已立即啟動資安防禦機制及備援作業，並與外部資訊技術專業人員合作處理，初步檢視尚未發現資料外洩或營運受到重大影響的跡象，後續將持續加強資安監控與管理。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:975215fc5890",
+   "kind": "news",
+   "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181344",
+   "pts": [
+    "12月14日宏碁資訊（6811）於股市公開資訊觀測站發布重大訊息，該公司替客戶維運的售票系統平臺發生資安事件，駭客利用微軟最新公布的漏洞發動攻擊。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+    "desc": "12月14日宏碁資訊（6811）於股市公開資訊觀測站發布重大訊息，該公司替客戶維運的售票系統平臺發生資安事件，駭客利用微軟最新公布的漏洞發動攻擊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0e01651fa645",
+   "kind": "news",
+   "title": "醫院遭駭不能只靠IT搶救！衛福部發布3大資安指引，揭全院應變及復原機制",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181340",
+   "pts": [
+    "衛福部資訊處12月正式發布3大醫療資安指引，包括《醫院面對重大資安事件應變指南》（CIRP）、《醫療臨床業務持續運作計畫指引規範》（BCP）以及《醫療機構資安災難復原計畫指引規範》（DRP）。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "醫院遭駭不能只靠IT搶救！衛福部發布3大資安指引，揭全院應變及復原機制",
+    "desc": "衛福部資訊處12月正式發布3大醫療資安指引，包括《醫院面對重大資安事件應變指南》（CIRP）、《醫療臨床業務持續運作計畫指引規範》（BCP）以及《醫療機構資安災難復原計畫指引規範》（DRP）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:8ed995050a4f",
+   "kind": "news",
+   "title": "盼以密碼學證明取代簡訊OTP，FIDO聯盟著手制定新一代門號驗證標準PNPV",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181335",
+   "pts": [
+    "近年全球產業界積極推動通行密鑰（Passkey）取代密碼，以降低使用者登入網路服務時遭受網釣攻擊的風險，但在帳號註冊、復原及雙因素驗證等環節，仍普遍依賴簡訊一次性密碼（OTP）。為了補強這項安全缺口，過去我們就曾關注Google推動的電話號碼驗證（Phone Number Verification，"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "盼以密碼學證明取代簡訊OTP，FIDO聯盟著手制定新一代門號驗證標準PNPV",
+    "desc": "近年全球產業界積極推動通行密鑰（Passkey）取代密碼，以降低使用者登入網路服務時遭受網釣攻擊的風險，但在帳號註冊、復原及雙因素驗證等環節，仍普遍依賴簡訊一次性密碼（OTP）。為了補強這項安全缺口，過去我們就曾關注Google推動的電話號碼驗證（Phone Number Verification，PNV）等技術的發展，今年4月也留意到FIDO聯盟成員開始積極與電信業者合作的趨勢。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:61fb50c98240",
+   "kind": "news",
+   "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修補的漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181338",
+   "pts": [
+    "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修補的漏洞",
+    "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:056b2403e309",
+   "kind": "news",
+   "title": "Vite漏洞被用於散布後門程式，迄今已出現兩波攻擊活動",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "updated": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181334",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）、威脅情報公司VulnCheck於12月11日警告，前端建置工具Vite重大漏洞CVE-2026-140097已被用於實際攻擊，本週另一家資安公司Lupovis公布最新調查結果"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Vite漏洞被用於散布後門程式，迄今已出現兩波攻擊活動",
+    "desc": "美國網路安全與基礎設施安全局（CISA）、威脅情報公司VulnCheck於12月11日警告，前端建置工具Vite重大漏洞CVE-2026-140097已被用於實際攻擊，本週另一家資安公司Lupovis公布最新調查結果",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:00342c9cfa51",
+   "kind": "news",
+   "title": "【資安日報】12月15日，企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "updated": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181333",
+   "pts": [
+    "本日新聞焦點 ● 企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制 ● 使用中文的駭客組織以AI代理竊密、掠財，臺灣遭鎖定組織全球最多 ● Azure儲存服務恢復運作，故障原因是代理程式異常造成11小時中斷"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月15日，企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+    "desc": "本日新聞焦點 ● 企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制 ● 使用中文的駭客組織以AI代理竊密、掠財，臺灣遭鎖定組織全球最多 ● Azure儲存服務恢復運作，故障原因是代理程式異常造成11小時中斷",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:da53a02f6e27",
+   "kind": "news",
+   "title": "12國聯手查扣勒索軟體集團Akira逾300個伺服器與網域、300萬歐元資金",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "updated": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181332",
+   "pts": [
+    "12月14日歐洲刑警組織（Europol）宣布，在12國執法與司法機關協調合作執行Dystopia執法行動，成功於12月9日打擊勒索軟體集團Akira，查扣該集團使用的伺服器與網域合計逾300個，並查扣總值300萬歐元的加密貨幣與法定貨幣。本次行動中一名男子在羅馬尼亞遭逮捕，原因是他涉嫌經營「防彈主"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "12國聯手查扣勒索軟體集團Akira逾300個伺服器與網域、300萬歐元資金",
+    "desc": "12月14日歐洲刑警組織（Europol）宣布，在12國執法與司法機關協調合作執行Dystopia執法行動，成功於12月9日打擊勒索軟體集團Akira，查扣該集團使用的伺服器與網域合計逾300個，並查扣總值300萬歐元的加密貨幣與法定貨幣。本次行動中一名男子在羅馬尼亞遭逮捕，原因是他涉嫌經營「防彈主機」代管服務，客戶包括Akira及其他網路犯罪集團。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:01df09564fc5",
+   "kind": "news",
+   "title": "醫療資安韌性如何落實？衛福部點出五大關鍵落差，強調須進一步兼顧病人安全與全院應變",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "updated": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181313",
+   "pts": [
+    "上午8時，正值醫院門診陸續展開、急診忙碌之際，假設此時院內資訊系統突然出現異常！急診醫師無法開立醫囑、病房護理人員無法登錄照護紀錄、藥局收不到處方，檢驗及醫學影像設備雖然正常運作，檢查結果卻無法傳送給醫師，資安人員則發現委外維護廠商的帳號疑似遭到駭客利用。隨著異常情況持續擴大，原訂手術是否要暫停？急"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "醫療資安韌性如何落實？衛福部點出五大關鍵落差，強調須進一步兼顧病人安全與全院應變",
+    "desc": "上午8時，正值醫院門診陸續展開、急診忙碌之際，假設此時院內資訊系統突然出現異常！急診醫師無法開立醫囑、病房護理人員無法登錄照護紀錄、藥局收不到處方，檢驗及醫學影像設備雖然正常運作，檢查結果卻無法傳送給醫師，資安人員則發現委外維護廠商的帳號疑似遭到駭客利用。隨著異常情況持續擴大，原訂手術是否要暫停？急診能否繼續收治病人？院內重症病人是否需要轉診？",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1ffb2d4537f2",
+   "kind": "news",
+   "title": "Vite漏洞遭駭客迅速武器化，攻擊者鎖定AI憑證與雲端金鑰，並植入後門",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "updated": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181331",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月11日，將前端建置工具Vite重大漏洞CVE-2026-140097列入已知遭利用漏洞名單（KEV），同一天威脅情報公司VulnCheck提出警告，相關攻擊活動在12月1日首度出現，距離漏洞編號公開後不到一天。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Vite漏洞遭駭客迅速武器化，攻擊者鎖定AI憑證與雲端金鑰，並植入後門",
+    "desc": "美國網路安全與基礎設施安全局（CISA）於12月11日，將前端建置工具Vite重大漏洞CVE-2026-140097列入已知遭利用漏洞名單（KEV），同一天威脅情報公司VulnCheck提出警告，相關攻擊活動在12月1日首度出現，距離漏洞編號公開後不到一天。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ce62319decca",
+   "kind": "news",
+   "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:22+00:00",
+   "updated": "2026-12-16T01:20:22+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181306",
+   "pts": [
+    "縮減攻擊面是資安界長期倡議的防禦策略。如今，隨著AI自主攻擊日益普遍，駭客可透過AI工具全天候進行大規模掃描，快速找出企業過去容易忽略的API弱點、尚未修補的已知漏洞（n-day漏洞）、錯誤設定及帳號管理缺失，使企業更迫切需要加快縮減攻擊面的工作。其中，清理無主資產便是縮減攻擊面的方法之一，也是企業"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+    "desc": "縮減攻擊面是資安界長期倡議的防禦策略。如今，隨著AI自主攻擊日益普遍，駭客可透過AI工具全天候進行大規模掃描，快速找出企業過去容易忽略的API弱點、尚未修補的已知漏洞（n-day漏洞）、錯誤設定及帳號管理缺失，使企業更迫切需要加快縮減攻擊面的工作。其中，清理無主資產便是縮減攻擊面的方法之一，也是企業現階段不必等待新增資安預算，即可優先著手進行的工作。 然而，企業即使發現查無負責人的資訊系統，也可能因擔心貿然停用而影響業務運作，遲遲未能採取行動，甚至抱持多一事不如少一事的心態。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:213951ceaac3",
+   "kind": "news",
+   "title": "美國德勤遭駭，員工薪資、銀行帳號等資料疑遭竊取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:22+00:00",
+   "updated": "2026-12-16T01:20:22+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181325",
+   "pts": [
+    "美國會計與顧問服務業者德勤（Deloitte）近日揭露內部員工薪資紀錄遭人未經授權存取，員工薪資、銀行帳號等資料可能遭竊。 根據Deloitte向加州檢察長辦公室等單位提交的資料，Deloitte在9月21日發現資安事件，隨即切斷非法存取並和資安專家展開調查。Deloitte並通知受影響的人員及政府"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國德勤遭駭，員工薪資、銀行帳號等資料疑遭竊取",
+    "desc": "美國會計與顧問服務業者德勤（Deloitte）近日揭露內部員工薪資紀錄遭人未經授權存取，員工薪資、銀行帳號等資料可能遭竊。 根據Deloitte向加州檢察長辦公室等單位提交的資料，Deloitte在9月21日發現資安事件，隨即切斷非法存取並和資安專家展開調查。Deloitte並通知受影響的人員及政府主管機關。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "grp:Chrome:2026-12-16",
+   "kind": "group",
+   "title": "Chrome 多個高風險漏洞",
+   "sub": "179 個 CVE",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-153096",
+    "CVE-2026-153097",
+    "CVE-2026-153098",
+    "CVE-2026-153099",
+    "CVE-2026-153100",
+    "CVE-2026-153101",
+    "CVE-2026-153102",
+    "CVE-2026-153103",
+    "CVE-2026-153104",
+    "CVE-2026-153105",
+    "CVE-2026-153107",
+    "CVE-2026-153108",
+    "CVE-2026-153110",
+    "CVE-2026-153111",
+    "CVE-2026-153112",
+    "CVE-2026-153113",
+    "CVE-2026-153114",
+    "CVE-2026-153115",
+    "CVE-2026-153116",
+    "CVE-2026-153117",
+    "CVE-2026-153118",
+    "CVE-2026-153119",
+    "CVE-2026-153120",
+    "CVE-2026-153122",
+    "CVE-2026-153123",
+    "CVE-2026-153124",
+    "CVE-2026-153125",
+    "CVE-2026-153126",
+    "CVE-2026-153128",
+    "CVE-2026-153129",
+    "CVE-2026-153130",
+    "CVE-2026-153131",
+    "CVE-2026-153132",
+    "CVE-2026-153133",
+    "CVE-2026-153134",
+    "CVE-2026-153137",
+    "CVE-2026-153138",
+    "CVE-2026-153139",
+    "CVE-2026-153140",
+    "CVE-2026-153141",
+    "CVE-2026-153142",
+    "CVE-2026-153143",
+    "CVE-2026-153144",
+    "CVE-2026-153146",
+    "CVE-2026-153147",
+    "CVE-2026-153150",
+    "CVE-2026-153151",
+    "CVE-2026-153152",
+    "CVE-2026-153153",
+    "CVE-2026-153154",
+    "CVE-2026-153158",
+    "CVE-2026-153159",
+    "CVE-2026-153162",
+    "CVE-2026-153163",
+    "CVE-2026-153164",
+    "CVE-2026-153165",
+    "CVE-2026-153166",
+    "CVE-2026-153167",
+    "CVE-2026-153168",
+    "CVE-2026-153169",
+    "CVE-2026-153170",
+    "CVE-2026-153171",
+    "CVE-2026-153172",
+    "CVE-2026-153173",
+    "CVE-2026-153174",
+    "CVE-2026-153175",
+    "CVE-2026-153176",
+    "CVE-2026-153177",
+    "CVE-2026-153178",
+    "CVE-2026-153179",
+    "CVE-2026-153181",
+    "CVE-2026-153182",
+    "CVE-2026-153183",
+    "CVE-2026-153184",
+    "CVE-2026-153185",
+    "CVE-2026-153187",
+    "CVE-2026-153188",
+    "CVE-2026-153189",
+    "CVE-2026-153190",
+    "CVE-2026-153191",
+    "CVE-2026-153192",
+    "CVE-2026-153193",
+    "CVE-2026-153194",
+    "CVE-2026-153195",
+    "CVE-2026-153196",
+    "CVE-2026-153197",
+    "CVE-2026-153198",
+    "CVE-2026-153199",
+    "CVE-2026-153200",
+    "CVE-2026-153202",
+    "CVE-2026-153203",
+    "CVE-2026-153204",
+    "CVE-2026-153206",
+    "CVE-2026-153207",
+    "CVE-2026-153208",
+    "CVE-2026-153211",
+    "CVE-2026-153215",
+    "CVE-2026-153216",
+    "CVE-2026-153217",
+    "CVE-2026-153219",
+    "CVE-2026-153220",
+    "CVE-2026-153221",
+    "CVE-2026-153222",
+    "CVE-2026-153224",
+    "CVE-2026-153225",
+    "CVE-2026-153226",
+    "CVE-2026-153227",
+    "CVE-2026-153228",
+    "CVE-2026-153229",
+    "CVE-2026-153230",
+    "CVE-2026-153232",
+    "CVE-2026-153233",
+    "CVE-2026-153235",
+    "CVE-2026-153236",
+    "CVE-2026-153237",
+    "CVE-2026-153238",
+    "CVE-2026-153239",
+    "CVE-2026-153241",
+    "CVE-2026-153242",
+    "CVE-2026-153243",
+    "CVE-2026-153244",
+    "CVE-2026-153245",
+    "CVE-2026-153247",
+    "CVE-2026-153248",
+    "CVE-2026-153249",
+    "CVE-2026-153250",
+    "CVE-2026-153251",
+    "CVE-2026-153252",
+    "CVE-2026-153253",
+    "CVE-2026-153255",
+    "CVE-2026-153256",
+    "CVE-2026-153258",
+    "CVE-2026-153260",
+    "CVE-2026-153261",
+    "CVE-2026-153263",
+    "CVE-2026-153265",
+    "CVE-2026-153266",
+    "CVE-2026-153268",
+    "CVE-2026-153269",
+    "CVE-2026-153270",
+    "CVE-2026-153271",
+    "CVE-2026-153273",
+    "CVE-2026-153274",
+    "CVE-2026-153275",
+    "CVE-2026-153278",
+    "CVE-2026-153279",
+    "CVE-2026-153280",
+    "CVE-2026-153281",
+    "CVE-2026-153282",
+    "CVE-2026-153283",
+    "CVE-2026-153284",
+    "CVE-2026-153285",
+    "CVE-2026-153286",
+    "CVE-2026-153287",
+    "CVE-2026-153289",
+    "CVE-2026-153291",
+    "CVE-2026-153292",
+    "CVE-2026-153294",
+    "CVE-2026-153296",
+    "CVE-2026-153297",
+    "CVE-2026-153299",
+    "CVE-2026-153300",
+    "CVE-2026-153301",
+    "CVE-2026-153302",
+    "CVE-2026-153303",
+    "CVE-2026-153306",
+    "CVE-2026-153308",
+    "CVE-2026-153314",
+    "CVE-2026-153315",
+    "CVE-2026-153316",
+    "CVE-2026-153318",
+    "CVE-2026-153320",
+    "CVE-2026-153321",
+    "CVE-2026-153322",
+    "CVE-2026-153323",
+    "CVE-2026-153325",
+    "CVE-2026-153326",
+    "CVE-2026-153328",
+    "CVE-2026-153331"
+   ],
+   "cvss": null,
+   "published": "2026-12-16T00:23:32+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
+   "pts": [
+    "同日公布 179 個漏洞。",
+    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in UI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Integer overflow in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Serial in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SVG in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in PDFium in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in ANGLE in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+     "Use after free in Browser in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Extensions in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: High)",
+     "Out of bounds read in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ozone in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in Dawn in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker leveraging social engineering to execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Model in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in Headless in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in File in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Messaging in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Geometry in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOMStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Frames in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Translate in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Race condition in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Dawn in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Expired pointer dereference in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Device in Google Chrome prior to 159.0.8154.107 allowed an adjacent attacker to execute arbitrary code outside the sandbox via a malicious peripheral. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Permissions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Omnibox in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Animation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Free of non-heap memory in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Incorrect reference resolution in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Low)",
+     "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Network in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SVG in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in Selection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebCodecs in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Accessibility in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PictureInPicture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Memory corruption in ShapeDetection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in AppManifest in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in ThreadPool in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in PageInfo in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in OptimizationGuide in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Fieldset in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Omnibox in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+    ]
+   }
+  },
+  {
+   "id": "grp:Atlassian:2026-12-16",
+   "kind": "group",
+   "title": "Atlassian 多個高風險漏洞",
+   "sub": "7 個 CVE · 最高 CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Atlassian"
+   ],
+   "cves": [
+    "CVE-2026-152944",
+    "CVE-2026-152945",
+    "CVE-2026-152962",
+    "CVE-2026-152965",
+    "CVE-2026-152967",
+    "CVE-2026-152968",
+    "CVE-2026-152975"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T22:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152944",
+   "pts": [
+    "同日公布 7 個漏洞，最高 CVSS 8.7。",
+    "mcp-atlassian before 0.24.5 contains a denial of service vulnerability that allows users with write access to stall the server by storing cr"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "mcp-atlassian before 0.24.5 contains a denial of service vulnerability that allows users with write access to stall the server by storing crafted Jira or Confluence content. Attackers can trigger superlinear pattern matching during Markdown conversion to stall shared HTTP server processes, with every later read of that content repeating the delay.",
+     "mcp-atlassian before 0.24.5 contains a denial of service vulnerability that allows remote callers to stall HTTP transport servers by triggering blocking Jira and Confluence calls on the event loop. Attackers can choose slow upstream URLs or request content with many user mentions or comments, and shared circuit breaker state lets one site block others.",
+     "mcp-atlassian before 0.24.1 contains a credential disclosure vulnerability in its Jira and Confluence attachment download functions, which reuse the authenticated Atlassian session for absolute off-origin attachment URLs and retain custom secret headers across cross-origin redirects. Attackers who can influence attachment metadata or a redirect can capture Authorization or custom secret headers when a download tool is invoked.",
+     "mcp-atlassian from 0.22.0 before 0.24.0 contains an information disclosure vulnerability in jira_add_comment that silently posts Jira Service Management internal notes as customer-visible comments. Comments requested with public=false are rewritten and sent through the regular Jira comment API, disclosing agent-only content to customers via portal and email notifications.",
+     "mcp-atlassian from 0.22.0 before 0.24.1 contains a missing path restriction in the ConfluenceFetcher download_attachment() and download_content_attachments() methods, which rely only on validate_safe_path() and therefore permit writing files into the current working-directory root, unlike the equivalent Jira guard. Attackers who can influence a download path passed to the fetcher API can overwrite an importable Python module in the working directory, achieving code execution when that module is imported.",
+     "mcp-atlassian before 0.24.1 contains an authorization bypass vulnerability that allows restricted users to escape JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER because only search and Jira get_issue enforce them. Attackers can call tools like download_attachments, get_page_content, delete_issue, or move_issue with arbitrary keys to read, modify, delete, or exfiltrate data in off-limits projects and spaces.",
+     "mcp-atlassian before 0.24.1 contains a server-side request forgery vulnerability in external-auth mode: it skips non-global IP checks for request-header URLs matching MCP_ALLOWED_URL_DOMAINS, treating them as operator-trusted. Attackers able to influence an allowlisted domain can send X-Atlassian-Jira-Url or X-Atlassian-Confluence-Url headers resolving to private or metadata addresses, causing the server to send user Atlassian tokens and passthrough headers there."
+    ]
+   }
+  },
+  {
+   "id": "grp:Oracle:2026-12-16",
+   "kind": "group",
+   "title": "Oracle 多個高風險漏洞",
+   "sub": "57 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-114922",
+    "CVE-2026-114936",
+    "CVE-2026-127430",
+    "CVE-2026-127432",
+    "CVE-2026-127434",
+    "CVE-2026-127435",
+    "CVE-2026-127436",
+    "CVE-2026-127437",
+    "CVE-2026-127438",
+    "CVE-2026-127440",
+    "CVE-2026-127442",
+    "CVE-2026-127443",
+    "CVE-2026-127445",
+    "CVE-2026-127446",
+    "CVE-2026-127448",
+    "CVE-2026-127449",
+    "CVE-2026-127450",
+    "CVE-2026-127451",
+    "CVE-2026-127452",
+    "CVE-2026-127453",
+    "CVE-2026-127454",
+    "CVE-2026-127455",
+    "CVE-2026-127456",
+    "CVE-2026-127457",
+    "CVE-2026-127458",
+    "CVE-2026-127459",
+    "CVE-2026-127460",
+    "CVE-2026-127462",
+    "CVE-2026-127463",
+    "CVE-2026-127468",
+    "CVE-2026-127469",
+    "CVE-2026-127470",
+    "CVE-2026-127482",
+    "CVE-2026-127484",
+    "CVE-2026-127492",
+    "CVE-2026-127505",
+    "CVE-2026-127506",
+    "CVE-2026-127507",
+    "CVE-2026-127513",
+    "CVE-2026-127514",
+    "CVE-2026-127520",
+    "CVE-2026-127521",
+    "CVE-2026-127523",
+    "CVE-2026-127525",
+    "CVE-2026-127529",
+    "CVE-2026-127533",
+    "CVE-2026-127534",
+    "CVE-2026-127536",
+    "CVE-2026-127540",
+    "CVE-2026-127543",
+    "CVE-2026-127556",
+    "CVE-2026-127566",
+    "CVE-2026-127573",
+    "CVE-2026-127580",
+    "CVE-2026-127581",
+    "CVE-2026-127582",
+    "CVE-2026-127583"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-15T22:19:10+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
+   "pts": [
+    "同日公布 57 個漏洞，最高 CVSS 9.9。",
+    "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that a"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Service Delivery Platform.  While the vulnerability is in Service Delivery Platform, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Service Delivery Platform. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Forms.  While the vulnerability is in Oracle Forms, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Forms. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules).   The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Calculation Manager.  While the vulnerability is in Oracle Hyperion Calculation Manager, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Hyperion Calculation Manager. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Managed File Transfer product of Oracle Fusion Middleware (component: MFT Runtime Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Oracle Managed File Transfer.  Successful attacks of this vulnerability can result in takeover of Oracle Managed File Transfer. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Forms.  Successful attacks of this vulnerability can result in takeover of Oracle Forms. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromise Oracle Business Process Management Suite.  While the vulnerability is in Oracle Business Process Management Suite, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Process Management Suite accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 9.6 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows high privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  While the vulnerability is in Oracle Internet Directory, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless  (component: ADBS Docker Image).  Supported versions that are affected are 26.9.4.1-26ai and  26.9.4.2. Easily exploitable vulnerability allows high privileged attacker with network access via Oracle Net to compromise Oracle Autonomous Database Serverless.  While the vulnerability is in Oracle Autonomous Database Serverless, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Autonomous Database Serverless. CVSS 3.1 Base Score 9.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security).  Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and  26.01.0.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Business Intelligence Enterprise Edition.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Intelligence Enterprise Edition accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Intelligence Enterprise Edition accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with logon to the infrastructure where Oracle Business Process Management Suite executes to compromise Oracle Business Process Management Suite.  While the vulnerability is in Oracle Business Process Management Suite, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Process Management Suite accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 9.0 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet).  Supported versions that are affected are 5.6.27.0-5.6.27.9 and  5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hospitality OPERA 5 Property Services.  Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in Oracle Hospitality OPERA 5 Property Services, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in takeover of Oracle Hospitality OPERA 5 Property Services. CVSS 3.1 Base Score 9.0 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: WebSphere AS Plug-in).   The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Enterprise Manager for Miscellaneous Plug-ins.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Miscellaneous Plug-ins. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: JBoss EAP Plug-in).   The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Enterprise Manager for Miscellaneous Plug-ins.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Miscellaneous Plug-ins. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling System).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle SOA Suite.  Successful attacks of this vulnerability can result in takeover of Oracle SOA Suite. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via SOAP to compromise Oracle Business Process Management Suite.  Successful attacks of this vulnerability can result in takeover of Oracle Business Process Management Suite. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Enterprise Manager for Fusion Middleware product of Oracle Enterprise Manager (component: Weblogic Discovery).  Supported versions that are affected are 13.5 and  24.1. Easily exploitable vulnerability allows low privileged attacker with network access via HTTPS to compromise Enterprise Manager for Fusion Middleware.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Fusion Middleware. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Application Testing Suite product of Oracle Application Testing Suite (component: Load Testing for Web Apps).   The supported version that is affected is 13.3.0.1. Easily exploitable vulnerability allows low privileged attacker with network access via multiple protocols to compromise Application Testing Suite.  Successful attacks of this vulnerability can result in takeover of Application Testing Suite. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Field Service product of Oracle E-Business Suite (component: HTML Dispatch Center).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Field Service.  Successful attacks of this vulnerability can result in takeover of Oracle Field Service. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Application Object Library product of Oracle E-Business Suite (component: AOL function/data security).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Application Object Library.  Successful attacks of this vulnerability can result in takeover of Oracle Application Object Library. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Web Applications Desktop Integrator product of Oracle E-Business Suite (component: File download).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Web Applications Desktop Integrator.  Successful attacks of this vulnerability can result in takeover of Oracle Web Applications Desktop Integrator. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Report Manager product of Oracle E-Business Suite (component: Security).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Report Manager.  Successful attacks of this vulnerability can result in takeover of Oracle Report Manager. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Hyperion Financial Data Quality Management, Enterprise Edition product of Oracle Hyperion (component: Security).   The supported version that is affected is 11.2.27. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Hyperion Financial Data Quality Management, Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Hyperion Financial Data Quality Management, Enterprise Edition. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Document Management and Collaboration product of Oracle E-Business Suite (component: Attachments).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Document Management and Collaboration.  Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in Document Management and Collaboration, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Document Management and Collaboration accessible data as well as  unauthorized access to critical data or complete access to all Document Management and Collaboration accessible data. CVSS 3.1 Base Score 8.7 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N).",
+     "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Service Delivery Platform.  While the vulnerability is in Service Delivery Platform, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Service Delivery Platform accessible data. CVSS 3.1 Base Score 8.6 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N).",
+     "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Fabric Layer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle SOA Suite.  While the vulnerability is in Oracle SOA Suite, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle SOA Suite accessible data. CVSS 3.1 Base Score 8.6 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N).",
+     "Vulnerability in the Oracle Customer Support product of Oracle E-Business Suite (component: Update Service Request).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Customer Support.  While the vulnerability is in Oracle Customer Support, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Customer Support accessible data. CVSS 3.1 Base Score 8.6 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow (11g+)).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Business Process Management Suite.  While the vulnerability is in Oracle Business Process Management Suite, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data as well as  unauthorized update, insert or delete access to some of Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 8.5 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Difficult to exploit vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  While the vulnerability is in Oracle Internet Directory, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.5 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle CRM Technical Foundation product of Oracle E-Business Suite (component: Application Framework).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle CRM Technical Foundation.  While the vulnerability is in Oracle CRM Technical Foundation, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle CRM Technical Foundation accessible data as well as  unauthorized update, insert or delete access to some of Oracle CRM Technical Foundation accessible data. CVSS 3.1 Base Score 8.5 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Internet Directory and  unauthorized read access to a subset of Oracle Internet Directory accessible data. CVSS 3.1 Base Score 8.2 (Confidentiality and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: ODSM Web Console).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Internet Directory.  Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in Oracle Internet Directory, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Internet Directory accessible data as well as  unauthorized update, insert or delete access to some of Oracle Internet Directory accessible data. CVSS 3.1 Base Score 8.2 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Business Process Management Suite.  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data as well as  unauthorized update, insert or delete access to some of Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 8.2 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N).",
+     "Vulnerability in the Oracle Customer Care product of Oracle E-Business Suite (component: Internal Operations).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Customer Care.  Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in Oracle Customer Care, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Customer Care accessible data as well as  unauthorized update, insert or delete access to some of Oracle Customer Care accessible data. CVSS 3.1 Base Score 8.2 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N).",
+     "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core).   The supported version that is affected is 7.2.22. Easily exploitable vulnerability allows high privileged attacker with logon to the infrastructure where Oracle VM VirtualBox executes to compromise Oracle VM VirtualBox.  While the vulnerability is in Oracle VM VirtualBox, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle VM VirtualBox. CVSS 3.1 Base Score 8.2 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Business Process Management Suite.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Process Management Suite accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Process Management Suite accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Oracle Forms executes to compromise Oracle Forms.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Forms accessible data as well as  unauthorized access to critical data or complete access to all Oracle Forms accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security).  Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and  26.01.0.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Business Intelligence Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Business Intelligence Enterprise Edition. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Application Testing Suite product of Oracle Application Testing Suite (component: OpenScript).   The supported version that is affected is 13.3.0.1. Difficult to exploit vulnerability allows unauthenticated attacker with network access via TCP to compromise Application Testing Suite.  Successful attacks of this vulnerability can result in takeover of Application Testing Suite. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Teleservice product of Oracle E-Business Suite (component: Rel Only - Internal Operations).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Teleservice.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Teleservice accessible data as well as  unauthorized access to critical data or complete access to all Oracle Teleservice accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Universal Work Queue product of Oracle E-Business Suite (component: Work Provider Site Level Administration).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Universal Work Queue.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Universal Work Queue accessible data as well as  unauthorized access to critical data or complete access to all Oracle Universal Work Queue accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Siebel CRM Deployment product of Oracle Siebel CRM (component: Siebel Management Console).  Supported versions that are affected are 17.0-26.10. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Siebel CRM Deployment executes to compromise Siebel CRM Deployment.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Siebel CRM Deployment accessible data as well as  unauthorized access to critical data or complete access to all Siebel CRM Deployment accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera).  Supported versions that are affected are 5.6.27.0-5.6.27.9 and  5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Hospitality OPERA 5 Property Services.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Hospitality OPERA 5 Property Services accessible data as well as  unauthorized access to critical data or complete access to all Oracle Hospitality OPERA 5 Property Services accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N)."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-152868",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-152868",
+   "sub": "CVE-2026-152868 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-152868"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T20:21:24+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868",
+   "pts": [
+    "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font nam"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font name attributes into regular expressions. Attackers supplying MJML templates rendered with mjml2html can set nested-quantifier font names to cause catastrophic backtracking, blocking the Node.js event loop and denying service.",
+    "refs": [
+     "https://github.com/mjmlio/mjml/blob/v5.4.1/packages/mjml-core/src/helpers/fonts.js#L7-L14",
+     "https://github.com/mjmlio/mjml/blob/v5.4.1/packages/mjml-head-font/src/index.js#L14",
+     "https://www.vulncheck.com/advisories/mjml-through-5.4.1-redos-via-mj-font-name-in-buildfontstags"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-150479",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-150479",
+   "sub": "CVE-2026-150479 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150479"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-15T20:21:09+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150479",
+   "pts": [
+    "Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated"
+   ],
+   "fix": "升級至 1.10.3 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated remote user with super administrator permissions to obtain the LiteLLM proxy administrative key via a crafted proxy address. The actor might also be able to make the application send requests to internal network locations. Before 1.7.3, this also affects users with domain administrator permissions.\n\n\n\nTo remediate this issue, users should upgrade to version 1.10.3 or later, confirm that both saved LiteLLM proxy addresses point to their own proxy, and rotate the LiteLLM proxy administrative key.",
+    "refs": [
+     "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+     "https://github.com/awslabs/loom/releases/tag/v1.10.3",
+     "https://github.com/awslabs/loom/security/advisories/GHSA-wxp2-5v7c-qrf3"
+    ]
+   }
+  },
+  {
+   "id": "grp:Apache:2026-12-16",
+   "kind": "group",
+   "title": "Apache 多個高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache",
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-127471",
+    "CVE-2026-135902",
+    "CVE-2026-138046",
+    "CVE-2026-153082"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-15T17:17:51+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127471",
+   "pts": [
+    "同日公布 4 個漏洞，最高 CVSS 8.8。",
+    "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
+   ],
+   "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthenticationWhenDeny was configured on a request filter valve.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M5 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\nfrom 8.5.71 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+     "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+     "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: Apache Tomcat Plug-in).   The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Enterprise Manager for Miscellaneous Plug-ins.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Miscellaneous Plug-ins. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2025-33021",
+   "kind": "cve",
+   "title": "SonicWall 漏洞 CVE-2025-33021",
+   "sub": "CVE-2025-33021 · CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2025-33021"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-15T15:17:48+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-33021",
+   "pts": [
+    "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code execution. Deployments based on Istio are not affected by the vulnerability.",
+    "refs": [
+     "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2025-33021/"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-151699",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-151699",
+   "sub": "CVE-2026-151699 · CVSS 8.9",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-151699"
+   ],
+   "cvss": 8.9,
+   "published": "2026-12-15T12:20:20+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151699",
+   "pts": [
+    "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protection"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protections are not enabled.",
+    "refs": [
+     "https://me.n-able.com/s/security-advisory/aArVy0000002vyHKAQ"
+    ]
+   }
+  },
+  {
+   "id": "grp:Cisco:2026-12-15",
+   "kind": "group",
+   "title": "Cisco 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Cisco",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-149352",
+    "CVE-2026-149353"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-15T10:19:57+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149352",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 10.0。",
+    "The alternative login for the factory reset accepts a fixed response outside the reset window. An unauthenticated attacker who reaches the m"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
+     "An enrolled client system passes an XPath filter that the connector evaluates with document access enabled. Through it the client reads the management key store from an internal service that requires no authentication and issues itself a token with the role SUPER_ADMIN."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-152115",
+   "kind": "cve",
+   "title": "Apache 漏洞 CVE-2026-152115",
+   "sub": "CVE-2026-152115 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-152115"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T07:17:57+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152115",
+   "pts": [
+    "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only"
+   ],
+   "fix": "原文：Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. Any user, including guests, can cause",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\n\n\nAny user, including guests, can cause high CPU usage or out of memory errors on the server through the service of the Recently Updated macro, by sending a large or complex JSON value as the macro options, or by setting an arbitrary result limit for its Solr query.\n\n\n\nThe vulnerability has been patched in XWiki Pro Macros 1.30.2. The JSON parsing issue can be mitigated by keeping the maximum URL length of the servlet container low (Tomcat's default is 8 KB); there is no known mitigation for the Solr limit issue.",
+    "refs": [
+     "https://github.com/xwikisas/xwiki-pro-macros/commit/10bc15a3e49bcea89a99b79344350766293c2544",
+     "https://github.com/xwikisas/xwiki-pro-macros/issues/732",
+     "https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-5w55-f739-wf89"
+    ]
+   }
+  },
   {
    "id": "tw:a04d0b4e84f7",
    "kind": "news",
@@ -1971,20 +3368,21 @@
    "cvss": 8.7,
    "published": "2026-12-10T19:20:53+00:00",
    "first_seen": "2026-12-11T03:36:13+00:00",
-   "updated": "2026-12-11T03:36:13+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140180",
    "pts": [
-    "影響 Mailu 2024.06.74 前版本及 Malcolm nginx 閘道，**可導致攻擊者繞過存取控制限制**。",
-    "目前尚未遭利用或用於勒索軟體，Mailu 漏洞無須身分驗證即可繞過 /internal 路由限制。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers t"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
      "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ paths for domains beginning with api to retrieve private DKIM keys and sign mail as that domain.",
-     "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normalization, allowing an authenticated user to craft a request that is interpreted differently by authorization checks than by nginx. As a result, an authenticated user with a valid Keycloak account may bypass role restrictions and access functionality intended for privileged roles."
+     "An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normalization, allowing an authenticated user to craft a request that is interpreted differently by authorization checks than by nginx. As a result, an authenticated user with a valid Keycloak account may bypass role restrictions and access functionality intended for privileged roles.",
+     "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ paths for domains beginning with api to retrieve private DKIM keys and sign mail as that domain."
     ]
    }
   },
@@ -2096,15 +3494,15 @@
    "cvss": 9.4,
    "published": "2026-12-10T15:17:49+00:00",
    "first_seen": "2026-12-11T03:36:13+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
    "pts": [
-    "影響 NetScaler ADC/Gateway/SVM 與 SecurAccess 舊版，**含越界寫入漏洞**。",
-    "目前尚未遭利用，亦無勒索軟體利用紀錄；CVSS 達 9.4，涵蓋 Windows 與 Linux 平台。"
+    "同日公布 7 個漏洞，最高 CVSS 9.4。",
+    "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -2120,7 +3518,9 @@
      "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
      "Vulnerability in Citrix SecurAccess Client on Windows.\n\nThis issue affects SecurAccess Client: before 26.12.1.5.",
      "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
-     "Vulnerability in Citrix SecurAccess Client on Windows.\n\nThis issue affects SecurAccess Client: before 26.12.1.5."
+     "Vulnerability in Citrix SecurAccess Client on Windows.\n\nThis issue affects SecurAccess Client: before 26.12.1.5.",
+     "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+     "Vulnerability in Citrix SecurAccess Client on Linux and Citrix EPA Clients on Linux.\n\nThis issue affects SecurAccess Client on Linux : before 26.12.1; EPA Clients\non Linux : before 26.12.2."
     ]
    }
   },
@@ -3243,7 +4643,7 @@
    "id": "grp:Chrome:2026-12-09",
    "kind": "group",
    "title": "Chrome 多項記憶體漏洞",
-   "sub": "275 個 CVE · 最高 CVSS 9.6",
+   "sub": "279 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -3254,6 +4654,7 @@
     "CVE-2026-141680",
     "CVE-2026-141682",
     "CVE-2026-141683",
+    "CVE-2026-141684",
     "CVE-2026-141685",
     "CVE-2026-141686",
     "CVE-2026-141687",
@@ -3307,6 +4708,7 @@
     "CVE-2026-141753",
     "CVE-2026-141754",
     "CVE-2026-141755",
+    "CVE-2026-141756",
     "CVE-2026-141757",
     "CVE-2026-141758",
     "CVE-2026-141760",
@@ -3413,6 +4815,7 @@
     "CVE-2026-141897",
     "CVE-2026-141898",
     "CVE-2026-141899",
+    "CVE-2026-141901",
     "CVE-2026-141902",
     "CVE-2026-141903",
     "CVE-2026-141908",
@@ -3451,6 +4854,7 @@
     "CVE-2026-147938",
     "CVE-2026-147939",
     "CVE-2026-147941",
+    "CVE-2026-147942",
     "CVE-2026-147945",
     "CVE-2026-147950",
     "CVE-2026-147952",
@@ -3530,15 +4934,15 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "影響 158.0.8127.107 前版本 Google Chrome，含釋放後使用與越界寫入，**可致沙箱外執行任意程式碼**。",
-    "目前尚未遭利用，亦無勒索軟體利用；CVSS 達 9.6，攻擊者可藉特製網頁、擴充功能、網路流量或社交工程觸發。"
+    "同日公布 279 個漏洞，最高 CVSS 9.6。",
+    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4013,7 +5417,47 @@
      "Privilege elevation in Core in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
      "Use after free in Device in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
      "Use after free in Compositing in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Incorrect authorization in Glic in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions into a privileged page via a crafted HTML page. (Chromium security severity: Medium)"
+     "Incorrect authorization in Glic in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions into a privileged page via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in DNS in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds read in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Chromoting in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Out of bounds write in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect reference resolution in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Extensions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Proxy in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Buffer overflow in GPU in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in Network in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Network in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Low)",
+     "Use after free in DOM in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to read memory inside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+     "Privilege elevation in Bindings in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in GPU in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Fonts in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAudio in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Improper state validation in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Extensions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Chromecast in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in PDFium in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted PDF file. (Chromium security severity: Low)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+     "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in WebRTC in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+     "Use after free in Google Lens in Google Chrome prior to 159.0.8154.58 allowed a local attacker to execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: Medium)",
+     "Security issue in CacheStorage in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect reference resolution in Metrics in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Use after free in Printing in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Improper state validation in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to bypass web origin policy into a privileged page via a crafted HTML page. (Chromium security severity: High)",
+     "Privilege elevation in Workers in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: Medium)",
+     "Incorrect authorization in Modularization in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -6221,7 +7665,7 @@
    "id": "grp:Linux:2026-12-07",
    "kind": "group",
    "title": "Linux 核心多重漏洞",
-   "sub": "11 個 CVE · 最高 CVSS 9.8",
+   "sub": "12 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -6229,6 +7673,7 @@
     "Linux"
    ],
    "cves": [
+    "CVE-2026-142119",
     "CVE-2026-143506",
     "CVE-2026-143522",
     "CVE-2026-143540",
@@ -6244,11 +7689,11 @@
    "cvss": 9.8,
    "published": "2026-12-07T02:18:19+00:00",
    "first_seen": "2026-12-07T22:59:29+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.8。",
+    "同日公布 12 個漏洞，最高 CVSS 9.8。",
     "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
    ],
    "fix": "",
@@ -6268,7 +7713,8 @@
      "Incorrect access control in GPU driver memory management due to insufficient permission validation, which may allow unauthorized memory modification.",
      "A use-after-free vulnerability in GPU object management due to improper reference handling when adding objects to a swap list.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: do not let the server grow a write subrequest\n\nsmb2_writev_callback() takes the byte count from the SMB2 WRITE\nresponse, masks it with 0xFFFF if it is larger than the request (for\nold OS/2 servers), and then copies it into wdata->subreq.len.  A server\ncan return a count that is still larger than the request after the\nmask, for example 0x8002 for a 5-byte write or 0xFFFF for a 4 KiB\nwrite, and the subrequest then covers data that was never sent.\n\nnetfs uses the subrequest length to decide how far the write collector\nmay advance.  With a grown subrequest the collector moves collected_to\npast the data that was issued: netfs_writeback_unlock_folios() walks\nfolio_queue slots that were never filled, and\nrolling_buffer_delete_spent() frees folio_queue segments that later\nin-flight subrequests still use.  This is a use-after-free that a\nmalicious or broken server triggers from an ordinary write:\n\n  BUG: KASAN: slab-use-after-free in netfs_limit_iter+0xed4/0x1040\n  Read of size 1 at addr ff11000010561511 by task kworker/u8:4/63\n  Workqueue: events_unbound netfs_write_collection_worker\n   netfs_limit_iter+0xed4/0x1040\n   netfs_retry_writes+0x1410/0x1e90\n   netfs_write_collection+0x2647/0x3880\n   netfs_write_collection_worker+0x1cd/0x3e0\n  Allocated by task 141:\n   netfs_folioq_alloc+0x39a/0x470\n   rolling_buffer_init+0x29/0xc0\n   netfs_create_write_req+0x12f/0x840\n  Freed by task 42:\n   rolling_buffer_delete_spent+0xb1/0x220\n   netfs_write_collection+0x1f62/0x3880\n\nNever change the subrequest length from the response.  If the count is\nstill larger than the request after the mask, fail the write with -EIO\nand record it with a new write_overlarge trace point, like the read\npath does with read_overlarge.  A short count still returns -ENOSPC as\nbefore.\n\nThe folio_queue form of the use-after-free exists since\ncommit cd0277ed0c18 (\"netfs: Use new folio_queue data type and\niterator instead of xarray iter\").",
-     "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: lpfc: Fix race conditions in ELS retry handling\n\nThis patch addresses a race condition in the lpfc driver's ELS retry event\nhandling that can lead to a use-after-free in the\nlpfc_cancel_retry_delay_tmo(), where the NLP_DELAY_TMO flag is cleared\nbefore acquiring the lock to check if the retry event is queued. This\ncreates a window where the timer can be rescheduled and fire, causing both\nthe cancel path and the worker thread to release the same reference,\nresulting in a double-put and use-after-free.\n\nMoved capture ndlp and clear evt_arg1 under hbalock while dequeuing\nLPFC_EVT_ELS_RETRY in lpfc_work_list_done()."
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: lpfc: Fix race conditions in ELS retry handling\n\nThis patch addresses a race condition in the lpfc driver's ELS retry event\nhandling that can lead to a use-after-free in the\nlpfc_cancel_retry_delay_tmo(), where the NLP_DELAY_TMO flag is cleared\nbefore acquiring the lock to check if the retry event is queued. This\ncreates a window where the timer can be rescheduled and fire, causing both\nthe cancel path and the worker thread to release the same reference,\nresulting in a double-put and use-after-free.\n\nMoved capture ndlp and clear evt_arg1 under hbalock while dequeuing\nLPFC_EVT_ELS_RETRY in lpfc_work_list_done().",
+     "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account."
     ]
    }
   },
@@ -7996,15 +9442,15 @@
    "cvss": 9.9,
    "published": "2026-12-03T03:18:39+00:00",
    "first_seen": "2026-12-03T18:16:32+00:00",
-   "updated": "2026-12-07T22:59:29+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，**可導致遠端執行程式碼、權限提升與阻斷服務**。",
-    "目前尚未遭利用或用於勒索軟體，攻擊者須經身分驗證方可透過程式碼注入或未授權存取觸發。"
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -8041,7 +9487,8 @@
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow, which executed custom component code, before the administrator-only check was applied. An authenticated attacker without administrator rights could send a tool call with an additional, unexpected argument to run arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interface instantiated stored components before verifying administrator permissions. An authenticated attacker without administrator rights could store a flow with custom code and request the tool list to execute arbitrary code in the server process. This could allow the attacker to access configured secrets and stored data, and to reach internal services.",
      "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host under the attacker's control, which could cause the server to send requests to internal services or to the attacker's host. These requests carried authentication headers and operator-configured environment secrets, which could be disclosed to the attacker. This could also allow reconnaissance of internal network services.",
-     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality."
+     "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to execute arbitrary code on the server due to a missing authorization check in the public flow build functionality.",
+     "IBM Langflow OSS 1.0.0 through 1.13.0 agentic MCP endpoint uses an internal client to send requests to the server's own API, and this client is intended to contact only the server itself. The destination address was derived from the Host header supplied by the requester, and no list of trusted host names was enforced. An authenticated attacker could set this header to a host under the attacker's control, which could cause the server to send requests to internal services or to the attacker's host. These requests carried authentication headers and operator-configured environment secrets, which could be disclosed to the attacker. This could also allow reconnaissance of internal network services."
     ]
    }
   },
@@ -11976,7 +13423,7 @@
    "title": "VMware 驗證繞過漏洞",
    "sub": "CVE-2026-123903 · CVSS 9.8",
    "sev": "crit",
-   "kev": false,
+   "kev": true,
    "ransomware": false,
    "products": [
     "VMware"
@@ -11987,7 +13434,7 @@
    "cvss": 9.8,
    "published": "2026-11-25T04:18:58+00:00",
    "first_seen": "2026-11-25T04:19:05+00:00",
-   "updated": "2026-11-26T19:07:06+00:00",
+   "updated": "2026-12-16T01:20:06+00:00",
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/180786",
    "pts": [
@@ -11995,12 +13442,15 @@
     "Broadcom 於 11 月 24 日發布公告修補共 23 個漏洞，目前尚未發現遭利用或用於勒索軟體。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
-    "name": "Broadcom修補VMware產品23個漏洞，含影響vCenter的身分驗證繞過重大漏洞",
-    "desc": "",
-    "news": "Broadcom於11月24日發布公告，修補VMware ESX、vCenter、Workstation、Fusion及Avi Load Balancer等產品共23個漏洞，其中最嚴重的是vCenter的身分驗證繞過漏洞CVE-2026-123903，CVSS 3.1評分達9.8分。"
+    "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+    "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+    "news": "Broadcom於11月24日發布公告，修補VMware ESX、vCenter、Workstation、Fusion及Avi Load Balancer等產品共23個漏洞，其中最嚴重的是vCenter的身分驗證繞過漏洞CVE-2026-123903，CVSS 3.1評分達9.8分。",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "vendor": "Broadcom",
+    "product": "VMware vCenter Server"
    }
   },
   {
@@ -30675,89 +32125,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-77312": [
-   "AI 平台"
-  ],
-  "CVE-2026-114516": [],
-  "CVE-2026-126708": [],
-  "CVE-2026-132079": [],
-  "CVE-2026-129396": [],
-  "CVE-2026-129410": [],
-  "CVE-2026-77367": [],
-  "CVE-2026-133528": [],
-  "CVE-2026-77338": [],
-  "CVE-2026-129289": [
-   "PHP"
-  ],
-  "CVE-2026-129402": [],
-  "CVE-2026-129411": [],
-  "CVE-2026-129932": [],
-  "CVE-2026-82339": [],
-  "CVE-2026-129705": [],
-  "CVE-2026-104099": [],
-  "CVE-2026-129938": [],
-  "CVE-2026-133476": [],
-  "CVE-2026-133080": [],
-  "CVE-2026-133086": [],
-  "CVE-2026-133087": [],
-  "CVE-2026-133092": [],
-  "CVE-2026-62257": [],
-  "CVE-2026-62258": [],
-  "CVE-2026-63390": [],
-  "CVE-2026-130235": [],
-  "CVE-2026-133201": [],
-  "CVE-2026-61827": [],
-  "CVE-2026-61583": [],
-  "CVE-2026-133234": [],
-  "CVE-2026-129419": [],
-  "CVE-2026-103025": [],
-  "CVE-2026-133246": [],
-  "CVE-2026-105803": [],
-  "CVE-2026-22309": [],
-  "CVE-2026-129412": [],
-  "CVE-2026-22308": [],
-  "CVE-2026-130151": [],
-  "CVE-2026-130179": [],
-  "CVE-2026-130236": [],
-  "CVE-2026-77315": [],
-  "CVE-2026-122676": [],
-  "CVE-2026-133309": [],
-  "CVE-2026-117659": [],
-  "CVE-2026-125288": [],
-  "CVE-2026-130710": [],
-  "CVE-2026-61528": [],
-  "CVE-2026-127064": [],
-  "CVE-2026-130886": [],
-  "CVE-2026-82342": [],
-  "CVE-2026-84273": [],
-  "CVE-2026-85018": [],
-  "CVE-2026-61798": [],
-  "CVE-2026-133089": [],
-  "CVE-2026-133095": [],
-  "CVE-2026-130234": [],
-  "CVE-2026-133083": [],
-  "CVE-2026-133091": [],
-  "CVE-2026-84087": [],
-  "CVE-2026-133198": [],
-  "CVE-2026-132238": [],
-  "CVE-2026-132240": [],
-  "CVE-2026-133084": [],
-  "CVE-2026-133094": [],
-  "CVE-2026-128090": [
-   "PHP"
-  ],
-  "CVE-2026-130717": [],
-  "CVE-2026-130731": [],
-  "CVE-2026-132239": [],
-  "CVE-2026-132242": [],
-  "CVE-2026-132243": [],
-  "CVE-2026-133085": [],
-  "CVE-2026-22310": [],
-  "CVE-2026-63124": [],
-  "CVE-2026-63202": [],
-  "CVE-2026-99288": [
-   "Linux"
-  ],
   "CVE-2026-127057": [],
   "CVE-2026-133648": [],
   "CVE-2026-129056": [],
@@ -34280,10 +35647,99 @@
   "CVE-2026-132512": [],
   "CVE-2026-132519": [],
   "CVE-2026-145397": [],
-  "CVE-2026-145427": []
+  "CVE-2026-145427": [],
+  "CVE-2026-149353": [
+   "Cisco",
+   "SonicWall"
+  ],
+  "CVE-2025-33021": [
+   "SonicWall"
+  ],
+  "CVE-2026-77126": [],
+  "CVE-2026-152979": [],
+  "CVE-2026-102440": [],
+  "CVE-2026-149352": [
+   "Cisco"
+  ],
+  "CVE-2026-152697": [],
+  "CVE-2026-83529": [],
+  "CVE-2026-120523": [],
+  "CVE-2026-129701": [],
+  "CVE-2026-133315": [],
+  "CVE-2026-147121": [],
+  "CVE-2026-147123": [],
+  "CVE-2026-147124": [],
+  "CVE-2026-147130": [],
+  "CVE-2026-147131": [],
+  "CVE-2026-132191": [],
+  "CVE-2026-5945": [],
+  "CVE-2026-120506": [],
+  "CVE-2026-147707": [],
+  "CVE-2026-5421": [],
+  "CVE-2026-127227": [],
+  "CVE-2026-152749": [],
+  "CVE-2026-113635": [],
+  "CVE-2026-118031": [],
+  "CVE-2026-93663": [],
+  "CVE-2026-135902": [
+   "Apache"
+  ],
+  "CVE-2026-138046": [
+   "Apache"
+  ],
+  "CVE-2026-149857": [],
+  "CVE-2026-152162": [],
+  "CVE-2026-151668": [],
+  "CVE-2026-128787": [],
+  "CVE-2026-107109": [],
+  "CVE-2026-107111": [],
+  "CVE-2026-151568": [],
+  "CVE-2026-151571": [],
+  "CVE-2026-151621": [],
+  "CVE-2026-75788": [],
+  "CVE-2026-138658": [],
+  "CVE-2026-138659": [],
+  "CVE-2026-151622": [],
+  "CVE-2026-151623": [],
+  "CVE-2026-151937": [],
+  "CVE-2026-152158": [],
+  "CVE-2026-152159": [],
+  "CVE-2026-152160": [],
+  "CVE-2026-152161": [],
+  "CVE-2026-152679": [],
+  "CVE-2026-152163": [],
+  "CVE-2026-152164": [],
+  "CVE-2026-152634": [],
+  "CVE-2026-112349": [],
+  "CVE-2026-152762": [],
+  "CVE-2026-143980": [],
+  "CVE-2026-152803": [],
+  "CVE-2023-54427": [],
+  "CVE-2026-152952": [],
+  "CVE-2026-147058": [],
+  "CVE-2026-138254": [],
+  "CVE-2026-75789": [],
+  "CVE-2026-149917": [],
+  "CVE-2026-133468": [],
+  "CVE-2026-140311": [],
+  "CVE-2026-135702": [],
+  "CVE-2026-119789": [],
+  "CVE-2026-152871": [],
+  "CVE-2026-152981": [],
+  "CVE-2026-152982": [],
+  "CVE-2026-147105": [],
+  "CVE-2026-12069": [],
+  "CVE-2026-144507": [],
+  "CVE-2026-144516": [],
+  "CVE-2026-144517": [],
+  "CVE-2026-147705": [],
+  "CVE-2026-151699": [
+   "Ivanti",
+   "SonicWall"
+  ]
  },
- "nvd_last": "2026-12-15T05:10:48+00:00",
- "kev_last": "2026-12-15T05:10:48+00:00",
+ "nvd_last": "2026-12-16T01:13:21+00:00",
+ "kev_last": "2026-12-16T01:13:21+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

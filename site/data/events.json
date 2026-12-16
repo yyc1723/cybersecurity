@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:10:48+00:00",
+ "generated": "2026-12-16T01:13:21+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,31 +324,31 @@
   }
  ],
  "todo": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
    {
-    "title": "SQL Server：tedious 阻斷服務漏洞",
-    "desc": "CVSS 8.2，須偽冒 SQL Server 於登入時傳送 8 以下封包大小；目前未遭利用。"
+    "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
+    "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
     "title": "AI 平台：Letta 遠端命令執行漏洞",
     "desc": "目前尚未遭利用，但遠端未經身分驗證即可登入並影響所有租戶，CVSS 達 9.3。"
    },
    {
-    "title": "Ivanti：OpenAM 遠端執行程式碼漏洞",
-    "desc": "升級至 OpenAM 16.1.2 以上版本"
+    "title": "SonicWall 漏洞 CVE-2025-33021",
+    "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vu"
    },
    {
-    "title": "其他：健策部分資訊系統遭攻擊，駭客組織宣稱取得資料",
-    "desc": "12月11日散熱零組件廠健策精密（3653）在股市公開資訊觀測站發布重大訊息，證實部分資訊系統遭到攻擊，健策已隔離並恢復受影響系統，目前資訊服務正常，公司評估財務及業務不受影響。該"
+    "title": "Cisco 多個高風險漏洞",
+    "desc": "The alternative login for the factory reset accepts a fixed response outside the reset win"
    },
    {
-    "title": "其他：美國17州失業保險系統遭AI輔助網攻，部分州政府薪資與承包款項支付系統亦因",
-    "desc": "美國多個州政府近日接連發生失業保險系統遭遇網路攻擊，以及委外財務與付款系統服務中斷事件。"
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
    },
    {
-    "title": "其他：美國網路司令部傳出兩個內部網路遭駭客入侵，五角大廈軟體供應鏈亦遭鎖定",
-    "desc": "美國網路司令部（USCYBERCOM）據報近期遭外國駭客入侵，NBC News於12月10日引述知情人士消息指出，攻擊者成功取得該司令部兩個內部網路的存取權，但目前尚不清楚入侵造成"
+    "title": "其他：第三方支付平臺Apexx遭駭，波及Ryanair、Jet2及維珍大西洋航空",
+    "desc": "支付平臺Apexx遭駭客入侵，波及多家使用其系統的航空公司，包含Ryanair、英國航空公司Jet2及維珍大西洋航空。另外，匈牙利及波蘭的航空公司則因不同原因被竊取資料。"
    }
   ],
   "ai": false
@@ -361,6 +361,945 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:c25482612b41",
+   "kind": "news",
+   "title": "因應AI助長網路攻擊威脅，美國白宮要求聯邦文職機關30天內盤點對外IT及OT系統",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181343",
+   "pts": [
+    "因應AI助長的網路攻擊威脅，美國白宮12月11日發布第19號國家安全總統備忘錄（NSPM-19），要求聯邦文職機關加快資安防護工作，在30天內盤點所有對外資訊科技（IT）及營運技術（OT）系統，並於90天內完成全面風險評估。白宮也要求各機關在適當且有效的情況下，運用經授權的AI模型及工具強化資安防禦"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:4ca90c96eaa7",
+   "kind": "news",
+   "title": "PQC導入TLS恐延長交握時間，憑證壓縮與連線管理有助降低延遲",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181263",
+   "pts": [
+    "隨著後量子密碼學（PQC）逐步應用於TLS連線，交握期間需要傳輸的資料量也可能增加，進而延長連線建立時間。資安業者Red Sift發布技術分析，探討如何縮減單次TLS交握的資料量，以及減少完整交握次數，以降低PQC帶來的網路傳輸負擔。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c99edf3ac438",
+   "kind": "news",
+   "title": "ISC2調查揭AI雖能加速資安事件處理，卻也增加人工驗證負擔",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181261",
+   "pts": [
+    "國際資安專業認證非營利組織ISC2發布2026年資安人力研究，調查全球超過1.7萬名資安從業人員及決策者，發現AI雖能協助資安人員加速處理資安警示及事件，卻也增加審查及驗證AI產出內容的工作負擔。另一方面，企業資安人力不足的問題仍普遍存在，AI的發展也讓企業更難確定資安人員需要具備哪些技能。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b38beccc2449",
+   "kind": "news",
+   "title": "駭客利用AI代理框架發動供應鏈攻擊，數百家企業受害",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181346",
+   "pts": [
+    "微軟公布一起軟體供應鏈攻擊的調查結果，研判駭客利用AI代理攻擊框架（Agentic Offensive Framework，AOF），透過德國工業引擎製造商DEUTZ遭入侵的診斷軟體更新管道，在不到2小時內散布7個版本的憑證竊取指令碼，波及數百家企業逾千臺裝置。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7eb4ddefc526",
+   "kind": "news",
+   "title": "日本電商資安服務商Akuru資料分析系統遭駭，波及帳號冒用及惡意搶購防範服務，客戶個資恐外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181345",
+   "pts": [
+    "日本最近傳出電商資安服務供應商遭駭的消息，而受到波及的航空、零售等產業的多家企業也陸續發布資安公告。專精於電商及支付交易安全的業者Akuru（アクル），於12月3日公告客戶個資可能外洩的情況，指出該公司使用的資料分析系統遭第三方未經授權存取，涉及旗下兩項資安服務，分別為ASUKA Account P"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:679f2ad8575a",
+   "kind": "news",
+   "title": "日本SaaS管理服務applog遭駭波及261家企業，API金鑰及服務串接帳密遭竊，8家企業通報疑似連鎖入侵",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181350",
+   "pts": [
+    "企業用來集中管理SaaS應用程式的雲端服務遭駭，恐衍生連鎖入侵事件！日本上市軟體業者Oro（オロ）於12月7日揭露，旗下SaaS管理雲端服務applog遭駭，並於12月9日公布進一步調查結果，指出共有261家企業受到影響，其中109家為目前仍使用該服務的"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d5f4ca2f64c3",
+   "kind": "news",
+   "title": "寶齡富錦資訊系統遭攻擊，部分檔案無法使用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181349",
+   "pts": [
+    "12月14日傍晚生技製藥公司寶齡富錦（1760）於股市公開資訊觀測站發布重大訊息，當天發現部分資訊系統遭受駭客網路攻擊，造成部分系統及檔案無法正常使用，寶齡富錦發現異常後立即啟動資安應變機制，採取網路隔離等防護措施，並委請外部資安專家協助調查及處理，同時保全相關紀錄，以供後續分析。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:6427f662328a",
+   "kind": "news",
+   "title": "惠民實業資訊系統遭駭，部分主機與電腦受到病毒攻擊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181347",
+   "pts": [
+    "12月14日水處理工程公司惠民實業（6971）於股市公開資訊觀測站發布重大訊息，該公司資訊系統遭到網路攻擊，其中部分主機與電腦受到病毒攻擊。惠民實業已立即啟動資安防禦機制及備援作業，並與外部資訊技術專業人員合作處理，初步檢視尚未發現資料外洩或營運受到重大影響的跡象，後續將持續加強資安監控與管理。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:975215fc5890",
+   "kind": "news",
+   "title": "宏碁資訊代維運售票系統遭攻擊，駭客利用微軟漏洞試圖入侵",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181344",
+   "pts": [
+    "12月14日宏碁資訊（6811）於股市公開資訊觀測站發布重大訊息，該公司替客戶維運的售票系統平臺發生資安事件，駭客利用微軟最新公布的漏洞發動攻擊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:0e01651fa645",
+   "kind": "news",
+   "title": "醫院遭駭不能只靠IT搶救！衛福部發布3大資安指引，揭全院應變及復原機制",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181340",
+   "pts": [
+    "衛福部資訊處12月正式發布3大醫療資安指引，包括《醫院面對重大資安事件應變指南》（CIRP）、《醫療臨床業務持續運作計畫指引規範》（BCP）以及《醫療機構資安災難復原計畫指引規範》（DRP）。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8ed995050a4f",
+   "kind": "news",
+   "title": "盼以密碼學證明取代簡訊OTP，FIDO聯盟著手制定新一代門號驗證標準PNPV",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181335",
+   "pts": [
+    "近年全球產業界積極推動通行密鑰（Passkey）取代密碼，以降低使用者登入網路服務時遭受網釣攻擊的風險，但在帳號註冊、復原及雙因素驗證等環節，仍普遍依賴簡訊一次性密碼（OTP）。為了補強這項安全缺口，過去我們就曾關注Google推動的電話號碼驗證（Phone Number Verification，"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:61fb50c98240",
+   "kind": "news",
+   "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修補的漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181338",
+   "pts": [
+    "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:056b2403e309",
+   "kind": "news",
+   "title": "Vite漏洞被用於散布後門程式，迄今已出現兩波攻擊活動",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181334",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）、威脅情報公司VulnCheck於12月11日警告，前端建置工具Vite重大漏洞CVE-2026-140097已被用於實際攻擊，本週另一家資安公司Lupovis公布最新調查結果"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:00342c9cfa51",
+   "kind": "news",
+   "title": "【資安日報】12月15日，企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181333",
+   "pts": [
+    "本日新聞焦點 ● 企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制 ● 使用中文的駭客組織以AI代理竊密、掠財，臺灣遭鎖定組織全球最多 ● Azure儲存服務恢復運作，故障原因是代理程式異常造成11小時中斷"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:da53a02f6e27",
+   "kind": "news",
+   "title": "12國聯手查扣勒索軟體集團Akira逾300個伺服器與網域、300萬歐元資金",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181332",
+   "pts": [
+    "12月14日歐洲刑警組織（Europol）宣布，在12國執法與司法機關協調合作執行Dystopia執法行動，成功於12月9日打擊勒索軟體集團Akira，查扣該集團使用的伺服器與網域合計逾300個，並查扣總值300萬歐元的加密貨幣與法定貨幣。本次行動中一名男子在羅馬尼亞遭逮捕，原因是他涉嫌經營「防彈主"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:01df09564fc5",
+   "kind": "news",
+   "title": "醫療資安韌性如何落實？衛福部點出五大關鍵落差，強調須進一步兼顧病人安全與全院應變",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181313",
+   "pts": [
+    "上午8時，正值醫院門診陸續展開、急診忙碌之際，假設此時院內資訊系統突然出現異常！急診醫師無法開立醫囑、病房護理人員無法登錄照護紀錄、藥局收不到處方，檢驗及醫學影像設備雖然正常運作，檢查結果卻無法傳送給醫師，資安人員則發現委外維護廠商的帳號疑似遭到駭客利用。隨著異常情況持續擴大，原訂手術是否要暫停？急"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1ffb2d4537f2",
+   "kind": "news",
+   "title": "Vite漏洞遭駭客迅速武器化，攻擊者鎖定AI憑證與雲端金鑰，並植入後門",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181331",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月11日，將前端建置工具Vite重大漏洞CVE-2026-140097列入已知遭利用漏洞名單（KEV），同一天威脅情報公司VulnCheck提出警告，相關攻擊活動在12月1日首度出現，距離漏洞編號公開後不到一天。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ce62319decca",
+   "kind": "news",
+   "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:22+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181306",
+   "pts": [
+    "縮減攻擊面是資安界長期倡議的防禦策略。如今，隨著AI自主攻擊日益普遍，駭客可透過AI工具全天候進行大規模掃描，快速找出企業過去容易忽略的API弱點、尚未修補的已知漏洞（n-day漏洞）、錯誤設定及帳號管理缺失，使企業更迫切需要加快縮減攻擊面的工作。其中，清理無主資產便是縮減攻擊面的方法之一，也是企業"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:213951ceaac3",
+   "kind": "news",
+   "title": "美國德勤遭駭，員工薪資、銀行帳號等資料疑遭竊取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T01:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:22+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181325",
+   "pts": [
+    "美國會計與顧問服務業者德勤（Deloitte）近日揭露內部員工薪資紀錄遭人未經授權存取，員工薪資、銀行帳號等資料可能遭竊。 根據Deloitte向加州檢察長辦公室等單位提交的資料，Deloitte在9月21日發現資安事件，隨即切斷非法存取並和資安專家展開調查。Deloitte並通知受影響的人員及政府"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:Chrome:2026-12-16",
+   "kind": "group",
+   "title": "Chrome 多個高風險漏洞",
+   "sub": "179 個 CVE",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-153096",
+    "CVE-2026-153097",
+    "CVE-2026-153098",
+    "CVE-2026-153099",
+    "CVE-2026-153100",
+    "CVE-2026-153101",
+    "CVE-2026-153102",
+    "CVE-2026-153103",
+    "CVE-2026-153104",
+    "CVE-2026-153105",
+    "CVE-2026-153107",
+    "CVE-2026-153108",
+    "CVE-2026-153110",
+    "CVE-2026-153111",
+    "CVE-2026-153112",
+    "CVE-2026-153113",
+    "CVE-2026-153114",
+    "CVE-2026-153115",
+    "CVE-2026-153116",
+    "CVE-2026-153117",
+    "CVE-2026-153118",
+    "CVE-2026-153119",
+    "CVE-2026-153120",
+    "CVE-2026-153122",
+    "CVE-2026-153123",
+    "CVE-2026-153124",
+    "CVE-2026-153125",
+    "CVE-2026-153126",
+    "CVE-2026-153128",
+    "CVE-2026-153129",
+    "CVE-2026-153130",
+    "CVE-2026-153131",
+    "CVE-2026-153132",
+    "CVE-2026-153133",
+    "CVE-2026-153134",
+    "CVE-2026-153137",
+    "CVE-2026-153138",
+    "CVE-2026-153139",
+    "CVE-2026-153140",
+    "CVE-2026-153141",
+    "CVE-2026-153142",
+    "CVE-2026-153143",
+    "CVE-2026-153144",
+    "CVE-2026-153146",
+    "CVE-2026-153147",
+    "CVE-2026-153150",
+    "CVE-2026-153151",
+    "CVE-2026-153152",
+    "CVE-2026-153153",
+    "CVE-2026-153154",
+    "CVE-2026-153158",
+    "CVE-2026-153159",
+    "CVE-2026-153162",
+    "CVE-2026-153163",
+    "CVE-2026-153164",
+    "CVE-2026-153165",
+    "CVE-2026-153166",
+    "CVE-2026-153167",
+    "CVE-2026-153168",
+    "CVE-2026-153169",
+    "CVE-2026-153170",
+    "CVE-2026-153171",
+    "CVE-2026-153172",
+    "CVE-2026-153173",
+    "CVE-2026-153174",
+    "CVE-2026-153175",
+    "CVE-2026-153176",
+    "CVE-2026-153177",
+    "CVE-2026-153178",
+    "CVE-2026-153179",
+    "CVE-2026-153181",
+    "CVE-2026-153182",
+    "CVE-2026-153183",
+    "CVE-2026-153184",
+    "CVE-2026-153185",
+    "CVE-2026-153187",
+    "CVE-2026-153188",
+    "CVE-2026-153189",
+    "CVE-2026-153190",
+    "CVE-2026-153191",
+    "CVE-2026-153192",
+    "CVE-2026-153193",
+    "CVE-2026-153194",
+    "CVE-2026-153195",
+    "CVE-2026-153196",
+    "CVE-2026-153197",
+    "CVE-2026-153198",
+    "CVE-2026-153199",
+    "CVE-2026-153200",
+    "CVE-2026-153202",
+    "CVE-2026-153203",
+    "CVE-2026-153204",
+    "CVE-2026-153206",
+    "CVE-2026-153207",
+    "CVE-2026-153208",
+    "CVE-2026-153211",
+    "CVE-2026-153215",
+    "CVE-2026-153216",
+    "CVE-2026-153217",
+    "CVE-2026-153219",
+    "CVE-2026-153220",
+    "CVE-2026-153221",
+    "CVE-2026-153222",
+    "CVE-2026-153224",
+    "CVE-2026-153225",
+    "CVE-2026-153226",
+    "CVE-2026-153227",
+    "CVE-2026-153228",
+    "CVE-2026-153229",
+    "CVE-2026-153230",
+    "CVE-2026-153232",
+    "CVE-2026-153233",
+    "CVE-2026-153235",
+    "CVE-2026-153236",
+    "CVE-2026-153237",
+    "CVE-2026-153238",
+    "CVE-2026-153239",
+    "CVE-2026-153241",
+    "CVE-2026-153242",
+    "CVE-2026-153243",
+    "CVE-2026-153244",
+    "CVE-2026-153245",
+    "CVE-2026-153247",
+    "CVE-2026-153248",
+    "CVE-2026-153249",
+    "CVE-2026-153250",
+    "CVE-2026-153251",
+    "CVE-2026-153252",
+    "CVE-2026-153253",
+    "CVE-2026-153255",
+    "CVE-2026-153256",
+    "CVE-2026-153258",
+    "CVE-2026-153260",
+    "CVE-2026-153261",
+    "CVE-2026-153263",
+    "CVE-2026-153265",
+    "CVE-2026-153266",
+    "CVE-2026-153268",
+    "CVE-2026-153269",
+    "CVE-2026-153270",
+    "CVE-2026-153271",
+    "CVE-2026-153273",
+    "CVE-2026-153274",
+    "CVE-2026-153275",
+    "CVE-2026-153278",
+    "CVE-2026-153279",
+    "CVE-2026-153280",
+    "CVE-2026-153281",
+    "CVE-2026-153282",
+    "CVE-2026-153283",
+    "CVE-2026-153284",
+    "CVE-2026-153285",
+    "CVE-2026-153286",
+    "CVE-2026-153287",
+    "CVE-2026-153289",
+    "CVE-2026-153291",
+    "CVE-2026-153292",
+    "CVE-2026-153294",
+    "CVE-2026-153296",
+    "CVE-2026-153297",
+    "CVE-2026-153299",
+    "CVE-2026-153300",
+    "CVE-2026-153301",
+    "CVE-2026-153302",
+    "CVE-2026-153303",
+    "CVE-2026-153306",
+    "CVE-2026-153308",
+    "CVE-2026-153314",
+    "CVE-2026-153315",
+    "CVE-2026-153316",
+    "CVE-2026-153318",
+    "CVE-2026-153320",
+    "CVE-2026-153321",
+    "CVE-2026-153322",
+    "CVE-2026-153323",
+    "CVE-2026-153325",
+    "CVE-2026-153326",
+    "CVE-2026-153328",
+    "CVE-2026-153331"
+   ],
+   "cvss": null,
+   "published": "2026-12-16T00:23:32+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
+   "pts": [
+    "同日公布 179 個漏洞。",
+    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Atlassian:2026-12-16",
+   "kind": "group",
+   "title": "Atlassian 多個高風險漏洞",
+   "sub": "7 個 CVE · 最高 CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Atlassian"
+   ],
+   "cves": [
+    "CVE-2026-152944",
+    "CVE-2026-152945",
+    "CVE-2026-152962",
+    "CVE-2026-152965",
+    "CVE-2026-152967",
+    "CVE-2026-152968",
+    "CVE-2026-152975"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T22:20:09+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152944",
+   "pts": [
+    "同日公布 7 個漏洞，最高 CVSS 8.7。",
+    "mcp-atlassian before 0.24.5 contains a denial of service vulnerability that allows users with write access to stall the server by storing cr"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Oracle:2026-12-16",
+   "kind": "group",
+   "title": "Oracle 多個高風險漏洞",
+   "sub": "57 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-114922",
+    "CVE-2026-114936",
+    "CVE-2026-127430",
+    "CVE-2026-127432",
+    "CVE-2026-127434",
+    "CVE-2026-127435",
+    "CVE-2026-127436",
+    "CVE-2026-127437",
+    "CVE-2026-127438",
+    "CVE-2026-127440",
+    "CVE-2026-127442",
+    "CVE-2026-127443",
+    "CVE-2026-127445",
+    "CVE-2026-127446",
+    "CVE-2026-127448",
+    "CVE-2026-127449",
+    "CVE-2026-127450",
+    "CVE-2026-127451",
+    "CVE-2026-127452",
+    "CVE-2026-127453",
+    "CVE-2026-127454",
+    "CVE-2026-127455",
+    "CVE-2026-127456",
+    "CVE-2026-127457",
+    "CVE-2026-127458",
+    "CVE-2026-127459",
+    "CVE-2026-127460",
+    "CVE-2026-127462",
+    "CVE-2026-127463",
+    "CVE-2026-127468",
+    "CVE-2026-127469",
+    "CVE-2026-127470",
+    "CVE-2026-127482",
+    "CVE-2026-127484",
+    "CVE-2026-127492",
+    "CVE-2026-127505",
+    "CVE-2026-127506",
+    "CVE-2026-127507",
+    "CVE-2026-127513",
+    "CVE-2026-127514",
+    "CVE-2026-127520",
+    "CVE-2026-127521",
+    "CVE-2026-127523",
+    "CVE-2026-127525",
+    "CVE-2026-127529",
+    "CVE-2026-127533",
+    "CVE-2026-127534",
+    "CVE-2026-127536",
+    "CVE-2026-127540",
+    "CVE-2026-127543",
+    "CVE-2026-127556",
+    "CVE-2026-127566",
+    "CVE-2026-127573",
+    "CVE-2026-127580",
+    "CVE-2026-127581",
+    "CVE-2026-127582",
+    "CVE-2026-127583"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-15T22:19:10+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
+   "pts": [
+    "同日公布 57 個漏洞，最高 CVSS 9.9。",
+    "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that a"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-152868",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-152868",
+   "sub": "CVE-2026-152868 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-152868"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T20:21:24+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868",
+   "pts": [
+    "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font nam"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-150479",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-150479",
+   "sub": "CVE-2026-150479 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150479"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-15T20:21:09+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150479",
+   "pts": [
+    "Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated"
+   ],
+   "fix": "升級至 1.10.3 以上（依原文擷取）",
+   "ai": false
+  },
+  {
+   "id": "grp:Apache:2026-12-16",
+   "kind": "group",
+   "title": "Apache 多個高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache",
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-127471",
+    "CVE-2026-135902",
+    "CVE-2026-138046",
+    "CVE-2026-153082"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-15T17:17:51+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127471",
+   "pts": [
+    "同日公布 4 個漏洞，最高 CVSS 8.8。",
+    "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
+   ],
+   "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",
+   "ai": false
+  },
+  {
+   "id": "CVE-2025-33021",
+   "kind": "cve",
+   "title": "SonicWall 漏洞 CVE-2025-33021",
+   "sub": "CVE-2025-33021 · CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2025-33021"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-15T15:17:48+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-33021",
+   "pts": [
+    "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code "
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-151699",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-151699",
+   "sub": "CVE-2026-151699 · CVSS 8.9",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-151699"
+   ],
+   "cvss": 8.9,
+   "published": "2026-12-15T12:20:20+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151699",
+   "pts": [
+    "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protection"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Cisco:2026-12-15",
+   "kind": "group",
+   "title": "Cisco 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 10.0",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Cisco",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-149352",
+    "CVE-2026-149353"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-15T10:19:57+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149352",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 10.0。",
+    "The alternative login for the factory reset accepts a fixed response outside the reset window. An unauthenticated attacker who reaches the m"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-152115",
+   "kind": "cve",
+   "title": "Apache 漏洞 CVE-2026-152115",
+   "sub": "CVE-2026-152115 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2026-152115"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-15T07:17:57+00:00",
+   "first_seen": "2026-12-16T01:20:06+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152115",
+   "pts": [
+    "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only"
+   ],
+   "fix": "原文：Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. Any user, including guests, can cause",
+   "ai": false
+  },
   {
    "id": "tw:a04d0b4e84f7",
    "kind": "news",
@@ -1833,11 +2772,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140180",
    "pts": [
-    "影響 Mailu 2024.06.74 前版本及 Malcolm nginx 閘道，**可導致攻擊者繞過存取控制限制**。",
-    "目前尚未遭利用或用於勒索軟體，Mailu 漏洞無須身分驗證即可繞過 /internal 路由限制。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers t"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Citrix:2026-12-11",
@@ -1924,11 +2863,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
    "pts": [
-    "影響 NetScaler ADC/Gateway/SVM 與 SecurAccess 舊版，**含越界寫入漏洞**。",
-    "目前尚未遭利用，亦無勒索軟體利用紀錄；CVSS 達 9.4，涵蓋 Windows 與 Linux 平台。"
+    "同日公布 7 個漏洞，最高 CVSS 9.4。",
+    "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Apache:2026-12-10",
@@ -2746,7 +3685,7 @@
    "id": "grp:Chrome:2026-12-09",
    "kind": "group",
    "title": "Chrome 多項記憶體漏洞",
-   "sub": "275 個 CVE · 最高 CVSS 9.6",
+   "sub": "279 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2757,6 +3696,7 @@
     "CVE-2026-141680",
     "CVE-2026-141682",
     "CVE-2026-141683",
+    "CVE-2026-141684",
     "CVE-2026-141685",
     "CVE-2026-141686",
     "CVE-2026-141687",
@@ -2810,6 +3750,7 @@
     "CVE-2026-141753",
     "CVE-2026-141754",
     "CVE-2026-141755",
+    "CVE-2026-141756",
     "CVE-2026-141757",
     "CVE-2026-141758",
     "CVE-2026-141760",
@@ -2916,6 +3857,7 @@
     "CVE-2026-141897",
     "CVE-2026-141898",
     "CVE-2026-141899",
+    "CVE-2026-141901",
     "CVE-2026-141902",
     "CVE-2026-141903",
     "CVE-2026-141908",
@@ -2954,6 +3896,7 @@
     "CVE-2026-147938",
     "CVE-2026-147939",
     "CVE-2026-147941",
+    "CVE-2026-147942",
     "CVE-2026-147945",
     "CVE-2026-147950",
     "CVE-2026-147952",
@@ -3036,11 +3979,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "影響 158.0.8127.107 前版本 Google Chrome，含釋放後使用與越界寫入，**可致沙箱外執行任意程式碼**。",
-    "目前尚未遭利用，亦無勒索軟體利用；CVSS 達 9.6，攻擊者可藉特製網頁、擴充功能、網路流量或社交工程觸發。"
+    "同日公布 279 個漏洞，最高 CVSS 9.6。",
+    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:1b065dce99c9",
@@ -4711,7 +5654,7 @@
    "id": "grp:Linux:2026-12-07",
    "kind": "group",
    "title": "Linux 核心多重漏洞",
-   "sub": "11 個 CVE · 最高 CVSS 9.8",
+   "sub": "12 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -4719,6 +5662,7 @@
     "Linux"
    ],
    "cves": [
+    "CVE-2026-142119",
     "CVE-2026-143506",
     "CVE-2026-143522",
     "CVE-2026-143540",
@@ -4735,9 +5679,9 @@
    "published": "2026-12-07T02:18:19+00:00",
    "first_seen": "2026-12-07T22:59:29+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.8。",
+    "同日公布 12 個漏洞，最高 CVSS 9.8。",
     "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
    ],
    "fix": "",
@@ -5999,11 +6943,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115550",
    "pts": [
-    "影響 IBM Langflow OSS 1.0.0 至 1.13.0，**可導致遠端執行程式碼、權限提升與阻斷服務**。",
-    "目前尚未遭利用或用於勒索軟體，攻擊者須經身分驗證方可透過程式碼注入或未授權存取觸發。"
+    "同日公布 11 個漏洞，最高 CVSS 9.9。",
+    "IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization o"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Synology:2026-12-03",
@@ -8938,7 +9882,7 @@
    "title": "VMware 驗證繞過漏洞",
    "sub": "CVE-2026-123903 · CVSS 9.8",
    "sev": "crit",
-   "kev": false,
+   "kev": true,
    "ransomware": false,
    "products": [
     "VMware"
@@ -8956,7 +9900,7 @@
     "Broadcom 於 11 月 24 日發布公告修補共 23 個漏洞，目前尚未發現遭利用或用於勒索軟體。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:7195531bbb17",
