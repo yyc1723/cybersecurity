@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:27:44+00:00",
+ "generated": "2026-12-16T21:45:08+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,15 +324,19 @@
   }
  ],
  "todo": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
+   {
+    "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
+    "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+   },
    {
     "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
-    "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
-    "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+    "title": "憑證/CA：憑證機構 漏洞 CVE-2026-137554",
+    "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations t"
    },
    {
     "title": "Chrome 多個高風險漏洞",
@@ -345,10 +349,6 @@
    {
     "title": "SonicWall 漏洞 CVE-2025-33021",
     "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vu"
-   },
-   {
-    "title": "Cisco 多個高風險漏洞",
-    "desc": "The alternative login for the factory reset accepts a fixed response outside the reset win"
    }
   ],
   "ai": false
@@ -361,6 +361,32 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "CVE-2026-131524",
+   "kind": "cve",
+   "title": "Cisco Secure Firewall Adaptive Security ",
+   "sub": "CVE-2026-131524 · CVSS 10.0",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Cisco"
+   ],
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "cvss": 10.0,
+   "published": "2026-12-16T17:17:53+00:00",
+   "first_seen": "2026-12-16T21:50:48+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "pts": [
+    "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat D",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
   {
    "id": "tw:793459541c91",
    "kind": "news",
@@ -1466,6 +1492,86 @@
     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2024-3157",
+   "kind": "cve",
+   "title": "Google Chromium Out-of-Bounds Write Vuln",
+   "sub": "CVE-2024-3157 · CVSS 9.6",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2024-3157"
+   ],
+   "cvss": 9.6,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T21:50:55+00:00",
+   "src": "CISA KEV",
+   "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html",
+   "pts": [
+    "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromi",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
+   "id": "kevgrp:Veeam:2026-12-16",
+   "kind": "group",
+   "title": "Veeam 多個已遭利用漏洞",
+   "sub": "2 個 CVE",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Veeam"
+   ],
+   "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "cvss": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T21:50:55+00:00",
+   "src": "CISA KEV",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "pts": [
+    "**同日有 2 個漏洞列入 CISA KEV 已遭利用清單**。",
+    "Veeam Service Provider Console Path Traversal Vulnerability: Veeam Service Provider Console contains a path traversal vulnerability that cou"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
+   "id": "kevgrp:Apache:2026-12-16",
+   "kind": "group",
+   "title": "Apache 多個已遭利用漏洞",
+   "sub": "2 個 CVE",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Apache"
+   ],
+   "cves": [
+    "CVE-2023-45648",
+    "CVE-2024-38474"
+   ],
+   "cvss": null,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-16T21:50:55+00:00",
+   "src": "CISA KEV",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "pts": [
+    "**同日有 2 個漏洞列入 CISA KEV 已遭利用清單**。",
+    "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability: Apache HTTP Server contains an improper encoding or escaping of ou"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
    "ai": false
   },
   {
@@ -2844,8 +2950,8 @@
    "kind": "cve",
    "title": "微軟 IIS 資訊洩漏漏洞",
    "sub": "CVE-2026-145705 · CVSS 7.5",
-   "sev": "note",
-   "kev": false,
+   "sev": "crit",
+   "kev": true,
    "ransomware": false,
    "products": [
     "IIS",
@@ -2860,11 +2966,11 @@
    "src": "TWCERT 報導",
    "url": "https://www.twcert.org.tw/tw/cp-104-11575-fc726-1.html",
    "pts": [
-    "影響 IIS 與 Windows Server 的 HTTP.sys 元件，未經授權攻擊者可利用越界讀取漏洞**經網路洩漏資訊**。",
-    "CVE-2026-145705 目前尚未遭利用，未列入 CISA KEV；惟同批另兩項 IIS 漏洞已遭攻擊利用。"
+    "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
    ],
-   "fix": "套用微軟 2026 年 12 月 8 日發布之 Windows 及 .NET Framework 安全性更新。",
-   "ai": true
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
   },
   {
    "id": "tw:cbd08c9b288b",
@@ -3828,11 +3934,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "影響 FortiWeb、FortiAnalyzer、FortiManager 等多款產品，**可致驗證繞過、路徑遍歷及指令注入**。",
-    "目前尚未遭利用，亦無勒索軟體利用；CVSS 達 9.8，部分漏洞可由未經身分驗證的遠端攻擊者觸發。"
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-109113",
