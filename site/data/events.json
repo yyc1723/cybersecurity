@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:13:21+00:00",
+ "generated": "2026-12-16T12:27:44+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -331,8 +331,16 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
-    "title": "AI 平台：Letta 遠端命令執行漏洞",
-    "desc": "目前尚未遭利用，但遠端未經身分驗證即可登入並影響所有租戶，CVSS 達 9.3。"
+    "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
+    "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+   },
+   {
+    "title": "Chrome 多個高風險漏洞",
+    "desc": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to"
+   },
+   {
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
    },
    {
     "title": "SonicWall 漏洞 CVE-2025-33021",
@@ -341,14 +349,6 @@
    {
     "title": "Cisco 多個高風險漏洞",
     "desc": "The alternative login for the factory reset accepts a fixed response outside the reset win"
-   },
-   {
-    "title": "Oracle 多個高風險漏洞",
-    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
-   },
-   {
-    "title": "其他：第三方支付平臺Apexx遭駭，波及Ryanair、Jet2及維珍大西洋航空",
-    "desc": "支付平臺Apexx遭駭客入侵，波及多家使用其系統的航空公司，包含Ryanair、英國航空公司Jet2及維珍大西洋航空。另外，匈牙利及波蘭的航空公司則因不同原因被竊取資料。"
    }
   ],
   "ai": false
@@ -361,6 +361,472 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:793459541c91",
+   "kind": "news",
+   "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181401",
+   "pts": [
+    "為強化電力產業的供應鏈資安防護，北美電力可靠度組織（NERC）正著手修訂相關資安規範，不僅擬擴大供應鏈資安管理的適用範圍，也有意將風險管理要求從採購階段延伸至產品及服務部署後。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b2a529b125f9",
+   "kind": "news",
+   "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181396",
+   "pts": [
+    "醫療產業的資安防護不僅是醫院面臨的挑戰，基層診所及藥局的資安措施落實情況也值得關注。日本厚生勞動省於12月9日召開醫療等資訊應用工作小組會議，會中公布基層醫療資訊系統資安措施調查結果，有別於過去針對醫院進行的調查，此次調查聚焦於一般診所、牙科診所及藥局，藉此掌握這類機構的資安管理現況。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:cc7b94a24498",
+   "kind": "news",
+   "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181397",
+   "pts": [
+    "Oracle發布2026年12月關鍵安全修補更新（CSPU），一共發布305個修補程式，長期追蹤Oracle安全更新的漏洞管理解決方案公司Tenable統計，這次更新共修補281個漏洞，其中重大等級有36個，高風險有140個，中風險有89個，低風險有16個。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:25522448ccf2",
+   "kind": "news",
+   "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項資安防護要求",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181395",
+   "pts": [
+    "繼臺灣證券交易所與櫃買中心於今年11月修訂《上市上櫃公司資通安全管控指引》，臺灣期貨交易所近期也針對期貨商的資安管理規範進行修訂。期交所於12月10日發布期貨商資安管理規範修正公告，說明依據金管會12月7日函文，修正《建立期貨商資通安全檢查機制》及《期貨商內部控制制度標準規範》，自公布日起實施。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:53924741ef6c",
+   "kind": "news",
+   "title": "16個Open VSX惡意延伸套件假冒Solidity工具，利用以太坊智慧合約散布木馬",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Palo Alto",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181389",
+   "pts": [
+    "資安業者Palo Alto Networks旗下Unit 42揭露一起軟體供應鏈攻擊，駭客透過Open VSX套件市集散布16個假冒Solidity開發工具的惡意延伸套件，鎖定Windows、macOS及Linux開發環境。其中，Windows版惡意程式利用以太坊智慧合約取得下載網址，並將藏於JPE"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:0b8b4767fc5c",
+   "kind": "news",
+   "title": "瑞士ERP大廠及州政府IT服務商接連遭AI輔助網攻",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181377",
+   "pts": [
+    "AI輔助網路攻擊在全球各地造成的危害逐漸浮現，繼瑞士國家網路安全中心於11月底首次證實境內發生AI代理攻擊事件，如今當地更有兩家大型IT業者接連揭露遭遇AI輔助攻擊的情形。 這兩家業者分別為企業資源規畫（ERP）軟體大廠Abacus，以及由瑞士伯恩州政府全資持有的IT服務商Bedag，兩家公司先後於"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d11a6a7a4952",
+   "kind": "news",
+   "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181390",
+   "pts": [
+    "再傳自主AI滲透測試框架ARTEX用於攻擊政府機關資訊系統的事件，新加坡政府科技局旗下數位服務開發團隊Open Government Products（OGP）於12月14日公布一起資安事故，指出旗下停車服務Parking.sg的內部管理系統於3日前遭到未經授權存取，15日進一步公布技術調查報告，揭"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d5cb02e0faaf",
+   "kind": "news",
+   "title": "Oracle修補資料庫重大漏洞Oracle24Shell，影響24年前至今的所有版本",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181391",
+   "pts": [
+    "本週Oracle發布2026年12月重要安全更新（CSPU），一共推出305個修補程式，其中有一個影響Oracle Database的重大漏洞CVE-2026-127507特別值得留意，因為通報此事的資安公司Xint指出，Oracle Database從2002年發布的9.2.0.1版到"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:d9ca83e74794",
+   "kind": "news",
+   "title": "法國巴黎Bizet醫院疑遭勒索軟體攻擊，約150臺手術被迫取消，院方啟動紙本替代作業",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181385",
+   "pts": [
+    "法國巴黎私立醫院Bizet（Clinique Bizet）於12月7日遭遇網路攻擊，導致資訊系統及電話服務中斷，目前院方已透過紙本作業等替代程序逐步恢復醫療及手術服務。值得關注的是，此次事件疑似涉及勒索軟體攻擊，也對臨床醫療作業造成嚴重影響。由於醫護人員無法使用醫療軟體及存取手術所需的醫療資料，院方"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:18a7f779c402",
+   "kind": "news",
+   "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181387",
+   "pts": [
+    "本日新聞焦點 ● NemesIIS Autohunt蠕蟲鎖定全球IIS主機，優先攻擊臺灣在內34國 ● FBI揭自動化網攻應變與防禦措施，Countershift倡議發布兩份指引 ● 因應P-256安全疑慮，FIDO聯盟將加速Passkey後量子密碼學布局"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:522248641bd9",
+   "kind": "news",
+   "title": "美國CISA警告VMware vCenter與OnlyOffice Workspace漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Office",
+    "VMware"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181383",
+   "pts": [
+    "12月15日美國網路安全與基礎設施安全局（CISA）更新已知遭利用漏洞名單（KEV），新增兩個重大漏洞CVE-2026-123903、CVE-2026-142119，影響VMware vCenter與OnlyOffice Workspace，CISA要求聯邦民事行政部門（FCEB）機關於12月18日"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8b183d893bb5",
+   "kind": "news",
+   "title": "蘋果遲未修補，研究人員公開iOS沙箱逃逸零時差漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181381",
+   "pts": [
+    "代號為lostfnm的資安研究人員上周五（12/11）透過GitHub公開了名為hotd0g的iOS沙箱逃逸（Sandbox Escape）零時差漏洞鏈，可讓惡意程式突破iOS的沙箱隔離機制，讀取及竄改其它應用程式的資料。 lostfnm表示，他早在今年7月24日就已向蘋果通報該漏洞，但近5個月來未"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:3001cdfb6e84",
+   "kind": "news",
+   "title": "逾30款S3相容儲存產品存在PickBucket漏洞，上傳連結恐遭濫用竊取私有檔案",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181375",
+   "pts": [
+    "資安廠商Act Security於12月14日揭露影響逾30種S3相容儲存產品的PickBucket漏洞，涵蓋MinIO、Supabase Storage及CoreWeave等，可能導致攻擊者透過原本僅供上傳檔案的預簽章上傳連結（Presigned URL），複製並下載原本無權存取的私有檔案，資料暴"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:0e47bdf934a6",
+   "kind": "news",
+   "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181371",
+   "pts": [
+    "近期利用微軟重大資安漏洞NemesIIS（CVE-2026-142748）的攻擊席捲全球，不僅盧森堡政府機關公布遭到入侵，也有大型資安業者揭露受害情況。趨勢科技於12月15日在日本官方網站發布公告，指出該公司遭遇利用這項漏洞的攻擊，導致部分合作夥伴的資料外洩。對此，趨勢科技證實受影響的伺服器位於日本"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:855c674dc9d8",
+   "kind": "news",
+   "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Citrix"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181374",
+   "pts": [
+    "12月15日資安公司Defused Cyber揭露疑似由AI代理主導的攻擊活動，攻擊者使用公開的漏洞概念驗證（PoC）程式，藉由Citrix近日修補的NetScaler重大漏洞CVE-2026-141110（CVSS v4.0評為9.4分）發動攻擊，並在約6小時的活動期間，透過3個不同IP位址輪替來"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:12d910e568c2",
+   "kind": "news",
+   "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181373",
+   "pts": [
+    "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2b05b57481fc",
+   "kind": "news",
+   "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181369",
+   "pts": [
+    "12月15日下午台灣國際造船（2208）於股市公開資訊觀測站發布重大訊息，該公司的API網站遭受駭客攻擊，SOC資安監控系統偵測到網站服務遭未經授權存取，資安單位發現異常後立即暫停網站對外連線，並啟動資安防禦機制及檢視系統程式，以防止事件持續擴大。台船初步評估，此次事件對營運及財務沒有重大影響。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:bb6bf73a5fde",
+   "kind": "news",
+   "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181363",
+   "pts": [
+    "上週微軟公布及修補的IIS重大資安漏洞NemesIIS（CVE-2026-142748），已陸續傳出有組織遭到入侵的消息，如今也有政府機關證實遭駭。盧森堡政府12月15日在公布網路風險評估小組（CERC）的會議結果時，揭露該國政府機關遭攻擊者利用這項漏洞入侵的情況。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2b3756f3c132",
+   "kind": "news",
+   "title": "Google更新Chrome 159，修補236個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181367",
+   "pts": [
+    "Google於12月15日發布Chrome穩定版更新，將Windows及macOS版本更新至159.0.8154.107與159.0.8154.108，Linux與Android版更新至159.0.8"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-137554",
+   "kind": "cve",
+   "title": "憑證機構 漏洞 CVE-2026-137554",
+   "sub": "CVE-2026-137554 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-137554"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-16T11:17:47+00:00",
+   "first_seen": "2026-12-16T12:33:23+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137554",
+   "pts": [
+    "The dynamic-certificate backend does not perform authorization checks on LDAP operations that modify the server's NSS certificate trust stor"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:c25482612b41",
    "kind": "news",
@@ -802,8 +1268,8 @@
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
    "title": "Chrome 多個高風險漏洞",
-   "sub": "179 個 CVE",
-   "sev": "high",
+   "sub": "179 個 CVE · 最高 CVSS 9.6",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -990,13 +1456,13 @@
     "CVE-2026-153328",
     "CVE-2026-153331"
    ],
-   "cvss": null,
+   "cvss": 9.6,
    "published": "2026-12-16T00:23:32+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 179 個漏洞。",
+    "同日公布 179 個漏洞，最高 CVSS 9.6。",
     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",

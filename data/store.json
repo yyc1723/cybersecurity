@@ -13,8 +13,16 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
-    "title": "AI 平台：Letta 遠端命令執行漏洞",
-    "desc": "目前尚未遭利用，但遠端未經身分驗證即可登入並影響所有租戶，CVSS 達 9.3。"
+    "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
+    "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+   },
+   {
+    "title": "Chrome 多個高風險漏洞",
+    "desc": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to"
+   },
+   {
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
    },
    {
     "title": "SonicWall 漏洞 CVE-2025-33021",
@@ -23,19 +31,621 @@
    {
     "title": "Cisco 多個高風險漏洞",
     "desc": "The alternative login for the factory reset accepts a fixed response outside the reset win"
-   },
-   {
-    "title": "Oracle 多個高風險漏洞",
-    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
-   },
-   {
-    "title": "其他：第三方支付平臺Apexx遭駭，波及Ryanair、Jet2及維珍大西洋航空",
-    "desc": "支付平臺Apexx遭駭客入侵，波及多家使用其系統的航空公司，包含Ryanair、英國航空公司Jet2及維珍大西洋航空。另外，匈牙利及波蘭的航空公司則因不同原因被竊取資料。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:793459541c91",
+   "kind": "news",
+   "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181401",
+   "pts": [
+    "為強化電力產業的供應鏈資安防護，北美電力可靠度組織（NERC）正著手修訂相關資安規範，不僅擬擴大供應鏈資安管理的適用範圍，也有意將風險管理要求從採購階段延伸至產品及服務部署後。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "北美擬強化電力產業供應鏈資安規範，設備部署後仍須定期評估風險",
+    "desc": "為強化電力產業的供應鏈資安防護，北美電力可靠度組織（NERC）正著手修訂相關資安規範，不僅擬擴大供應鏈資安管理的適用範圍，也有意將風險管理要求從採購階段延伸至產品及服務部署後。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b2a529b125f9",
+   "kind": "news",
+   "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181396",
+   "pts": [
+    "醫療產業的資安防護不僅是醫院面臨的挑戰，基層診所及藥局的資安措施落實情況也值得關注。日本厚生勞動省於12月9日召開醫療等資訊應用工作小組會議，會中公布基層醫療資訊系統資安措施調查結果，有別於過去針對醫院進行的調查，此次調查聚焦於一般診所、牙科診所及藥局，藉此掌握這類機構的資安管理現況。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本政府揭基層醫療資安落差，針對網攻制定BCP的診所不到3成",
+    "desc": "醫療產業的資安防護不僅是醫院面臨的挑戰，基層診所及藥局的資安措施落實情況也值得關注。日本厚生勞動省於12月9日召開醫療等資訊應用工作小組會議，會中公布基層醫療資訊系統資安措施調查結果，有別於過去針對醫院進行的調查，此次調查聚焦於一般診所、牙科診所及藥局，藉此掌握這類機構的資安管理現況。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:cc7b94a24498",
+   "kind": "news",
+   "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181397",
+   "pts": [
+    "Oracle發布2026年12月關鍵安全修補更新（CSPU），一共發布305個修補程式，長期追蹤Oracle安全更新的漏洞管理解決方案公司Tenable統計，這次更新共修補281個漏洞，其中重大等級有36個，高風險有140個，中風險有89個，低風險有16個。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Oracle發布12月例行更新，修補逾280個資安漏洞",
+    "desc": "Oracle發布2026年12月關鍵安全修補更新（CSPU），一共發布305個修補程式，長期追蹤Oracle安全更新的漏洞管理解決方案公司Tenable統計，這次更新共修補281個漏洞，其中重大等級有36個，高風險有140個，中風險有89個，低風險有16個。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:25522448ccf2",
+   "kind": "news",
+   "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項資安防護要求",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181395",
+   "pts": [
+    "繼臺灣證券交易所與櫃買中心於今年11月修訂《上市上櫃公司資通安全管控指引》，臺灣期貨交易所近期也針對期貨商的資安管理規範進行修訂。期交所於12月10日發布期貨商資安管理規範修正公告，說明依據金管會12月7日函文，修正《建立期貨商資通安全檢查機制》及《期貨商內部控制制度標準規範》，自公布日起實施。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "臺灣期交所修訂期貨商資安檢查機制，強化三項資安防護要求",
+    "desc": "繼臺灣證券交易所與櫃買中心於今年11月修訂《上市上櫃公司資通安全管控指引》，臺灣期貨交易所近期也針對期貨商的資安管理規範進行修訂。期交所於12月10日發布期貨商資安管理規範修正公告，說明依據金管會12月7日函文，修正《建立期貨商資通安全檢查機制》及《期貨商內部控制制度標準規範》，自公布日起實施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:53924741ef6c",
+   "kind": "news",
+   "title": "16個Open VSX惡意延伸套件假冒Solidity工具，利用以太坊智慧合約散布木馬",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Palo Alto",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181389",
+   "pts": [
+    "資安業者Palo Alto Networks旗下Unit 42揭露一起軟體供應鏈攻擊，駭客透過Open VSX套件市集散布16個假冒Solidity開發工具的惡意延伸套件，鎖定Windows、macOS及Linux開發環境。其中，Windows版惡意程式利用以太坊智慧合約取得下載網址，並將藏於JPE"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "16個Open VSX惡意延伸套件假冒Solidity工具，利用以太坊智慧合約散布木馬",
+    "desc": "資安業者Palo Alto Networks旗下Unit 42揭露一起軟體供應鏈攻擊，駭客透過Open VSX套件市集散布16個假冒Solidity開發工具的惡意延伸套件，鎖定Windows、macOS及Linux開發環境。其中，Windows版惡意程式利用以太坊智慧合約取得下載網址，並將藏於JPEG圖片中的木馬程式直接載入記憶體執行。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0b8b4767fc5c",
+   "kind": "news",
+   "title": "瑞士ERP大廠及州政府IT服務商接連遭AI輔助網攻",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181377",
+   "pts": [
+    "AI輔助網路攻擊在全球各地造成的危害逐漸浮現，繼瑞士國家網路安全中心於11月底首次證實境內發生AI代理攻擊事件，如今當地更有兩家大型IT業者接連揭露遭遇AI輔助攻擊的情形。 這兩家業者分別為企業資源規畫（ERP）軟體大廠Abacus，以及由瑞士伯恩州政府全資持有的IT服務商Bedag，兩家公司先後於"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "瑞士ERP大廠及州政府IT服務商接連遭AI輔助網攻",
+    "desc": "AI輔助網路攻擊在全球各地造成的危害逐漸浮現，繼瑞士國家網路安全中心於11月底首次證實境內發生AI代理攻擊事件，如今當地更有兩家大型IT業者接連揭露遭遇AI輔助攻擊的情形。 這兩家業者分別為企業資源規畫（ERP）軟體大廠Abacus，以及由瑞士伯恩州政府全資持有的IT服務商Bedag，兩家公司先後於12月9日及11日公布遭駭消息，且都為了遏止攻擊而緊急暫停部分資訊服務，分別對企業及政府機關的業務運作造成影響。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d11a6a7a4952",
+   "kind": "news",
+   "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181390",
+   "pts": [
+    "再傳自主AI滲透測試框架ARTEX用於攻擊政府機關資訊系統的事件，新加坡政府科技局旗下數位服務開發團隊Open Government Products（OGP）於12月14日公布一起資安事故，指出旗下停車服務Parking.sg的內部管理系統於3日前遭到未經授權存取，15日進一步公布技術調查報告，揭"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "新加坡政府停車管理系統遭人利用ARTEX攻擊，揭露登入設定與API授權兩大缺失，未來將全面導入AI滲透測試",
+    "desc": "再傳自主AI滲透測試框架ARTEX用於攻擊政府機關資訊系統的事件，新加坡政府科技局旗下數位服務開發團隊Open Government Products（OGP）於12月14日公布一起資安事故，指出旗下停車服務Parking.sg的內部管理系統於3日前遭到未經授權存取，15日進一步公布技術調查報告，揭露兩",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d5cb02e0faaf",
+   "kind": "news",
+   "title": "Oracle修補資料庫重大漏洞Oracle24Shell，影響24年前至今的所有版本",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181391",
+   "pts": [
+    "本週Oracle發布2026年12月重要安全更新（CSPU），一共推出305個修補程式，其中有一個影響Oracle Database的重大漏洞CVE-2026-127507特別值得留意，因為通報此事的資安公司Xint指出，Oracle Database從2002年發布的9.2.0.1版到"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Oracle修補資料庫重大漏洞Oracle24Shell，影響24年前至今的所有版本",
+    "desc": "本週Oracle發布2026年12月重要安全更新（CSPU），一共推出305個修補程式，其中有一個影響Oracle Database的重大漏洞CVE-2026-127507特別值得留意，因為通報此事的資安公司Xint指出，Oracle Database從2002年發布的9.2.0.1版到",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d9ca83e74794",
+   "kind": "news",
+   "title": "法國巴黎Bizet醫院疑遭勒索軟體攻擊，約150臺手術被迫取消，院方啟動紙本替代作業",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181385",
+   "pts": [
+    "法國巴黎私立醫院Bizet（Clinique Bizet）於12月7日遭遇網路攻擊，導致資訊系統及電話服務中斷，目前院方已透過紙本作業等替代程序逐步恢復醫療及手術服務。值得關注的是，此次事件疑似涉及勒索軟體攻擊，也對臨床醫療作業造成嚴重影響。由於醫護人員無法使用醫療軟體及存取手術所需的醫療資料，院方"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "法國巴黎Bizet醫院疑遭勒索軟體攻擊，約150臺手術被迫取消，院方啟動紙本替代作業",
+    "desc": "法國巴黎私立醫院Bizet（Clinique Bizet）於12月7日遭遇網路攻擊，導致資訊系統及電話服務中斷，目前院方已透過紙本作業等替代程序逐步恢復醫療及手術服務。值得關注的是，此次事件疑似涉及勒索軟體攻擊，也對臨床醫療作業造成嚴重影響。由於醫護人員無法使用醫療軟體及存取手術所需的醫療資料，院方被迫取消約150臺預定手術，部分病患須轉往其他醫療機構接受治療。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:18a7f779c402",
+   "kind": "news",
+   "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181387",
+   "pts": [
+    "本日新聞焦點 ● NemesIIS Autohunt蠕蟲鎖定全球IIS主機，優先攻擊臺灣在內34國 ● FBI揭自動化網攻應變與防禦措施，Countershift倡議發布兩份指引 ● 因應P-256安全疑慮，FIDO聯盟將加速Passkey後量子密碼學布局"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+    "desc": "本日新聞焦點 ● NemesIIS Autohunt蠕蟲鎖定全球IIS主機，優先攻擊臺灣在內34國 ● FBI揭自動化網攻應變與防禦措施，Countershift倡議發布兩份指引 ● 因應P-256安全疑慮，FIDO聯盟將加速Passkey後量子密碼學布局",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:522248641bd9",
+   "kind": "news",
+   "title": "美國CISA警告VMware vCenter與OnlyOffice Workspace漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Office",
+    "VMware"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181383",
+   "pts": [
+    "12月15日美國網路安全與基礎設施安全局（CISA）更新已知遭利用漏洞名單（KEV），新增兩個重大漏洞CVE-2026-123903、CVE-2026-142119，影響VMware vCenter與OnlyOffice Workspace，CISA要求聯邦民事行政部門（FCEB）機關於12月18日"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國CISA警告VMware vCenter與OnlyOffice Workspace漏洞遭積極利用",
+    "desc": "12月15日美國網路安全與基礎設施安全局（CISA）更新已知遭利用漏洞名單（KEV），新增兩個重大漏洞CVE-2026-123903、CVE-2026-142119，影響VMware vCenter與OnlyOffice Workspace，CISA要求聯邦民事行政部門（FCEB）機關於12月18日前完成修補。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:8b183d893bb5",
+   "kind": "news",
+   "title": "蘋果遲未修補，研究人員公開iOS沙箱逃逸零時差漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181381",
+   "pts": [
+    "代號為lostfnm的資安研究人員上周五（12/11）透過GitHub公開了名為hotd0g的iOS沙箱逃逸（Sandbox Escape）零時差漏洞鏈，可讓惡意程式突破iOS的沙箱隔離機制，讀取及竄改其它應用程式的資料。 lostfnm表示，他早在今年7月24日就已向蘋果通報該漏洞，但近5個月來未"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "蘋果遲未修補，研究人員公開iOS沙箱逃逸零時差漏洞",
+    "desc": "代號為lostfnm的資安研究人員上周五（12/11）透過GitHub公開了名為hotd0g的iOS沙箱逃逸（Sandbox Escape）零時差漏洞鏈，可讓惡意程式突破iOS的沙箱隔離機制，讀取及竄改其它應用程式的資料。 lostfnm表示，他早在今年7月24日就已向蘋果通報該漏洞，但近5個月來未見任何處理進展，原先預估於今年秋季修補漏洞的時程也突然消失。由於他發現至少另有兩人掌握該漏洞，而蘋果的漏洞獎勵制度規定，若漏洞在修補前遭到公開，便不符合獎勵資格，為避免遭他人搶先公開而同時失去獎金及研究成果的認可，他決定放棄獎金，率先公開該漏洞。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:3001cdfb6e84",
+   "kind": "news",
+   "title": "逾30款S3相容儲存產品存在PickBucket漏洞，上傳連結恐遭濫用竊取私有檔案",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181375",
+   "pts": [
+    "資安廠商Act Security於12月14日揭露影響逾30種S3相容儲存產品的PickBucket漏洞，涵蓋MinIO、Supabase Storage及CoreWeave等，可能導致攻擊者透過原本僅供上傳檔案的預簽章上傳連結（Presigned URL），複製並下載原本無權存取的私有檔案，資料暴"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "逾30款S3相容儲存產品存在PickBucket漏洞，上傳連結恐遭濫用竊取私有檔案",
+    "desc": "資安廠商Act Security於12月14日揭露影響逾30種S3相容儲存產品的PickBucket漏洞，涵蓋MinIO、Supabase Storage及CoreWeave等，可能導致攻擊者透過原本僅供上傳檔案的預簽章上傳連結（Presigned URL），複製並下載原本無權存取的私有檔案，資料暴露範圍取決於簽章連結的金鑰權限，若金鑰權限過大，曝險範圍甚至可能同時涵蓋多個儲存桶（Bucket）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0e47bdf934a6",
+   "kind": "news",
+   "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181371",
+   "pts": [
+    "近期利用微軟重大資安漏洞NemesIIS（CVE-2026-142748）的攻擊席捲全球，不僅盧森堡政府機關公布遭到入侵，也有大型資安業者揭露受害情況。趨勢科技於12月15日在日本官方網站發布公告，指出該公司遭遇利用這項漏洞的攻擊，導致部分合作夥伴的資料外洩。對此，趨勢科技證實受影響的伺服器位於日本"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "趨勢科技揭露遭遇利用NemesIIS漏洞的攻擊，合作夥伴入口網站帳密外洩",
+    "desc": "近期利用微軟重大資安漏洞NemesIIS（CVE-2026-142748）的攻擊席捲全球，不僅盧森堡政府機關公布遭到入侵，也有大型資安業者揭露受害情況。趨勢科技於12月15日在日本官方網站發布公告，指出該公司遭遇利用這項漏洞的攻擊，導致部分合作夥伴的資料外洩。對此，趨勢科技證實受影響的伺服器位於日本地區，但未說明此次事件是否波及其他地區的合作夥伴。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:855c674dc9d8",
+   "kind": "news",
+   "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Citrix"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181374",
+   "pts": [
+    "12月15日資安公司Defused Cyber揭露疑似由AI代理主導的攻擊活動，攻擊者使用公開的漏洞概念驗證（PoC）程式，藉由Citrix近日修補的NetScaler重大漏洞CVE-2026-141110（CVSS v4.0評為9.4分）發動攻擊，並在約6小時的活動期間，透過3個不同IP位址輪替來"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "疑似AI代理利用Citrix NetScaler漏洞發動攻擊，6小時內完成偵察、組態竊取及建立Shell",
+    "desc": "12月15日資安公司Defused Cyber揭露疑似由AI代理主導的攻擊活動，攻擊者使用公開的漏洞概念驗證（PoC）程式，藉由Citrix近日修補的NetScaler重大漏洞CVE-2026-141110（CVSS v4.0評為9.4分）發動攻擊，並在約6小時的活動期間，透過3個不同IP位址輪替來源，執行網路偵察、竊取組態設定、測試對外連線、建立Bind Shell，以及竄改系統等操作。Defused Cyber提及，過程中攻擊者使用單一AI滲透測試代理，但對於這起事故是否為AI自主攻擊，該公司並未說明。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:12d910e568c2",
+   "kind": "news",
+   "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181373",
+   "pts": [
+    "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS漏洞",
+    "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:2b05b57481fc",
+   "kind": "news",
+   "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181369",
+   "pts": [
+    "12月15日下午台灣國際造船（2208）於股市公開資訊觀測站發布重大訊息，該公司的API網站遭受駭客攻擊，SOC資安監控系統偵測到網站服務遭未經授權存取，資安單位發現異常後立即暫停網站對外連線，並啟動資安防禦機制及檢視系統程式，以防止事件持續擴大。台船初步評估，此次事件對營運及財務沒有重大影響。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "台船API網站遭駭客未經授權存取，緊急暫停對外連線",
+    "desc": "12月15日下午台灣國際造船（2208）於股市公開資訊觀測站發布重大訊息，該公司的API網站遭受駭客攻擊，SOC資安監控系統偵測到網站服務遭未經授權存取，資安單位發現異常後立即暫停網站對外連線，並啟動資安防禦機制及檢視系統程式，以防止事件持續擴大。台船初步評估，此次事件對營運及財務沒有重大影響。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:bb6bf73a5fde",
+   "kind": "news",
+   "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181363",
+   "pts": [
+    "上週微軟公布及修補的IIS重大資安漏洞NemesIIS（CVE-2026-142748），已陸續傳出有組織遭到入侵的消息，如今也有政府機關證實遭駭。盧森堡政府12月15日在公布網路風險評估小組（CERC）的會議結果時，揭露該國政府機關遭攻擊者利用這項漏洞入侵的情況。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "盧森堡政府遭遇利用NemesIIS漏洞的攻擊，駭客入侵多臺伺服器並滲透政府內部網路",
+    "desc": "上週微軟公布及修補的IIS重大資安漏洞NemesIIS（CVE-2026-142748），已陸續傳出有組織遭到入侵的消息，如今也有政府機關證實遭駭。盧森堡政府12月15日在公布網路風險評估小組（CERC）的會議結果時，揭露該國政府機關遭攻擊者利用這項漏洞入侵的情況。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:2b3756f3c132",
+   "kind": "news",
+   "title": "Google更新Chrome 159，修補236個漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server",
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-16T12:33:25+00:00",
+   "first_seen": "2026-12-16T12:33:25+00:00",
+   "updated": "2026-12-16T12:33:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181367",
+   "pts": [
+    "Google於12月15日發布Chrome穩定版更新，將Windows及macOS版本更新至159.0.8154.107與159.0.8154.108，Linux與Android版更新至159.0.8"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Google更新Chrome 159，修補236個漏洞",
+    "desc": "Google於12月15日發布Chrome穩定版更新，將Windows及macOS版本更新至159.0.8154.107與159.0.8154.108，Linux與Android版更新至159.0.8",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-137554",
+   "kind": "cve",
+   "title": "憑證機構 漏洞 CVE-2026-137554",
+   "sub": "CVE-2026-137554 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-137554"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-16T11:17:47+00:00",
+   "first_seen": "2026-12-16T12:33:23+00:00",
+   "updated": "2026-12-16T12:33:23+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137554",
+   "pts": [
+    "The dynamic-certificate backend does not perform authorization checks on LDAP operations that modify the server's NSS certificate trust stor"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations that modify the server's NSS certificate trust store, allowing an unauthenticated network client to insert an untrusted certificate authority, alter or remove existing certificate trust entries, and modify the encryption configuration container's own access-control instructions. Where certificate-to-identity mapping is configured, this may additionally allow authentication as an existing identity without credentials.",
+    "refs": [
+     "https://access.redhat.com/errata/RHSA-2026:116551",
+     "https://access.redhat.com/errata/RHSA-2026:116552",
+     "https://access.redhat.com/security/cve/CVE-2026-137554",
+     "https://bugzilla.redhat.com/show_bug.cgi?id=2584945"
+    ]
+   }
+  },
   {
    "id": "tw:c25482612b41",
    "kind": "news",
@@ -610,8 +1220,8 @@
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
    "title": "Chrome 多個高風險漏洞",
-   "sub": "179 個 CVE",
-   "sev": "high",
+   "sub": "179 個 CVE · 最高 CVSS 9.6",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -798,14 +1408,14 @@
     "CVE-2026-153328",
     "CVE-2026-153331"
    ],
-   "cvss": null,
+   "cvss": 9.6,
    "published": "2026-12-16T00:23:32+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T12:33:23+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 179 個漏洞。",
+    "同日公布 179 個漏洞，最高 CVSS 9.6。",
     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",
@@ -991,7 +1601,182 @@
      "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Omnibox in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Downloads in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Views in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Browser in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in Dawn in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Model in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Auth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Translate in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Dawn in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Expired pointer dereference in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebGL in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Safebrowsing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Permissions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Omnibox in Google Chrome on on Windows prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Network in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in BFCache in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PictureInPicture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Tint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in PageInfo in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in OptimizationGuide in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SidePanel in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Omnibox in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Integer overflow in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Serial in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+     "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in PDFium in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+     "Use after free in Extensions in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: High)",
+     "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ozone in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker leveraging social engineering to execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in Headless in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in File in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Messaging in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Geometry in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOMStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Frames in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Device in Google Chrome prior to 159.0.8154.107 allowed an adjacent attacker to execute arbitrary code outside the sandbox via a malicious peripheral. (Chromium security severity: High)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Animation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Free of non-heap memory in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect reference resolution in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Low)",
+     "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SVG in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+     "Use after free in Selection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in WebCodecs in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Accessibility in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Memory corruption in ShapeDetection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in ThreadPool in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Fieldset in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SVG in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds read in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in UI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in ANGLE in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Autofill in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in AppManifest in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -1113,7 +1898,7 @@
    "cvss": 9.9,
    "published": "2026-12-15T22:19:10+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T12:33:23+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
    "pts": [
@@ -1181,7 +1966,15 @@
      "Vulnerability in the Oracle Teleservice product of Oracle E-Business Suite (component: Rel Only - Internal Operations).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Teleservice.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Teleservice accessible data as well as  unauthorized access to critical data or complete access to all Oracle Teleservice accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
      "Vulnerability in the Oracle Universal Work Queue product of Oracle E-Business Suite (component: Work Provider Site Level Administration).  Supported versions that are affected are 12.2.3-12.2.15. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Universal Work Queue.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Universal Work Queue accessible data as well as  unauthorized access to critical data or complete access to all Oracle Universal Work Queue accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).",
      "Vulnerability in the Siebel CRM Deployment product of Oracle Siebel CRM (component: Siebel Management Console).  Supported versions that are affected are 17.0-26.10. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Siebel CRM Deployment executes to compromise Siebel CRM Deployment.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Siebel CRM Deployment accessible data as well as  unauthorized access to critical data or complete access to all Siebel CRM Deployment accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
-     "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera).  Supported versions that are affected are 5.6.27.0-5.6.27.9 and  5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Hospitality OPERA 5 Property Services.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Hospitality OPERA 5 Property Services accessible data as well as  unauthorized access to critical data or complete access to all Oracle Hospitality OPERA 5 Property Services accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N)."
+     "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera).  Supported versions that are affected are 5.6.27.0-5.6.27.9 and  5.6.28.0-5.6.28.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Hospitality OPERA 5 Property Services.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Hospitality OPERA 5 Property Services accessible data as well as  unauthorized access to critical data or complete access to all Oracle Hospitality OPERA 5 Property Services accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Oracle Managed File Transfer product of Oracle Fusion Middleware (component: MFT Runtime Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Oracle Managed File Transfer.  Successful attacks of this vulnerability can result in takeover of Oracle Managed File Transfer. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Forms.  Successful attacks of this vulnerability can result in takeover of Oracle Forms. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security).  Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and  26.01.0.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Business Intelligence Enterprise Edition.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Intelligence Enterprise Edition accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Intelligence Enterprise Edition accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N)."
     ]
    }
   },
@@ -7689,7 +8482,7 @@
    "cvss": 9.8,
    "published": "2026-12-07T02:18:19+00:00",
    "first_seen": "2026-12-07T22:59:29+00:00",
-   "updated": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-16T12:33:23+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
    "pts": [
@@ -7714,6 +8507,7 @@
      "A use-after-free vulnerability in GPU object management due to improper reference handling when adding objects to a swap list.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: do not let the server grow a write subrequest\n\nsmb2_writev_callback() takes the byte count from the SMB2 WRITE\nresponse, masks it with 0xFFFF if it is larger than the request (for\nold OS/2 servers), and then copies it into wdata->subreq.len.  A server\ncan return a count that is still larger than the request after the\nmask, for example 0x8002 for a 5-byte write or 0xFFFF for a 4 KiB\nwrite, and the subrequest then covers data that was never sent.\n\nnetfs uses the subrequest length to decide how far the write collector\nmay advance.  With a grown subrequest the collector moves collected_to\npast the data that was issued: netfs_writeback_unlock_folios() walks\nfolio_queue slots that were never filled, and\nrolling_buffer_delete_spent() frees folio_queue segments that later\nin-flight subrequests still use.  This is a use-after-free that a\nmalicious or broken server triggers from an ordinary write:\n\n  BUG: KASAN: slab-use-after-free in netfs_limit_iter+0xed4/0x1040\n  Read of size 1 at addr ff11000010561511 by task kworker/u8:4/63\n  Workqueue: events_unbound netfs_write_collection_worker\n   netfs_limit_iter+0xed4/0x1040\n   netfs_retry_writes+0x1410/0x1e90\n   netfs_write_collection+0x2647/0x3880\n   netfs_write_collection_worker+0x1cd/0x3e0\n  Allocated by task 141:\n   netfs_folioq_alloc+0x39a/0x470\n   rolling_buffer_init+0x29/0xc0\n   netfs_create_write_req+0x12f/0x840\n  Freed by task 42:\n   rolling_buffer_delete_spent+0xb1/0x220\n   netfs_write_collection+0x1f62/0x3880\n\nNever change the subrequest length from the response.  If the count is\nstill larger than the request after the mask, fail the write with -EIO\nand record it with a new write_overlarge trace point, like the read\npath does with read_overlarge.  A short count still returns -ENOSPC as\nbefore.\n\nThe folio_queue form of the use-after-free exists since\ncommit cd0277ed0c18 (\"netfs: Use new folio_queue data type and\niterator instead of xarray iter\").",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: lpfc: Fix race conditions in ELS retry handling\n\nThis patch addresses a race condition in the lpfc driver's ELS retry event\nhandling that can lead to a use-after-free in the\nlpfc_cancel_retry_delay_tmo(), where the NLP_DELAY_TMO flag is cleared\nbefore acquiring the lock to check if the retry event is queued. This\ncreates a window where the timer can be rescheduled and fire, causing both\nthe cancel path and the worker thread to release the same reference,\nresulting in a double-put and use-after-free.\n\nMoved capture ndlp and clear evt_arg1 under hbalock while dequeuing\nLPFC_EVT_ELS_RETRY in lpfc_work_list_done().",
+     "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
      "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account."
     ]
    }
@@ -32125,89 +32919,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-127057": [],
-  "CVE-2026-133648": [],
-  "CVE-2026-129056": [],
-  "CVE-2026-121385": [],
-  "CVE-2026-124770": [],
-  "CVE-2026-124772": [],
-  "CVE-2026-133493": [],
-  "CVE-2026-129713": [],
-  "CVE-2026-117601": [],
-  "CVE-2026-120681": [],
-  "CVE-2026-65094": [],
-  "CVE-2026-131167": [],
-  "CVE-2026-125085": [],
-  "CVE-2026-99313": [
-   "Linux"
-  ],
-  "CVE-2026-133534": [],
-  "CVE-2026-129971": [],
-  "CVE-2026-129972": [],
-  "CVE-2026-124767": [],
-  "CVE-2026-124768": [],
-  "CVE-2026-105270": [],
-  "CVE-2025-62839": [
-   "QNAP"
-  ],
-  "CVE-2025-62841": [
-   "QNAP"
-  ],
-  "CVE-2026-101107": [],
-  "CVE-2026-113347": [],
-  "CVE-2026-130494": [],
-  "CVE-2026-133659": [],
-  "CVE-2026-133663": [],
-  "CVE-2026-131163": [],
-  "CVE-2026-128915": [],
-  "CVE-2026-133500": [],
-  "CVE-2026-133501": [],
-  "CVE-2026-133662": [],
-  "CVE-2026-133254": [],
-  "CVE-2026-125080": [],
-  "CVE-2026-86696": [],
-  "CVE-2026-120556": [],
-  "CVE-2026-131795": [],
-  "CVE-2026-89095": [],
-  "CVE-2026-118522": [],
-  "CVE-2026-130010": [],
-  "CVE-2026-126716": [],
-  "CVE-2026-123891": [
-   "VMware"
-  ],
-  "CVE-2026-133553": [],
-  "CVE-2026-119528": [],
-  "CVE-2026-126826": [],
-  "CVE-2026-130493": [],
-  "CVE-2026-133577": [],
-  "CVE-2026-104927": [],
-  "CVE-2026-128102": [],
-  "CVE-2026-129015": [],
-  "CVE-2026-129036": [],
-  "CVE-2026-129065": [],
-  "CVE-2026-130055": [],
-  "CVE-2026-129840": [],
-  "CVE-2026-125059": [],
-  "CVE-2026-133021": [],
-  "CVE-2026-133022": [],
-  "CVE-2026-133024": [],
-  "CVE-2026-133076": [],
-  "CVE-2026-133081": [],
-  "CVE-2026-132825": [],
-  "CVE-2026-133097": [],
-  "CVE-2026-120508": [],
-  "CVE-2026-129327": [],
-  "CVE-2026-131582": [],
-  "CVE-2026-131645": [],
-  "CVE-2026-121985": [],
-  "CVE-2026-127112": [],
-  "CVE-2026-109387": [],
-  "CVE-2026-116550": [],
-  "CVE-2026-119611": [],
-  "CVE-2026-121790": [],
-  "CVE-2026-96771": [],
-  "CVE-2026-133652": [],
-  "CVE-2026-125094": [],
   "CVE-2026-14914": [],
   "CVE-2026-129073": [],
   "CVE-2026-129039": [],
@@ -35736,10 +36447,87 @@
   "CVE-2026-151699": [
    "Ivanti",
    "SonicWall"
-  ]
+  ],
+  "CVE-2026-150559": [],
+  "CVE-2026-135648": [],
+  "CVE-2026-145201": [],
+  "CVE-2026-141463": [],
+  "CVE-2026-125284": [],
+  "CVE-2026-133427": [],
+  "CVE-2026-121566": [],
+  "CVE-2026-137554": [
+   "憑證/CA"
+  ],
+  "CVE-2026-151127": [],
+  "CVE-2026-153349": [],
+  "CVE-2026-95505": [],
+  "CVE-2026-124849": [],
+  "CVE-2026-149647": [],
+  "CVE-2026-133408": [],
+  "CVE-2026-147300": [],
+  "CVE-2026-148738": [],
+  "CVE-2026-150563": [],
+  "CVE-2026-150627": [],
+  "CVE-2026-124634": [],
+  "CVE-2026-84996": [],
+  "CVE-2026-149609": [],
+  "CVE-2026-151736": [],
+  "CVE-2026-77712": [],
+  "CVE-2026-95506": [],
+  "CVE-2026-154025": [],
+  "CVE-2026-154029": [],
+  "CVE-2026-151698": [],
+  "CVE-2026-89226": [],
+  "CVE-2026-115945": [],
+  "CVE-2026-141914": [],
+  "CVE-2026-141915": [],
+  "CVE-2026-149613": [],
+  "CVE-2026-150332": [],
+  "CVE-2026-152980": [],
+  "CVE-2026-151446": [],
+  "CVE-2026-149628": [],
+  "CVE-2026-150007": [],
+  "CVE-2026-150316": [],
+  "CVE-2026-134907": [],
+  "CVE-2026-149603": [],
+  "CVE-2026-149604": [],
+  "CVE-2026-149605": [],
+  "CVE-2026-149606": [],
+  "CVE-2026-149611": [],
+  "CVE-2026-149614": [],
+  "CVE-2026-149617": [],
+  "CVE-2026-149633": [],
+  "CVE-2026-149635": [],
+  "CVE-2026-149637": [],
+  "CVE-2026-149653": [],
+  "CVE-2026-149654": [],
+  "CVE-2026-151723": [],
+  "CVE-2026-151725": [],
+  "CVE-2026-151726": [],
+  "CVE-2026-151738": [],
+  "CVE-2026-151740": [],
+  "CVE-2026-151744": [],
+  "CVE-2026-126719": [],
+  "CVE-2026-139850": [],
+  "CVE-2026-147768": [],
+  "CVE-2026-153402": [],
+  "CVE-2026-152760": [],
+  "CVE-2026-142554": [],
+  "CVE-2026-147604": [],
+  "CVE-2026-149632": [],
+  "CVE-2026-123778": [],
+  "CVE-2026-151959": [],
+  "CVE-2026-67136": [],
+  "CVE-2026-118469": [],
+  "CVE-2026-119584": [],
+  "CVE-2026-147424": [],
+  "CVE-2026-135192": [],
+  "CVE-2026-153348": [],
+  "CVE-2026-141544": [],
+  "CVE-2026-145855": []
  },
- "nvd_last": "2026-12-16T01:13:21+00:00",
- "kev_last": "2026-12-16T01:13:21+00:00",
+ "nvd_last": "2026-12-16T12:27:44+00:00",
+ "kev_last": "2026-12-16T12:27:44+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
