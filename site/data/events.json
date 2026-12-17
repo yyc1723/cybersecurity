@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:45:08+00:00",
+ "generated": "2026-12-17T02:27:01+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,6 +335,10 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
+    "title": "Cisco Secure Firewall Adaptive Security",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "憑證/CA：憑證機構 漏洞 CVE-2026-137554",
     "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations t"
    },
@@ -343,12 +347,8 @@
     "desc": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to"
    },
    {
-    "title": "Oracle 多個高風險漏洞",
-    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
-   },
-   {
-    "title": "SonicWall 漏洞 CVE-2025-33021",
-    "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vu"
+    "title": "Chrome：Google Chromium Out-of-Bounds Wri",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    }
   ],
   "ai": false
@@ -361,6 +361,98 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:ee4108b1b573",
+   "kind": "news",
+   "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181406",
+   "pts": [
+    "Google周三（12/16）推出旗下首款專為資安打造的前沿AI模型Gemini Titanium，它具備漏洞探索、漏洞利用、滲透測試、漏洞修補、惡意程式逆向工程、安全營運及AI紅隊測試等7大能力，已協助5組資安研究人員在48小時內發現逾100個零時差漏洞，初期僅開放給經過嚴格審查的合作夥伴。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:40127eace17d",
+   "kind": "news",
+   "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181364",
+   "pts": [
+    "使用Microsoft 365郵件服務，或授權微軟郵件伺服器代為寄送郵件的企業，應留意自家網域是否曾遭冒用。資安業者Guardio於12月14日揭露名為SoftSeal的郵件驗證漏洞，指出攻擊者不必入侵企業郵件系統，就能使用企業的真實電子郵件地址作為寄件者地址，寄送釣魚郵件，且這些郵件仍能通過多項驗"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f7445f0ab1ff",
+   "kind": "news",
+   "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181329",
+   "pts": [
+    "資安業者SentinelOne發布2027年資安趨勢預測，指出AI代理將成為駭客發動網路攻擊的常用工具，而企業用來處理日常業務的AI代理，由於掌握敏感資料及重要系統的存取權限，也將成為駭客覬覦的目標。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7fc9e360137b",
+   "kind": "news",
+   "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181262",
+   "pts": [
+    "專注發展AI漏洞管理與修補技術的資安新創業者Cogent Security於11月宣布併購獲Google支持的資安新創業者Specular，藉此補強既有平臺的外部攻擊面分析能力。Specular的特色是利用AI代理，持續找出企業暴露於網際網路的資產，除了偵測漏洞，也會從外部攻擊者的角度測試這些弱點可"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "CVE-2026-131524",
    "kind": "cve",
@@ -1742,8 +1834,8 @@
    "id": "grp:Apache:2026-12-16",
    "kind": "group",
    "title": "Apache 多個高風險漏洞",
-   "sub": "4 個 CVE · 最高 CVSS 8.8",
-   "sev": "high",
+   "sub": "12 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -1751,18 +1843,26 @@
     "Oracle"
    ],
    "cves": [
+    "CVE-2026-118580",
     "CVE-2026-127471",
+    "CVE-2026-135281",
+    "CVE-2026-135329",
     "CVE-2026-135902",
+    "CVE-2026-136767",
+    "CVE-2026-136989",
+    "CVE-2026-137115",
     "CVE-2026-138046",
-    "CVE-2026-153082"
+    "CVE-2026-140028",
+    "CVE-2026-153082",
+    "CVE-2026-94232"
    ],
-   "cvss": 8.8,
+   "cvss": 9.8,
    "published": "2026-12-15T17:17:51+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127471",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 8.8。",
+    "同日公布 12 個漏洞，最高 CVSS 9.8。",
     "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
    ],
    "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",

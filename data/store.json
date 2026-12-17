@@ -17,6 +17,10 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
+    "title": "Cisco Secure Firewall Adaptive Security",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "憑證/CA：憑證機構 漏洞 CVE-2026-137554",
     "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations t"
    },
@@ -25,17 +29,133 @@
     "desc": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to"
    },
    {
-    "title": "Oracle 多個高風險漏洞",
-    "desc": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (compon"
-   },
-   {
-    "title": "SonicWall 漏洞 CVE-2025-33021",
-    "desc": "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vu"
+    "title": "Chrome：Google Chromium Out-of-Bounds Wri",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:ee4108b1b573",
+   "kind": "news",
+   "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "updated": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181406",
+   "pts": [
+    "Google周三（12/16）推出旗下首款專為資安打造的前沿AI模型Gemini Titanium，它具備漏洞探索、漏洞利用、滲透測試、漏洞修補、惡意程式逆向工程、安全營運及AI紅隊測試等7大能力，已協助5組資安研究人員在48小時內發現逾100個零時差漏洞，初期僅開放給經過嚴格審查的合作夥伴。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
+    "desc": "Google周三（12/16）推出旗下首款專為資安打造的前沿AI模型Gemini Titanium，它具備漏洞探索、漏洞利用、滲透測試、漏洞修補、惡意程式逆向工程、安全營運及AI紅隊測試等7大能力，已協助5組資安研究人員在48小時內發現逾100個零時差漏洞，初期僅開放給經過嚴格審查的合作夥伴。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:40127eace17d",
+   "kind": "news",
+   "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "updated": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181364",
+   "pts": [
+    "使用Microsoft 365郵件服務，或授權微軟郵件伺服器代為寄送郵件的企業，應留意自家網域是否曾遭冒用。資安業者Guardio於12月14日揭露名為SoftSeal的郵件驗證漏洞，指出攻擊者不必入侵企業郵件系統，就能使用企業的真實電子郵件地址作為寄件者地址，寄送釣魚郵件，且這些郵件仍能通過多項驗"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Microsoft 365郵件驗證漏洞遭濫用，攻擊者繞過寄件者身分驗證並冒用逾百個品牌",
+    "desc": "使用Microsoft 365郵件服務，或授權微軟郵件伺服器代為寄送郵件的企業，應留意自家網域是否曾遭冒用。資安業者Guardio於12月14日揭露名為SoftSeal的郵件驗證漏洞，指出攻擊者不必入侵企業郵件系統，就能使用企業的真實電子郵件地址作為寄件者地址，寄送釣魚郵件，且這些郵件仍能通過多項驗證機制。微軟已於12月6日部署緊急緩解措施，企業無須自行修補。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f7445f0ab1ff",
+   "kind": "news",
+   "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "updated": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181329",
+   "pts": [
+    "資安業者SentinelOne發布2027年資安趨勢預測，指出AI代理將成為駭客發動網路攻擊的常用工具，而企業用來處理日常業務的AI代理，由於掌握敏感資料及重要系統的存取權限，也將成為駭客覬覦的目標。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI代理改變網路攻擊方式與目標，SentinelOne預測2027年企業須強化威脅情報驗證與營運韌性",
+    "desc": "資安業者SentinelOne發布2027年資安趨勢預測，指出AI代理將成為駭客發動網路攻擊的常用工具，而企業用來處理日常業務的AI代理，由於掌握敏感資料及重要系統的存取權限，也將成為駭客覬覦的目標。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7fc9e360137b",
+   "kind": "news",
+   "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T02:32:42+00:00",
+   "first_seen": "2026-12-17T02:32:42+00:00",
+   "updated": "2026-12-17T02:32:42+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181262",
+   "pts": [
+    "專注發展AI漏洞管理與修補技術的資安新創業者Cogent Security於11月宣布併購獲Google支持的資安新創業者Specular，藉此補強既有平臺的外部攻擊面分析能力。Specular的特色是利用AI代理，持續找出企業暴露於網際網路的資產，除了偵測漏洞，也會從外部攻擊者的角度測試這些弱點可"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI漏洞管理業者Cogent併購Specular，將外部攻擊面分析納入自主修補流程",
+    "desc": "專注發展AI漏洞管理與修補技術的資安新創業者Cogent Security於11月宣布併購獲Google支持的資安新創業者Specular，藉此補強既有平臺的外部攻擊面分析能力。Specular的特色是利用AI代理，持續找出企業暴露於網際網路的資產，除了偵測漏洞，也會從外部攻擊者的角度測試這些弱點可能如何遭到利用。",
+    "summarize": true
+   }
+  },
   {
    "id": "CVE-2026-131524",
    "kind": "cve",
@@ -1450,7 +1570,7 @@
    "cvss": 9.6,
    "published": "2026-12-16T00:23:32+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T21:50:48+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
@@ -1974,7 +2094,8 @@
      "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Incorrect authorization in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)"
+     "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+     "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -2108,7 +2229,7 @@
    "cvss": 8.7,
    "published": "2026-12-15T22:20:09+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T21:50:48+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152944",
    "pts": [
@@ -2133,6 +2254,7 @@
      "mcp-atlassian from 0.22.0 before 0.24.0 contains an information disclosure vulnerability in jira_add_comment that silently posts Jira Service Management internal notes as customer-visible comments. Comments requested with public=false are rewritten and sent through the regular Jira comment API, disclosing agent-only content to customers via portal and email notifications.",
      "mcp-atlassian from 0.22.0 before 0.24.1 contains a missing path restriction in the ConfluenceFetcher download_attachment() and download_content_attachments() methods, which rely only on validate_safe_path() and therefore permit writing files into the current working-directory root, unlike the equivalent Jira guard. Attackers who can influence a download path passed to the fetcher API can overwrite an importable Python module in the working directory, achieving code execution when that module is imported.",
      "mcp-atlassian before 0.24.1 contains an authorization bypass vulnerability that allows restricted users to escape JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER because only search and Jira get_issue enforce them. Attackers can call tools like download_attachments, get_page_content, delete_issue, or move_issue with arbitrary keys to read, modify, delete, or exfiltrate data in off-limits projects and spaces.",
+     "mcp-atlassian before 0.24.1 contains a server-side request forgery vulnerability in external-auth mode: it skips non-global IP checks for request-header URLs matching MCP_ALLOWED_URL_DOMAINS, treating them as operator-trusted. Attackers able to influence an allowlisted domain can send X-Atlassian-Jira-Url or X-Atlassian-Confluence-Url headers resolving to private or metadata addresses, causing the server to send user Atlassian tokens and passthrough headers there.",
      "mcp-atlassian before 0.24.1 contains a server-side request forgery vulnerability in external-auth mode: it skips non-global IP checks for request-header URLs matching MCP_ALLOWED_URL_DOMAINS, treating them as operator-trusted. Attackers able to influence an allowlisted domain can send X-Atlassian-Jira-Url or X-Atlassian-Confluence-Url headers resolving to private or metadata addresses, causing the server to send user Atlassian tokens and passthrough headers there."
     ]
    }
@@ -2210,7 +2332,7 @@
    "cvss": 9.9,
    "published": "2026-12-15T22:19:10+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T21:50:48+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
    "pts": [
@@ -2288,6 +2410,10 @@
      "Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
      "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security).  Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and  26.01.0.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle Business Intelligence Enterprise Edition.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Business Intelligence Enterprise Edition accessible data as well as  unauthorized access to critical data or complete access to all Oracle Business Intelligence Enterprise Edition accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
      "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Oracle Forms executes to compromise Oracle Forms.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Forms accessible data as well as  unauthorized access to critical data or complete access to all Oracle Forms accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
+     "Vulnerability in the Siebel CRM Deployment product of Oracle Siebel CRM (component: Siebel Management Console).  Supported versions that are affected are 17.0-26.10. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Siebel CRM Deployment executes to compromise Siebel CRM Deployment.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Siebel CRM Deployment accessible data as well as  unauthorized access to critical data or complete access to all Siebel CRM Deployment accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
      "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
      "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.1.0. Easily exploitable vulnerability allows low privileged attacker with network access via LDAP to compromise Oracle Internet Directory.  Successful attacks of this vulnerability can result in takeover of Oracle Internet Directory. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
      "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode).  Supported versions that are affected are 12.2.1.19.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Oracle Forms executes to compromise Oracle Forms.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Forms accessible data as well as  unauthorized access to critical data or complete access to all Oracle Forms accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).",
@@ -2369,8 +2495,8 @@
    "id": "grp:Apache:2026-12-16",
    "kind": "group",
    "title": "Apache 多個高風險漏洞",
-   "sub": "4 個 CVE · 最高 CVSS 8.8",
-   "sev": "high",
+   "sub": "12 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -2378,19 +2504,27 @@
     "Oracle"
    ],
    "cves": [
+    "CVE-2026-118580",
     "CVE-2026-127471",
+    "CVE-2026-135281",
+    "CVE-2026-135329",
     "CVE-2026-135902",
+    "CVE-2026-136767",
+    "CVE-2026-136989",
+    "CVE-2026-137115",
     "CVE-2026-138046",
-    "CVE-2026-153082"
+    "CVE-2026-140028",
+    "CVE-2026-153082",
+    "CVE-2026-94232"
    ],
-   "cvss": 8.8,
+   "cvss": 9.8,
    "published": "2026-12-15T17:17:51+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127471",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 8.8。",
+    "同日公布 12 個漏洞，最高 CVSS 9.8。",
     "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
    ],
    "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",
@@ -2401,7 +2535,17 @@
      "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthenticationWhenDeny was configured on a request filter valve.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M5 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\nfrom 8.5.71 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
      "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
      "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: Apache Tomcat Plug-in).   The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Enterprise Manager for Miscellaneous Plug-ins.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Miscellaneous Plug-ins. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
-     "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program."
+     "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program.",
+     "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthenticationWhenDeny was configured on a request filter valve.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M5 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected:\nfrom 8.5.71 through 8.5.100.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+     "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat due to processing a bare LF.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M20 through 11.0.29, from 10.1.24 through 10.1.62, from 9.0.89 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 90.125, which fixes the issue.",
+     "Incorrect object recycling and re-use vulnerability in Apache Tomcat when an HTTP/2 stream is closed during async processing can lead to request/response mix-up.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M23 through 11.0.29, from 10.1.27 through 10.1.62, from 9.0.92 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+     "Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.25 through 11.0.29, from 10.1.58 through 10.1.62, from 9.0.121 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+     "Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trailing slash on WebDAV PUT/DELETE/PROPPATCH bypasses exact-path and extension constraints.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.1 through 11.0.29, from 10.1.32 through 10.1.62, from 9.0.97 through 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+     "Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.0 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125 which fix the issue.\nNote: Tomcat 11.0.28 was not released",
+     "Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response body being split between the current request and the next request received on that connection leading most likely to failure of the second request and possibly leakage of data from the first response to the second.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 and 9.0.125, which fixes the issue.",
+     "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.2.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.55 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+     "Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the request URL during an asynchronous dispatch.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M22 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: from 8.5.16 through 8.5.100, from 7.0.0 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
+     "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.28 through 11.0.29, 10.1.62, 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fixes the issue."
     ]
    }
   },
@@ -5272,7 +5416,7 @@
    "cvss": 9.8,
    "published": "2026-12-09T22:17:45+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-16T21:50:48+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
@@ -5311,6 +5455,7 @@
      "An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0 all versions may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
     ]
    }
@@ -6048,7 +6193,7 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-16T21:50:48+00:00",
+   "updated": "2026-12-17T02:32:39+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
@@ -6597,7 +6742,19 @@
      "Use after free in Accessibility in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Mobile in Google Chrome on on iOS prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Privilege elevation in Chromoting in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
-     "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)"
+     "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Out of bounds write in Dawn in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+     "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Permissions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Privilege elevation in Bindings in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Turbolev in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Ruby in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Accessibility in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Mobile in Google Chrome on on iOS prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -33266,85 +33423,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-110697": [],
-  "CVE-2026-123710": [],
-  "CVE-2026-114023": [],
-  "CVE-2026-114025": [],
-  "CVE-2026-124463": [],
-  "CVE-2026-130158": [],
-  "CVE-2026-134164": [],
-  "CVE-2026-134167": [],
-  "CVE-2026-134169": [],
-  "CVE-2026-124467": [],
-  "CVE-2026-133307": [],
-  "CVE-2026-105802": [],
-  "CVE-2026-134172": [],
-  "CVE-2026-134170": [],
-  "CVE-2026-59988": [],
-  "CVE-2026-114495": [],
-  "CVE-2026-134035": [],
-  "CVE-2026-134036": [],
-  "CVE-2026-134037": [],
-  "CVE-2026-134038": [],
-  "CVE-2026-134039": [],
-  "CVE-2026-134040": [],
-  "CVE-2026-134041": [],
-  "CVE-2026-134042": [],
-  "CVE-2026-134043": [],
-  "CVE-2026-19776": [],
-  "CVE-2026-112487": [],
-  "CVE-2026-54044": [
-   "AI 平台"
-  ],
-  "CVE-2026-133879": [],
-  "CVE-2026-103933": [],
-  "CVE-2026-129179": [],
-  "CVE-2026-128139": [],
-  "CVE-2026-129223": [],
-  "CVE-2026-129229": [],
-  "CVE-2026-128997": [],
-  "CVE-2026-129054": [],
-  "CVE-2026-77324": [],
-  "CVE-2026-115463": [],
-  "CVE-2026-129998": [
-   "AI 平台"
-  ],
-  "CVE-2026-19779": [],
-  "CVE-2026-123972": [],
-  "CVE-2026-131804": [],
-  "CVE-2026-129029": [],
-  "CVE-2026-94562": [],
-  "CVE-2026-129178": [],
-  "CVE-2026-134126": [],
-  "CVE-2026-124464": [],
-  "CVE-2026-124468": [],
-  "CVE-2026-45356": [],
-  "CVE-2026-129007": [],
-  "CVE-2026-129033": [],
-  "CVE-2026-129037": [],
-  "CVE-2026-129042": [],
-  "CVE-2026-129063": [],
-  "CVE-2026-130601": [],
-  "CVE-2026-130602": [],
-  "CVE-2025-42884": [],
-  "CVE-2026-90817": [],
-  "CVE-2026-120539": [],
-  "CVE-2026-121155": [],
-  "CVE-2026-126039": [],
-  "CVE-2026-130891": [],
-  "CVE-2026-130892": [],
-  "CVE-2026-132089": [],
-  "CVE-2026-74127": [],
-  "CVE-2026-134258": [],
-  "CVE-2026-134292": [],
-  "CVE-2026-134262": [],
-  "CVE-2026-134287": [],
-  "CVE-2026-134352": [],
-  "CVE-2026-124626": [],
-  "CVE-2026-129504": [],
-  "CVE-2026-133120": [],
-  "CVE-2026-133250": [],
-  "CVE-2026-133867": [],
   "CVE-2026-83493": [],
   "CVE-2026-19793": [],
   "CVE-2026-129220": [],
@@ -36851,10 +36929,101 @@
   "CVE-2026-41638": [],
   "CVE-2026-120352": [],
   "CVE-2026-103240": [],
-  "CVE-2026-63049": []
+  "CVE-2026-63049": [],
+  "CVE-2026-154632": [],
+  "CVE-2026-136767": [
+   "Apache"
+  ],
+  "CVE-2026-136989": [
+   "Apache"
+  ],
+  "CVE-2026-94232": [
+   "Apache"
+  ],
+  "CVE-2026-146801": [],
+  "CVE-2026-146805": [],
+  "CVE-2026-154160": [],
+  "CVE-2026-149330": [],
+  "CVE-2026-149334": [],
+  "CVE-2026-149327": [],
+  "CVE-2026-113634": [],
+  "CVE-2026-113636": [],
+  "CVE-2026-118580": [
+   "Apache"
+  ],
+  "CVE-2026-135281": [
+   "Apache"
+  ],
+  "CVE-2026-135329": [
+   "Apache"
+  ],
+  "CVE-2026-137115": [
+   "Apache"
+  ],
+  "CVE-2026-140028": [
+   "Apache"
+  ],
+  "CVE-2026-146806": [],
+  "CVE-2026-146807": [],
+  "CVE-2026-149331": [],
+  "CVE-2026-112450": [],
+  "CVE-2026-112463": [],
+  "CVE-2026-113977": [],
+  "CVE-2026-132408": [],
+  "CVE-2026-145404": [],
+  "CVE-2026-145406": [],
+  "CVE-2026-145409": [],
+  "CVE-2026-145410": [],
+  "CVE-2026-144191": [],
+  "CVE-2026-146794": [],
+  "CVE-2026-151292": [],
+  "CVE-2026-151293": [],
+  "CVE-2026-151295": [],
+  "CVE-2026-151298": [],
+  "CVE-2026-154399": [],
+  "CVE-2026-154158": [],
+  "CVE-2026-136476": [],
+  "CVE-2026-151414": [],
+  "CVE-2026-151626": [],
+  "CVE-2026-152115": [],
+  "CVE-2026-152228": [],
+  "CVE-2026-152633": [],
+  "CVE-2026-136482": [],
+  "CVE-2026-152944": [],
+  "CVE-2026-152945": [],
+  "CVE-2026-152946": [],
+  "CVE-2026-152949": [],
+  "CVE-2026-152962": [],
+  "CVE-2026-152967": [],
+  "CVE-2026-152968": [],
+  "CVE-2026-154164": [],
+  "CVE-2026-154230": [],
+  "CVE-2026-154255": [],
+  "CVE-2026-86569": [],
+  "CVE-2026-154347": [],
+  "CVE-2026-154365": [],
+  "CVE-2026-154373": [],
+  "CVE-2026-154382": [],
+  "CVE-2026-145543": [],
+  "CVE-2026-154143": [],
+  "CVE-2026-154146": [],
+  "CVE-2026-146802": [],
+  "CVE-2026-149339": [],
+  "CVE-2026-148901": [],
+  "CVE-2026-152684": [],
+  "CVE-2026-152637": [],
+  "CVE-2026-152603": [],
+  "CVE-2026-152975": [],
+  "CVE-2026-152983": [],
+  "CVE-2026-73691": [],
+  "CVE-2026-154139": [],
+  "CVE-2026-151291": [],
+  "CVE-2026-154329": [],
+  "CVE-2026-126538": [],
+  "CVE-2026-152751": []
  },
- "nvd_last": "2026-12-16T21:45:08+00:00",
- "kev_last": "2026-12-16T21:45:08+00:00",
+ "nvd_last": "2026-12-17T02:27:01+00:00",
+ "kev_last": "2026-12-17T02:27:01+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
