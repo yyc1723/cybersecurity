@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:52:41+00:00",
+ "generated": "2026-12-17T16:36:39+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
    {
     "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
@@ -361,6 +361,87 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:c7f654c1ed62",
+   "kind": "news",
+   "title": "【資安日報】12月17日，法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T16:42:38+00:00",
+   "first_seen": "2026-12-17T16:42:38+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181431",
+   "pts": [
+    "本日新聞焦點 ● 法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵 ● 法國巴黎Bizet醫院疑遭勒索軟體攻擊，約150臺手術被迫取消 ● SaaS管理服務applog遭駭波及261家企業，API金鑰及服務帳密遭竊"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-122089",
+   "kind": "cve",
+   "title": "Java 漏洞 CVE-2026-122089",
+   "sub": "CVE-2026-122089 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Java"
+   ],
+   "cves": [
+    "CVE-2026-122089"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-17T16:18:16+00:00",
+   "first_seen": "2026-12-17T16:42:35+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122089",
+   "pts": [
+    "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the h"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:PHP:2026-12-17",
+   "kind": "group",
+   "title": "PHP 多個高風險漏洞",
+   "sub": "8 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [
+    "CVE-2024-8928",
+    "CVE-2026-128988",
+    "CVE-2026-150185",
+    "CVE-2026-150630",
+    "CVE-2026-150691",
+    "CVE-2026-150739",
+    "CVE-2026-151070",
+    "CVE-2026-151113"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-17T15:21:11+00:00",
+   "first_seen": "2026-12-17T16:42:35+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
+   "pts": [
+    "同日公布 8 個漏洞，最高 CVSS 9.3。",
+    "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver (mysqlnd) does not escape a gb18030"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:0f07b01a5c94",
    "kind": "news",
@@ -778,6 +859,45 @@
     "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
    ],
    "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
+  },
+  {
+   "id": "grp:Linux:2026-12-17",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "14 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-145952",
+    "CVE-2026-145964",
+    "CVE-2026-145989",
+    "CVE-2026-146010",
+    "CVE-2026-146029",
+    "CVE-2026-146045",
+    "CVE-2026-146107",
+    "CVE-2026-146123",
+    "CVE-2026-146140",
+    "CVE-2026-146148",
+    "CVE-2026-146149",
+    "CVE-2026-146174",
+    "CVE-2026-146221",
+    "CVE-2026-146227"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-16T16:19:06+00:00",
+   "first_seen": "2026-12-17T16:42:35+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
+   "pts": [
+    "同日公布 14 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
+   ],
+   "fix": "",
    "ai": false
   },
   {
@@ -2029,7 +2149,7 @@
    "id": "grp:Oracle:2026-12-16",
    "kind": "group",
    "title": "Oracle 多個高風險漏洞",
-   "sub": "57 個 CVE · 最高 CVSS 9.9",
+   "sub": "58 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2069,6 +2189,7 @@
     "CVE-2026-127468",
     "CVE-2026-127469",
     "CVE-2026-127470",
+    "CVE-2026-127471",
     "CVE-2026-127482",
     "CVE-2026-127484",
     "CVE-2026-127492",
@@ -2101,7 +2222,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
    "pts": [
-    "同日公布 57 個漏洞，最高 CVSS 9.9。",
+    "同日公布 58 個漏洞，最高 CVSS 9.9。",
     "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that a"
    ],
    "fix": "",
@@ -4253,6 +4374,35 @@
    ],
    "fix": "",
    "ai": true
+  },
+  {
+   "id": "grp:Linux:2026-12-10",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-145923",
+    "CVE-2026-145924",
+    "CVE-2026-145925",
+    "CVE-2026-145927"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-10T09:17:35+00:00",
+   "first_seen": "2026-12-17T16:42:35+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145923",
+   "pts": [
+    "同日公布 4 個漏洞，最高 CVSS 9.3。",
+    "In the Linux kernel, the following vulnerability has been resolved: xen/events: take xenbus device reference for events A concurrent spuriou"
+   ],
+   "fix": "",
+   "ai": false
   },
   {
    "id": "CVE-2026-138613",
@@ -14363,7 +14513,7 @@
     "含 5 個 CVE（CVSS 7.2），影響多元件且**易於利用**，尚無遭利用或勒索軟體利用紀錄。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-114938",
@@ -14565,7 +14715,7 @@
     "最高 CVSS 10.0，多數經 HTTP 免驗證即可利用，資料庫需 Create Session 權限；目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Windows Server:2026-11-18",
