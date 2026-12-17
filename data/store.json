@@ -37,6 +37,398 @@
  },
  "events": [
   {
+   "id": "tw:0f07b01a5c94",
+   "kind": "news",
+   "title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:01+00:00",
+   "updated": "2026-12-17T09:54:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181450",
+   "pts": [
+    "Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程師遭盜用的GitHub帳號，在9個程式碼儲存庫植入惡意GitHub Actions工作流程，企圖竊取CI/CD環境中的機密憑證，涉及AWS金鑰、GitHub App私鑰及AI服務Token。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
+    "desc": "Redis於12月14日發生開發環境遭入侵事件，駭客利用兩名工程師遭盜用的GitHub帳號，在9個程式碼儲存庫植入惡意GitHub Actions工作流程，企圖竊取CI/CD環境中的機密憑證，涉及AWS金鑰、GitHub App私鑰及AI服務Token。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fe5ea09bb845",
+   "kind": "news",
+   "title": "日本必勝客支付API漏洞釀逾407萬筆資料外洩，逾1.4萬筆涉及信用卡部分資訊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:10+00:00",
+   "updated": "2026-12-17T09:54:10+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181420",
+   "pts": [
+    "近來多起網路攻擊事件突顯API弱點已成為攻擊者鎖定的重要破口，就連與交易安全息息相關的支付API也不例外。知名連鎖披薩品牌必勝客（Pizza Hut）今年10月在日本發生資安事故，該公司於12月16日進一步公布調查結果，確認當時攻擊者利用了線上訂餐服務支付API的資安漏洞，並揭露資料外洩規模多達40"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本必勝客支付API漏洞釀逾407萬筆資料外洩，逾1.4萬筆涉及信用卡部分資訊",
+    "desc": "近來多起網路攻擊事件突顯API弱點已成為攻擊者鎖定的重要破口，就連與交易安全息息相關的支付API也不例外。知名連鎖披薩品牌必勝客（Pizza Hut）今年10月在日本發生資安事故，該公司於12月16日進一步公布調查結果，確認當時攻擊者利用了線上訂餐服務支付API的資安漏洞，並揭露資料外洩規模多達407萬4,382筆。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e6382b81764f",
+   "kind": "news",
+   "title": "以色列國防相關企業遭攻擊，駭客企圖在UEFI開機階段以惡意程式RandReaper抹除磁碟資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:16+00:00",
+   "updated": "2026-12-17T09:54:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181445",
+   "pts": [
+    "2026年3月下旬，以色列一家與國防產業有往來的營建及設備製造商遭駭客攻擊。資安公司ESET發現，疑似與伊朗有關的駭客組織企圖利用名為RandReaper的資料破壞軟體（Wiper），在UEFI開機階段試圖破壞磁碟資料，使電腦無法運作。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "以色列國防相關企業遭攻擊，駭客企圖在UEFI開機階段以惡意程式RandReaper抹除磁碟資料",
+    "desc": "2026年3月下旬，以色列一家與國防產業有往來的營建及設備製造商遭駭客攻擊。資安公司ESET發現，疑似與伊朗有關的駭客組織企圖利用名為RandReaper的資料破壞軟體（Wiper），在UEFI開機階段試圖破壞磁碟資料，使電腦無法運作。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:be2322814a2d",
+   "kind": "news",
+   "title": "PHP預告將於12月17日夜間發布重大安全更新",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:25+00:00",
+   "updated": "2026-12-17T09:54:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181432",
+   "pts": [
+    "12月16日PHP開發團隊發布資安公告，預告將於12月17日夜間推出新一輪安全更新，修補影響所有受支援PHP版本的資安漏洞，其中最嚴重的漏洞達到重大等級。PHP提醒，管理人員應預先做好更新準備，待修補版本正式發布後儘速升級。由於兩個月前修補重大漏洞PHP2Shell（CVE-2026-109618、"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "PHP預告將於12月17日夜間發布重大安全更新",
+    "desc": "12月16日PHP開發團隊發布資安公告，預告將於12月17日夜間推出新一輪安全更新，修補影響所有受支援PHP版本的資安漏洞，其中最嚴重的漏洞達到重大等級。PHP提醒，管理人員應預先做好更新準備，待修補版本正式發布後儘速升級。由於兩個月前修補重大漏洞PHP2Shell（CVE-2026-109618、CVE-2026-109619）之後，隨即出現大規模掃描與漏洞利用嘗試，使得PHP預告修補的資訊格外受到資安界重視。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:cec255f84200",
+   "kind": "news",
+   "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:43+00:00",
+   "updated": "2026-12-17T09:54:43+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181423",
+   "pts": [
+    "宏碁資訊（6811）與科科科技-KY（6950）分別於12月16日晚間及"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊",
+    "desc": "宏碁資訊（6811）與科科科技-KY（6950）分別於12月16日晚間及",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:172a2b088b19",
+   "kind": "news",
+   "title": "德國IT服務商Planet IC遭ARTEX攻擊，波及多個地方政府網站，有市政府逾3週仍仰賴替代網站",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:54:55+00:00",
+   "updated": "2026-12-17T09:54:55+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181416",
+   "pts": [
+    "自主AI攻擊對IT服務供應鏈造成的衝擊持續擴大。德國IT服務商Planet IC於12月10日公布資安事故最新調查結果，確認該公司資料中心於11月21日遭到入侵的事件中，攻擊者使用了開源自主AI滲透測試框架ARTEX。更值得關注的是，此次事故波及多個地方政府及企業的資訊服務，事隔逾3週，部分網站仍未"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "德國IT服務商Planet IC遭ARTEX攻擊，波及多個地方政府網站，有市政府逾3週仍仰賴替代網站",
+    "desc": "自主AI攻擊對IT服務供應鏈造成的衝擊持續擴大。德國IT服務商Planet IC於12月10日公布資安事故最新調查結果，確認該公司資料中心於11月21日遭到入侵的事件中，攻擊者使用了開源自主AI滲透測試框架ARTEX。更值得關注的是，此次事故波及多個地方政府及企業的資訊服務，事隔逾3週，部分網站仍未恢復正常運作。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d849df5f9f05",
+   "kind": "news",
+   "title": "每千次繞過偵測服務僅需1美元！攻擊者將機器人防護破解能力商品化",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:01+00:00",
+   "updated": "2026-12-17T09:55:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181419",
+   "pts": [
+    "資安業者CloudSEK於12月9日揭露一套疑似由中國網路犯罪團隊營運的機器人防護繞過服務，鎖定全球94家企業，提供繞過17種商用機器人管理、反詐欺及CAPTCHA驗證系統的能力，將原本需要逆向工程能力的攻擊技術，轉化為任何付費者都能使用的API服務。使用者以加密貨幣付款，即可透過這套服務的API取"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "每千次繞過偵測服務僅需1美元！攻擊者將機器人防護破解能力商品化",
+    "desc": "資安業者CloudSEK於12月9日揭露一套疑似由中國網路犯罪團隊營運的機器人防護繞過服務，鎖定全球94家企業，提供繞過17種商用機器人管理、反詐欺及CAPTCHA驗證系統的能力，將原本需要逆向工程能力的攻擊技術，轉化為任何付費者都能使用的API服務。使用者以加密貨幣付款，即可透過這套服務的API取得有效防護驗證權杖及工作階段Cookie，每1,000次成功繞過的最低費用只需1美元。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f2953ec6a6c3",
+   "kind": "news",
+   "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:08+00:00",
+   "updated": "2026-12-17T09:55:08+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181417",
+   "pts": [
+    "資安研究人員Juan Agustin Niccolini揭露近日修補的Linux核心權限提升漏洞Dirty Wrap，攻擊者只要能在受害系統執行程式，就可能利用核心TLS模組kTLS的弱點，竄改唯讀檔案在記憶體中的快取內容，進而取得root權限，CVSS嚴重程度評為7.8分，被登記為CVE-2026"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+    "desc": "資安研究人員Juan Agustin Niccolini揭露近日修補的Linux核心權限提升漏洞Dirty Wrap，攻擊者只要能在受害系統執行程式，就可能利用核心TLS模組kTLS的弱點，竄改唯讀檔案在記憶體中的快取內容，進而取得root權限，CVSS嚴重程度評為7.8分，被登記為CVE-2026-145930列管。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-145930",
+   "kind": "cve",
+   "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭",
+   "sub": "CVE-2026-145930 · 尚未評分",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:15+00:00",
+   "updated": "2026-12-17T09:55:15+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181417",
+   "pts": [
+    "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked("
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.",
+    "news": "資安研究人員Juan Agustin Niccolini揭露近日修補的Linux核心權限提升漏洞Dirty Wrap，攻擊者只要能在受害系統執行程式，就可能利用核心TLS模組kTLS的弱點，竄改唯讀檔案在記憶體中的快取內容，進而取得root權限，CVSS嚴重程度評為7.8分，被登記為CVE-2026-145930列管。"
+   }
+  },
+  {
+   "id": "tw:31b83a0edf97",
+   "kind": "news",
+   "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:23+00:00",
+   "updated": "2026-12-17T09:55:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181411",
+   "pts": [
+    "近期微軟重大資安漏洞遭利用的情況備受關注，不僅盧森堡政府揭露有政府機關遭到入侵，法國也傳出類似事件。法國財政部於12月12日發布公告，指出旗下國庫總署（Direction générale du Trésor，DG Trésor）的資訊系統遭到網路攻擊，攻擊者於12月9日至10日夜間，利用微軟一套應"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+    "desc": "近期微軟重大資安漏洞遭利用的情況備受關注，不僅盧森堡政府揭露有政府機關遭到入侵，法國也傳出類似事件。法國財政部於12月12日發布公告，指出旗下國庫總署（Direction générale du Trésor，DG Trésor）的資訊系統遭到網路攻擊，攻擊者於12月9日至10日夜間，利用微軟一套應用軟體近期出現的重大資安漏洞，取得該機關資訊系統的存取權限。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1d439e2370ab",
+   "kind": "news",
+   "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:32+00:00",
+   "updated": "2026-12-17T09:55:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181413",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月9日將Linux核心漏洞CVE-2026-52910列入已遭利用漏洞清單（KEV），要求聯邦機關在3天內完成修補，並進行鑑識檢查，確認系統或網路是否曾遭入侵。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Linux核心漏洞已成為攻擊者目標，CISA要求美國聯邦機關3天內修補並鑑識",
+    "desc": "美國網路安全與基礎設施安全局（CISA）於12月9日將Linux核心漏洞CVE-2026-52910列入已遭利用漏洞清單（KEV），要求聯邦機關在3天內完成修補，並進行鑑識檢查，確認系統或網路是否曾遭入侵。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:6f859a724ee2",
+   "kind": "news",
+   "title": "英國ICO揭重大醫療個資外洩事故的四大資安缺失，受害機構遭駭前就已得知相關問題",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:39+00:00",
+   "updated": "2026-12-17T09:55:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181408",
+   "pts": [
+    "已知的資安缺失若未能及時改善，尤其涉及身分驗證、存取控制等基礎防護措施，恐釀成重大資安事故。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "英國ICO揭重大醫療個資外洩事故的四大資安缺失，受害機構遭駭前就已得知相關問題",
+    "desc": "已知的資安缺失若未能及時改善，尤其涉及身分驗證、存取控制等基礎防護措施，恐釀成重大資安事故。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:32c02aefaff3",
+   "kind": "news",
+   "title": "思科修補已遭積極利用的重大漏洞，影響ASA與FTD系列防火牆",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Cisco"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-17T09:53:43+00:00",
+   "first_seen": "2026-12-17T09:55:45+00:00",
+   "updated": "2026-12-17T09:55:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181412",
+   "pts": [
+    "12月16日思科發布資安公告，旗下Secure Firewall ASA與FTD防火牆系統存在重大遠端程式碼執行（RCE）漏洞CVE-2026-131524，此弱點存在於VPN網頁伺服器元件，CVSS嚴重程度評為10分，相當危險。值得留意的是，該漏洞於11月就遭到利用，且沒有其他替代緩解措施，該公司"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "思科修補已遭積極利用的重大漏洞，影響ASA與FTD系列防火牆",
+    "desc": "12月16日思科發布資安公告，旗下Secure Firewall ASA與FTD防火牆系統存在重大遠端程式碼執行（RCE）漏洞CVE-2026-131524，此弱點存在於VPN網頁伺服器元件，CVSS嚴重程度評為10分，相當危險。值得留意的是，該漏洞於11月就遭到利用，且沒有其他替代緩解措施，該公司呼籲用戶應儘速套用更新因應。",
+    "summarize": true
+   }
+  },
+  {
    "id": "tw:ee4108b1b573",
    "kind": "news",
    "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic及OpenAI",
@@ -2204,6 +2596,41 @@
      "Apache Tomcat Improper Input Validation Vulnerability: Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy."
     ],
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   }
+  },
+  {
+   "id": "CVE-2026-41225",
+   "kind": "cve",
+   "title": "F5 BIG-IP Incorrect Use of Privileged AP",
+   "sub": "CVE-2026-41225 · CVSS 8.6",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-41225"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-16T00:00:00+00:00",
+   "first_seen": "2026-12-17T09:53:41+00:00",
+   "updated": "2026-12-17T09:53:41+00:00",
+   "src": "CISA KEV",
+   "url": "https://my.f5.com/manage/s/article/K000160916",
+   "pts": [
+    "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated at",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "vendor": "F5",
+    "product": "BIG-IP"
    }
   },
   {
@@ -37020,10 +37447,29 @@
   "CVE-2026-151291": [],
   "CVE-2026-154329": [],
   "CVE-2026-126538": [],
-  "CVE-2026-152751": []
+  "CVE-2026-152751": [],
+  "CVE-2022-32793": [],
+  "CVE-2022-26771": [],
+  "CVE-2026-120017": [],
+  "CVE-2025-29927": [],
+  "CVE-2026-86934": [],
+  "CVE-2026-41225": [
+   "Ivanti"
+  ],
+  "CVE-2025-54249": [],
+  "CVE-2025-4576": [],
+  "CVE-2025-4123": [],
+  "CVE-2025-4388": [],
+  "CVE-2025-46337": [],
+  "CVE-2024-25608": [],
+  "CVE-2024-37152": [],
+  "CVE-2022-0342": [],
+  "CVE-2026-145930": [
+   "Linux"
+  ]
  },
- "nvd_last": "2026-12-17T02:27:01+00:00",
- "kev_last": "2026-12-17T02:27:01+00:00",
+ "nvd_last": "2026-12-17T09:52:41+00:00",
+ "kev_last": "2026-12-17T09:52:41+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -37124,6 +37570,24 @@
   "tw:d5fa5accfaf9",
   "tw:166d0aa41580",
   "tw:79541a9f66ce",
-  "tw:e232815cc8ba"
+  "tw:e232815cc8ba",
+  "tw:3cf987af925f",
+  "tw:231ba9d5f5fe",
+  "tw:472ee9eb63bb",
+  "tw:1e27feab69e4",
+  "tw:14263dd51ddf",
+  "tw:4c0f1001ba8a",
+  "tw:0700fcea60d3",
+  "tw:24f29ee9e321",
+  "tw:85a2df89912f",
+  "tw:b9b95f0b0400",
+  "tw:246017154f4d",
+  "tw:dc7f32c9fa55",
+  "tw:020c4f4e0e38",
+  "tw:f2c3a7db6c44",
+  "tw:afd5c5806ff6",
+  "tw:d5490f7c6a68",
+  "tw:2a49006d64df",
+  "tw:a9b28529070d"
  ]
 }
