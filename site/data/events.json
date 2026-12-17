@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:36:39+00:00",
+ "generated": "2026-12-17T21:14:33+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,20 +335,20 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
+    "title": "PHP 多個高風險漏洞",
+    "desc": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL"
+   },
+   {
     "title": "Cisco Secure Firewall Adaptive Security",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
    {
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a control"
+   },
+   {
     "title": "憑證/CA：憑證機構 漏洞 CVE-2026-137554",
     "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations t"
-   },
-   {
-    "title": "Chrome 多個高風險漏洞",
-    "desc": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to"
-   },
-   {
-    "title": "Chrome：Google Chromium Out-of-Bounds Wri",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    }
   ],
   "ai": false
@@ -361,6 +361,168 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "grp:Chrome:2026-12-18",
+   "kind": "group",
+   "title": "Chrome 多個高風險漏洞",
+   "sub": "8 個 CVE · 最高 CVSS 9.6",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-155242",
+    "CVE-2026-155243",
+    "CVE-2026-155247",
+    "CVE-2026-155248",
+    "CVE-2026-155249",
+    "CVE-2026-155253",
+    "CVE-2026-155254",
+    "CVE-2026-155255"
+   ],
+   "cvss": 9.6,
+   "published": "2026-12-17T20:18:34+00:00",
+   "first_seen": "2026-12-17T21:20:11+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
+   "pts": [
+    "同日公布 8 個漏洞，最高 CVSS 9.6。",
+    "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox v"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-152654",
+   "kind": "cve",
+   "title": "SonicWall 漏洞 CVE-2026-152654",
+   "sub": "CVE-2026-152654 · 尚未評分",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "cvss": null,
+   "published": "2026-12-17T20:18:28+00:00",
+   "first_seen": "2026-12-17T21:20:11+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "pts": [
+    "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnera"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-143945",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-143945",
+   "sub": "CVE-2026-143945 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-17T19:18:16+00:00",
+   "first_seen": "2026-12-17T21:20:11+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
+   "pts": [
+    "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSO"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:AI 平台:2026-12-18",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "23 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-128863",
+    "CVE-2026-128873",
+    "CVE-2026-129791",
+    "CVE-2026-132158",
+    "CVE-2026-132160",
+    "CVE-2026-132162",
+    "CVE-2026-132163",
+    "CVE-2026-132164",
+    "CVE-2026-132167",
+    "CVE-2026-132168",
+    "CVE-2026-132170",
+    "CVE-2026-132171",
+    "CVE-2026-132193",
+    "CVE-2026-134532",
+    "CVE-2026-136205",
+    "CVE-2026-136239",
+    "CVE-2026-136634",
+    "CVE-2026-136636",
+    "CVE-2026-136662",
+    "CVE-2026-136664",
+    "CVE-2026-137608",
+    "CVE-2026-138442",
+    "CVE-2026-140345"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-17T18:18:02+00:00",
+   "first_seen": "2026-12-17T21:20:11+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
+   "pts": [
+    "同日公布 23 個漏洞，最高 CVSS 9.3。",
+    "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
+   ],
+   "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
+   "ai": false
+  },
+  {
+   "id": "grp:VMware:2026-12-18",
+   "kind": "group",
+   "title": "VMware 多個高風險漏洞",
+   "sub": "6 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "VMware"
+   ],
+   "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149559",
+    "CVE-2026-149565",
+    "CVE-2026-149568"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-17T17:20:27+00:00",
+   "first_seen": "2026-12-17T21:20:11+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
+   "pts": [
+    "同日公布 6 個漏洞，最高 CVSS 9.3。",
+    "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with admi"
+   ],
+   "fix": "升級至 26H2 以上（依原文擷取）",
+   "ai": false
+  },
   {
    "id": "tw:c7f654c1ed62",
    "kind": "news",
@@ -1807,7 +1969,7 @@
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
    "title": "Chrome 多個高風險漏洞",
-   "sub": "179 個 CVE · 最高 CVSS 9.6",
+   "sub": "182 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1956,6 +2118,7 @@
     "CVE-2026-153269",
     "CVE-2026-153270",
     "CVE-2026-153271",
+    "CVE-2026-153272",
     "CVE-2026-153273",
     "CVE-2026-153274",
     "CVE-2026-153275",
@@ -1980,6 +2143,7 @@
     "CVE-2026-153301",
     "CVE-2026-153302",
     "CVE-2026-153303",
+    "CVE-2026-153304",
     "CVE-2026-153306",
     "CVE-2026-153308",
     "CVE-2026-153314",
@@ -1990,6 +2154,7 @@
     "CVE-2026-153321",
     "CVE-2026-153322",
     "CVE-2026-153323",
+    "CVE-2026-153324",
     "CVE-2026-153325",
     "CVE-2026-153326",
     "CVE-2026-153328",
@@ -2001,7 +2166,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 179 個漏洞，最高 CVSS 9.6。",
+    "同日公布 182 個漏洞，最高 CVSS 9.6。",
     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",
@@ -4010,11 +4175,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807",
    "pts": [
-    "Apache HTTP Server 2.4.17-2.4.71 的 mod_ssl/mod_http2 漏洞可致崩潰或遠端執行程式碼。",
-    "目前尚未遭利用，**遠端未經身分驗證即可透過特定 HTTP/2 請求在全平台觸發，CVSS 9.8**。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated "
    ],
-   "fix": "",
-   "ai": true
+   "fix": "升級至 2.4.72 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "tw:0f41960723ca",
@@ -6425,11 +6590,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "supertokens-golang 0.26.1 前版本含驗證繞過與開放重導漏洞，**可致驗證遭繞過或 OAuth 憑證遭竊**。",
-    "目前尚未遭利用；未經身分驗證的攻擊者可提交受害者 id_token，或發送特製 Apple 登入連結進行攻擊。"
+    "同日公布 2 個漏洞，最高 CVSS 8.6。",
+    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:7743beba7d38",
