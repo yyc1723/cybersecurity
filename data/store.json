@@ -6,8 +6,12 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
+   {
+    "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
+    "desc": "回顧2026年12月第三週的資安動態，漏洞攻擊方面最受關注的仍是微軟IIS重大漏洞NemesIIS，受害組織陸續浮上檯面，包括美國NASA、盧森堡政府等公務機關，以及資安大廠趨勢科"
+   },
    {
     "title": "包含NASA在內的多個美國政府機關遭駭客利用AI工具入侵，破口是NemesIIS",
     "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
@@ -15,10 +19,6 @@
    {
     "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
-   },
-   {
-    "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
-    "desc": "回顧2026年12月第三週的資安動態，漏洞攻擊方面最受關注的仍是微軟IIS重大漏洞NemesIIS，受害組織陸續浮上檯面，包括美國NASA、盧森堡政府等公務機關，以及資安大廠趨勢科"
    },
    {
     "title": "Chrome 多個高風險漏洞",
@@ -36,6 +36,36 @@
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:dba58baf21ff",
+   "kind": "news",
+   "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T19:01:37+00:00",
+   "first_seen": "2026-12-18T19:01:37+00:00",
+   "updated": "2026-12-18T19:01:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181487",
+   "pts": [
+    "美國非營利組織MITRE於12月16日公布2026年最危險軟體弱點前25名（CWE Top 25），今年除了分析的漏洞資料規模較去年增加一倍以上，從3萬9,080筆CVE紀錄增至8萬1,550筆，更值得關注的是，此次首度將漏洞實際遭利用的情況及遭利用的可能性納入評分，使得多項軟體弱點的排名出現顯著變"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
+    "desc": "美國非營利組織MITRE於12月16日公布2026年最危險軟體弱點前25名（CWE Top 25），今年除了分析的漏洞資料規模較去年增加一倍以上，從3萬9,080筆CVE紀錄增至8萬1,550筆，更值得關注的是，此次首度將漏洞實際遭利用的情況及遭利用的可能性納入評分，使得多項軟體弱點的排名出現顯著變化。",
+    "summarize": true
+   }
+  },
   {
    "id": "tw:1fbb186993b5",
    "kind": "news",
@@ -628,7 +658,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T06:41:28+00:00",
+   "updated": "2026-12-18T19:01:34+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
@@ -686,7 +716,9 @@
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner.",
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper access control.",
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
-     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules."
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules.",
+     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+     "ComfyUI-Apt_Preset before 9.2.11 contains an eval injection vulnerability in the math_calculate node, which passes the custom preset expression to eval() in NodeBasic/C_math.py. Attackers can distribute a crafted workflow whose expression reaches object.__subclasses__() to execute Python code with ComfyUI process privileges when victims queue it."
     ]
    }
   },
@@ -2085,6 +2117,39 @@
      "https://access.redhat.com/errata/RHSA-2026:116552",
      "https://access.redhat.com/security/cve/CVE-2026-137554",
      "https://bugzilla.redhat.com/show_bug.cgi?id=2584945"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-119786",
+   "kind": "cve",
+   "title": "Citrix 漏洞 CVE-2026-119786",
+   "sub": "CVE-2026-119786 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Citrix"
+   ],
+   "cves": [
+    "CVE-2026-119786"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-16T10:17:47+00:00",
+   "first_seen": "2026-12-18T19:01:34+00:00",
+   "updated": "2026-12-18T19:01:34+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119786",
+   "pts": [
+    "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is us"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in\nxenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is\nused to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory\nhypercalls.  However the IOMMU flush done in xenmem_add_to_physmap() might\nnot be wide enough.\n\nThis may leave stale IOMMU TLB entries, allowing the guest access to memory\nno longer assigned to it.",
+    "refs": [
+     "https://xenbits.xenproject.org/xsa/advisory-537.html"
     ]
    }
   },
@@ -4117,7 +4182,7 @@
    "id": "grp:Apache:2026-12-16",
    "kind": "group",
    "title": "Apache 多個高風險漏洞",
-   "sub": "12 個 CVE · 最高 CVSS 9.8",
+   "sub": "13 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -4132,6 +4197,7 @@
     "CVE-2026-135329",
     "CVE-2026-135902",
     "CVE-2026-136767",
+    "CVE-2026-136824",
     "CVE-2026-136989",
     "CVE-2026-137115",
     "CVE-2026-138046",
@@ -4142,11 +4208,11 @@
    "cvss": 9.8,
    "published": "2026-12-15T17:17:51+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-17T21:20:11+00:00",
+   "updated": "2026-12-18T19:01:34+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
    "pts": [
-    "同日公布 12 個漏洞，最高 CVSS 9.8。",
+    "同日公布 13 個漏洞，最高 CVSS 9.8。",
     "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
    ],
    "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",
@@ -4188,7 +4254,8 @@
      "Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP connector.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.2.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are known to be affected: from 8.5.0 through 8.5.100, from 7.0.55 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
      "Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the request URL during an asynchronous dispatch.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M22 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: from 8.5.16 through 8.5.100, from 7.0.0 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fix the issue.",
      "Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat allowed unencrypted cluster messages to be processed when TLS encryption and multicast membership was configured.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.28 through 11.0.29, 10.1.62, 9.0.124.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63 or 9.0.125, which fixes the issue.",
-     "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program."
+     "Uncontrolled search path element in the optional Linux Log4j, Spring4Shell and Apache Commons Text scans of Cyberwatch Vulnerability Manager and Compliance Manager 11.0.2 before 16.3.0 allows a local unprivileged user of a monitored Linux asset to execute arbitrary code as root, when one of these scans runs through the Cyberwatch agent in its default configuration or through an SSH agentless connection whose account can use sudo, via a Python module placed in the shared /tmp directory, from which the scan started its Python program.",
+     "(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: from 8.5.0 through 8.5.100, from 7.0.56 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue."
     ]
    }
   },
@@ -5761,6 +5828,46 @@
    }
   },
   {
+   "id": "CVE-2026-113701",
+   "kind": "cve",
+   "title": "Cisco 漏洞 CVE-2026-113701",
+   "sub": "CVE-2026-113701 · CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Cisco",
+    "Citrix",
+    "Ivanti",
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-113701"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-11T12:19:55+00:00",
+   "first_seen": "2026-12-18T19:01:34+00:00",
+   "updated": "2026-12-18T19:01:34+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113701",
+   "pts": [
+    "A path traversal vulnerability in the administrative payload upload could allow an attacker with administrator credentials to write or delet"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A path traversal vulnerability in the administrative payload upload could allow an attacker with administrator credentials to write or delete files outside the intended directory. The upload paths were resolved before the command was authorized.",
+    "refs": [
+     "https://docs.azul.com/payara-community/release-notes/release-notes-7.2026.12.html",
+     "https://docs.azul.com/payara-community/security/security-fix-list.html",
+     "https://docs.azul.com/payara/release-notes/release-notes-7.7.0.html",
+     "https://docs.azul.com/payara/version/4/release-notes/release-notes-4.1.2.191.62.html",
+     "https://docs.azul.com/payara/version/5/release-notes/release-notes-5.94.0.html"
+    ]
+   }
+  },
+  {
    "id": "tw:0fb779476ab1",
    "kind": "news",
    "title": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
@@ -7005,6 +7112,39 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: serialise multicast filter list updates across queues\n\nThe frontend adds and removes multicast filter addresses with\nXEN_NETIF_EXTRA_TYPE_MCAST_ADD/DEL extra info segments, which it can\nsend on any of its transmit queues. xenvif_tx_build_gops() handles them\nby calling xenvif_mcast_add() and xenvif_mcast_del(). These update the\nper-vif fe_mcast_addr list and fe_mcast_count without a lock, based on\nthe assumption that they \"are only ever invoked from NAPI poll\".\n\nWith a multi-queue frontend, each queue has its own NAPI instance, and\nthe polls of different queues can run at the same time on different\nCPUs. Two queues can then update the shared list concurrently: two\ndeletions of the same address can both unlink the entry and queue it\nfor kfree_rcu(), concurrent additions and deletions can corrupt the\nlist, and several concurrent additions can all pass the\nXEN_NETBK_MCAST_MAX check.\n\nSerialise the updates with a per-vif spinlock. xenvif_mcast_match()\nstill walks the list under RCU. Both update functions only run from\nNAPI poll, so a plain spin_lock() is sufficient.\n\nThis is XSA-546.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/blkback: avoid freeing xenbus-device before end of use\n\nThe struct xen_blkif memory is freed by xen_blkif_free() via a worker\nthread. xen_blkif_free() calls xen_blkif_disconnect(), which might\nuse the xenbus-device.\n\nAvoid to free the xenbus-device before xen_blkif_free() is being\ncalled by letting connect_ring() take a reference to the device and\ndrop that reference in xen_blkif_disconnect().\n\nThis is part of XSA-544.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/pciback: fix config space access validation\n\nThe validation of config space accesses regarding especially the offset\nof the access is broken, as the offset should be within the config\nspace page, but it is checked to only be properly aligned.\n\nThis is XSA-545."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-12369",
+   "kind": "cve",
+   "title": "QNAP 漏洞 CVE-2026-12369",
+   "sub": "CVE-2026-12369 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "QNAP"
+   ],
+   "cves": [
+    "CVE-2026-12369"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-10T05:19:34+00:00",
+   "first_seen": "2026-12-18T19:01:34+00:00",
+   "updated": "2026-12-18T19:01:34+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12369",
+   "pts": [
+    "A command injection vulnerability exists in the Print Provider component due to a logic error in how shell commands are constructed for job "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A command injection vulnerability exists in the Print Provider component due to a logic error in how shell commands are constructed for job deletion operations. The application attempts to sanitize user provided job attributes by creating clean copies of these variables. However, when formatting the final shell command, the system erroneously utilizes the original, unsanitized inputs rather than the cleaned copies. As a result, an attacker who can control these job attributes can bypass the intended sanitization and inject arbitrary shell commands, which are subsequently executed by the system() function.\n\n\n\nA successful exploitation could allow an attacker to execute arbitrary commands with the privileges of the application process, potentially leading to unauthorized access, data compromise, or system instability.",
+    "refs": [
+     "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
     ]
    }
   },
@@ -35475,93 +35615,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-133780": [],
-  "CVE-2026-133781": [],
-  "CVE-2026-133961": [],
-  "CVE-2026-93457": [],
-  "CVE-2026-62955": [],
-  "CVE-2026-88850": [],
-  "CVE-2026-133955": [],
-  "CVE-2026-133448": [
-   "AI 平台"
-  ],
-  "CVE-2026-135694": [],
-  "CVE-2026-120949": [],
-  "CVE-2026-59415": [],
-  "CVE-2026-129514": [],
-  "CVE-2026-86155": [],
-  "CVE-2026-123342": [],
-  "CVE-2026-123722": [],
-  "CVE-2026-123723": [],
-  "CVE-2026-123986": [],
-  "CVE-2026-123987": [],
-  "CVE-2026-125675": [],
-  "CVE-2026-125676": [],
-  "CVE-2026-123266": [],
-  "CVE-2026-132877": [],
-  "CVE-2026-119582": [],
-  "CVE-2026-65135": [],
-  "CVE-2026-65175": [],
-  "CVE-2026-134019": [],
-  "CVE-2026-136434": [],
-  "CVE-2026-136441": [],
-  "CVE-2026-128974": [],
-  "CVE-2026-95417": [
-   "Chrome"
-  ],
-  "CVE-2026-95418": [
-   "Chrome"
-  ],
-  "CVE-2026-95420": [],
-  "CVE-2026-95421": [],
-  "CVE-2026-95425": [
-   "Chrome"
-  ],
-  "CVE-2026-95427": [],
-  "CVE-2026-95439": [
-   "Chrome"
-  ],
-  "CVE-2026-95442": [
-   "Chrome"
-  ],
-  "CVE-2026-135501": [],
-  "CVE-2026-135506": [],
-  "CVE-2026-135508": [],
-  "CVE-2026-135509": [],
-  "CVE-2026-135510": [],
-  "CVE-2026-135513": [],
-  "CVE-2026-135519": [],
-  "CVE-2026-135520": [],
-  "CVE-2026-135521": [],
-  "CVE-2026-135525": [],
-  "CVE-2026-135529": [],
-  "CVE-2026-135530": [],
-  "CVE-2026-135547": [],
-  "CVE-2026-135571": [],
-  "CVE-2026-135578": [],
-  "CVE-2026-135582": [],
-  "CVE-2026-135596": [],
-  "CVE-2026-135597": [],
-  "CVE-2026-123721": [],
-  "CVE-2026-125717": [],
-  "CVE-2026-136410": [],
-  "CVE-2026-136184": [],
-  "CVE-2026-129393": [],
-  "CVE-2026-125716": [],
-  "CVE-2026-135792": [],
-  "CVE-2026-135797": [],
-  "CVE-2026-136404": [],
-  "CVE-2026-136411": [],
-  "CVE-2026-123215": [],
-  "CVE-2026-136126": [],
-  "CVE-2026-130411": [],
-  "CVE-2026-136132": [],
-  "CVE-2026-65320": [],
-  "CVE-2026-123214": [],
-  "CVE-2026-126045": [],
-  "CVE-2026-127297": [],
-  "CVE-2026-136412": [],
-  "CVE-2026-133310": [],
   "CVE-2026-117593": [],
   "CVE-2026-124286": [],
   "CVE-2026-136165": [],
@@ -38997,10 +39050,96 @@
   "CVE-2026-149239": [],
   "CVE-2026-150089": [],
   "CVE-2026-124676": [],
-  "CVE-2026-155673": []
+  "CVE-2026-155673": [],
+  "CVE-2026-128897": [],
+  "CVE-2026-128899": [],
+  "CVE-2026-132058": [],
+  "CVE-2026-155120": [],
+  "CVE-2026-155121": [],
+  "CVE-2026-110515": [],
+  "CVE-2026-146868": [],
+  "CVE-2026-127164": [],
+  "CVE-2026-153033": [],
+  "CVE-2026-153034": [],
+  "CVE-2026-153047": [],
+  "CVE-2026-153050": [],
+  "CVE-2026-153051": [],
+  "CVE-2026-153053": [],
+  "CVE-2026-153054": [],
+  "CVE-2026-153056": [],
+  "CVE-2026-18530": [],
+  "CVE-2026-155119": [],
+  "CVE-2026-119786": [
+   "Citrix"
+  ],
+  "CVE-2026-119787": [],
+  "CVE-2026-142562": [],
+  "CVE-2026-136824": [
+   "Apache"
+  ],
+  "CVE-2026-129697": [],
+  "CVE-2026-151077": [],
+  "CVE-2026-155698": [],
+  "CVE-2026-155645": [],
+  "CVE-2026-155114": [],
+  "CVE-2026-151078": [],
+  "CVE-2026-146888": [],
+  "CVE-2026-150850": [],
+  "CVE-2026-152326": [],
+  "CVE-2026-155632": [],
+  "CVE-2026-155634": [],
+  "CVE-2026-155680": [],
+  "CVE-2026-59108": [],
+  "CVE-2026-153038": [],
+  "CVE-2026-153048": [],
+  "CVE-2026-155112": [],
+  "CVE-2026-152748": [],
+  "CVE-2026-155679": [],
+  "CVE-2026-127165": [],
+  "CVE-2026-155732": [],
+  "CVE-2026-155749": [],
+  "CVE-2026-137003": [],
+  "CVE-2026-132157": [],
+  "CVE-2026-132887": [],
+  "CVE-2026-133002": [],
+  "CVE-2026-12369": [
+   "QNAP"
+  ],
+  "CVE-2026-123729": [],
+  "CVE-2026-135412": [],
+  "CVE-2026-127229": [],
+  "CVE-2026-123728": [],
+  "CVE-2026-149194": [],
+  "CVE-2026-150367": [],
+  "CVE-2026-150520": [],
+  "CVE-2026-150534": [],
+  "CVE-2026-152216": [],
+  "CVE-2026-155638": [],
+  "CVE-2026-155682": [],
+  "CVE-2026-155719": [],
+  "CVE-2026-155726": [],
+  "CVE-2026-152705": [],
+  "CVE-2026-155760": [],
+  "CVE-2026-131163": [],
+  "CVE-2026-113701": [
+   "Cisco",
+   "Ivanti",
+   "Citrix",
+   "SonicWall"
+  ],
+  "CVE-2026-105819": [],
+  "CVE-2026-119676": [],
+  "CVE-2026-152636": [],
+  "CVE-2026-152677": [],
+  "CVE-2026-155266": [],
+  "CVE-2026-141341": [],
+  "CVE-2026-127315": [],
+  "CVE-2026-152869": [],
+  "CVE-2026-71516": [],
+  "CVE-2026-150960": []
  },
- "nvd_last": "2026-12-18T13:54:17+00:00",
- "kev_last": "2026-12-18T13:54:17+00:00",
+ "nvd_last": "2026-12-18T18:55:56+00:00",
+ "kev_last": "2026-12-18T18:55:56+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
