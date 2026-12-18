@@ -37,6 +37,189 @@
  },
  "events": [
   {
+   "id": "tw:23d8d87c1731",
+   "kind": "news",
+   "title": "日本高絲線上美容諮詢服務被駭，外洩超過5000筆用戶個資及3000筆影像資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:40+00:00",
+   "updated": "2026-12-18T06:41:40+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181470",
+   "pts": [
+    "日本化妝品業者高絲（KOSÉ）本週公告線上諮詢服務DECORTÉ Personal Beauty Concierge遭未授權存取，有超過5000筆用戶個資、電子郵件地址及超過3000筆皮膚影像資訊外洩，並且已有部分用戶收到非本人操作所觸發的密碼重設通知。 這項服務是高絲旗下專櫃品牌黛珂（DECORT"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本高絲線上美容諮詢服務被駭，外洩超過5000筆用戶個資及3000筆影像資料",
+    "desc": "日本化妝品業者高絲（KOSÉ）本週公告線上諮詢服務DECORTÉ Personal Beauty Concierge遭未授權存取，有超過5000筆用戶個資、電子郵件地址及超過3000筆皮膚影像資訊外洩，並且已有部分用戶收到非本人操作所觸發的密碼重設通知。 這項服務是高絲旗下專櫃品牌黛珂（DECORTÉ）在日本的線上美容諮詢與肌膚分析服務。它主要提供一對一的線上保養與彩妝諮詢，內容包括肌膚狀況分析與產品挑選建議。它提供視訊或文字諮詢，消費者也可以上傳皮膚照片由系統協助自助檢測。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:2a7e409d9629",
+   "kind": "news",
+   "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:46+00:00",
+   "updated": "2026-12-18T06:41:46+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181469",
+   "pts": [
+    "瑞士鐘錶大廠OMEGA本週稍早公布線上商店的漏洞遭到第三方未授權濫用，導致2017年到2021年在線上下單的消費者個資外流。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+    "desc": "瑞士鐘錶大廠OMEGA本週稍早公布線上商店的漏洞遭到第三方未授權濫用，導致2017年到2021年在線上下單的消費者個資外流。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:433ccde05588",
+   "kind": "news",
+   "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Fortinet",
+    "Cisco",
+    "Veeam"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:52+00:00",
+   "updated": "2026-12-18T06:41:52+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181468",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微軟及蘋果等廠商產品。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+    "desc": "美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微軟及蘋果等廠商產品。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:355bd0eacd23",
+   "kind": "news",
+   "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "updated": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181465",
+   "pts": [
+    "近日PHP開發團隊預告將於臺灣時間12月17日晚上10時至10時30分發布新一輪關鍵安全更新，該團隊17日也一如預期推出8.2.37、8.3.38、8.4.29、8.5.14，以及8.6.1版，修補15個漏洞，其中5個有重大風險、3個有高風險，以及7個有中度風險。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+    "desc": "近日PHP開發團隊預告將於臺灣時間12月17日晚上10時至10時30分發布新一輪關鍵安全更新，該團隊17日也一如預期推出8.2.37、8.3.38、8.4.29、8.5.14，以及8.6.1版，修補15個漏洞，其中5個有重大風險、3個有高風險，以及7個有中度風險。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ee089c003b49",
+   "kind": "news",
+   "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Java",
+    "Node.js"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "updated": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181462",
+   "pts": [
+    "12月17日Node.js專案揭露存在於JavaScript引擎V8的重大漏洞CVE-2026-143945，問題出在Node.js內建的JSON.parse()功能函式處理特定錯誤JSON資料時，可能引發記憶體破壞，讓攻擊者在不需要登入或取得任何權限的情況下，遠端造成應用程式服務中斷，甚至執行任意"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
+    "desc": "12月17日Node.js專案揭露存在於JavaScript引擎V8的重大漏洞CVE-2026-143945，問題出在Node.js內建的JSON.parse()功能函式處理特定錯誤JSON資料時，可能引發記憶體破壞，讓攻擊者在不需要登入或取得任何權限的情況下，遠端造成應用程式服務中斷，甚至執行任意程式碼，CVSS嚴重程度達9.8分，影響Node.js 26.x與27測試版，不影響Node.js 22與24，開發團隊已發布",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:734e8f144de1",
+   "kind": "news",
+   "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "updated": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181460",
+   "pts": [
+    "大同（2371）、"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+    "desc": "大同（2371）、",
+    "summarize": true
+   }
+  },
+  {
    "id": "tw:10877d71f5e4",
    "kind": "news",
    "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
@@ -120,7 +303,7 @@
    "cvss": 9.6,
    "published": "2026-12-17T20:18:34+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-18T06:41:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
@@ -145,6 +328,12 @@
      "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
      "Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
      "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
@@ -258,7 +447,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-18T06:41:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
@@ -310,7 +499,13 @@
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim's credentials, and potential administrative compromise.",
-     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header."
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header.",
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security restrictions in the webhook endpoint. By leveraging a flow containing a malicious custom component, an attacker could execute code, access sensitive information, and modify flow configurations.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation ('Code Injection') related to the loading of native libraries via the Kafka client configuration.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper access control.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules."
     ]
    }
   },
@@ -336,7 +531,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T17:20:27+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-18T06:41:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
    "pts": [
@@ -354,6 +549,12 @@
      "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
      "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Remote Console 13.x: fixed in 13.1.2",
      "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder.\nVMware Workstation 26H1: fixed in 26H2",
+     "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
+     "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
+     "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
+     "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Remote Console 13.x: fixed in 13.1.2",
+     "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder.\nVMware Workstation 26H1: fixed in 26H2",
+     "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
      "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
      "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
      "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
@@ -450,7 +651,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T15:21:11+00:00",
    "first_seen": "2026-12-17T16:42:35+00:00",
-   "updated": "2026-12-17T21:20:11+00:00",
+   "updated": "2026-12-18T06:41:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
    "pts": [
@@ -477,7 +678,12 @@
      "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
      "Temporary files left behind by aborted requests can fill the disk.\n\nPHP stores uploaded files and buffered request bodies in temporary files before the script starts. The CGI, FPM and LiteSpeed SAPIs skip request shutdown when request startup fails, for example when parsing a multipart request exceeds memory_limit after its file parts have been written, so these files are never removed. An unauthenticated remote attacker can repeat such a request and exhaust disk space or inodes in the upload or system temporary directory. Uploads require file_uploads, which is enabled by default. Temporary files are also left behind when the hard timeout or the hard memory limit terminates the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
      "Stale multibyte state in shell escaping can hang requests on ZTS builds.\n\nOn thread-safe (ZTS) builds, escapeshellarg() and escapeshellcmd() keep the multibyte conversion state of the worker thread between calls and requests. An argument that ends in an incomplete multibyte character, escaped after the application selected a multibyte locale such as GBK, GB18030, Big5 or Shift_JIS with setlocale(), leaves that state pending. Once the locale is restored at the end of the request, the next call to either function on the same thread can hang. An attacker who controls such an argument can hang the worker threads one by one until the server is restarted. Non-thread-safe builds with glibc are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
-     "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.\n\nDateTimeZone::getTransitions() and timezone_transitions_get() compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them for a time zone with a daylight saving rule allows an attacker to keep a PHP worker at full CPU load for hours or indefinitely, or to make it allocate memory until the hard memory limit terminates the process, which on thread-safe builds ends every request the process serves. Calls without arguments are not affected. Only availability is affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1."
+     "Unbounded loop in DateTimeZone::getTransitions() can lead to denial of service.\n\nDateTimeZone::getTransitions() and timezone_transitions_get() compute the daylight saving transitions of a time zone year by year up to the requested end timestamp, without limiting the number of years. An application that passes a request-controlled timestamp to them for a time zone with a daylight saving rule allows an attacker to keep a PHP worker at full CPU load for hours or indefinitely, or to make it allocate memory until the hard memory limit terminates the process, which on thread-safe builds ends every request the process serves. Calls without arguments are not affected. Only availability is affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+     "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection.\n\nThe MySQL native driver (mysqlnd) does not escape a gb18030 lead byte that is not followed by a valid continuation, so the MySQL server can combine it with the backslash that PHP adds in front of a following quote. On a connection that uses the gb18030 character set, an attacker who controls a string that is escaped with mysqli_real_escape_string() or PDO::quote(), or bound to a PDO_MySQL emulated prepared statement (the default), can end the string literal and inject SQL, which can expose or modify data in the database. Statements prepared on the server and other connection character sets are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+     "Shell escaping bypass with legacy charsets can lead to command injection.\n\nescapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+     "PHP Apache module memory corruption after an included script is aborted.\n\nPHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose process memory or execute arbitrary code with the privileges of the Apache worker. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+     "JIT memory corruption after a process is terminated during a compilation.\n\nWhile the OPcache JIT compiles a function or a trace at run time, it stores pointers to memory of the compiling process in shared memory. If that process is terminated before the compilation finishes, other PHP processes sharing the OPcache instance, as with PHP-FPM or the Apache module, use the stale pointers in their own compilations. They crash until PHP is restarted, or corrupt memory, which may allow remote code execution. The JIT has to be enabled, which is not the default, and an attacker cannot cause the termination directly. It can follow from an unrelated crash on a threaded server or from request_terminate_timeout in PHP-FPM.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.",
+     "PHP Apache module use-after-free during internal redirects.\n\nPHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as a PHP-backed ErrorDocument 500, need a trigger in the application. PHP-FPM and PHP-CGI are not affected.\n\nThis issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1."
     ]
    }
   },
@@ -35088,91 +35294,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-99650": [
-   "Linux"
-  ],
-  "CVE-2026-130169": [
-   "AI 平台"
-  ],
-  "CVE-2026-103782": [
-   "SonicWall"
-  ],
-  "CVE-2026-133469": [],
-  "CVE-2026-86397": [],
-  "CVE-2026-86400": [],
-  "CVE-2026-86384": [],
-  "CVE-2026-103780": [],
-  "CVE-2026-114021": [],
-  "CVE-2026-114022": [],
-  "CVE-2026-132475": [],
-  "CVE-2026-103788": [],
-  "CVE-2026-103792": [],
-  "CVE-2026-103799": [],
-  "CVE-2026-95433": [
-   "Chrome"
-  ],
-  "CVE-2026-95448": [
-   "Chrome"
-  ],
-  "CVE-2026-95449": [
-   "Chrome"
-  ],
-  "CVE-2026-95455": [
-   "Chrome"
-  ],
-  "CVE-2026-132615": [],
-  "CVE-2026-95377": [],
-  "CVE-2026-135208": [],
-  "CVE-2026-124445": [],
-  "CVE-2026-124450": [],
-  "CVE-2026-95614": [],
-  "CVE-2026-84322": [],
-  "CVE-2026-86094": [],
-  "CVE-2026-86130": [],
-  "CVE-2026-135161": [],
-  "CVE-2026-135171": [],
-  "CVE-2026-135174": [],
-  "CVE-2026-135211": [
-   "AI 平台"
-  ],
-  "CVE-2026-101864": [],
-  "CVE-2026-126088": [],
-  "CVE-2026-135163": [],
-  "CVE-2026-135300": [],
-  "CVE-2026-90717": [],
-  "CVE-2026-111509": [],
-  "CVE-2026-93700": [],
-  "CVE-2026-86312": [],
-  "CVE-2026-93585": [],
-  "CVE-2026-135429": [],
-  "CVE-2026-95793": [],
-  "CVE-2026-101866": [],
-  "CVE-2026-120747": [],
-  "CVE-2026-133863": [],
-  "CVE-2026-133864": [],
-  "CVE-2026-133880": [],
-  "CVE-2026-133959": [],
-  "CVE-2026-133960": [],
-  "CVE-2026-134620": [],
-  "CVE-2026-86396": [],
-  "CVE-2026-86398": [],
-  "CVE-2026-86385": [],
-  "CVE-2026-119777": [],
-  "CVE-2026-130766": [
-   "AI 平台"
-  ],
-  "CVE-2026-63129": [],
-  "CVE-2026-111506": [],
-  "CVE-2026-135164": [],
-  "CVE-2026-135173": [],
-  "CVE-2026-135249": [],
-  "CVE-2026-135436": [],
-  "CVE-2026-135446": [],
-  "CVE-2026-135470": [],
-  "CVE-2026-82981": [
-   "Ivanti"
-  ],
-  "CVE-2026-101862": [],
   "CVE-2026-101863": [],
   "CVE-2026-101868": [],
   "CVE-2026-101869": [],
@@ -38624,10 +38745,88 @@
   "CVE-2026-152674": [],
   "CVE-2026-152992": [],
   "CVE-2026-155354": [],
-  "CVE-2026-155357": []
+  "CVE-2026-155357": [],
+  "CVE-2026-149932": [],
+  "CVE-2026-149933": [],
+  "CVE-2026-149934": [],
+  "CVE-2026-97392": [],
+  "CVE-2026-134911": [],
+  "CVE-2026-149936": [],
+  "CVE-2026-140328": [],
+  "CVE-2026-140438": [],
+  "CVE-2026-144495": [],
+  "CVE-2026-134906": [],
+  "CVE-2026-141678": [],
+  "CVE-2026-142704": [],
+  "CVE-2026-146742": [],
+  "CVE-2026-146745": [],
+  "CVE-2026-147469": [],
+  "CVE-2026-149190": [],
+  "CVE-2026-142779": [],
+  "CVE-2026-152143": [],
+  "CVE-2026-152144": [],
+  "CVE-2026-152145": [],
+  "CVE-2026-152146": [],
+  "CVE-2026-152148": [],
+  "CVE-2026-152150": [],
+  "CVE-2026-155448": [],
+  "CVE-2026-155178": [],
+  "CVE-2026-155181": [],
+  "CVE-2026-155182": [],
+  "CVE-2026-155183": [],
+  "CVE-2026-134913": [],
+  "CVE-2026-141259": [],
+  "CVE-2026-149754": [],
+  "CVE-2026-149935": [],
+  "CVE-2026-142765": [],
+  "CVE-2026-151236": [],
+  "CVE-2026-149559": [
+   "VMware"
+  ],
+  "CVE-2026-97389": [],
+  "CVE-2026-149560": [
+   "VMware"
+  ],
+  "CVE-2026-149561": [
+   "VMware"
+  ],
+  "CVE-2026-147838": [],
+  "CVE-2026-133879": [],
+  "CVE-2026-139814": [],
+  "CVE-2026-154124": [],
+  "CVE-2026-149937": [],
+  "CVE-2026-155438": [],
+  "CVE-2026-94551": [],
+  "CVE-2026-155439": [],
+  "CVE-2026-155440": [],
+  "CVE-2026-152151": [],
+  "CVE-2026-112206": [],
+  "CVE-2026-137347": [],
+  "CVE-2026-137348": [],
+  "CVE-2026-149562": [
+   "VMware"
+  ],
+  "CVE-2026-149223": [],
+  "CVE-2026-149566": [
+   "VMware"
+  ],
+  "CVE-2026-103948": [],
+  "CVE-2026-103950": [],
+  "CVE-2026-103951": [],
+  "CVE-2026-146410": [],
+  "CVE-2026-144494": [],
+  "CVE-2026-146833": [],
+  "CVE-2026-152147": [],
+  "CVE-2026-141284": [
+   "AI 平台"
+  ],
+  "CVE-2026-134590": [],
+  "CVE-2026-154195": [],
+  "CVE-2026-154197": [],
+  "CVE-2026-154269": []
  },
- "nvd_last": "2026-12-18T00:41:55+00:00",
- "kev_last": "2026-12-18T00:41:55+00:00",
+ "nvd_last": "2026-12-18T06:36:42+00:00",
+ "kev_last": "2026-12-18T06:36:42+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -38746,6 +38945,8 @@
   "tw:afd5c5806ff6",
   "tw:d5490f7c6a68",
   "tw:2a49006d64df",
-  "tw:a9b28529070d"
+  "tw:a9b28529070d",
+  "tw:8ffd4fa37e4a",
+  "tw:4d7d79806075"
  ]
 }

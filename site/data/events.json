@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:41:55+00:00",
+ "generated": "2026-12-18T06:36:42+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -361,6 +361,147 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:23d8d87c1731",
+   "kind": "news",
+   "title": "日本高絲線上美容諮詢服務被駭，外洩超過5000筆用戶個資及3000筆影像資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:40+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181470",
+   "pts": [
+    "日本化妝品業者高絲（KOSÉ）本週公告線上諮詢服務DECORTÉ Personal Beauty Concierge遭未授權存取，有超過5000筆用戶個資、電子郵件地址及超過3000筆皮膚影像資訊外洩，並且已有部分用戶收到非本人操作所觸發的密碼重設通知。 這項服務是高絲旗下專櫃品牌黛珂（DECORT"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2a7e409d9629",
+   "kind": "news",
+   "title": "名錶品牌OMEGA線上商店漏洞被濫用，外洩2017至2021年下單客戶個資",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:46+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181469",
+   "pts": [
+    "瑞士鐘錶大廠OMEGA本週稍早公布線上商店的漏洞遭到第三方未授權濫用，導致2017年到2021年在線上下單的消費者個資外流。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:433ccde05588",
+   "kind": "news",
+   "title": "美國CISA警告思科、Fortinet、Veeam、SAP等22個漏洞遭積極利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Fortinet",
+    "Cisco",
+    "Veeam"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:41:52+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181468",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月16日宣布，將22個遭駭客利用的漏洞新增至已知遭利用漏洞名單（KEV），影響範圍涵蓋網路設備、伺服器、企業應用程式、資料庫及作業系統，包括思科、Fortinet、Veeam、SAP、F5、微軟及蘋果等廠商產品。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:355bd0eacd23",
+   "kind": "news",
+   "title": "PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181465",
+   "pts": [
+    "近日PHP開發團隊預告將於臺灣時間12月17日晚上10時至10時30分發布新一輪關鍵安全更新，該團隊17日也一如預期推出8.2.37、8.3.38、8.4.29、8.5.14，以及8.6.1版，修補15個漏洞，其中5個有重大風險、3個有高風險，以及7個有中度風險。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ee089c003b49",
+   "kind": "news",
+   "title": "Node.js 26解析JSON有重大漏洞，遠端攻擊者無須登入就能使應用程式當機",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Java",
+    "Node.js"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181462",
+   "pts": [
+    "12月17日Node.js專案揭露存在於JavaScript引擎V8的重大漏洞CVE-2026-143945，問題出在Node.js內建的JSON.parse()功能函式處理特定錯誤JSON資料時，可能引發記憶體破壞，讓攻擊者在不需要登入或取得任何權限的情況下，遠端造成應用程式服務中斷，甚至執行任意"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:734e8f144de1",
+   "kind": "news",
+   "title": "大同、和泰、寬宏藝術、台智雲揭露資安事故",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T06:41:34+00:00",
+   "first_seen": "2026-12-18T06:42:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181460",
+   "pts": [
+    "大同（2371）、"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:10877d71f5e4",
    "kind": "news",
