@@ -37,6 +37,41 @@
  },
  "events": [
   {
+   "id": "grp:AI 平台:2026-12-19",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.3",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-155908",
+    "CVE-2026-155917"
+   ],
+   "cvss": 9.3,
+   "published": "2026-12-18T21:18:26+00:00",
+   "first_seen": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.3。",
+    "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.",
+     "ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subclasses to reach the os module, executing code with ComfyUI process privileges."
+    ]
+   }
+  },
+  {
    "id": "tw:dba58baf21ff",
    "kind": "news",
    "title": "MITRE公布2026年CWE Top 25最危險軟體弱點，首度將漏洞利用指標KEV與EPSS納入排名計算",
@@ -494,7 +529,7 @@
    "id": "grp:Chrome:2026-12-18",
    "kind": "group",
    "title": "Chrome 多個高風險漏洞",
-   "sub": "8 個 CVE · 最高 CVSS 9.6",
+   "sub": "10 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -504,9 +539,11 @@
    "cves": [
     "CVE-2026-155242",
     "CVE-2026-155243",
+    "CVE-2026-155245",
     "CVE-2026-155247",
     "CVE-2026-155248",
     "CVE-2026-155249",
+    "CVE-2026-155252",
     "CVE-2026-155253",
     "CVE-2026-155254",
     "CVE-2026-155255"
@@ -514,11 +551,11 @@
    "cvss": 9.6,
    "published": "2026-12-17T20:18:34+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T06:41:28+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.6。",
+    "同日公布 10 個漏洞，最高 CVSS 9.6。",
     "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox v"
    ],
    "fix": "",
@@ -546,7 +583,9 @@
      "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
      "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Integer overflow in Scroll in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -658,7 +697,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T19:01:34+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
@@ -718,7 +757,8 @@
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules.",
      "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
-     "ComfyUI-Apt_Preset before 9.2.11 contains an eval injection vulnerability in the math_calculate node, which passes the custom preset expression to eval() in NodeBasic/C_math.py. Attackers can distribute a crafted workflow whose expression reaches object.__subclasses__() to execute Python code with ComfyUI process privileges when victims queue it."
+     "ComfyUI-Apt_Preset before 9.2.11 contains an eval injection vulnerability in the math_calculate node, which passes the custom preset expression to eval() in NodeBasic/C_math.py. Attackers can distribute a crafted workflow whose expression reaches object.__subclasses__() to execute Python code with ComfyUI process privileges when victims queue it.",
+     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
     ]
    }
   },
@@ -6378,15 +6418,15 @@
    "cvss": 9.9,
    "published": "2026-12-10T19:21:56+00:00",
    "first_seen": "2026-12-11T03:36:13+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
    "pts": [
-    "影響 Kubeflow Model Registry、NewClaw、LocalAI 特定版本，**可能導致隔離失效或模板注入**。",
-    "目前尚未遭利用，亦無勒索軟體利用；CVSS 達 9.9，攻擊者可藉惡意模型或公開金鑰觸發。"
+    "同日公布 3 個漏洞，最高 CVSS 9.9。",
+    "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Pri"
    ],
-   "fix": "",
-   "ai": true,
+   "fix": "原文：This issue is fixed in0.3.11.",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -6395,7 +6435,9 @@
      "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
      "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in src/dashboard/routes/auth.ts with an HMAC key that falls back to a publicly known value when the DASHBOARD_PASSWORD environment variable is not set. Earlier source revisions used an empty key even when a password was configured through the web UI, and version 2.0.0 used a hardcoded fallback key when authentication was enabled without a stored password hash. A remote attacker who can reach the dashboard can forge a bearer or cookie token that authMiddleware accepts and access protected configuration, maintenance, restart, chat, trace, memory, and tool metadata routes. This issue is fixed in version 2.0.1.",
      "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request.",
-     "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request."
+     "LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model chat_template values with an unsandboxed jinja2 Environment. Attackers supplying a malicious model can embed a chat template in tokenizer_config.json that reaches Python built-ins to execute code as the LocalAI user on any chat request.",
+     "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
+     "NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web dashboard. Prior to 2.0.1, the dashboard signs and verifies session tokens in src/dashboard/routes/auth.ts with an HMAC key that falls back to a publicly known value when the DASHBOARD_PASSWORD environment variable is not set. Earlier source revisions used an empty key even when a password was configured through the web UI, and version 2.0.0 used a hardcoded fallback key when authentication was enabled without a stored password hash. A remote attacker who can reach the dashboard can forge a bearer or cookie token that authMiddleware accepts and access protected configuration, maintenance, restart, chat, trace, memory, and tool metadata routes. This issue is fixed in version 2.0.1."
     ]
    }
   },
@@ -7686,7 +7728,7 @@
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
    "title": "Chrome 沙箱外執行漏洞",
-   "sub": "8 個 CVE · 最高 CVSS 9.6",
+   "sub": "9 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -7695,6 +7737,7 @@
     "Chrome"
    ],
    "cves": [
+    "CVE-2026-141710",
     "CVE-2026-147905",
     "CVE-2026-147906",
     "CVE-2026-147927",
@@ -7707,15 +7750,15 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:23:31+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147905",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "影響 Windows 平台 159.0.8154.58 前版本 Google Chrome，**可致沙箱外遠端執行任意程式碼**。",
-    "目前尚未遭利用，亦無勒索軟體利用；CVSS 達 9.6，攻擊者可藉由特製網頁、網路流量或社交工程觸發。"
+    "同日公布 9 個漏洞，最高 CVSS 9.6。",
+    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -7726,7 +7769,8 @@
      "Improper neutralization of special elements in output used by a downstream component in Printing in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
      "Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
-     "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -8060,7 +8104,7 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
@@ -8638,7 +8682,8 @@
      "Buffer overflow in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
      "Use after free in Animation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Use after free in Extensions in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Use after free in Extensions in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)"
     ]
    }
   },
@@ -14051,7 +14096,7 @@
    "cvss": 9.9,
    "published": "2026-11-30T18:18:37+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-15T05:16:26+00:00",
+   "updated": "2026-12-18T22:54:17+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
    "pts": [
@@ -14071,7 +14116,8 @@
      "ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.",
      "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
      "BaaRai ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.",
-     "BaaRai ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials."
+     "BaaRai ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
+     "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0."
     ]
    }
   },
@@ -35615,97 +35661,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-117593": [],
-  "CVE-2026-124286": [],
-  "CVE-2026-136165": [],
-  "CVE-2026-123167": [],
-  "CVE-2026-123168": [],
-  "CVE-2026-123172": [],
-  "CVE-2026-135388": [],
-  "CVE-2026-135389": [],
-  "CVE-2026-82315": [],
-  "CVE-2026-82316": [],
-  "CVE-2026-124284": [],
-  "CVE-2026-132669": [],
-  "CVE-2026-136136": [],
-  "CVE-2026-132726": [],
-  "CVE-2026-133453": [
-   "AI 平台"
-  ],
-  "CVE-2026-132694": [],
-  "CVE-2026-132697": [],
-  "CVE-2026-129161": [],
-  "CVE-2026-111546": [],
-  "CVE-2026-135046": [],
-  "CVE-2026-136626": [],
-  "CVE-2026-129139": [],
-  "CVE-2026-133243": [],
-  "CVE-2026-95444": [
-   "Chrome"
-  ],
-  "CVE-2026-95445": [
-   "Chrome"
-  ],
-  "CVE-2026-95456": [],
-  "CVE-2026-121756": [],
-  "CVE-2026-126695": [],
-  "CVE-2026-136455": [],
-  "CVE-2026-136522": [],
-  "CVE-2026-132670": [],
-  "CVE-2026-132710": [],
-  "CVE-2026-132724": [],
-  "CVE-2026-132734": [],
-  "CVE-2026-132736": [],
-  "CVE-2026-133460": [
-   "AI 平台"
-  ],
-  "CVE-2026-133462": [
-   "AI 平台"
-  ],
-  "CVE-2026-136627": [],
-  "CVE-2026-126401": [],
-  "CVE-2026-129143": [],
-  "CVE-2012-20008": [],
-  "CVE-2021-48022": [],
-  "CVE-2024-58403": [],
-  "CVE-2026-130760": [],
-  "CVE-2026-133245": [],
-  "CVE-2026-135392": [],
-  "CVE-2026-136187": [],
-  "CVE-2026-119579": [],
-  "CVE-2026-121357": [],
-  "CVE-2026-123253": [],
-  "CVE-2026-63150": [],
-  "CVE-2026-127215": [],
-  "CVE-2026-130791": [],
-  "CVE-2026-123216": [],
-  "CVE-2026-123340": [],
-  "CVE-2026-136629": [],
-  "CVE-2026-16663": [],
-  "CVE-2026-133438": [],
-  "CVE-2026-134056": [],
-  "CVE-2026-134069": [],
-  "CVE-2026-132264": [
-   "AI 平台"
-  ],
-  "CVE-2026-136328": [],
-  "CVE-2026-132858": [],
-  "CVE-2026-95443": [],
-  "CVE-2026-95453": [
-   "Chrome"
-  ],
-  "CVE-2026-95457": [
-   "Chrome"
-  ],
-  "CVE-2026-121754": [],
-  "CVE-2026-136422": [],
-  "CVE-2026-136423": [],
-  "CVE-2026-136424": [],
-  "CVE-2026-136425": [],
-  "CVE-2026-136435": [],
-  "CVE-2026-136436": [],
-  "CVE-2026-136437": [],
-  "CVE-2026-136438": [],
   "CVE-2026-136439": [],
   "CVE-2026-136630": [],
   "CVE-2026-132735": [],
@@ -39136,10 +39091,87 @@
   "CVE-2026-127315": [],
   "CVE-2026-152869": [],
   "CVE-2026-71516": [],
-  "CVE-2026-150960": []
+  "CVE-2026-150960": [],
+  "CVE-2026-128891": [],
+  "CVE-2026-114516": [],
+  "CVE-2026-138351": [],
+  "CVE-2026-145774": [],
+  "CVE-2026-155221": [],
+  "CVE-2026-155908": [
+   "AI 平台"
+  ],
+  "CVE-2026-155911": [],
+  "CVE-2026-155912": [],
+  "CVE-2026-155920": [],
+  "CVE-2026-77338": [],
+  "CVE-2026-77359": [],
+  "CVE-2026-144287": [],
+  "CVE-2026-155706": [],
+  "CVE-2026-140183": [],
+  "CVE-2026-144415": [],
+  "CVE-2026-148701": [],
+  "CVE-2026-149217": [],
+  "CVE-2026-130158": [],
+  "CVE-2026-151697": [],
+  "CVE-2026-85752": [],
+  "CVE-2026-128888": [],
+  "CVE-2026-154233": [],
+  "CVE-2026-77283": [],
+  "CVE-2026-130160": [],
+  "CVE-2026-133476": [],
+  "CVE-2026-77329": [],
+  "CVE-2026-77309": [],
+  "CVE-2026-129995": [],
+  "CVE-2026-77347": [],
+  "CVE-2026-77417": [],
+  "CVE-2026-85741": [],
+  "CVE-2026-96796": [],
+  "CVE-2026-138350": [],
+  "CVE-2026-140191": [],
+  "CVE-2021-25632": [],
+  "CVE-2026-155794": [],
+  "CVE-2026-155808": [],
+  "CVE-2026-155809": [],
+  "CVE-2026-32855": [],
+  "CVE-2026-155890": [],
+  "CVE-2026-155891": [],
+  "CVE-2026-155892": [],
+  "CVE-2026-155893": [],
+  "CVE-2026-155895": [],
+  "CVE-2026-155903": [],
+  "CVE-2026-103025": [],
+  "CVE-2026-104199": [],
+  "CVE-2026-77383": [],
+  "CVE-2026-141545": [],
+  "CVE-2026-144474": [],
+  "CVE-2026-108391": [],
+  "CVE-2026-113477": [],
+  "CVE-2026-141248": [],
+  "CVE-2026-55702": [],
+  "CVE-2026-85275": [],
+  "CVE-2026-86010": [],
+  "CVE-2026-127144": [],
+  "CVE-2026-147450": [],
+  "CVE-2026-77629": [],
+  "CVE-2026-155712": [],
+  "CVE-2026-105802": [],
+  "CVE-2026-105803": [],
+  "CVE-2026-60047": [],
+  "CVE-2026-60048": [],
+  "CVE-2026-142651": [],
+  "CVE-2026-144463": [],
+  "CVE-2026-62970": [],
+  "CVE-2026-71412": [],
+  "CVE-2026-122991": [],
+  "CVE-2026-84455": [],
+  "CVE-2026-144709": [],
+  "CVE-2026-137717": [],
+  "CVE-2026-144714": [],
+  "CVE-2026-155490": [],
+  "CVE-2026-155707": []
  },
- "nvd_last": "2026-12-18T18:55:56+00:00",
- "kev_last": "2026-12-18T18:55:56+00:00",
+ "nvd_last": "2026-12-18T22:48:40+00:00",
+ "kev_last": "2026-12-18T22:48:40+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
