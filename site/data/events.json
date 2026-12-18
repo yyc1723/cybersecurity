@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:14:33+00:00",
+ "generated": "2026-12-18T00:41:55+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,20 +335,20 @@
     "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
    },
    {
-    "title": "PHP 多個高風險漏洞",
-    "desc": "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL"
+    "title": "Chrome 多個高風險漏洞",
+    "desc": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attack"
    },
    {
-    "title": "Cisco Secure Firewall Adaptive Security",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "Node.js 漏洞 CVE-2026-143945",
+    "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, let"
    },
    {
-    "title": "Linux 核心 多個高風險漏洞",
-    "desc": "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a control"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions a"
    },
    {
-    "title": "憑證/CA：憑證機構 漏洞 CVE-2026-137554",
-    "desc": "The dynamic-certificate backend does not perform authorization checks on LDAP operations t"
+    "title": "VMware 多個高風險漏洞",
+    "desc": "升級至 26H2 以上（依原文擷取）"
    }
   ],
   "ai": false
@@ -361,6 +361,52 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:10877d71f5e4",
+   "kind": "news",
+   "title": "回顧2026年網路安全態勢，Cloudflare觀察漏洞利用相關流量占比倍增、HTTPS後量子加密採用率逾7成",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T00:47:35+00:00",
+   "first_seen": "2026-12-18T00:47:35+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181425",
+   "pts": [
+    "2026年公布的軟體漏洞數量創下歷史新高，漏洞利用相關流量占比也大幅攀升。網路服務暨資安業者Cloudflare發布2026年度網路回顧，指出2026年前11個月公布的漏洞數量已超過2025年全年的兩倍，該公司觀察到的漏洞利用相關流量占比也增加逾一倍，並認為這些現象可能與AI能力快速進步有關。此外，"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:fe9f5a29f9b8",
+   "kind": "news",
+   "title": "企業加速部署AI，資安防護卻未能跟上，Accenture調查僅一成大型企業具備足以因應AI威脅的安全措施",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-18T00:47:35+00:00",
+   "first_seen": "2026-12-18T00:47:35+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181405",
+   "pts": [
+    "國際管理與科技顧問公司埃森哲（Accenture）發布的2026年資安現況報告（State of Cybersecurity 2026）顯示，高達95%的受訪大型企業已在部分業務部署進階AI（Advanced AI，包括代理式AI、機器人技術及實體AI），卻僅有一成已建立完善的安全措施，足以保護AI"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "grp:Chrome:2026-12-18",
    "kind": "group",
@@ -397,7 +443,7 @@
   {
    "id": "CVE-2026-152654",
    "kind": "cve",
-   "title": "SonicWall 漏洞 CVE-2026-152654",
+   "title": "SonicWall SMA 認證繞過漏洞",
    "sub": "CVE-2026-152654 · 尚未評分",
    "sev": "high",
    "kev": false,
@@ -414,10 +460,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
    "pts": [
-    "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnera"
+    "SonicWall SMA 1000 系列韌體 12.4.x 存在 REST API 認證繞過漏洞，攻擊者可讀取設定並變更資安相關設定。",
+    "目前尚未發現遭利用跡象。未經身分驗證的遠端攻擊者若能連線管理介面即可利用，**若 SSH 可連線恐遭接管底層作業系統**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-143945",
@@ -448,7 +495,7 @@
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "23 個 CVE · 最高 CVSS 9.3",
+   "sub": "24 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -478,7 +525,8 @@
     "CVE-2026-136664",
     "CVE-2026-137608",
     "CVE-2026-138442",
-    "CVE-2026-140345"
+    "CVE-2026-140345",
+    "CVE-2026-155365"
    ],
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
@@ -486,7 +534,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "同日公布 23 個漏洞，最高 CVSS 9.3。",
+    "同日公布 24 個漏洞，最高 CVSS 9.3。",
     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
    ],
    "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
@@ -549,7 +597,7 @@
   {
    "id": "CVE-2026-122089",
    "kind": "cve",
-   "title": "Java 漏洞 CVE-2026-122089",
+   "title": "IBM Java 越界讀寫漏洞",
    "sub": "CVE-2026-122089 · CVSS 8.8",
    "sev": "high",
    "kev": false,
@@ -566,10 +614,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122089",
    "pts": [
-    "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the h"
+    "IBM SDK, Java Technology Edition 7.1.5.33 與 8.0.8.75 硬體加速加解密實作存在瑕疵，**可能導致越界讀取與寫入**。",
+    "CVSS 評分為 8.8，目前尚未發現遭利用或勒索軟體利用之跡象。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:PHP:2026-12-17",
@@ -1969,7 +2018,7 @@
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
    "title": "Chrome 多個高風險漏洞",
-   "sub": "182 個 CVE · 最高 CVSS 9.6",
+   "sub": "185 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2012,6 +2061,7 @@
     "CVE-2026-153132",
     "CVE-2026-153133",
     "CVE-2026-153134",
+    "CVE-2026-153135",
     "CVE-2026-153137",
     "CVE-2026-153138",
     "CVE-2026-153139",
@@ -2027,6 +2077,7 @@
     "CVE-2026-153152",
     "CVE-2026-153153",
     "CVE-2026-153154",
+    "CVE-2026-153155",
     "CVE-2026-153158",
     "CVE-2026-153159",
     "CVE-2026-153162",
@@ -2150,6 +2201,7 @@
     "CVE-2026-153315",
     "CVE-2026-153316",
     "CVE-2026-153318",
+    "CVE-2026-153319",
     "CVE-2026-153320",
     "CVE-2026-153321",
     "CVE-2026-153322",
@@ -2166,7 +2218,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 182 個漏洞，最高 CVSS 9.6。",
+    "同日公布 185 個漏洞，最高 CVSS 9.6。",
     "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",
@@ -2281,7 +2333,7 @@
   {
    "id": "grp:Atlassian:2026-12-16",
    "kind": "group",
-   "title": "Atlassian 多個高風險漏洞",
+   "title": "mcp-atlassian 多項資安漏洞",
    "sub": "7 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -2304,11 +2356,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152944",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 8.7。",
-    "mcp-atlassian before 0.24.5 contains a denial of service vulnerability that allows users with write access to stall the server by storing cr"
+    "mcp-atlassian 多版本存在阻斷服務、憑證洩漏、資訊洩漏、未限制路徑、權限繞過及 SSRF 等漏洞，影響 Jira 與 Confluence 整合。",
+    "CVSS 評分為 8.7，目前尚未發現遭利用跡象；**攻擊者可導致伺服器停擺、洩漏憑證或存取受限資源**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Oracle:2026-12-16",
@@ -2396,7 +2448,7 @@
   {
    "id": "CVE-2026-152868",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-152868",
+   "title": "MJML 正規表示式阻斷服務漏洞",
    "sub": "CVE-2026-152868 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -2413,15 +2465,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152868",
    "pts": [
-    "MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font nam"
+    "MJML 5.4.1 含以下版本的 buildFontsTags() 存在 ReDoS 漏洞，未跳脫 mj-font 名稱屬性。",
+    "CVSS 評分為 8.7，目前尚未發現遭利用；**攻擊者提供惡意字型名稱可引發災難性回溯並阻斷 Node.js 服務**。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-150479",
    "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-150479",
+   "title": "Loom for AWS 伺服器端請求偽造",
    "sub": "CVE-2026-150479 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -2438,10 +2491,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150479",
    "pts": [
-    "Server-side request forgery exists in the LiteLLM proxy connection handling in Loom for AWS before 1.10.3. This might allow an authenticated"
+    "Loom for AWS 1.10.3 以前版本存在 SSRF 漏洞，具特權的遠端使用者可取得 LiteLLM proxy 管理金鑰並向內部網路發送請求。",
+    "CVSS 評分為 8.2，目前尚未發現遭利用跡象。**1.7.3 以前版本亦影響網域管理員權限之使用者**。"
    ],
-   "fix": "升級至 1.10.3 以上（依原文擷取）",
-   "ai": false
+   "fix": "升級至 1.10.3 或更新版本，確認儲存的 LiteLLM proxy 位址皆指向自身 proxy，並輪換 LiteLLM proxy 管理金鑰。",
+   "ai": true
   },
   {
    "id": "grp:Apache:2026-12-16",
@@ -2509,7 +2563,7 @@
   {
    "id": "CVE-2026-151699",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-151699",
+   "title": "N-central 遠端執行命令漏洞",
    "sub": "CVE-2026-151699 · CVSS 8.9",
    "sev": "high",
    "kev": false,
@@ -2527,10 +2581,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151699",
    "pts": [
-    "A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when legacy API protection"
+    "N-central 存在安全漏洞，當未啟用舊版 API 防護時，**攻擊者可於受管 Windows 裝置上遠端執行命令**。",
+    "CVSS 評分為 8.9，目前尚未發現遭利用或勒索軟體利用之跡象。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Cisco:2026-12-15",
@@ -2860,6 +2915,31 @@
    ],
    "fix": "",
    "ai": true
+  },
+  {
+   "id": "CVE-2026-150227",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-150227",
+   "sub": "CVE-2026-150227 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-150227"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-14T20:18:39+00:00",
+   "first_seen": "2026-12-18T00:47:33+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150227",
+   "pts": [
+    "OpenClaw before 2026.10.1 contains an arbitrary code execution vulnerability in skill install flows, where the workspace .env blocklist appl"
+   ],
+   "fix": "",
+   "ai": false
   },
   {
    "id": "grp:Node.js:2026-12-14",
@@ -3263,11 +3343,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151063",
    "pts": [
-    "SD.Next（至 2026-12-01）有 CSRF 漏洞，可**執行 Python**；vLLM（0.17.1-0.34.0 前）有阻斷服務漏洞。",
-    "目前尚未遭利用或用於勒索軟體；SD.Next 可透過未驗證 API 寫入指令碼，vLLM 則可由遠端攻擊者觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 8.7。",
+    "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a malicious web page to execute Python code becau"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-150649",
