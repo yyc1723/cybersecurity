@@ -17,8 +17,8 @@
     "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
    },
    {
-    "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
-    "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
    },
    {
     "title": "Chrome 多個高風險漏洞",
@@ -1183,7 +1183,7 @@
   {
    "id": "CVE-2026-145930",
    "kind": "cve",
-   "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭",
+   "title": "Linux核心權限提升漏洞",
    "sub": "CVE-2026-145930 · 尚未評分",
    "sev": "note",
    "kev": false,
@@ -1201,11 +1201,12 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181417",
    "pts": [
-    "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked("
+    "Linux 核心存在名為 Dirty Wrap 的漏洞，攻擊者可藉由 kTLS 模組竄改唯讀檔案快取，**進而取得 root 權限**並恐突破容器。",
+    "目前尚未發現遭野外利用；攻擊條件為必須能在受害系統執行程式，CVSS 嚴重程度評為 7.8 分。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
     "desc": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak\nas left by whatever last added to the record. The copy trusts other\npaths to leave that cursor in the right state, and they have not.\n\nSince commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"),\nthe path that adds the caller's own pages (sendpage, later splice) did\nnot move sg.curr, so the next copy wrote into those pages. Commit\nc5a595000e26 (\"net: tls, update curr on splice as well\") fixed that by\nmaking the splice path leave sg.curr at sg.end with copybreak 0. That\nis only correct if the clone adds a new element. sk_msg_clone() instead\ngrows the last element when the cloned range is contiguous with it, so\nsg.end does not move, and the copy starts at an unused slot, wraps\naround the ring and writes from sg.start, into the spliced pages again.\n\nThe spliced pages can be page cache pages of a file the caller opened\nread-only, so an unprivileged user can change the cached contents of a\nfile it cannot write.\n\nThe copy path always appends after the data already in the record, so\nset the cursor there before cloning: on the last element with copybreak\nat its length, or at sg.start when the record is empty, as\nsk_msg_reset_curr() does. That holds whether the clone grows the last\nelement or adds a new one, and it covers every path that adds to the\nrecord, whatever state it left the cursor in.\n\nThis is where the cursor should have been set all along. With it set\nhere, the copy never depended on the splice path moving sg.curr, so\nneither the original bug nor the one introduced by its fix would\nhave existed.\n\nI found this bug during an LLM-based audit. Kyle Zeng and Eddy\nTsalolikhin independently reported it before and are credited below.",
@@ -4386,7 +4387,7 @@
    "cvss": 10.0,
    "published": "2026-12-15T10:19:57+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-16T01:20:06+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149352",
    "pts": [
@@ -4398,6 +4399,8 @@
    "ai_ver": 0,
    "raw": {
     "descs": [
+     "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
+     "An enrolled client system passes an XPath filter that the connector evaluates with document access enabled. Through it the client reads the management key store from an internal service that requires no authentication and issues itself a token with the role SUPER_ADMIN.",
      "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
      "An enrolled client system passes an XPath filter that the connector evaluates with document access enabled. Through it the client reads the management key store from an internal service that requires no authentication and issues itself a token with the role SUPER_ADMIN."
     ]
@@ -5976,6 +5979,39 @@
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "vendor": "Microsoft",
     "product": "Windows"
+   }
+  },
+  {
+   "id": "CVE-2026-104481",
+   "kind": "cve",
+   "title": "Chrome 漏洞 CVE-2026-104481",
+   "sub": "CVE-2026-104481 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-104481"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-11T04:17:46+00:00",
+   "first_seen": "2026-12-19T02:19:01+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104481",
+   "pts": [
+    "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an write on use-after-free in the G"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an  write on use-after-free in the GPU shader compiler library. On certain platforms, when the compiler process has system privileges this could enable further exploits on the device.",
+    "refs": [
+     "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
+    ]
    }
   },
   {
@@ -7750,7 +7786,7 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:23:31+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
@@ -7770,6 +7806,7 @@
      "Memory corruption in Media in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
      "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
@@ -10371,6 +10408,42 @@
    }
   },
   {
+   "id": "CVE-2026-115875",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-115875",
+   "sub": "CVE-2026-115875 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-115875"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-07T19:17:29+00:00",
+   "first_seen": "2026-12-19T02:19:01+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115875",
+   "pts": [
+    "EverOS is a memory runtime for agents. Prior to 1.1.4 and 1.2.1, the document create and replace routes POST /knowledge/documents and PUT /k"
+   ],
+   "fix": "升級至 1.1.4、1.2.1 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "EverOS is a memory runtime for agents. Prior to 1.1.4 and 1.2.1, the document create and replace routes POST /knowledge/documents and PUT /knowledge/documents/{doc_id} used the client-supplied filename to construct the original document storage path without validation. A filename containing parent-directory components or an absolute path could place uploaded bytes outside the intended document directory wherever the server process could write. The routes use the /api/v1 prefix in affected releases and additionally /api/v2 from 1.2.0. The issue is fixed in 1.1.4 and 1.2.1.",
+    "refs": [
+     "https://github.com/EverMind-AI/EverOS/commit/42629dfd4d06dc833cb662a6592aa4cb8e69828b",
+     "https://github.com/EverMind-AI/EverOS/pull/366",
+     "https://github.com/EverMind-AI/EverOS/releases/tag/v1.2.1",
+     "https://github.com/EverMind-AI/EverOS/security/advisories/GHSA-grm3-hcqf-hm28"
+    ]
+   }
+  },
+  {
    "id": "grp:Go:2026-12-07",
    "kind": "group",
    "title": "Go 驗證繞過與重導漏洞",
@@ -11097,18 +11170,20 @@
    "cvss": 9.8,
    "published": "2026-12-05T03:19:46+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-10T09:46:10+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "影響 HHVM 反序列化與 StringBuffer 元件，**可導致堆積釋放後使用或越界寫入記憶體**。",
-    "最高 CVSS 9.8 分，目前無遭利用或勒索軟體利用紀錄；攻擊者可透過可控資料呼叫 unserialize 等方式觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
    ],
-   "fix": "升級 HHVM 至 1735d29efa5896352c357bdbf3ba54f471d5a0ef 以上版本",
-   "ai": true,
+   "fix": "",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
+     "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, StringBuffer::appendCursor would silently cap the size of the string returned at StringData::MaxSize. Callers that pass the requested size to a library as available output space could then write past the end of the allocation.",
      "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
      "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, StringBuffer::appendCursor would silently cap the size of the string returned at StringData::MaxSize. Callers that pass the requested size to a library as available output space could then write past the end of the allocation.",
      "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
@@ -14096,7 +14171,7 @@
    "cvss": 9.9,
    "published": "2026-11-30T18:18:37+00:00",
    "first_seen": "2026-12-01T02:11:54+00:00",
-   "updated": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-19T02:19:01+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
    "pts": [
@@ -14117,6 +14192,7 @@
      "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
      "BaaRai ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attackers can make unlimited password guesses against the network-exposed admin account to take over tasks, files, stored LLM API keys, and credentials.",
      "BaaRai ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the first-run /api/auth/init endpoint without a setup token. Attackers can set the admin password on uninitialized instances exposed on port 8787 to control tasks, findings, uploaded files, stored LLM API keys, and task credentials.",
+     "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0.",
      "Breeze is an open source IT platform combining remote monitoring and management, professional services automation, and a governed AI operator. Prior to 0.115.0, the Breeze agent replaced {{param}} placeholders with raw parameter strings before executing saved scripts through bash, pwsh -File, python3, or cmd /C. A principal with scripts:execute but without scripts:write could provide a value interpreted as code, bypassing the agent denylist through POST /scripts/:id/execute, the AI run_script tool, or the automation run_script action. This issue is fixed in version 0.115.0."
     ]
    }
@@ -35661,87 +35737,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-136439": [],
-  "CVE-2026-136630": [],
-  "CVE-2026-132735": [],
-  "CVE-2026-136628": [],
-  "CVE-2026-136631": [],
-  "CVE-2026-126312": [],
-  "CVE-2026-133456": [
-   "AI 平台"
-  ],
-  "CVE-2026-136613": [],
-  "CVE-2026-114434": [],
-  "CVE-2026-82303": [],
-  "CVE-2026-78114": [],
-  "CVE-2026-125812": [],
-  "CVE-2026-125896": [],
-  "CVE-2026-128857": [],
-  "CVE-2026-97180": [],
-  "CVE-2026-136547": [],
-  "CVE-2026-136548": [],
-  "CVE-2026-136549": [],
-  "CVE-2026-136553": [],
-  "CVE-2026-136706": [],
-  "CVE-2026-129968": [],
-  "CVE-2026-134639": [],
-  "CVE-2026-133335": [],
-  "CVE-2026-135888": [],
-  "CVE-2026-82319": [],
-  "CVE-2026-82320": [],
-  "CVE-2026-82321": [],
-  "CVE-2026-82322": [],
-  "CVE-2026-134473": [],
-  "CVE-2026-134475": [],
-  "CVE-2026-134476": [],
-  "CVE-2026-134478": [],
-  "CVE-2026-134942": [],
-  "CVE-2026-134706": [],
-  "CVE-2026-135008": [],
-  "CVE-2026-135040": [],
-  "CVE-2026-135049": [],
-  "CVE-2026-135840": [],
-  "CVE-2026-135932": [],
-  "CVE-2026-135937": [],
-  "CVE-2026-135959": [],
-  "CVE-2026-127182": [],
-  "CVE-2026-135500": [],
-  "CVE-2026-135504": [],
-  "CVE-2026-135505": [],
-  "CVE-2026-135531": [],
-  "CVE-2026-135546": [],
-  "CVE-2026-135579": [],
-  "CVE-2026-135611": [],
-  "CVE-2026-124615": [],
-  "CVE-2026-130808": [],
-  "CVE-2026-116445": [],
-  "CVE-2026-129959": [],
-  "CVE-2026-118898": [],
-  "CVE-2026-133760": [],
-  "CVE-2026-133761": [],
-  "CVE-2026-134791": [],
-  "CVE-2026-136550": [],
-  "CVE-2026-136552": [],
-  "CVE-2026-80247": [],
-  "CVE-2026-80273": [],
-  "CVE-2026-80283": [],
-  "CVE-2024-7430": [
-   "Ivanti"
-  ],
-  "CVE-2024-7431": [
-   "Ivanti"
-  ],
-  "CVE-2026-80287": [],
-  "CVE-2026-80291": [],
-  "CVE-2026-80361": [],
-  "CVE-2026-80367": [],
-  "CVE-2026-123177": [],
-  "CVE-2026-82313": [],
-  "CVE-2026-134323": [],
-  "CVE-2026-134444": [],
-  "CVE-2026-134463": [],
-  "CVE-2026-134637": [],
-  "CVE-2026-134640": [],
   "CVE-2026-134643": [],
   "CVE-2026-134644": [],
   "CVE-2026-134646": [],
@@ -39168,10 +39163,89 @@
   "CVE-2026-137717": [],
   "CVE-2026-144714": [],
   "CVE-2026-155490": [],
-  "CVE-2026-155707": []
+  "CVE-2026-155707": [],
+  "CVE-2026-124284": [],
+  "CVE-2026-93700": [],
+  "CVE-2026-104481": [
+   "Chrome"
+  ],
+  "CVE-2026-79062": [],
+  "CVE-2026-151049": [],
+  "CVE-2026-140044": [],
+  "CVE-2026-130895": [],
+  "CVE-2026-130897": [],
+  "CVE-2026-130898": [],
+  "CVE-2026-130900": [],
+  "CVE-2026-138572": [],
+  "CVE-2026-141189": [],
+  "CVE-2026-138268": [],
+  "CVE-2025-59173": [],
+  "CVE-2026-149355": [],
+  "CVE-2026-138264": [],
+  "CVE-2026-106168": [],
+  "CVE-2026-149342": [],
+  "CVE-2026-110740": [],
+  "CVE-2026-141250": [],
+  "CVE-2026-112711": [],
+  "CVE-2026-122035": [],
+  "CVE-2026-155709": [],
+  "CVE-2026-155914": [],
+  "CVE-2026-155915": [],
+  "CVE-2026-155917": [],
+  "CVE-2026-128115": [],
+  "CVE-2026-141968": [],
+  "CVE-2026-144192": [],
+  "CVE-2026-145524": [],
+  "CVE-2026-146785": [],
+  "CVE-2026-146786": [],
+  "CVE-2026-146804": [],
+  "CVE-2026-146808": [],
+  "CVE-2026-155708": [],
+  "CVE-2026-155810": [],
+  "CVE-2026-103035": [],
+  "CVE-2026-137198": [],
+  "CVE-2026-118326": [],
+  "CVE-2026-102355": [],
+  "CVE-2026-133565": [],
+  "CVE-2026-131921": [],
+  "CVE-2026-102343": [],
+  "CVE-2026-146791": [],
+  "CVE-2026-146792": [],
+  "CVE-2026-144838": [],
+  "CVE-2026-130165": [],
+  "CVE-2025-15261": [],
+  "CVE-2026-115875": [
+   "AI 平台"
+  ],
+  "CVE-2026-129310": [],
+  "CVE-2026-143855": [],
+  "CVE-2026-149184": [],
+  "CVE-2026-152067": [],
+  "CVE-2026-111423": [],
+  "CVE-2026-144713": [],
+  "CVE-2026-146778": [],
+  "CVE-2026-154400": [],
+  "CVE-2026-154401": [],
+  "CVE-2026-151143": [],
+  "CVE-2026-154857": [],
+  "CVE-2026-102528": [],
+  "CVE-2026-155710": [],
+  "CVE-2026-104129": [],
+  "CVE-2026-137197": [],
+  "CVE-2026-142551": [],
+  "CVE-2026-95802": [],
+  "CVE-2026-95803": [],
+  "CVE-2026-155111": [],
+  "CVE-2026-102526": [],
+  "CVE-2026-126195": [],
+  "CVE-2026-124275": [],
+  "CVE-2026-114494": [],
+  "CVE-2026-114495": [],
+  "CVE-2026-50048": [],
+  "CVE-2026-137184": []
  },
- "nvd_last": "2026-12-18T22:48:40+00:00",
- "kev_last": "2026-12-18T22:48:40+00:00",
+ "nvd_last": "2026-12-19T02:13:21+00:00",
+ "kev_last": "2026-12-19T02:13:21+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

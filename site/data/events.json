@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:48:40+00:00",
+ "generated": "2026-12-19T02:13:21+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,8 +335,8 @@
     "desc": "美國政府機關近日遭遇一波AI輔助網路攻擊，駭客利用微軟IIS網頁伺服器的NemesIIS漏洞（CVE-2026-142748）入侵政府系統。"
    },
    {
-    "title": "微軟揭露駭客鎖定IIS伺服器發動攻擊，利用的漏洞包含NemesIIS與上週緊急修",
-    "desc": "12月10日微軟緊急修補IIS重大漏洞CVE-2026-105519，隔天該公司發布部落格文章指出，攻擊者已將其納為攻擊IIS伺服器的武器，成為入侵這類伺服器的重要管道。"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
    },
    {
     "title": "Chrome 多個高風險漏洞",
@@ -1172,7 +1172,7 @@
   {
    "id": "CVE-2026-145930",
    "kind": "cve",
-   "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭",
+   "title": "Linux核心權限提升漏洞",
    "sub": "CVE-2026-145930 · 尚未評分",
    "sev": "note",
    "kev": false,
@@ -1189,10 +1189,11 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181417",
    "pts": [
-    "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked("
+    "Linux 核心存在名為 Dirty Wrap 的漏洞，攻擊者可藉由 kTLS 模組竄改唯讀檔案快取，**進而取得 root 權限**並恐突破容器。",
+    "目前尚未發現遭野外利用；攻擊條件為必須能在受害系統執行程式，CVSS 嚴重程度評為 7.8 分。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:31b83a0edf97",
@@ -4152,6 +4153,31 @@
    "ai": false
   },
   {
+   "id": "CVE-2026-104481",
+   "kind": "cve",
+   "title": "Chrome 漏洞 CVE-2026-104481",
+   "sub": "CVE-2026-104481 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Chrome"
+   ],
+   "cves": [
+    "CVE-2026-104481"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-11T04:17:46+00:00",
+   "first_seen": "2026-12-19T02:19:01+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-104481",
+   "pts": [
+    "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an write on use-after-free in the G"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
    "id": "tw:cbd08c9b288b",
    "kind": "news",
    "title": "Fortinet網路管理平臺重大漏洞被用於實際攻擊",
@@ -7062,6 +7088,31 @@
    "ai": true
   },
   {
+   "id": "CVE-2026-115875",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-115875",
+   "sub": "CVE-2026-115875 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-115875"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-07T19:17:29+00:00",
+   "first_seen": "2026-12-19T02:19:01+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115875",
+   "pts": [
+    "EverOS is a memory runtime for agents. Prior to 1.1.4 and 1.2.1, the document create and replace routes POST /knowledge/documents and PUT /k"
+   ],
+   "fix": "升級至 1.1.4、1.2.1 以上（依原文擷取）",
+   "ai": false
+  },
+  {
    "id": "grp:Go:2026-12-07",
    "kind": "group",
    "title": "Go 驗證繞過與重導漏洞",
@@ -7601,11 +7652,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "影響 HHVM 反序列化與 StringBuffer 元件，**可導致堆積釋放後使用或越界寫入記憶體**。",
-    "最高 CVSS 9.8 分，目前無遭利用或勒索軟體利用紀錄；攻擊者可透過可控資料呼叫 unserialize 等方式觸發。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
    ],
-   "fix": "升級 HHVM 至 1735d29efa5896352c357bdbf3ba54f471d5a0ef 以上版本",
-   "ai": true
+   "fix": "",
+   "ai": false
   },
   {
    "id": "tw:00b69f2388b7",
