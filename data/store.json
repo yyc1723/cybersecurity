@@ -17,25 +17,164 @@
     "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
    },
    {
-    "title": "Chrome 多個高風險漏洞",
-    "desc": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attack"
+    "title": "Citrix 漏洞 CVE-2026-119786",
+    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
    },
    {
-    "title": "Node.js 漏洞 CVE-2026-143945",
-    "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, let"
+    "title": "SonicWall 漏洞 CVE-2026-155756",
+    "desc": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backu"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions a"
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported versio"
    },
    {
-    "title": "VMware 多個高風險漏洞",
-    "desc": "升級至 26H2 以上（依原文擷取）"
+    "title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
+    "desc": "資安新聞焦點 ● PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞 ● Node.js 26解析JSON有重大漏洞，遠端攻擊者恐使應用程式當機 ● 美國CISA警"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "CVE-2026-155756",
+   "kind": "cve",
+   "title": "SonicWall 漏洞 CVE-2026-155756",
+   "sub": "CVE-2026-155756 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-155756"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-20T21:16:17+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
+   "pts": [
+    "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values"
+   ],
+   "fix": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values may allow an unauthenticated remote party to authenticate as a trusted Backup Manager. Successful authentication may allow commands to be executed with the privileges of the affected agent. Partners with publicly exposed clients can mitigate exposure by restricting inbound access to TCP port 1167 to trusted management networks only. This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
+    "refs": [
+     "https://github.com/ConnectWise-Advisories/Disclosures/tree/main/CVE-2026-155756",
+     "https://www.connectwise.com/company/trust/advisories",
+     "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin"
+    ]
+   }
+  },
+  {
+   "id": "grp:AI 平台:2026-12-21",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.9",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-151203",
+    "CVE-2026-156181"
+   ],
+   "cvss": 8.9,
+   "published": "2026-12-20T21:13:05+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 8.9。",
+    "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Liveboo"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.",
+     "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials."
+    ]
+   }
+  },
+  {
+   "id": "grp:Oracle:2026-12-21",
+   "kind": "group",
+   "title": "Oracle 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-127465",
+    "CVE-2026-127586"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-20T20:42:52+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable v"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Vulnerability in the OpenGrok product of Oracle Open Source Projects.   The supported version that is affected is 1.15.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise OpenGrok.  Successful attacks of this vulnerability can result in takeover of OpenGrok. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+     "Vulnerability in the Oracle OCI CLI product of Oracle Open Source Projects.   The supported version that is affected is 3.94.1. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle OCI CLI.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in takeover of Oracle OCI CLI. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H)."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-118130",
+   "kind": "cve",
+   "title": "nginx 漏洞 CVE-2026-118130",
+   "sub": "CVE-2026-118130 · CVSS 8.1",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "nginx"
+   ],
+   "cves": [
+    "CVE-2026-118130"
+   ],
+   "cvss": 8.1,
+   "published": "2026-12-20T20:29:19+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130",
+   "pts": [
+    "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp_file function. This is due to insufficient file extension validation caused by multiple defects: empty allow-list segments are not filtered, the deny-list is checked against the raw filename while the stored name derives from sanitize_file_name producing a mismatch, and configuring an allow-list disables MIME content checks entirely. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. Successful exploitation requires three non-default conditions to coincide: an administrator must have introduced an empty segment in the File Upload field's Allowed Extensions list (e.g. via a trailing or duplicate comma), the form must contain a File Upload field whose validation is bypassable (hidden, administrative, hidden-by-conditional-logic, or on a later page), and the server must not enforce an .htaccess-based PHP execution block (nginx, Apache with AllowOverride None, or any install where the uploads-root .htaccess was never written).",
+    "refs": [
+     "https://www.gravityforms.com/",
+     "https://www.wordfence.com/threat-intel/vulnerabilities/id/9b170c06-0a97-44e1-a3eb-428057c27a53?source=cve"
+    ]
+   }
+  },
   {
    "id": "tw:6bf4f8e90d49",
    "kind": "news",
@@ -623,8 +762,8 @@
    "id": "CVE-2026-152654",
    "kind": "cve",
    "title": "SonicWall SMA 認證繞過漏洞",
-   "sub": "CVE-2026-152654 · 尚未評分",
-   "sev": "high",
+   "sub": "CVE-2026-152654 · CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -633,10 +772,10 @@
    "cves": [
     "CVE-2026-152654"
    ],
-   "cvss": null,
+   "cvss": 9.8,
    "published": "2026-12-17T20:18:28+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-17T21:20:11+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
    "pts": [
@@ -727,7 +866,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
@@ -788,7 +927,13 @@
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules.",
      "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
      "ComfyUI-Apt_Preset before 9.2.11 contains an eval injection vulnerability in the math_calculate node, which passes the custom preset expression to eval() in NodeBasic/C_math.py. Attackers can distribute a crafted workflow whose expression reaches object.__subclasses__() to execute Python code with ComfyUI process privileges when victims queue it.",
-     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
+     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection'), resulting from an AST sandbox bypass.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
+     "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper access control.",
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner."
     ]
    }
   },
@@ -1552,7 +1697,7 @@
    "cvss": 9.8,
    "published": "2026-12-16T16:19:06+00:00",
    "first_seen": "2026-12-17T16:42:35+00:00",
-   "updated": "2026-12-17T16:42:35+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
@@ -1577,7 +1722,9 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix dummy mapping of overlapping segments\n\nAn MPTCP socket that has fallen back to TCP can silently lose received\ndata if a segment partly overlaps data received earlier, and recv() then\nblocks, returning neither later data nor end of file.\n\nAfter a fallback, subflow_check_data_avail() makes up a dummy mapping\nfor the skb at the head of the subflow's receive queue, in which map_seq\nand map_subflow_seq must describe the same byte. But since commit\n2834f8edd74d (\"mptcp: cleanup fallback dummy mapping generation\"), it\ncomputes map_seq from the first byte of the skb, while map_subflow_seq\nis still computed from copied_seq, the next unread byte.\nmptcp_subflow_get_mapped_dsn() then returns the data sequence number\n(DSN) of the first byte of the skb, instead of the one of copied_seq.\n\nThese two bytes differ for a segment that starts before rcv_nxt and ends\nafter it, since TCP does not trim it. mptcp_init_skb() then gives the\nnew bytes of this skb a DSN that is too low, and __mptcp_move_skb()\nskips some of them as old data, leaving a hole in the stream:\n\n    bytes 0 to 999 are received, the skb holds bytes 900 to 1499\n      byte 1000 gets the DSN of byte 900: too low by the 100 old bytes\n        that is 100 below ack_seq, the next DSN that MPTCP expects\n          __mptcp_move_skb() skips bytes 1000 to 1099 as old data\n            ack_seq is the DSN of byte 1400, copied_seq is byte 1500\n              later data starts at the DSN of byte 1500: out of order\n                the TCP FIN becomes a dummy DATA_FIN after the last byte\n                  ack_seq does not reach it, so there is no end of file\n\nFix this by computing map_subflow_seq from the first byte of the skb as\nwell: mptcp_subflow_get_mapped_dsn() then returns the DSN of copied_seq.\n\nChris Mason sent the same fix in private, and found this issue with the\nhelp of an LLM. It has been reproduced in a VM, with the reproducer he\nshared, and with a new Packetdrill test: after a fallback to TCP, a\nsegment overlapping data already received is injected. Without this\npatch, the new bytes at the beginning of this segment were lost, and the\nconnection stalled, with no end of file:\n\n  reader   30.64: conn 1 BREAK: at my offset 1000 the bytes claim offset 1100: A GAP OF 100 BYTES\n  reader   30.64: READ-TOTAL conn 1 outcome iii-gap-or-repeat bytes 1400 of 2500 [...]\n  [...] end: hang: no data and no end of file for 30 s\n\nAnd with the Packetdrill test:\n\n  dss_fallback_overlap_client.pkt:24: runtime error in read call: Expected result 2500 but got 1400 with errno 115 (Operation now in progress)\n\n[ Combine the commit messages of Geliang's [1] and Chris's versions.\n  Commit message: how the issue was found, and its symptoms. ]",
      "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not pass a BPF reqsk to an MPTCP listener\n\nA slab-out-of-bounds write and a panic can occur if a tc BPF program\nthat validates SYN cookies assigns an ACK to a TCP listener, and the ACK\nthen goes to an MPTCP listener of the same SO_REUSEPORT group.\n\nbpf_sk_assign_tcp_reqsk() attaches a plain TCP request sock to the skb,\nand returns -EINVAL if the program passes in an MPTCP listener. But\ninet_steal_sock() and inet6_steal_sock() select a listener again from\nthe SO_REUSEPORT group of the listener that was passed in, and the\nresult can be an MPTCP listener. cookie_bpf_check() then passes the\nrequest sock to mptcp_subflow_init_cookie_req(), which writes to members\nof the larger struct mptcp_subflow_request_sock, so the writes can land\nin the next object of the slab.\n\nThe fix used here is to drop the segment in cookie_bpf_check() if the\nlistener is an MPTCP listener. The connection then fails, instead of\ncorrupting the memory.\n\nThis issue has been found with the help of an LLM, and reproduced in a\nVM, with the reproducer shared with the original version of this patch:\na tc BPF program validating SYN cookies -- the one from the BPF\nselftests -- and an SO_REUSEPORT group with a TCP listener and an MPTCP\none, the latter being selected. With KASAN, the original version of this\npatch reported:\n\n  BUG: KASAN: slab-out-of-bounds in mptcp_subflow_init_cookie_req\n  Write of size 1 at addr ... by task python3\n   mptcp_subflow_init_cookie_req\n   cookie_bpf_check\n   cookie_v4_check\n   tcp_v4_do_rcv\n   tcp_v4_rcv\n\nWithout debug options, and with request sockets of half-open connections\nnext to the corrupted one, the kernel panicked a second later, when the\ntimer of a request socket fired:\n\n  BUG: kernel NULL pointer dereference, address: 000000000000058f\n  #PF: supervisor read access in kernel mode\n  #PF: error_code(0x0000) - not-present page\n  Oops: Oops: 0000 [#1] SMP NOPTI\n  CPU: 3 UID: 0 PID: 0 Comm: swapper/3 Not tainted 7.4.0-rc1+ #1 PREEMPT(lazy)\n  RIP: 0010:tcp_syn_ack_timeout+0xd/0x30\n  Call Trace:\n   <IRQ>\n   reqsk_timer_handler+0x22e/0x500\n   call_timer_fn+0x2a/0x140\n   __run_timers+0x1f7/0x280\n   run_timer_softirq+0x49/0xf0\n   handle_softirqs+0xfa/0x300\n   __irq_exit_rcu+0xb5/0xf0\n   sysvec_apic_timer_interrupt+0x73/0x80\n   </IRQ>\n  Kernel panic - not syncing: Fatal exception in interrupt\n\n[ Shorter comment. Commit message: how the issue was found, its\n  symptoms, and that the connection then fails. ]",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: arm64: vgic-its: Bound PINTID during ITE table restore\n\nDuring ITS table restore (KVM_DEV_ARM_ITS_RESTORE_TABLES), vgic_its_restore_ite()\nvalidates only that the restored interrupt ID satisfies `lpi_id >= VGIC_MIN_LPI`\n(8192) and fails to validate the upper bound against max_lpis_propbaser(propbaser).\n\nSince the ITE PINTID field is 32-bit (bits 47:16), a guest can plant an\nout-of-range LPI INTID in its own in-memory ITS tables prior to restore.\nWhen direct MSI forwarding attaches (via kvm_vgic_v4_set_forwarding()), this\nunchecked intid causes two severe consequences:\n\n1. Out-of-Bounds Memory Write:\n   In its_vlpi_map(), lpi_write_config() calculates the configuration byte\n   target address as `page_address(map->vm->vprop_page) + hwirq - 8192`.\n   Since vprop_page is a 64KB page-granular host allocation and hwirq is\n   unbounded, this causes a 1-byte read-modify-write up to 4GB past the\n   allocation into neighboring memory, with both the offset and written value\n   controlled by the guest.\n\n2. Hardware Command Queue Wedge (Host MSI/IRQ DoS):\n   Immediately following the write, its_vlpi_map() issues a physical VMAPTI\n   command with `virt_id = map->vintid`. Because virt_id exceeds the hardware's\n   architected ID limits, the physical GICv4.1 ITS command queue halts on the\n   malformed descriptor. The hardware read pointer becomes stuck, causing all\n   subsequent ITS commands to time out and permanently breaking host-wide MSI\n   handling until reboot:\n\n     ITS cmd its_build_discard_cmd failed\n     ITS queue timeout (24768 24481)\n     ITS cmd its_build_mapd_cmd failed\n     ITS queue timeout (24800 24481)\n     ITS cmd its_build_vmapp_cmd failed\n\nFix this by validating the upper bound of lpi_id against max_lpis_propbaser()\nin vgic_its_restore_ite(), mirroring the check in vgic_its_cmd_handle_mapi().",
-     "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: RFCOMM: Hold the listener across child unlink\n\nrfcomm_sk_state_change() saves the listener pointer, unlinks a closed\nunaccepted child, and then notifies the listener. Once the child is no\nlonger on the accept queue, listener release can finish without waiting\nfor that callback:\n\n  RFCOMM callback                   Listener release\n  lock child socket\n  save parent\n  bt_accept_unlink(child)\n                                    drain the empty accept queue\n                                    drop the last listener reference\n  parent->sk_data_ready(parent)\n\nTake a listener reference before unlinking and release it after the\nnotification. Track that reference separately from SOCK_ZAPPED so a\ndifferent state does not release a reference it never acquired. Drop\nthe DLC lock before either socket can be destroyed.\n\nThe excerpt below retains the headline and stack traces.\n\nKeep the socket reference across accept-queue unlink, as commit\n4bd0b274054f (\"Bluetooth: fix UAF in bt_accept_dequeue()\") does for\nthe dequeued socket.\n\nKASAN report as below:\n\n    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0\n    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75\n\n    Call Trace:\n     <TASK>\n     dump_stack_lvl+0x93/0xd0\n     print_report+0xce/0x630\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __virt_addr_valid+0x20d/0x410\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     kasan_report+0xe0/0x110\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     rfcomm_sk_state_change+0x3a4/0x3f0\n     __rfcomm_dlc_close+0x1a6/0x6d0\n     rfcomm_run+0x1b7c/0x5390\n     ? __pfx_rfcomm_run+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_woken_wake_function+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? lock_release+0xc8/0x280\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? trace_hardirqs_on+0x18/0x160\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __kthread_parkme+0x175/0x220\n     ? __pfx_rfcomm_run+0x10/0x10\n     kthread+0x34f/0x460\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork+0x659/0x940\n     ? __pfx_ret_from_fork+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __switch_to+0x74f/0xf80\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork_asm+0x1a/0x30\n     </TASK>\n\n    Allocated by task 513:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     __kasan_kmalloc+0xaa/0xb0\n     __kmalloc_noprof+0x2d7/0x770\n     sk_prot_alloc+0x13e/0x260\n     sk_alloc+0x37/0xb40\n     bt_sock_alloc+0x40/0x3b0\n     rfcomm_sock_alloc.constprop.0+0x56/0x290\n     rfcomm_sock_create+0xe6/0x170\n     bt_sock_create+0x171/0x330\n     __sock_create+0x2c4/0x730\n     __sys_socket+0x141/0x210\n     __x64_sys_socket+0x77/0xc0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f\n\n    Freed by task 515:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     kasan_save_free_info+0x3b/0x60\n     __kasan_slab_free+0x5f/0x80\n     kfree+0x307/0x580\n     __sk_destruct+0x64f/0x790\n     sk_destruct+0xb3/0xd0\n     __sk_free+0xdd/0x370\n     sk_free+0x51/0x80\n     rfcomm_sock_kill+0x108/0x310\n     rfcomm_sock_release+0x122/0x1a0\n     __sock_release+0xb8/0x270\n     sock_close+0x21/0x30\n     __fput+0x39f/0xa60\n     fput_close_sync+0xff/0x200\n     __x64_sys_close+0x8c/0xf0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f"
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: RFCOMM: Hold the listener across child unlink\n\nrfcomm_sk_state_change() saves the listener pointer, unlinks a closed\nunaccepted child, and then notifies the listener. Once the child is no\nlonger on the accept queue, listener release can finish without waiting\nfor that callback:\n\n  RFCOMM callback                   Listener release\n  lock child socket\n  save parent\n  bt_accept_unlink(child)\n                                    drain the empty accept queue\n                                    drop the last listener reference\n  parent->sk_data_ready(parent)\n\nTake a listener reference before unlinking and release it after the\nnotification. Track that reference separately from SOCK_ZAPPED so a\ndifferent state does not release a reference it never acquired. Drop\nthe DLC lock before either socket can be destroyed.\n\nThe excerpt below retains the headline and stack traces.\n\nKeep the socket reference across accept-queue unlink, as commit\n4bd0b274054f (\"Bluetooth: fix UAF in bt_accept_dequeue()\") does for\nthe dequeued socket.\n\nKASAN report as below:\n\n    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0\n    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75\n\n    Call Trace:\n     <TASK>\n     dump_stack_lvl+0x93/0xd0\n     print_report+0xce/0x630\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __virt_addr_valid+0x20d/0x410\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     kasan_report+0xe0/0x110\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     rfcomm_sk_state_change+0x3a4/0x3f0\n     __rfcomm_dlc_close+0x1a6/0x6d0\n     rfcomm_run+0x1b7c/0x5390\n     ? __pfx_rfcomm_run+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_woken_wake_function+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? lock_release+0xc8/0x280\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? trace_hardirqs_on+0x18/0x160\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __kthread_parkme+0x175/0x220\n     ? __pfx_rfcomm_run+0x10/0x10\n     kthread+0x34f/0x460\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork+0x659/0x940\n     ? __pfx_ret_from_fork+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __switch_to+0x74f/0xf80\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork_asm+0x1a/0x30\n     </TASK>\n\n    Allocated by task 513:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     __kasan_kmalloc+0xaa/0xb0\n     __kmalloc_noprof+0x2d7/0x770\n     sk_prot_alloc+0x13e/0x260\n     sk_alloc+0x37/0xb40\n     bt_sock_alloc+0x40/0x3b0\n     rfcomm_sock_alloc.constprop.0+0x56/0x290\n     rfcomm_sock_create+0xe6/0x170\n     bt_sock_create+0x171/0x330\n     __sock_create+0x2c4/0x730\n     __sys_socket+0x141/0x210\n     __x64_sys_socket+0x77/0xc0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f\n\n    Freed by task 515:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     kasan_save_free_info+0x3b/0x60\n     __kasan_slab_free+0x5f/0x80\n     kfree+0x307/0x580\n     __sk_destruct+0x64f/0x790\n     sk_destruct+0xb3/0xd0\n     __sk_free+0xdd/0x370\n     sk_free+0x51/0x80\n     rfcomm_sock_kill+0x108/0x310\n     rfcomm_sock_release+0x122/0x1a0\n     __sock_release+0xb8/0x270\n     sock_close+0x21/0x30\n     __fput+0x39f/0xa60\n     fput_close_sync+0xff/0x200\n     __x64_sys_close+0x8c/0xf0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nNFSv4/flexfiles: Hold a device node reference for layoutstats encoding\n\nff_layout_mirror_prepare_stats() records a stripe's device under i_lock,\nbut the layoutstats/layoutreturn XDR encode runs later and dereferences\nthe mirror's pinned device node (for the DS netaddr) with no reference\nof its own.  Once a CHANGE notification can re-point the pinned node,\nthat read becomes use-after-free.\n\nTake a node reference at prepare time and carry it with the stripe in a\nper-devinfo nfs4_ff_layoutstat_priv, released in\nff_layout_free_layoutstats().  The priv entries live alongside the\ndevinfo array: co-allocated for LAYOUTSTATS, an additional member of\nnfs4_flexfile_layoutreturn_args for LAYOUTRETURN.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb."
     ]
    }
   },
@@ -10495,18 +10642,20 @@
    "cvss": 8.6,
    "published": "2026-12-07T15:22:51+00:00",
    "first_seen": "2026-12-07T22:59:29+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "影響 0.26.1 前版本的 Go 套件 supertokens-golang，**可導致身分驗證遭繞過或竊取 OAuth 憑證**。",
-    "未驗證 audience 宣告或未簽章 state 參數可觸發漏洞，目前尚未傳出遭利用情事。"
+    "同日公布 2 個漏洞，最高 CVSS 8.6。",
+    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
+     "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
+     "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_token, then redeem the code at /auth/signinup to hijack accounts.",
      "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
      "supertokens-golang before 0.26.1 contains an open redirect vulnerability in appleRedirectHandlerPOST that allows unauthenticated attackers to steal OAuth credentials via an unsigned state parameter. Attackers can send victims crafted Apple sign-in links whose frontendRedirectURI forwards the authorization code and id_token, then redeem the code at /auth/signinup to hijack accounts.",
      "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
@@ -14286,7 +14435,7 @@
    "cvss": 9.8,
    "published": "2026-11-30T14:17:18+00:00",
    "first_seen": "2026-12-01T19:19:46+00:00",
-   "updated": "2026-12-06T08:58:33+00:00",
+   "updated": "2026-12-20T22:30:29+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
    "pts": [
@@ -14294,7 +14443,7 @@
     "CVSS 9.8，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -14342,7 +14491,8 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\neth: bnxt: don't leak buffers when XDP agg buffer allocation fails\n\nIf a replacement agg buffer can't be allocated for a packet received\nwith XDP attached, bnxt_rx_pkt() drops the packet without returning\nits head buffer to the ring. The head buffer leaks, and since rx_prod\nstill advances, the device gets a BD with a stale DMA address which\npoints at a buffer the driver no longer owns. When that BD completes\nthe driver finds no buffer in the slot.\n\nThe agg buffers consumed before the failing one have already been\nreplaced on the agg ring, they are referenced only by the frags of\nthe xdp_buff, which nobody frees. bnxt_xdp_buff_frags_free() would\nskip them since the frags flag is set only on success, so set it\nupfront.\n\nPointed out in LLM review of the first patch of the series.\nTested on a BCM57504 at MTU 9000 with a frags-capable XDP_PASS\nprogram, receiving 8000B ICMPv6 echo requests (a head and two agg\nbuffers each) while page_pool_alloc_netmems() called from\nbnxt_rx_agg_netmems_xdp() failed half of the time (bpftrace\noverride()). 44.7k packets were dropped, the page pools' inflight\ncount stayed flat and there were no KASAN or DEBUG_PAGEALLOC splats.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf, cpumap: Hold the device of frames in the queue\n\nA frame that is redirected to another CPU waits in the queue of the cpumap\nentry with a plain pointer to the device it came from, and an skb from\ngeneric XDP with skb->dev.  Nothing keeps that device.  Closing and\nunregistering it waits for its NAPI and for RCU, but not for the kthread\nof the entry.  If the kthread is late by more than that, since its CPU is\nbusy with something of a higher priority, it builds skbs for a device that\nhas been freed and hands them to the stack:\n\n  BUG: KASAN: use-after-free in dev_gro_receive+0x1f51/0x2b30\n  Read of size 8 at addr ffff88800a7340b0 by task cpumap/1/map:1/54\n\nTake a reference to the device for each entry of the queue.  The kthread\ncannot drop it at the end of the batch, since its GRO node may keep the skb\nfor longer.  Let it note the devices and drop the references behind a full\nGRO flush, which it does whenever the queue is empty, and from now on also\nwhen it has noted about 2048 of them.\n\nA device whose frames are stuck in a queue is now unregistered only when\nthe kthread has got to them.  RTNL is not held meanwhile, but if the device\ngoes with its network namespace, the cleanup of all namespaces waits.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Use the frame mem type in devmap egress XDP\n\nA devmap egress program that removes a whole fragment of a redirected\nxdp_frame with bpf_xdp_adjust_tail() or bpf_xdp_pull_data() frees it\nwith page_frag_free() whatever the frame's memory type is. For a\nMEM_TYPE_PAGE_POOL frame from a page_pool based driver this drops the\npage reference owned by the pool while the pool still accounts the\nfragment (\"page_pool leak\" bad page, leaked pp reference).\n\nkernel/bpf/devmap.c:dev_map_bpf_prog_run() points xdp.rxq at an\non-stack\n\n    struct xdp_rxq_info rxq = { .dev = rx_dev };\n\nwhose mem.type is 0, i.e. MEM_TYPE_PAGE_SHARED, and\nnet/core/filter.c:bpf_xdp_shrink_data() releases frags according to\nrxq->mem.type. cpumap, which runs programs on xdp_frames the same way,\nalready copies xdpf->mem_type into its private rxq for each frame.\n\nWith 9000 byte frames from virtio_net and an egress program that cuts the\nfragments off:\n\n  BUG: Bad page state in process swapper/3  pfn:10660b\n  page dumped because: page_pool leak\n   bad_page+0xbd/0x190\n   __free_frozen_pages+0x5c7/0x900\n   bpf_xdp_adjust_tail+0x3be/0x480\n   bpf_prog_dad43f894a3faff7_egress+0x15c/0x1cd\n   dev_map_bpf_prog_run+0x288/0x610\n\nThe pool waits for these pages for ever when its device is gone. That is\nthe harmless case. A page of the pool can hold more than one fragment\nwhile its refcount is 1: the first page_frag_free() frees it under the\nfragment which is still in use, and the second one runs into\n\n  page dumped because: VM_BUG_ON_PAGE(page_ref_count(page) == 0)\n  kernel BUG at include/linux/mm.h:1846!\n\nveth is not affected. It takes references of its own on the pages and\nredirects the frame as MEM_TYPE_PAGE_SHARED.\n\nFix by setting rxq.mem.type from each frame before running the devmap\nprogram, as cpu_map_bpf_prog_run_xdp() does.",
-     "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer\n\n__l2cap_ecred_conn_rsp_defer() > __l2cap_chan_list_id() accesses\nconn->chan_l which is guarded by conn->lock. The lock fails to be held\nwhen calling from l2cap_sock.c.\n\nFix by using l2cap_chan_conn_lock(), and taking the locks in required\norder l2cap_conn::lock > l2cap_chan::lock > sk.  Leave fast path with\nsk->sk_state precheck.  Move the L2CAP defer handling to\nl2cap_sock_defer().\n\nThe code should also take l2cap_chan_lock() for sibling channels, but\nthat needs separate fix due to lock nesting."
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer\n\n__l2cap_ecred_conn_rsp_defer() > __l2cap_chan_list_id() accesses\nconn->chan_l which is guarded by conn->lock. The lock fails to be held\nwhen calling from l2cap_sock.c.\n\nFix by using l2cap_chan_conn_lock(), and taking the locks in required\norder l2cap_conn::lock > l2cap_chan::lock > sk.  Leave fast path with\nsk->sk_state precheck.  Move the L2CAP defer handling to\nl2cap_sock_defer().\n\nThe code should also take l2cap_chan_lock() for sibling channels, but\nthat needs separate fix due to lock nesting.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-mq: set up a queue under tag_list_lock\n\nblk_mq_init_allocated_queue() only takes tag_list_lock at the end, when\nit adds the queue to the set. Before that it sizes the queue by\nset->nr_hw_queues, hands out set->tags[], maps by set->map[], and\nblk_mq_map_swqueue() frees tags of the set. An update clearing the maps\nat that time makes the new queue free tags that all the other queues\nshare. An NVMe controller reset during a namespace scan does exactly\nthat.\n\nTake the lock before the first look at the set. An update can be part of\nerror handling, so the allocations under the lock must not wait for IO:\nmemalloc_noio_save(), as in add_disk_fwnode()."
     ]
    }
   },
@@ -35617,91 +35767,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-136835": [],
-  "CVE-2026-135400": [],
-  "CVE-2026-133467": [],
-  "CVE-2026-133971": [],
-  "CVE-2026-133972": [],
-  "CVE-2026-133973": [],
-  "CVE-2026-103406": [],
-  "CVE-2026-128719": [],
-  "CVE-2026-128661": [],
-  "CVE-2026-133303": [],
-  "CVE-2026-95450": [
-   "Chrome"
-  ],
-  "CVE-2026-95451": [
-   "Chrome"
-  ],
-  "CVE-2026-134880": [],
-  "CVE-2026-112788": [],
-  "CVE-2026-114346": [],
-  "CVE-2026-82489": [],
-  "CVE-2026-135224": [],
-  "CVE-2026-137090": [],
-  "CVE-2026-136823": [],
-  "CVE-2026-77230": [],
-  "CVE-2026-137086": [],
-  "CVE-2026-135150": [],
-  "CVE-2026-135146": [],
-  "CVE-2026-133464": [],
-  "CVE-2026-135803": [],
-  "CVE-2026-82442": [],
-  "CVE-2026-96296": [
-   "AI 平台"
-  ],
-  "CVE-2026-134873": [],
-  "CVE-2026-134945": [],
-  "CVE-2026-135985": [],
-  "CVE-2026-135399": [],
-  "CVE-2026-136834": [],
-  "CVE-2026-136837": [],
-  "CVE-2026-135898": [],
-  "CVE-2026-131817": [],
-  "CVE-2026-133974": [],
-  "CVE-2026-133975": [],
-  "CVE-2026-133976": [],
-  "CVE-2026-95460": [
-   "Chrome"
-  ],
-  "CVE-2026-82490": [],
-  "CVE-2026-82491": [],
-  "CVE-2026-82492": [],
-  "CVE-2026-82493": [],
-  "CVE-2026-64845": [],
-  "CVE-2026-73517": [],
-  "CVE-2026-135226": [],
-  "CVE-2026-137056": [
-   "AI 平台"
-  ],
-  "CVE-2026-137057": [],
-  "CVE-2026-137058": [],
-  "CVE-2026-66052": [],
-  "CVE-2026-69695": [],
-  "CVE-2026-136183": [],
-  "CVE-2026-114347": [],
-  "CVE-2026-136916": [],
-  "CVE-2026-135402": [],
-  "CVE-2026-135141": [],
-  "CVE-2026-136821": [],
-  "CVE-2026-136822": [],
-  "CVE-2026-121375": [],
-  "CVE-2026-136918": [],
-  "CVE-2026-136919": [],
-  "CVE-2026-136922": [],
-  "CVE-2026-136923": [],
-  "CVE-2026-135133": [],
-  "CVE-2026-137060": [],
-  "CVE-2026-137093": [],
-  "CVE-2026-125259": [],
-  "CVE-2026-125262": [],
-  "CVE-2026-125267": [],
-  "CVE-2026-134066": [],
-  "CVE-2026-127280": [],
-  "CVE-2026-135147": [],
-  "CVE-2026-135227": [],
-  "CVE-2026-137077": [],
-  "CVE-2026-133742": [],
   "CVE-2026-122067": [],
   "CVE-2026-126729": [],
   "CVE-2026-126730": [],
@@ -39122,10 +39187,91 @@
   "CVE-2026-154393": [],
   "CVE-2026-146857": [],
   "CVE-2026-146879": [],
-  "CVE-2026-146859": []
+  "CVE-2026-146859": [],
+  "CVE-2026-156190": [],
+  "CVE-2026-156192": [],
+  "CVE-2026-150035": [],
+  "CVE-2026-153060": [],
+  "CVE-2026-155441": [],
+  "CVE-2026-108370": [],
+  "CVE-2026-155382": [],
+  "CVE-2026-155756": [
+   "SonicWall"
+  ],
+  "CVE-2026-153059": [],
+  "CVE-2026-100742": [],
+  "CVE-2026-105393": [],
+  "CVE-2026-107236": [],
+  "CVE-2026-107499": [],
+  "CVE-2026-110028": [],
+  "CVE-2026-112229": [],
+  "CVE-2026-115238": [],
+  "CVE-2026-115239": [],
+  "CVE-2026-121634": [],
+  "CVE-2026-121867": [],
+  "CVE-2026-124640": [],
+  "CVE-2026-128900": [],
+  "CVE-2026-129439": [],
+  "CVE-2026-136709": [],
+  "CVE-2026-152407": [],
+  "CVE-2026-155980": [],
+  "CVE-2026-155981": [],
+  "CVE-2026-155983": [],
+  "CVE-2026-155984": [],
+  "CVE-2026-155989": [],
+  "CVE-2026-155991": [],
+  "CVE-2026-156015": [],
+  "CVE-2026-156043": [],
+  "CVE-2026-156044": [],
+  "CVE-2026-156054": [],
+  "CVE-2026-156080": [],
+  "CVE-2026-156125": [],
+  "CVE-2026-156144": [],
+  "CVE-2026-156191": [],
+  "CVE-2026-18088": [],
+  "CVE-2026-156111": [],
+  "CVE-2026-156161": [],
+  "CVE-2026-156109": [],
+  "CVE-2026-151203": [
+   "AI 平台"
+  ],
+  "CVE-2026-107374": [],
+  "CVE-2026-150906": [],
+  "CVE-2026-152127": [],
+  "CVE-2026-152352": [],
+  "CVE-2026-152368": [],
+  "CVE-2026-152377": [],
+  "CVE-2026-152378": [],
+  "CVE-2026-152395": [],
+  "CVE-2026-152427": [],
+  "CVE-2026-152428": [],
+  "CVE-2026-152457": [],
+  "CVE-2026-152464": [],
+  "CVE-2026-155513": [],
+  "CVE-2026-156038": [],
+  "CVE-2026-102575": [],
+  "CVE-2026-156004": [],
+  "CVE-2026-156006": [],
+  "CVE-2026-156008": [],
+  "CVE-2026-156016": [],
+  "CVE-2026-156017": [],
+  "CVE-2026-156018": [],
+  "CVE-2026-156024": [],
+  "CVE-2026-156059": [],
+  "CVE-2026-156062": [],
+  "CVE-2026-156079": [],
+  "CVE-2026-156091": [],
+  "CVE-2026-156171": [],
+  "CVE-2026-156175": [],
+  "CVE-2026-156181": [
+   "AI 平台"
+  ],
+  "CVE-2026-21207": [],
+  "CVE-2026-144639": [],
+  "CVE-2026-155969": []
  },
- "nvd_last": "2026-12-20T18:23:45+00:00",
- "kev_last": "2026-12-20T18:23:45+00:00",
+ "nvd_last": "2026-12-20T22:24:51+00:00",
+ "kev_last": "2026-12-20T22:24:51+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

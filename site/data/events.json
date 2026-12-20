@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:23:45+00:00",
+ "generated": "2026-12-20T22:24:51+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,20 +335,20 @@
     "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
    },
    {
-    "title": "Chrome 多個高風險漏洞",
-    "desc": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attack"
+    "title": "Citrix 漏洞 CVE-2026-119786",
+    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
    },
    {
-    "title": "Node.js 漏洞 CVE-2026-143945",
-    "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, let"
+    "title": "SonicWall 漏洞 CVE-2026-155756",
+    "desc": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backu"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions a"
+    "title": "Oracle 多個高風險漏洞",
+    "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported versio"
    },
    {
-    "title": "VMware 多個高風險漏洞",
-    "desc": "升級至 26H2 以上（依原文擷取）"
+    "title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
+    "desc": "資安新聞焦點 ● PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞 ● Node.js 26解析JSON有重大漏洞，遠端攻擊者恐使應用程式當機 ● 美國CISA警"
    }
   ],
   "ai": false
@@ -361,6 +361,110 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "CVE-2026-155756",
+   "kind": "cve",
+   "title": "SonicWall 漏洞 CVE-2026-155756",
+   "sub": "CVE-2026-155756 · CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SonicWall"
+   ],
+   "cves": [
+    "CVE-2026-155756"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-20T21:16:17+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
+   "pts": [
+    "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values"
+   ],
+   "fix": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
+   "ai": false
+  },
+  {
+   "id": "grp:AI 平台:2026-12-21",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.9",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-151203",
+    "CVE-2026-156181"
+   ],
+   "cvss": 8.9,
+   "published": "2026-12-20T21:13:05+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 8.9。",
+    "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Liveboo"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "grp:Oracle:2026-12-21",
+   "kind": "group",
+   "title": "Oracle 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2026-127465",
+    "CVE-2026-127586"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-20T20:42:52+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable v"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-118130",
+   "kind": "cve",
+   "title": "nginx 漏洞 CVE-2026-118130",
+   "sub": "CVE-2026-118130 · CVSS 8.1",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "nginx"
+   ],
+   "cves": [
+    "CVE-2026-118130"
+   ],
+   "cvss": 8.1,
+   "published": "2026-12-20T20:29:19+00:00",
+   "first_seen": "2026-12-20T22:30:29+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130",
+   "pts": [
+    "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:6bf4f8e90d49",
    "kind": "news",
@@ -799,8 +903,8 @@
    "id": "CVE-2026-152654",
    "kind": "cve",
    "title": "SonicWall SMA 認證繞過漏洞",
-   "sub": "CVE-2026-152654 · 尚未評分",
-   "sev": "high",
+   "sub": "CVE-2026-152654 · CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -809,7 +913,7 @@
    "cves": [
     "CVE-2026-152654"
    ],
-   "cvss": null,
+   "cvss": 9.8,
    "published": "2026-12-17T20:18:28+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
    "src": "NVD",
@@ -7160,11 +7264,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "影響 0.26.1 前版本的 Go 套件 supertokens-golang，**可導致身分驗證遭繞過或竊取 OAuth 憑證**。",
-    "未驗證 audience 宣告或未簽章 state 參數可觸發漏洞，目前尚未傳出遭利用情事。"
+    "同日公布 2 個漏洞，最高 CVSS 8.6。",
+    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:7743beba7d38",
@@ -9939,7 +10043,7 @@
     "CVSS 9.8，目前未遭利用或遭勒索軟體利用；上述漏洞已於 Linux 核心修復。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "grp:Apache:2026-11-30",
