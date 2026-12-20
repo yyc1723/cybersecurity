@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:59:05+00:00",
+ "generated": "2026-12-20T18:23:45+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
    {
     "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
@@ -24970,34 +24970,6 @@
    "pts": [
     "影響 Splunk SOAR 8.7.0 以下版本，**Observer 角色可透過 REST API 篩選推斷他人密碼雜湊與授權權杖**。",
     "CVSS 8.8，目前尚未遭利用；主因系統於保護敏感欄位前即先套用 REST API 查詢篩選處理使用者紀錄。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "grp:Palo Alto:2026-10-21",
-   "kind": "group",
-   "title": "Palo Alto/PHP漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.2",
-   "sev": "crit",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Palo Alto",
-    "PHP"
-   ],
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "cvss": 9.2,
-   "published": "2026-10-21T14:17:09+00:00",
-   "first_seen": "2026-11-15T02:42:00+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
-   "pts": [
-    "影響 Palo Alto 與 PHP，**CVE-2026-109618 等漏洞可導致未初始化或已釋放記憶體遭錯誤存取**。",
-    "CVSS 最高 9.2，發生於記憶體不足中斷或全域狀態未重設情境，目前尚未遭利用。"
    ],
    "fix": "",
    "ai": true

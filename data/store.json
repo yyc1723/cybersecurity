@@ -6,7 +6,7 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
    {
     "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
@@ -35613,46 +35613,6 @@
      "https://advisory.splunk.com/advisories/SVD-2026-1010"
     ]
    }
-  },
-  {
-   "id": "grp:Palo Alto:2026-10-21",
-   "kind": "group",
-   "title": "Palo Alto/PHP漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.2",
-   "sev": "crit",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Palo Alto",
-    "PHP"
-   ],
-   "cves": [
-    "CVE-2026-109618",
-    "CVE-2026-109619"
-   ],
-   "cvss": 9.2,
-   "published": "2026-10-21T14:17:09+00:00",
-   "first_seen": "2026-11-15T02:42:00+00:00",
-   "updated": "2026-11-20T13:00:43+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109618",
-   "pts": [
-    "影響 Palo Alto 與 PHP，**CVE-2026-109618 等漏洞可導致未初始化或已釋放記憶體遭錯誤存取**。",
-    "CVSS 最高 9.2，發生於記憶體不足中斷或全域狀態未重設情境，目前尚未遭利用。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "descs": [
-     "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).",
-     "PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).",
-     "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).",
-     "PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).",
-     "PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).",
-     "PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE)."
-    ]
-   }
   }
  ],
  "rules_version": 5,
@@ -39164,8 +39124,8 @@
   "CVE-2026-146879": [],
   "CVE-2026-146859": []
  },
- "nvd_last": "2026-12-20T00:59:05+00:00",
- "kev_last": "2026-12-20T00:59:05+00:00",
+ "nvd_last": "2026-12-20T18:23:45+00:00",
+ "kev_last": "2026-12-20T18:23:45+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
