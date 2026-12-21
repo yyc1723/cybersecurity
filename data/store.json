@@ -13,14 +13,6 @@
     "desc": "回顧2026年12月第三週的資安動態，漏洞攻擊方面最受關注的仍是微軟IIS重大漏洞NemesIIS，受害組織陸續浮上檯面，包括美國NASA、盧森堡政府等公務機關，以及資安大廠趨勢科"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
-   },
-   {
-    "title": "Citrix 漏洞 CVE-2026-119786",
-    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
-   },
-   {
     "title": "SonicWall 漏洞 CVE-2026-155756",
     "desc": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backu"
    },
@@ -29,13 +21,171 @@
     "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported versio"
    },
    {
-    "title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
-    "desc": "資安新聞焦點 ● PHP發布關鍵安全更新，修補存在逾20年的Apache元件重大漏洞 ● Node.js 26解析JSON有重大漏洞，遠端攻擊者恐使應用程式當機 ● 美國CISA警"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
+   },
+   {
+    "title": "Citrix 漏洞 CVE-2026-119786",
+    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
+   },
+   {
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that rend"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:5b2554e2d992",
+   "kind": "news",
+   "title": "Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T02:09:06+00:00",
+   "first_seen": "2026-12-21T02:09:09+00:00",
+   "updated": "2026-12-21T02:09:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181492",
+   "pts": [
+    "AI業者對於軟體安全的技術布局，已從利用AI挖掘及修補漏洞，進一步深入程式語言及編譯工具鏈的設計。Anthropic近日於GitHub公開自行開發的程式語言Rattle，這是一種設計類似Rust、採用相依型別（Dependent Types）的程式語言，除了預設具備記憶體安全機制，也將形式化驗證（F"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Anthropic開源程式語言Rattle，盼以形式化驗證因應AI時代的軟體安全挑戰",
+    "desc": "AI業者對於軟體安全的技術布局，已從利用AI挖掘及修補漏洞，進一步深入程式語言及編譯工具鏈的設計。Anthropic近日於GitHub公開自行開發的程式語言Rattle，這是一種設計類似Rust、採用相依型別（Dependent Types）的程式語言，除了預設具備記憶體安全機制，也將形式化驗證（Formal Verification）納入語言設計，藉此對程式的功能正確性提供更廣泛的保證。該公司認為，當未來大部分程式碼都由大型語言模型（LLM）撰寫時，形式化驗證將是確保軟體正確性與安全性的關鍵技術。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a2a107ddb26e",
+   "kind": "news",
+   "title": "AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T02:09:06+00:00",
+   "first_seen": "2026-12-21T02:09:16+00:00",
+   "updated": "2026-12-21T02:09:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181491",
+   "pts": [
+    "微軟周五（12/18）宣布，有鑑於AI技術的進展加劇了傳統密碼演算法遭破解的風險，將旗下關鍵產品及服務部署後量子密碼學（Post-Quantum Cryptography，PQC）的目標時程由2029年提前至2027年底，並將於明年1月底公布詳細的轉型計畫及發展藍圖。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI加劇傳統密碼學技術遭破解的風險，微軟提前兩年部署後量子密碼學",
+    "desc": "微軟周五（12/18）宣布，有鑑於AI技術的進展加劇了傳統密碼演算法遭破解的風險，將旗下關鍵產品及服務部署後量子密碼學（Post-Quantum Cryptography，PQC）的目標時程由2029年提前至2027年底，並將於明年1月底公布詳細的轉型計畫及發展藍圖。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:8b5c5ebd0c7f",
+   "kind": "news",
+   "title": "Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T02:09:06+00:00",
+   "first_seen": "2026-12-21T02:09:28+00:00",
+   "updated": "2026-12-21T02:09:28+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181461",
+   "pts": [
+    "Linux基金會（The Linux Foundation）旗下、推動eBPF生態發展的eBPF基金會於12月1日公布Linux eBPF獨立安全稽核成果。該項經過資安研究業者STAR Labs進行10週的安全評估，共發現25項問題，其中24項已在上游完成修補，包括全部16項高風險問題。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Linux eBPF獨立安全稽核發現25項問題，16項高風險問題全數在上游完成修補",
+    "desc": "Linux基金會（The Linux Foundation）旗下、推動eBPF生態發展的eBPF基金會於12月1日公布Linux eBPF獨立安全稽核成果。該項經過資安研究業者STAR Labs進行10週的安全評估，共發現25項問題，其中24項已在上游完成修補，包括全部16項高風險問題。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c8ed4fb64720",
+   "kind": "news",
+   "title": "歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T02:09:06+00:00",
+   "first_seen": "2026-12-21T02:09:34+00:00",
+   "updated": "2026-12-21T02:09:34+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181435",
+   "pts": [
+    "企業仰賴防火牆抵禦網路攻擊，但防火牆本身也是駭客鎖定的目標。歐盟網路安全局（ENISA）近日在一份防火牆資安市場分析報告中，特別提醒企業留意網路邊界設備遭駭的風險。該報告援引資安廠商Sophos於2025年發布的研究指出，在已通報的入侵事件中，有超過三分之一是駭客從網路邊界侵入系統。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後門",
+    "desc": "企業仰賴防火牆抵禦網路攻擊，但防火牆本身也是駭客鎖定的目標。歐盟網路安全局（ENISA）近日在一份防火牆資安市場分析報告中，特別提醒企業留意網路邊界設備遭駭的風險。該報告援引資安廠商Sophos於2025年發布的研究指出，在已通報的入侵事件中，有超過三分之一是駭客從網路邊界侵入系統。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c157b8fe0acf",
+   "kind": "news",
+   "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T02:09:06+00:00",
+   "first_seen": "2026-12-21T02:09:40+00:00",
+   "updated": "2026-12-21T02:09:40+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181300",
+   "pts": [
+    "資安治理與法規遵循平臺業者Vanta於11月宣布，已簽署正式協議，將併購以色列AI資安新創公司Pillar Security，並計畫將該公司的AI安全測試與執行階段防護技術納入自家平臺。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "資安治理平臺業者Vanta併購Pillar Security，強化AI代理安全測試與執行階段防護能力",
+    "desc": "資安治理與法規遵循平臺業者Vanta於11月宣布，已簽署正式協議，將併購以色列AI資安新創公司Pillar Security，並計畫將該公司的AI安全測試與執行階段防護技術納入自家平臺。",
+    "summarize": true
+   }
+  },
   {
    "id": "CVE-2026-155756",
    "kind": "cve",
@@ -5058,7 +5208,7 @@
   {
    "id": "CVE-2026-151414",
    "kind": "cve",
-   "title": "Atlassian 漏洞 CVE-2026-151414",
+   "title": "XWiki Pro 巨集遠端程式碼執行漏洞",
    "sub": "CVE-2026-151414 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -5076,11 +5226,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151414",
    "pts": [
-    "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only"
+    "手動安裝 XWiki Pro Macros 的環境受影響，**一般帳號使用者可利用巨集未跳脫參數在伺服器執行任意程式碼**。",
+    "目前尚未發現遭在野利用，僅影響有手動安裝該巨集套件的 XWiki 實例。"
    ],
-   "fix": "原文：Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. A user with a standard account can ex",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "升級至 XWiki Pro Macros 1.31.3。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\nA user with a standard account can execute arbitrary code on the server through the Alignment parameter of the Confluence Wireframe macro, which is not escaped.\n\nThe vulnerability has been patched in XWiki Pro Macros 1.31.3.",
     "refs": [
@@ -5093,7 +5244,7 @@
   {
    "id": "CVE-2026-151423",
    "kind": "cve",
-   "title": "nginx 漏洞 CVE-2026-151423",
+   "title": "Wiredoor 配置注入與驗證繞過漏洞",
    "sub": "CVE-2026-151423 · CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -5111,11 +5262,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151423",
    "pts": [
-    "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location di"
+    "影響 1.8.3 之前的 Wiredoor，**攻擊者可注入 nginx 指令以繞過驗證並劫持其他節點流量**。",
+    "目前尚未遭利用，持有非管理員節點 token 者可對特定 API 端點發送特製請求觸發。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic.",
     "refs": [
@@ -5490,7 +5642,7 @@
   {
    "id": "grp:GitLab:2026-12-14",
    "kind": "group",
-   "title": "GitLab 多個高風險漏洞",
+   "title": "Crafty Controller 權限驗證漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -5509,12 +5661,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114465",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.2。",
-    "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated atta"
+    "影響 Crafty Controller，**遠端已驗證攻擊者可因權限驗證不當篡改排程伺服器與 Webhook 任務**。",
+    "目前未遭在野利用，發動攻擊需具備遠端已驗證身分。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "An insecure direct object reference vulnerability in the Server Tasks API component of Crafty Controller allows a remote, authenticated attacker to perform scheduled server task modification via improper API permissions validation.",
@@ -5529,7 +5681,7 @@
   {
    "id": "grp:AI 平台:2026-12-14",
    "kind": "group",
-   "title": "AI 平台執行與阻斷服務漏洞",
+   "title": "SD.Next 與 vLLM 安全漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -5548,11 +5700,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151063",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.7。",
-    "SD.Next through 2026-12-01 contains a cross-site request forgery vulnerability that allows a malicious web page to execute Python code becau"
+    "影響 SD.Next 與特定版本 vLLM，**攻擊者可利用漏洞執行 Python 程式碼或造成阻斷服務**。",
+    "目前未遭在野利用，包含缺乏來源檢查的跨站請求及遠端觸發排程器錯誤等攻擊途徑。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -6833,7 +6985,7 @@
   {
    "id": "grp:Apache:2026-12-10",
    "kind": "group",
-   "title": "Apache 遠端執行程式碼漏洞",
+   "title": "Apache HTTP Server 漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -6852,11 +7004,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130807",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated "
+    "影響 Apache HTTP Server 2.4.17 至 2.4.71 版本，mod_ssl 與 mod_http2 模組漏洞可能導致子程序損毀或遠端執行程式碼。",
+    "**未經身分驗證的遠端攻擊者可透過特定 HTTP/2 請求或 TLS 錯誤發動攻擊**，目前尚未發現遭利用情況。"
    ],
-   "fix": "升級至 2.4.72 以上（依原文擷取）",
-   "ai": false,
+   "fix": "",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -7336,7 +7488,7 @@
   {
    "id": "grp:Linux:2026-12-10",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心 Xen 相關漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -7357,12 +7509,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145923",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.3。",
-    "In the Linux kernel, the following vulnerability has been resolved: xen/events: take xenbus device reference for events A concurrent spuriou"
+    "影響 Linux kernel 中 Xen 子系統（包含 events、xen-netback、blkback 及 pciback），可能導致釋放後使用或配置空間驗證異常。",
+    "**目前漏洞尚未發現遭利用情況**，主要涉及內部裝置清理、多播篩選清單同步及記憶體管理問題。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/events: take xenbus device reference for events\n\nA concurrent spurious event for a device which is just being torn down\nmight access the already freed per-device data when incrementing the\nspurious event counter.\n\nIn order to avoid UAF, take a device reference when allocating a xenbus\nevent and put the reference only when freeing the event.\n\nThis is part of XSA-544.",
@@ -7518,7 +7670,7 @@
   {
    "id": "grp:Fortinet:2026-12-10",
    "kind": "group",
-   "title": "Fortinet 多項產品漏洞",
+   "title": "Fortinet 多產品安全漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -7544,11 +7696,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.8。",
-    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
+    "影響 FortiWeb、FortiAnalyzer、FortiManager、FortiAuthenticator 及 FortiSIEM 多個版本，可能導致繞過身分驗證或執行指令。",
+    "**遠端攻擊者可能利用路徑遍歷繞過身分驗證或存取使用者帳號**，目前尚未發現遭利用情況。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -7943,7 +8095,7 @@
   {
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
-   "title": "Chrome 沙箱外執行漏洞",
+   "title": "Chrome 遠端執行程式碼漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -7970,11 +8122,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.6。",
-    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
+    "影響 Windows 平台 159.0.8154.58 以前的 Google Chrome，ANGLE、Tint 及 Views 等組件缺陷可能導致逃逸沙箱並執行任意程式碼。",
+    "**遠端攻擊者可透過特製 HTML 網頁或社交工程手法觸發漏洞**，目前尚未發現遭利用情況。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -8029,7 +8181,7 @@
   {
    "id": "grp:Chrome:2026-12-09",
    "kind": "group",
-   "title": "Chrome 多項記憶體漏洞",
+   "title": "Google Chrome 多項安全漏洞",
    "sub": "279 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -8325,11 +8477,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "同日公布 279 個漏洞，最高 CVSS 9.6。",
-    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
+    "影響 158.0.8127.107 以前的 Google Chrome，包含 Input、ANGLE、Chromoting 等組件的釋放後使用與越界寫入漏洞，可能逃逸沙箱執行任意程式碼。",
+    "**攻擊者可藉由特製 HTML 網頁、擴充功能或網路流量發動攻擊**，目前尚未發現遭利用情況。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10627,7 +10779,7 @@
   {
    "id": "grp:Go:2026-12-07",
    "kind": "group",
-   "title": "Go 套件驗證與重導漏洞",
+   "title": "supertokens 身分驗證繞過等漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -10646,11 +10798,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146633",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.6。",
-    "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signature"
+    "影響 0.26.1 之前的 supertokens-golang，**攻擊者可藉此繞過身分驗證或竊取 OAuth 憑證**。",
+    "目前尚未發現遭利用，攻擊者可藉由未驗證的特定端點或發送特製連結發動攻擊。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -11150,7 +11302,7 @@
   {
    "id": "grp:Linux:2026-12-07",
    "kind": "group",
-   "title": "Linux 核心多重漏洞",
+   "title": "Linux 核心多個子系統漏洞",
    "sub": "12 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -11179,11 +11331,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
    "pts": [
-    "同日公布 12 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: net: prevent receive header offset overflow during decapsulation Repeate"
+    "影響 Linux kernel 的網路解封裝、RDMA、SMB 客戶端、KVM 及 SCSI 等子系統，涉及標頭位移溢位、競爭條件及釋放後使用等問題。",
+    "**各項漏洞目前均尚未發現遭攻擊者利用**，相關問題已於核心程式碼中進行修復。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -35729,74 +35881,10 @@
    },
    "fix": "",
    "ai_ver": 2
-  },
-  {
-   "id": "CVE-2026-76306",
-   "kind": "cve",
-   "title": "Splunk SOAR 資訊洩漏漏洞",
-   "sub": "CVE-2026-76306 · CVSS 8.8",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Cisco"
-   ],
-   "cves": [
-    "CVE-2026-76306"
-   ],
-   "cvss": 8.8,
-   "published": "2026-10-21T23:17:28+00:00",
-   "first_seen": "2026-11-17T22:58:36+00:00",
-   "updated": "2026-11-17T22:58:36+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76306",
-   "pts": [
-    "影響 Splunk SOAR 8.7.0 以下版本，**Observer 角色可透過 REST API 篩選推斷他人密碼雜湊與授權權杖**。",
-    "CVSS 8.8，目前尚未遭利用；主因系統於保護敏感欄位前即先套用 REST API 查詢篩選處理使用者紀錄。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "desc": "In Splunk SOAR versions below 8.7.0, a user that has the \"Observer\" role could use query filters in the Representational State Transfer (REST) API to infer password hashes and authorization tokens for other users.\nThe information disclosure is possible because Splunk SOAR applies REST API query filters to user records before it protects sensitive fields from query processing.\nFor more information see Using the REST API reference for Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/8.5.0/using-the-splunk-soar-rest-api/using-the-rest-api-reference-for-splunk-soar-on-premises), Query for Data (https://help.splunk.com/en/splunk-soar/soar-on-premises/rest-api-reference/7.1.0/using-the-splunk-soar-rest-api/query-for-data), and Manage roles and permissions in Splunk SOAR (On-premises) (https://help.splunk.com/en/splunk-soar/soar-on-premises/administer-soar-on-premises/8.5.0/manage-your-splunk-soar-on-premises-users-and-accounts/manage-roles-and-permissions-in-splunk-soar-on-premises) in the Splunk documentation.",
-    "refs": [
-     "https://advisory.splunk.com/advisories/SVD-2026-1010"
-    ]
-   }
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-122067": [],
-  "CVE-2026-126729": [],
-  "CVE-2026-126730": [],
-  "CVE-2026-126731": [],
-  "CVE-2026-133336": [],
-  "CVE-2026-137043": [],
-  "CVE-2026-115576": [],
-  "CVE-2026-133525": [],
-  "CVE-2026-66784": [],
-  "CVE-2026-137305": [],
-  "CVE-2026-123685": [],
-  "CVE-2017-20291": [],
-  "CVE-2026-123680": [
-   "Ivanti",
-   "SonicWall"
-  ],
-  "CVE-2026-123682": [
-   "SonicWall"
-  ],
-  "CVE-2026-123687": [
-   "Ivanti"
-  ],
-  "CVE-2026-123689": [],
-  "CVE-2026-135772": [],
-  "CVE-2026-123686": [],
-  "CVE-2026-137308": [],
-  "CVE-2026-133337": [],
-  "CVE-2026-136500": [],
-  "CVE-2026-136502": [],
-  "CVE-2026-136507": [],
   "CVE-2026-110331": [],
   "CVE-2026-80267": [],
   "CVE-2026-80271": [],
@@ -39268,10 +39356,33 @@
   ],
   "CVE-2026-21207": [],
   "CVE-2026-144639": [],
-  "CVE-2026-155969": []
+  "CVE-2026-155969": [],
+  "CVE-2026-86036": [],
+  "CVE-2026-91974": [],
+  "CVE-2026-91976": [],
+  "CVE-2027-20593": [],
+  "CVE-2026-85462": [],
+  "CVE-2026-91975": [],
+  "CVE-2026-85472": [],
+  "CVE-2026-21190": [],
+  "CVE-2026-21198": [],
+  "CVE-2026-21199": [],
+  "CVE-2026-97700": [],
+  "CVE-2026-95681": [],
+  "CVE-2026-85466": [],
+  "CVE-2026-85463": [],
+  "CVE-2026-85461": [],
+  "CVE-2026-85754": [],
+  "CVE-2026-85755": [],
+  "CVE-2026-94553": [],
+  "CVE-2026-21204": [],
+  "CVE-2026-85470": [],
+  "CVE-2026-91977": [],
+  "CVE-2026-21187": [],
+  "CVE-2026-21191": []
  },
- "nvd_last": "2026-12-20T22:24:51+00:00",
- "kev_last": "2026-12-20T22:24:51+00:00",
+ "nvd_last": "2026-12-21T02:07:24+00:00",
+ "kev_last": "2026-12-21T02:07:24+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -39402,6 +39513,8 @@
   "tw:746c75d011bf",
   "tw:0ca70077cfea",
   "tw:0f7f961ef337",
-  "tw:d431757a0716"
+  "tw:d431757a0716",
+  "tw:23e91fe5bbed",
+  "tw:e234d2102d5b"
  ]
 }
