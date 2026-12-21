@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:56:10+00:00",
+ "generated": "2026-12-21T18:58:48+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,11 +324,11 @@
   }
  ],
  "todo": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
    {
-    "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
-    "desc": "回顧2026年12月第三週的資安動態，漏洞攻擊方面最受關注的仍是微軟IIS重大漏洞NemesIIS，受害組織陸續浮上檯面，包括美國NASA、盧森堡政府等公務機關，以及資安大廠趨勢科"
+    "title": "SQL Server 漏洞 CVE-2026-156308",
+    "desc": "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary"
    },
    {
     "title": "SonicWall 漏洞 CVE-2026-155756",
@@ -347,8 +347,8 @@
     "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
    },
    {
-    "title": "其他：歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後",
-    "desc": "企業仰賴防火牆抵禦網路攻擊，但防火牆本身也是駭客鎖定的目標。歐盟網路安全局（ENISA）近日在一份防火牆資安市場分析報告中，特別提醒企業留意網路邊界設備遭駭的風險。該報告援引資安廠"
+    "title": "其他：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
+    "desc": "政府機關與委外廠商之間，往往透過電子郵件、通訊軟體及線上報修系統等管道進行業務聯繫及技術支援，這些管道也可能成為駭客發動社交工程攻擊的途徑。資安署12月21日發布115年11月資通"
    }
   ],
   "ai": false
@@ -361,6 +361,123 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:ed03b580b873",
+   "kind": "news",
+   "title": "臺灣30天內面臨3,300萬次網路攻擊，Fortinet點出2026年4大資安威脅變局",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181528",
+   "pts": [
+    "2026年即將進入尾聲，資安廠商Fortinet台灣區總經理吳章銘上週揭露近一個月來的臺灣網路威脅活動，並剖析今年整體威脅態勢面臨的四大變局。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ceb81b9c265e",
+   "kind": "news",
+   "title": "冒牌Meta Muse應用程式上架蘋果App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181532",
+   "pts": [
+    "今年9月Meta發表個人AI代理Muse，主打為用戶跨網站、跨服務將事情完成，該服務於12月上旬在臺灣開放並引起許多用戶爭相採用，然而，攻擊者也伺機而動，企圖以提供該AI代理的手機應用程式為幌子，意圖挾持使用者的臉書帳號。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9ba9816bc6b6",
+   "kind": "news",
+   "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181523",
+   "pts": [
+    "本日新聞焦點 ● 國泰世華網銀及智能助理服務遭駭客攻擊，攻擊規模及手法仍待釐清 ● GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊 ● Linux eBPF稽核發現25項問題，16項高風險問題全數在上游完成修補"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ca2ac4459d31",
+   "kind": "news",
+   "title": "生成式 AI 與 AI Agent 普及，API 金鑰安全威脅升溫",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T11:15:00+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11608-bf5b6-1.html",
+   "pts": [
+    "隨著生成式 AI 與自動化代理（AI Agents）快速普及，應用程式開發與系統整合高度仰賴應用程式介面（Application Programming Interface ，API），同步擴大憑證外洩與不安全 API 的攻擊面。根據資安業者 GitGuardian 發布的 2026 年《State"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-156308",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-156308",
+   "sub": "CVE-2026-156308 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-156308"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-21T09:50:53+00:00",
+   "first_seen": "2026-12-21T19:04:26+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156308",
+   "pts": [
+    "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in mysql/rowdata.go that slices binary protocol r"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:e33b497cc5b7",
    "kind": "news",
@@ -850,7 +967,7 @@
    "id": "grp:AI 平台:2026-12-21",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 8.9",
+   "sub": "4 個 CVE · 最高 CVSS 8.9",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -859,7 +976,9 @@
    ],
    "cves": [
     "CVE-2026-151203",
-    "CVE-2026-156181"
+    "CVE-2026-156181",
+    "CVE-2026-156184",
+    "CVE-2026-156320"
    ],
    "cvss": 8.9,
    "published": "2026-12-20T21:13:05+00:00",
@@ -867,7 +986,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.9。",
+    "同日公布 4 個漏洞，最高 CVSS 8.9。",
     "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Liveboo"
    ],
    "fix": "",
@@ -1414,7 +1533,7 @@
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "24 個 CVE · 最高 CVSS 9.3",
+   "sub": "25 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1445,6 +1564,7 @@
     "CVE-2026-137608",
     "CVE-2026-138442",
     "CVE-2026-140345",
+    "CVE-2026-141284",
     "CVE-2026-155365"
    ],
    "cvss": 9.3,
@@ -1453,7 +1573,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "同日公布 24 個漏洞，最高 CVSS 9.3。",
+    "同日公布 25 個漏洞，最高 CVSS 9.3。",
     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
    ],
    "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
@@ -1996,7 +2116,7 @@
    "id": "grp:Linux:2026-12-17",
    "kind": "group",
    "title": "Linux 核心 多個高風險漏洞",
-   "sub": "14 個 CVE · 最高 CVSS 9.8",
+   "sub": "16 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2017,7 +2137,9 @@
     "CVE-2026-146149",
     "CVE-2026-146174",
     "CVE-2026-146221",
-    "CVE-2026-146227"
+    "CVE-2026-146227",
+    "CVE-2026-152070",
+    "CVE-2026-152079"
    ],
    "cvss": 9.8,
    "published": "2026-12-16T16:19:06+00:00",
@@ -2025,7 +2147,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
-    "同日公布 14 個漏洞，最高 CVSS 9.8。",
+    "同日公布 16 個漏洞，最高 CVSS 9.8。",
     "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
    ],
    "fix": "",
@@ -5785,11 +5907,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "影響 FortiWeb、FortiAnalyzer、FortiManager、FortiAuthenticator 及 FortiSIEM 多個版本，可能導致繞過身分驗證或執行指令。",
-    "**遠端攻擊者可能利用路徑遍歷繞過身分驗證或存取使用者帳號**，目前尚未發現遭利用情況。"
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-109113",
@@ -6048,7 +6170,7 @@
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
    "title": "Chrome 遠端執行程式碼漏洞",
-   "sub": "9 個 CVE · 最高 CVSS 9.6",
+   "sub": "11 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -6058,6 +6180,8 @@
    ],
    "cves": [
     "CVE-2026-141710",
+    "CVE-2026-141777",
+    "CVE-2026-147881",
     "CVE-2026-147905",
     "CVE-2026-147906",
     "CVE-2026-147927",
@@ -6073,11 +6197,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "影響 Windows 平台 159.0.8154.58 以前的 Google Chrome，ANGLE、Tint 及 Views 等組件缺陷可能導致逃逸沙箱並執行任意程式碼。",
-    "**遠端攻擊者可透過特製 HTML 網頁或社交工程手法觸發漏洞**，目前尚未發現遭利用情況。"
+    "同日公布 11 個漏洞，最高 CVSS 9.6。",
+    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-147680",
@@ -6403,11 +6527,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "影響 158.0.8127.107 以前的 Google Chrome，包含 Input、ANGLE、Chromoting 等組件的釋放後使用與越界寫入漏洞，可能逃逸沙箱執行任意程式碼。",
-    "**攻擊者可藉由特製 HTML 網頁、擴充功能或網路流量發動攻擊**，目前尚未發現遭利用情況。"
+    "同日公布 279 個漏洞，最高 CVSS 9.6。",
+    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:1b065dce99c9",
@@ -10343,30 +10467,31 @@
    "ai": true
   },
   {
-   "id": "CVE-2026-138252",
-   "kind": "cve",
-   "title": "Windows Server 遠端執行漏洞",
-   "sub": "CVE-2026-138252 · CVSS 7.7",
-   "sev": "note",
+   "id": "grp:Windows Server:2026-12-01",
+   "kind": "group",
+   "title": "Windows 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
     "Windows Server"
    ],
    "cves": [
-    "CVE-2026-138252"
+    "CVE-2026-138252",
+    "CVE-2026-95792"
    ],
-   "cvss": 7.7,
-   "published": "2026-12-01T11:18:55+00:00",
+   "cvss": 9.8,
+   "published": "2026-12-01T07:17:19+00:00",
    "first_seen": "2026-12-01T19:19:46+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138252",
    "pts": [
-    "影響 Windows Server，可藉 NTFS 替代資料流標記繞過副檔名檢查，存入 PHP 檔至網頁路徑並**遠端執行程式碼**。",
-    "目前尚未遭利用，需具上傳外掛權限（預設限已驗證前端使用者）；若清除 allowedFrontendGroups 則無需驗證。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "The check for forbidden file extensions could be bypassed by appending a Windows NTFS alternate data stream marker to the file name. On Wind"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:11713c271e88",
@@ -25436,57 +25561,6 @@
    "pts": [
     "Arista VeloCloud Orchestrator 地端版存在 CVE-2026-114625 SQL 隱碼注入漏洞，遠端攻擊者可存取特權功能並損害主機與資料。",
     "**本漏洞 CVSS 評分為 9.4 且已知已遭利用**，目前未發現遭勒索軟體利用。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "CVE-2026-111497",
-   "kind": "cve",
-   "title": "Brotli 緩衝區溢位漏洞",
-   "sub": "CVE-2026-111497 · CVSS 9.2",
-   "sev": "crit",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    ".NET",
-    "Node.js"
-   ],
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cvss": 9.2,
-   "published": "2026-10-22T14:17:37+00:00",
-   "first_seen": "2026-11-18T22:03:25+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-   "pts": [
-    "影響全平台 Brotli 1.0.3-1.2.0（含 .NET、Node.js），**可遠端執行任意程式碼**或阻斷服務。",
-    "遠端未驗證攻擊者傳送特製壓縮串流即可觸發記憶體損毀與洩漏，尚無遭利用紀錄，CVSS 9.2。"
-   ],
-   "fix": "將 1.0.3 至 1.2.0 版的 Brotli 函式庫或執行檔更新至 1.0.10、1.1.1 或 1.2.1。",
-   "ai": true
-  },
-  {
-   "id": "tw:09854930ad06",
-   "kind": "news",
-   "title": "Node.js發布安全性更新修補10項漏洞，其中CVE-2026-111497可導致遠端程式碼執行，籲儘速更新",
-   "sub": "TWCERT/CC 資安新聞",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Node.js",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-22T09:12:00+00:00",
-   "first_seen": "2026-10-27T08:03:00+00:00",
-   "src": "TWCERT/CC 資安新聞",
-   "url": "https://www.twcert.org.tw/tw/cp-104-11309-2266c-1.html",
-   "pts": [
-    "Node.js官方於2026年10月21日發布安全性更新，針對22.x、24.x及26.x版本線共修補10項漏洞，其中4項為高風險，包含可導致遠端程式碼執行之Brotli解碼器越界寫入漏洞（CVE-2026-111497）。數位發展部資通安全署亦於10月22日發布 新聞稿 ，呼籲各機關與企業儘速完成"
    ],
    "fix": "",
    "ai": true

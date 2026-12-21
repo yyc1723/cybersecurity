@@ -6,11 +6,11 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
    {
-    "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運",
-    "desc": "回顧2026年12月第三週的資安動態，漏洞攻擊方面最受關注的仍是微軟IIS重大漏洞NemesIIS，受害組織陸續浮上檯面，包括美國NASA、盧森堡政府等公務機關，以及資安大廠趨勢科"
+    "title": "SQL Server 漏洞 CVE-2026-156308",
+    "desc": "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary"
    },
    {
     "title": "SonicWall 漏洞 CVE-2026-155756",
@@ -29,13 +29,170 @@
     "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
    },
    {
-    "title": "其他：歐盟網路安全局示警防火牆遭駭風險，駭客利用零時差漏洞竄改防火牆規則並植入後",
-    "desc": "企業仰賴防火牆抵禦網路攻擊，但防火牆本身也是駭客鎖定的目標。歐盟網路安全局（ENISA）近日在一份防火牆資安市場分析報告中，特別提醒企業留意網路邊界設備遭駭的風險。該報告援引資安廠"
+    "title": "其他：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
+    "desc": "政府機關與委外廠商之間，往往透過電子郵件、通訊軟體及線上報修系統等管道進行業務聯繫及技術支援，這些管道也可能成為駭客發動社交工程攻擊的途徑。資安署12月21日發布115年11月資通"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:ed03b580b873",
+   "kind": "news",
+   "title": "臺灣30天內面臨3,300萬次網路攻擊，Fortinet點出2026年4大資安威脅變局",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "updated": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181528",
+   "pts": [
+    "2026年即將進入尾聲，資安廠商Fortinet台灣區總經理吳章銘上週揭露近一個月來的臺灣網路威脅活動，並剖析今年整體威脅態勢面臨的四大變局。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "臺灣30天內面臨3,300萬次網路攻擊，Fortinet點出2026年4大資安威脅變局",
+    "desc": "2026年即將進入尾聲，資安廠商Fortinet台灣區總經理吳章銘上週揭露近一個月來的臺灣網路威脅活動，並剖析今年整體威脅態勢面臨的四大變局。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ceb81b9c265e",
+   "kind": "news",
+   "title": "冒牌Meta Muse應用程式上架蘋果App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "updated": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181532",
+   "pts": [
+    "今年9月Meta發表個人AI代理Muse，主打為用戶跨網站、跨服務將事情完成，該服務於12月上旬在臺灣開放並引起許多用戶爭相採用，然而，攻擊者也伺機而動，企圖以提供該AI代理的手機應用程式為幌子，意圖挾持使用者的臉書帳號。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "冒牌Meta Muse應用程式上架蘋果App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
+    "desc": "今年9月Meta發表個人AI代理Muse，主打為用戶跨網站、跨服務將事情完成，該服務於12月上旬在臺灣開放並引起許多用戶爭相採用，然而，攻擊者也伺機而動，企圖以提供該AI代理的手機應用程式為幌子，意圖挾持使用者的臉書帳號。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:9ba9816bc6b6",
+   "kind": "news",
+   "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T19:04:29+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "updated": "2026-12-21T19:04:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181523",
+   "pts": [
+    "本日新聞焦點 ● 國泰世華網銀及智能助理服務遭駭客攻擊，攻擊規模及手法仍待釐清 ● GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊 ● Linux eBPF稽核發現25項問題，16項高風險問題全數在上游完成修補"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+    "desc": "本日新聞焦點 ● 國泰世華網銀及智能助理服務遭駭客攻擊，攻擊規模及手法仍待釐清 ● GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊 ● Linux eBPF稽核發現25項問題，16項高風險問題全數在上游完成修補",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ca2ac4459d31",
+   "kind": "news",
+   "title": "生成式 AI 與 AI Agent 普及，API 金鑰安全威脅升溫",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-21T11:15:00+00:00",
+   "first_seen": "2026-12-21T19:04:29+00:00",
+   "updated": "2026-12-21T19:04:29+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11608-bf5b6-1.html",
+   "pts": [
+    "隨著生成式 AI 與自動化代理（AI Agents）快速普及，應用程式開發與系統整合高度仰賴應用程式介面（Application Programming Interface ，API），同步擴大憑證外洩與不安全 API 的攻擊面。根據資安業者 GitGuardian 發布的 2026 年《State"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "生成式 AI 與 AI Agent 普及，API 金鑰安全威脅升溫",
+    "desc": "隨著生成式 AI 與自動化代理（AI Agents）快速普及，應用程式開發與系統整合高度仰賴應用程式介面（Application Programming Interface ，API），同步擴大憑證外洩與不安全 API 的攻擊面。根據資安業者 GitGuardian 發布的 2026 年《State of Secrets Sprawl》報告、新加坡個人資料保護委員會（Personal Data Protection Commission, PDPC）與網路安全局(Cyber Security Agency of Singapore,CSA)聯合發布的警訊，以及身分安全平台Akeyless的風險分析，靜態 API 金鑰的結構性弱點與管理失當，已成為企業面臨資料外洩與未授權存取的致命破口。 AI 服務憑證外洩暴增 81%，外洩數量創歷年新高 GitGuardian 的《State of Secrets Sprawl》報告指出，2025 年 AI 輔助開發的全面採用雖徹底改變了軟體交付速度，卻也導致機敏資訊外洩大幅攀升，使公開 GitHub上新增外洩的機敏資訊年增 34%，總數高達約 2,900 萬筆，創下有紀錄以來單年最大增幅。其中，與 AI 服務相關的憑證成為重災區，外洩數量年增高達 81%，且 AI 輔助撰寫程式碼的機密憑證外洩率平均約為 GitHub 整體基準的兩倍。此外，新興協定亦擴大風險版圖，連接大型語言模型與外部工具的 Model Context Protocol（MCP）成為新的外洩管道，研究人員在公開 GitHub 的 MCP 相關設定檔中便發現了 24,008 筆不重複機敏資訊，當中 2,117 筆經確認仍為有效憑證。更嚴重的是憑證撤銷進度嚴重落後，外洩憑證往往長期有效，依據GitGuardian統計， 2022年外洩的有效機敏資訊中，到了2026年仍有高達64%尚未被撤銷。 API 金鑰的結構性弱點與重大實務風險 Akeyless 與新加坡 PDPC/CSA 的分析均指出，靜態API金鑰雖然部署簡單，卻存在根本性的安全缺陷，近年已引發多起重大資安與個資外洩事件。就靜態金鑰的本質缺陷而言，API 金鑰屬於「持有人憑證」，不僅預設沒有到期時間、缺乏加密身分綁定，更常因權限控管不足而導致過度授權，一旦金鑰遭竊，攻擊者即可直接冒充合法系統存取資料。同時，AI Agent 的普及更進一步放大了攻擊面，由於 AI Agent 運作時會自主發起大量 API 呼叫並串接多項外部服務，使其更容易透過提示詞注入（Prompt Injection）洩漏上下文或日誌中的憑證、在開發者本機環境或容器映像檔中暴露金鑰，甚至遭惡意開源相依套件竊取環境變數。 新加坡 PDPC 與 CSA 歸納五大 API 風險領域 意外暴露個人資料：API 設計不良回傳過多欄位；或原本僅供",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-156308",
+   "kind": "cve",
+   "title": "SQL Server 漏洞 CVE-2026-156308",
+   "sub": "CVE-2026-156308 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "SQL Server"
+   ],
+   "cves": [
+    "CVE-2026-156308"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-21T09:50:53+00:00",
+   "first_seen": "2026-12-21T19:04:26+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156308",
+   "pts": [
+    "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in mysql/rowdata.go that slices binary protocol r"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in mysql/rowdata.go that slices binary protocol result rows without checking packet length. Attackers controlling the MySQL server or the connection can send truncated prepared statement rows to trigger an unrecovered slice-bounds panic and crash the client application.",
+    "refs": [
+     "https://github.com/go-mysql-org/go-mysql/blob/v1.17.0/mysql/rowdata.go#L78-L130",
+     "https://github.com/go-mysql-org/go-mysql/commit/4fcf5278d47118114ff7a7f65455431151d36828",
+     "https://github.com/go-mysql-org/go-mysql/pull/1279",
+     "https://github.com/go-mysql-org/go-mysql/releases/tag/v1.17.1",
+     "https://github.com/go-mysql-org/go-mysql/security/advisories/GHSA-ww2m-xhgx-rjmr"
+    ]
+   }
+  },
   {
    "id": "tw:e33b497cc5b7",
    "kind": "news",
@@ -675,7 +832,7 @@
    "id": "grp:AI 平台:2026-12-21",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 8.9",
+   "sub": "4 個 CVE · 最高 CVSS 8.9",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -684,16 +841,18 @@
    ],
    "cves": [
     "CVE-2026-151203",
-    "CVE-2026-156181"
+    "CVE-2026-156181",
+    "CVE-2026-156184",
+    "CVE-2026-156320"
    ],
    "cvss": 8.9,
    "published": "2026-12-20T21:13:05+00:00",
    "first_seen": "2026-12-20T22:30:29+00:00",
-   "updated": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.9。",
+    "同日公布 4 個漏洞，最高 CVSS 8.9。",
     "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Liveboo"
    ],
    "fix": "",
@@ -702,6 +861,10 @@
    "raw": {
     "descs": [
      "Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.",
+     "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials.",
+     "Summary\n\nAnyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Livebook origin as that user: the widget's JavaScript runs in a sandboxed iframe that is deliberately loaded from a different origin, but it can navigate its own iframe to an HTML file it ships through the documented asset/2 macro. That file is served by the public asset route on the Livebook origin with an extension-derived content type (text/html) and only the default CSP, and the sandbox carries allow-scripts allow-same-origin, so after the navigation the document is same-origin with the page and reaches window.parent. For the visiting user this is script on the Livebook origin, which the project treats as code execution (it can drive the local API with the user's session).\n\nAffected versions\n\nlivebook v0.19.12 (tag v0.19.12, commit b2e6ef735b; the latest release at the time of report). The same asset-serving code is on origin/main at commit dcdaa55a at the time of writing.\n\nCredit\n\nReported by Tyler Graves (GitHub: NotACop38).\n\nThis issue affects livebook: from 0.6.0 before 0.18.9 and from 0.19.0 before 0.19.13.",
+     "Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthenticated attackers to bypass authentication on internal API paths. Attackers can send the default bearer token with any X-Organization-ID header to internal views like /internal/v1/api-deployments/ and read other tenants' records.",
+     "Portkey AI Gateway 1.8.3 through 1.15.2 contains a missing authentication vulnerability that allows unauthenticated attackers to access the /log/stream server-sent events route in default mode. Attackers with network access to the gateway port can connect to /log/stream to capture provider API keys, Authorization headers, prompts and responses for all proxied traffic.",
      "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials."
     ]
    }
@@ -823,7 +986,7 @@
    "cvss": 9.3,
    "published": "2026-12-18T21:18:26+00:00",
    "first_seen": "2026-12-18T22:54:17+00:00",
-   "updated": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
    "pts": [
@@ -836,7 +999,8 @@
    "raw": {
     "descs": [
      "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user.",
-     "ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subclasses to reach the os module, executing code with ComfyUI process privileges."
+     "ComfyUI-Easy-Use 1.3.6 through 1.4.2 contains an eval injection vulnerability in evaluate_formula() that allows attackers to execute Python code via formula widget values. Attackers can craft a workflow with easy simpleMath or easy simpleMathDual nodes that traverses object subclasses to reach the os module, executing code with ComfyUI process privileges.",
+     "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator access when AGENTA_AUTH_KEY is unset or left as 'replace-me'. Attackers can send 'Authorization: Access replace-me' to /api/admin/ routes to reset passwords, create accounts and API keys, transfer organization ownership, and forge Secret tokens for any user."
     ]
    }
   },
@@ -1430,7 +1594,7 @@
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "24 個 CVE · 最高 CVSS 9.3",
+   "sub": "25 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1461,16 +1625,17 @@
     "CVE-2026-137608",
     "CVE-2026-138442",
     "CVE-2026-140345",
+    "CVE-2026-141284",
     "CVE-2026-155365"
    ],
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "同日公布 24 個漏洞，最高 CVSS 9.3。",
+    "同日公布 25 個漏洞，最高 CVSS 9.3。",
     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
    ],
    "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
@@ -1533,7 +1698,8 @@
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
      "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper access control.",
-     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner."
+     "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.",
+     "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation."
     ]
    }
   },
@@ -2271,7 +2437,7 @@
    "id": "grp:Linux:2026-12-17",
    "kind": "group",
    "title": "Linux 核心 多個高風險漏洞",
-   "sub": "14 個 CVE · 最高 CVSS 9.8",
+   "sub": "16 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -2292,16 +2458,18 @@
     "CVE-2026-146149",
     "CVE-2026-146174",
     "CVE-2026-146221",
-    "CVE-2026-146227"
+    "CVE-2026-146227",
+    "CVE-2026-152070",
+    "CVE-2026-152079"
    ],
    "cvss": 9.8,
    "published": "2026-12-16T16:19:06+00:00",
    "first_seen": "2026-12-17T16:42:35+00:00",
-   "updated": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
-    "同日公布 14 個漏洞，最高 CVSS 9.8。",
+    "同日公布 16 個漏洞，最高 CVSS 9.8。",
     "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
    ],
    "fix": "",
@@ -2324,7 +2492,9 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: arm64: vgic-its: Bound PINTID during ITE table restore\n\nDuring ITS table restore (KVM_DEV_ARM_ITS_RESTORE_TABLES), vgic_its_restore_ite()\nvalidates only that the restored interrupt ID satisfies `lpi_id >= VGIC_MIN_LPI`\n(8192) and fails to validate the upper bound against max_lpis_propbaser(propbaser).\n\nSince the ITE PINTID field is 32-bit (bits 47:16), a guest can plant an\nout-of-range LPI INTID in its own in-memory ITS tables prior to restore.\nWhen direct MSI forwarding attaches (via kvm_vgic_v4_set_forwarding()), this\nunchecked intid causes two severe consequences:\n\n1. Out-of-Bounds Memory Write:\n   In its_vlpi_map(), lpi_write_config() calculates the configuration byte\n   target address as `page_address(map->vm->vprop_page) + hwirq - 8192`.\n   Since vprop_page is a 64KB page-granular host allocation and hwirq is\n   unbounded, this causes a 1-byte read-modify-write up to 4GB past the\n   allocation into neighboring memory, with both the offset and written value\n   controlled by the guest.\n\n2. Hardware Command Queue Wedge (Host MSI/IRQ DoS):\n   Immediately following the write, its_vlpi_map() issues a physical VMAPTI\n   command with `virt_id = map->vintid`. Because virt_id exceeds the hardware's\n   architected ID limits, the physical GICv4.1 ITS command queue halts on the\n   malformed descriptor. The hardware read pointer becomes stuck, causing all\n   subsequent ITS commands to time out and permanently breaking host-wide MSI\n   handling until reboot:\n\n     ITS cmd its_build_discard_cmd failed\n     ITS queue timeout (24768 24481)\n     ITS cmd its_build_mapd_cmd failed\n     ITS queue timeout (24800 24481)\n     ITS cmd its_build_vmapp_cmd failed\n\nFix this by validating the upper bound of lpi_id against max_lpis_propbaser()\nin vgic_its_restore_ite(), mirroring the check in vgic_its_cmd_handle_mapi().",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: RFCOMM: Hold the listener across child unlink\n\nrfcomm_sk_state_change() saves the listener pointer, unlinks a closed\nunaccepted child, and then notifies the listener. Once the child is no\nlonger on the accept queue, listener release can finish without waiting\nfor that callback:\n\n  RFCOMM callback                   Listener release\n  lock child socket\n  save parent\n  bt_accept_unlink(child)\n                                    drain the empty accept queue\n                                    drop the last listener reference\n  parent->sk_data_ready(parent)\n\nTake a listener reference before unlinking and release it after the\nnotification. Track that reference separately from SOCK_ZAPPED so a\ndifferent state does not release a reference it never acquired. Drop\nthe DLC lock before either socket can be destroyed.\n\nThe excerpt below retains the headline and stack traces.\n\nKeep the socket reference across accept-queue unlink, as commit\n4bd0b274054f (\"Bluetooth: fix UAF in bt_accept_dequeue()\") does for\nthe dequeued socket.\n\nKASAN report as below:\n\n    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0\n    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75\n\n    Call Trace:\n     <TASK>\n     dump_stack_lvl+0x93/0xd0\n     print_report+0xce/0x630\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __virt_addr_valid+0x20d/0x410\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     kasan_report+0xe0/0x110\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     rfcomm_sk_state_change+0x3a4/0x3f0\n     __rfcomm_dlc_close+0x1a6/0x6d0\n     rfcomm_run+0x1b7c/0x5390\n     ? __pfx_rfcomm_run+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_woken_wake_function+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? lock_release+0xc8/0x280\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? trace_hardirqs_on+0x18/0x160\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __kthread_parkme+0x175/0x220\n     ? __pfx_rfcomm_run+0x10/0x10\n     kthread+0x34f/0x460\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork+0x659/0x940\n     ? __pfx_ret_from_fork+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __switch_to+0x74f/0xf80\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork_asm+0x1a/0x30\n     </TASK>\n\n    Allocated by task 513:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     __kasan_kmalloc+0xaa/0xb0\n     __kmalloc_noprof+0x2d7/0x770\n     sk_prot_alloc+0x13e/0x260\n     sk_alloc+0x37/0xb40\n     bt_sock_alloc+0x40/0x3b0\n     rfcomm_sock_alloc.constprop.0+0x56/0x290\n     rfcomm_sock_create+0xe6/0x170\n     bt_sock_create+0x171/0x330\n     __sock_create+0x2c4/0x730\n     __sys_socket+0x141/0x210\n     __x64_sys_socket+0x77/0xc0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f\n\n    Freed by task 515:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     kasan_save_free_info+0x3b/0x60\n     __kasan_slab_free+0x5f/0x80\n     kfree+0x307/0x580\n     __sk_destruct+0x64f/0x790\n     sk_destruct+0xb3/0xd0\n     __sk_free+0xdd/0x370\n     sk_free+0x51/0x80\n     rfcomm_sock_kill+0x108/0x310\n     rfcomm_sock_release+0x122/0x1a0\n     __sock_release+0xb8/0x270\n     sock_close+0x21/0x30\n     __fput+0x39f/0xa60\n     fput_close_sync+0xff/0x200\n     __x64_sys_close+0x8c/0xf0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nNFSv4/flexfiles: Hold a device node reference for layoutstats encoding\n\nff_layout_mirror_prepare_stats() records a stripe's device under i_lock,\nbut the layoutstats/layoutreturn XDR encode runs later and dereferences\nthe mirror's pinned device node (for the DS netaddr) with no reference\nof its own.  Once a CHANGE notification can re-point the pinned node,\nthat read becomes use-after-free.\n\nTake a node reference at prepare time and carry it with the stripe in a\nper-devinfo nfs4_ff_layoutstat_priv, released in\nff_layout_free_layoutstats().  The priv entries live alongside the\ndevinfo array: co-allocated for LAYOUTSTATS, an additional member of\nnfs4_flexfile_layoutreturn_args for LAYOUTRETURN.",
-     "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb."
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb.",
+     "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+     "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039."
     ]
    }
   },
@@ -3742,7 +3912,7 @@
    "cvss": 9.6,
    "published": "2026-12-16T00:23:32+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-18T00:47:33+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
@@ -4446,6 +4616,11 @@
      "Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)",
      "Improper input validation in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
      "Missing authorization in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+     "Type confusion in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Improper input validation in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
      "Type confusion in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)"
     ]
    }
@@ -8142,15 +8317,15 @@
    "cvss": 9.8,
    "published": "2026-12-09T22:17:45+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-17T16:42:35+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "影響 FortiWeb、FortiAnalyzer、FortiManager、FortiAuthenticator 及 FortiSIEM 多個版本，可能導致繞過身分驗證或執行指令。",
-    "**遠端攻擊者可能利用路徑遍歷繞過身分驗證或存取使用者帳號**，目前尚未發現遭利用情況。"
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -8181,6 +8356,7 @@
      "An Out-of-bounds Write vulnerability [CWE-787] vulnerability in Fortinet FortiMail 8.0.0, FortiMail 7.6.0 through 7.6.5, FortiMail 7.4.0 through 7.4.7, FortiNDR 7.6.0 through 7.6.4, FortiNDR 7.4 all versions, FortiNDR 7.2 all versions, FortiNDR 7.1 all versions, FortiRecorder 7.6.0, FortiRecorder 7.2.0 through 7.2.11, FortiVoice 8.0.0 through 8.0.1, FortiVoice 7.4.0 through 7.4.1, FortiVoice 7.2.0 through 7.2.4, FortiVoice 7.0 all versions may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
+     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
@@ -8546,7 +8722,7 @@
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
    "title": "Chrome 遠端執行程式碼漏洞",
-   "sub": "9 個 CVE · 最高 CVSS 9.6",
+   "sub": "11 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -8556,6 +8732,8 @@
    ],
    "cves": [
     "CVE-2026-141710",
+    "CVE-2026-141777",
+    "CVE-2026-147881",
     "CVE-2026-147905",
     "CVE-2026-147906",
     "CVE-2026-147927",
@@ -8568,15 +8746,15 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:23:31+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-19T02:19:01+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "影響 Windows 平台 159.0.8154.58 以前的 Google Chrome，ANGLE、Tint 及 Views 等組件缺陷可能導致逃逸沙箱並執行任意程式碼。",
-    "**遠端攻擊者可透過特製 HTML 網頁或社交工程手法觸發漏洞**，目前尚未發現遭利用情況。"
+    "同日公布 11 個漏洞，最高 CVSS 9.6。",
+    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -8589,7 +8767,9 @@
      "Missing authorization in Chromoting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
      "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+     "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Out of bounds write in Dawn in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in GPU in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -8923,15 +9103,15 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-18T22:54:17+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
-    "影響 158.0.8127.107 以前的 Google Chrome，包含 Input、ANGLE、Chromoting 等組件的釋放後使用與越界寫入漏洞，可能逃逸沙箱執行任意程式碼。",
-    "**攻擊者可藉由特製 HTML 網頁、擴充功能或網路流量發動攻擊**，目前尚未發現遭利用情況。"
+    "同日公布 279 個漏洞，最高 CVSS 9.6。",
+    "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrar"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -9502,7 +9682,24 @@
      "Use after free in Animation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Extensions in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)"
+     "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Type confusion in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Improper input validation in GPU in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in WebView in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in Device in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Buffer overflow in Dawn in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in WebXR in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+     "Type confusion in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Buffer overflow in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Integer overflow in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Incorrect reference resolution in DevTools in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+     "Missing authorization in Core in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Privilege elevation in Workers in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: Medium)"
     ]
    }
   },
@@ -14843,36 +15040,37 @@
    }
   },
   {
-   "id": "CVE-2026-138252",
-   "kind": "cve",
-   "title": "Windows Server 遠端執行漏洞",
-   "sub": "CVE-2026-138252 · CVSS 7.7",
-   "sev": "note",
+   "id": "grp:Windows Server:2026-12-01",
+   "kind": "group",
+   "title": "Windows 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
     "Windows Server"
    ],
    "cves": [
-    "CVE-2026-138252"
+    "CVE-2026-138252",
+    "CVE-2026-95792"
    ],
-   "cvss": 7.7,
-   "published": "2026-12-01T11:18:55+00:00",
+   "cvss": 9.8,
+   "published": "2026-12-01T07:17:19+00:00",
    "first_seen": "2026-12-01T19:19:46+00:00",
-   "updated": "2026-12-01T19:19:46+00:00",
+   "updated": "2026-12-21T19:04:26+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138252",
    "pts": [
-    "影響 Windows Server，可藉 NTFS 替代資料流標記繞過副檔名檢查，存入 PHP 檔至網頁路徑並**遠端執行程式碼**。",
-    "目前尚未遭利用，需具上傳外掛權限（預設限已驗證前端使用者）；若清除 allowedFrontendGroups 則無需驗證。"
+    "同日公布 2 個漏洞，最高 CVSS 9.8。",
+    "The check for forbidden file extensions could be bypassed by appending a Windows NTFS alternate data stream marker to the file name. On Wind"
    ],
    "fix": "",
-   "ai": true,
-   "ai_ver": 2,
+   "ai": false,
+   "ai_ver": 0,
    "raw": {
-    "desc": "The check for forbidden file extensions could be bypassed by appending a Windows NTFS alternate data stream marker to the file name. On Windows servers, this stored a PHP file in a web-accessible location and allowed remote code execution. Exploitation requires access to the upload plugin, which by default is restricted to authenticated frontend users. If the integrator cleared the setting \"allowedFrontendGroups\", no authentication is required and the severity increases to critical.",
-    "refs": [
-     "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-047"
+    "descs": [
+     "The check for forbidden file extensions could be bypassed by appending a Windows NTFS alternate data stream marker to the file name. On Windows servers, this stored a PHP file in a web-accessible location and allowed remote code execution. Exploitation requires access to the upload plugin, which by default is restricted to authenticated frontend users. If the integrator cleared the setting \"allowedFrontendGroups\", no authentication is required and the severity increases to critical.",
+     "A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication."
     ]
    }
   },
@@ -36233,166 +36431,10 @@
    },
    "fix": "",
    "ai_ver": 2
-  },
-  {
-   "id": "CVE-2026-111497",
-   "kind": "cve",
-   "title": "Brotli 緩衝區溢位漏洞",
-   "sub": "CVE-2026-111497 · CVSS 9.2",
-   "sev": "crit",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    ".NET",
-    "Node.js"
-   ],
-   "cves": [
-    "CVE-2026-111497"
-   ],
-   "cvss": 9.2,
-   "published": "2026-10-22T14:17:37+00:00",
-   "first_seen": "2026-11-18T22:03:25+00:00",
-   "updated": "2026-11-18T22:03:25+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
-   "pts": [
-    "影響全平台 Brotli 1.0.3-1.2.0（含 .NET、Node.js），**可遠端執行任意程式碼**或阻斷服務。",
-    "遠端未驗證攻擊者傳送特製壓縮串流即可觸發記憶體損毀與洩漏，尚無遭利用紀錄，CVSS 9.2。"
-   ],
-   "fix": "將 1.0.3 至 1.2.0 版的 Brotli 函式庫或執行檔更新至 1.0.10、1.1.1 或 1.2.1。",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "desc": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.\n\n\n\n\n\nUsers need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
-    "refs": [
-     "https://github.com/andybalholm/brotli/releases/tag/v1.2.7",
-     "https://nodejs.org/en/blog/vulnerability/october-2026-security-releases#nodejs-brotli-decoder-out-of-bounds-write-permits-remote-code-execution-cve-2026-111497---high",
-     "https://broccoli2shell.com",
-     "https://github.com/advisories/GHSA-9v8h-qqgm-4m35",
-     "https://github.com/dotnet/announcements/issues/494"
-    ]
-   }
-  },
-  {
-   "id": "tw:09854930ad06",
-   "kind": "news",
-   "title": "Node.js發布安全性更新修補10項漏洞，其中CVE-2026-111497可導致遠端程式碼執行，籲儘速更新",
-   "sub": "TWCERT/CC 資安新聞",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Node.js",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-22T09:12:00+00:00",
-   "first_seen": "2026-10-27T08:03:00+00:00",
-   "updated": "2026-10-27T08:03:00+00:00",
-   "src": "TWCERT/CC 資安新聞",
-   "url": "https://www.twcert.org.tw/tw/cp-104-11309-2266c-1.html",
-   "pts": [
-    "Node.js官方於2026年10月21日發布安全性更新，針對22.x、24.x及26.x版本線共修補10項漏洞，其中4項為高風險，包含可導致遠端程式碼執行之Brotli解碼器越界寫入漏洞（CVE-2026-111497）。數位發展部資通安全署亦於10月22日發布 新聞稿 ，呼籲各機關與企業儘速完成"
-   ],
-   "ai": true,
-   "raw": {
-    "title": "Node.js發布安全性更新修補10項漏洞，其中CVE-2026-111497可導致遠端程式碼執行，籲儘速更新",
-    "desc": "Node.js官方於2026年10月21日發布安全性更新，針對22.x、24.x及26.x版本線共修補10項漏洞，其中4項為高風險，包含可導致遠端程式碼執行之Brotli解碼器越界寫入漏洞（CVE-2026-111497）。數位發展部資通安全署亦於10月22日發布 新聞稿 ，呼籲各機關與企業儘速完成更新。Node.js常見於後端服務、容器映像檔、網頁前端工具鏈及部分AI agent命令列工具中，建議企業盤點環境中之Node.js版本並儘速更新。 Node.js 官方公告 Node.js官方於2026年10月21日發布22.23.4、24.22.1及26.12.1版本，共修補10項漏洞，包含高風險4項、中風險3項及低風險3項。其中高風險漏洞如下： CVE 編號 漏洞說明 影響版本線 CVE-2026-111497 Brotli解碼器存在越界寫入（Out-of-Bounds Write）缺陷，可導致遠端程式碼執行 22.x、24.x、26.x CVE-2026-105482 dns.resolve函式處理含NUL字元之名稱時，會將名稱截斷 22.x、24.x、26.x CVE-2026-105483 IP位址以全形數字書寫時，可繞過TLS憑證之主機名稱檢查 24.x、26.x CVE-2026-106069 主機名稱可被寬鬆解析為IP位址時，可繞過TLS憑證之主機名稱檢查 22.x、24.x、26.x 表1、Node.js 2026年10月安全性更新之高風險漏洞（資料來源：Node.js官方公告） 其餘6項中、低風險漏洞涉及連線處理、隨機數重複產生及權限模型（Permission Model）繞過等問題。本次更新亦同步更新Node.js內建之憑證清單，以因應印度憑證機構eMudhra中繼憑證遭入侵事件。官方另指出，已停止支援（End-of-Life）之版本一律受影響，且不會提供修補。 版本線 受影響版本 修補版本 Node.js 22.x 22.23.4之前版本 22.23.4 Node.js 24.x 24.22.1之前版本 24.22.1 Node.js 26.x 26.12.1之前版本 26.12.1 Node.js 20.x及更早版本線 已停止支援 不提供修補，需升級至受支援版本線 表2、Node.js受影響版本與修補版本（資料來源：Node.js官方公告） 企業常見使用情境 Node.js應用範圍廣泛，以下為常見之使用情境，建議一併納入盤點範圍： • 後端服務：微服務架構及各類API伺服器。 • 容器映像檔：伺服器主機及容器化映像檔（Docker Images）中之Node.js版本均需檢視並完成升級。 • 網頁前端工具鏈：網頁前端開發所使用之工具鏈。 • 透過npm安裝之命令列工具：部分AI agent命令列工具（如Gemini CLI）以Node."
-   },
-   "fix": "",
-   "ai_ver": 2
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-80363": [],
-  "CVE-2026-80364": [],
-  "CVE-2026-80365": [],
-  "CVE-2026-80369": [],
-  "CVE-2026-80284": [],
-  "CVE-2026-52803": [],
-  "CVE-2026-137306": [],
-  "CVE-2026-133338": [],
-  "CVE-2026-133977": [],
-  "CVE-2026-133978": [],
-  "CVE-2026-136503": [],
-  "CVE-2026-136505": [],
-  "CVE-2026-136506": [],
-  "CVE-2026-136509": [],
-  "CVE-2026-136512": [],
-  "CVE-2026-136515": [],
-  "CVE-2026-130336": [],
-  "CVE-2026-133979": [],
-  "CVE-2026-137326": [],
-  "CVE-2026-80269": [],
-  "CVE-2026-80286": [],
-  "CVE-2026-136501": [],
-  "CVE-2026-137309": [],
-  "CVE-2026-123679": [
-   "Ivanti"
-  ],
-  "CVE-2025-41450": [],
-  "CVE-2023-25914": [],
-  "CVE-2023-25915": [],
-  "CVE-2026-133324": [],
-  "CVE-2026-133275": [
-   "Cisco"
-  ],
-  "CVE-2026-133311": [],
-  "CVE-2026-132224": [],
-  "CVE-2026-132165": [],
-  "CVE-2026-126187": [],
-  "CVE-2026-126984": [],
-  "CVE-2026-137498": [],
-  "CVE-2026-123903": [
-   "VMware"
-  ],
-  "CVE-2026-123910": [
-   "VMware"
-  ],
-  "CVE-2026-123911": [
-   "VMware"
-  ],
-  "CVE-2026-131767": [],
-  "CVE-2026-134481": [],
-  "CVE-2026-104998": [],
-  "CVE-2026-86470": [],
-  "CVE-2026-135203": [],
-  "CVE-2026-137544": [],
-  "CVE-2026-123912": [
-   "VMware"
-  ],
-  "CVE-2026-130637": [],
-  "CVE-2026-137567": [],
-  "CVE-2026-137499": [],
-  "CVE-2026-137536": [],
-  "CVE-2026-137550": [],
-  "CVE-2026-124840": [],
-  "CVE-2026-124843": [],
-  "CVE-2026-137547": [],
-  "CVE-2026-137584": [],
-  "CVE-2026-133951": [],
-  "CVE-2026-134173": [],
-  "CVE-2026-135641": [],
-  "CVE-2026-136240": [],
-  "CVE-2026-137463": [],
-  "CVE-2026-137465": [],
-  "CVE-2026-135279": [],
-  "CVE-2026-137471": [],
-  "CVE-2026-127041": [],
-  "CVE-2026-124266": [],
-  "CVE-2026-109921": [],
-  "CVE-2026-137456": [],
-  "CVE-2026-76075": [],
-  "CVE-2026-118076": [],
-  "CVE-2026-86322": [],
-  "CVE-2026-137389": [],
-  "CVE-2026-137390": [],
-  "CVE-2026-133342": [],
-  "CVE-2026-124844": [],
-  "CVE-2026-137566": [],
-  "CVE-2026-137585": [],
   "CVE-2026-137586": [
    "AI 平台"
   ],
@@ -39800,10 +39842,89 @@
   "CVE-2026-112220": [],
   "CVE-2026-110027": [],
   "CVE-2026-112245": [],
-  "CVE-2026-112246": []
+  "CVE-2026-112246": [],
+  "CVE-2026-137297": [],
+  "CVE-2026-115258": [],
+  "CVE-2026-134176": [],
+  "CVE-2026-155389": [],
+  "CVE-2026-137300": [],
+  "CVE-2026-115234": [],
+  "CVE-2026-152231": [],
+  "CVE-2026-156532": [],
+  "CVE-2026-156530": [],
+  "CVE-2026-156196": [],
+  "CVE-2026-156211": [],
+  "CVE-2026-156212": [],
+  "CVE-2026-156226": [],
+  "CVE-2026-156245": [],
+  "CVE-2026-156301": [],
+  "CVE-2026-156302": [],
+  "CVE-2026-156316": [],
+  "CVE-2026-156317": [],
+  "CVE-2026-156256": [],
+  "CVE-2026-156281": [],
+  "CVE-2026-156537": [],
+  "CVE-2026-156554": [],
+  "CVE-2026-156569": [],
+  "CVE-2026-156570": [],
+  "CVE-2026-156577": [],
+  "CVE-2026-154683": [],
+  "CVE-2026-154684": [],
+  "CVE-2026-154685": [],
+  "CVE-2026-156789": [],
+  "CVE-2026-151898": [],
+  "CVE-2026-156555": [],
+  "CVE-2026-156441": [],
+  "CVE-2026-154392": [],
+  "CVE-2026-155390": [],
+  "CVE-2026-156781": [],
+  "CVE-2026-156232": [],
+  "CVE-2026-1955": [],
+  "CVE-2026-144471": [],
+  "CVE-2026-154918": [],
+  "CVE-2026-156298": [],
+  "CVE-2026-111799": [],
+  "CVE-2026-126043": [],
+  "CVE-2026-127022": [],
+  "CVE-2026-128843": [],
+  "CVE-2026-128844": [],
+  "CVE-2026-138302": [],
+  "CVE-2026-156568": [],
+  "CVE-2026-19236": [],
+  "CVE-2026-156669": [],
+  "CVE-2026-155931": [],
+  "CVE-2026-147125": [],
+  "CVE-2026-148487": [],
+  "CVE-2026-148591": [],
+  "CVE-2026-121488": [],
+  "CVE-2026-121490": [],
+  "CVE-2026-123048": [],
+  "CVE-2026-149145": [],
+  "CVE-2026-151683": [],
+  "CVE-2026-156142": [],
+  "CVE-2026-156183": [],
+  "CVE-2026-156184": [
+   "AI 平台"
+  ],
+  "CVE-2026-156189": [],
+  "CVE-2026-156193": [],
+  "CVE-2026-156244": [],
+  "CVE-2026-156309": [],
+  "CVE-2026-156310": [],
+  "CVE-2026-156320": [
+   "AI 平台"
+  ],
+  "CVE-2026-156325": [],
+  "CVE-2026-148632": [],
+  "CVE-2026-156533": [],
+  "CVE-2026-156535": [],
+  "CVE-2026-156548": [],
+  "CVE-2026-156551": [],
+  "CVE-2026-156561": [],
+  "CVE-2026-156578": []
  },
- "nvd_last": "2026-12-21T08:56:10+00:00",
- "kev_last": "2026-12-21T08:56:10+00:00",
+ "nvd_last": "2026-12-21T18:58:48+00:00",
+ "kev_last": "2026-12-21T18:58:48+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
