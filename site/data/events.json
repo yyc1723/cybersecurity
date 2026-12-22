@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:26:50+00:00",
+ "generated": "2026-12-22T08:55:36+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -331,6 +331,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "IIS：美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
+    "desc": "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似"
+   },
+   {
     "title": "SonicWall 備份驗證漏洞",
     "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
    },
@@ -339,16 +343,12 @@
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    },
    {
-    "title": "Linux：【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行",
-    "desc": "本日新聞焦點 ● 國泰世華網銀及智能助理服務遭駭客攻擊，攻擊規模及手法仍待釐清 ● GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊 ● Linux eBPF"
+    "title": "其他：法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
+    "desc": "歐盟理事會12月14日宣布，對伊朗伊斯蘭革命衛隊旗下網路攻擊單位Shahid Kaveh及3名軍方人員實施制裁。歐盟指控該單位曾對法國及其他國家的工業控制系統（ICS）發動大規模破"
    },
    {
-    "title": "其他：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
-    "desc": "政府機關與委外廠商之間，往往透過電子郵件、通訊軟體及線上報修系統等管道進行業務聯繫及技術支援，這些管道也可能成為駭客發動社交工程攻擊的途徑。資安署12月21日發布115年11月資通"
-   },
-   {
-    "title": "其他：日本遊戲大廠Konami揭露資料外洩事故，影響逾20年網路商店用戶個資",
-    "desc": "日本遊戲大廠Konami於12月17日揭露資安事件，指出旗下線上商店Konami Style遭到駭客未經授權存取，可能導致多達224萬筆會員註冊資料及600萬筆配送交易紀錄外洩。受"
+    "title": "Ivanti 漏洞 CVE-2026-138610",
+    "desc": "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA befor"
    }
   ],
   "ai": false
@@ -361,6 +361,374 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:d9bb36de6b4e",
+   "kind": "news",
+   "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181570",
+   "pts": [
+    "Ivanti近日揭露旗下雲端IT服務管理（ITSM）平臺發生資安事件，攻擊者利用ARTEX等AI工具自動化濫用產品正常功能，入侵Ivanti雲端環境，並存取客戶提供給ITSM整合服務使用的憑證資料庫。由於Ivanti已接獲部分遭竊憑證被用於登入客戶環境的通報，因此決定暫停所有ITSM雲端環境服務，以"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:3e162e57d0c7",
+   "kind": "news",
+   "title": "Apache Traffic Server三個分支版本存在39個漏洞，包含受保護資源遭未授權存取的漏洞",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181564",
+   "pts": [
+    "Apache基金會（ASF）近日發布快取代理伺服器Traffic Server的2026年12月安全更新，這次總共修補39個漏洞，其中有5個嚴重程度被評為重要（Important）、33個有中度風險、1個有低風險，影響範圍涵蓋9.2.16、10.1.5，以及10.2.1以前的版本。這批漏洞包括HTT"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c77a0b042aed",
+   "kind": "news",
+   "title": "憑證有效性大鬥法！因應ARTEX駭客加速憑證竊取與盜用，Rapid7呼籲企業應衡量憑證撤銷與更換速度，以加快阻斷憑證濫用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181562",
+   "pts": [
+    "AI代理攻擊框架不僅加快網路入侵速度，也正在改變駭客執行及管理攻擊活動的方式。12月21日資安業者Rapid7公布一項針對AI自主滲透測試框架ARTEX操作者工作檔案的分析結果，從攻擊者的角度揭露網路入侵如何成為一套可持續運作、調整攻擊量能，並利用既有成果展開後續攻擊的自動化流程。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f2188b365828",
+   "kind": "news",
+   "title": "展碁國際、美好證券、同致、國巨揭露資安事故",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181563",
+   "pts": [
+    "資訊產品代理商展碁國際（6776）、證券商"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c73f5538dd74",
+   "kind": "news",
+   "title": "美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181560",
+   "pts": [
+    "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似利用NemesIIS漏洞入侵司法部一套用於向政府員工發送緊急通知的舊系統，並存取其資料庫。美國司法部已證實旗下系統遭遇攻"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:3dc35aa499e8",
+   "kind": "news",
+   "title": "Rolex證實12月上旬發現遭駭，疑外洩多國客戶資料",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181559",
+   "pts": [
+    "瑞士名錶業者勞力士（Rolex SA）向媒體Le Temps證實，12月初確認發生資安事件，造成瑞士、英國及亞洲部分客戶資料外洩。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:4cbe27dfc247",
+   "kind": "news",
+   "title": "蘋果發布作業系統更新27.3.1，修補被用於攻擊iPhone用戶的零時差漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:13+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181558",
+   "pts": [
+    "蘋果於12月21日發布27.3.1版的作業系統，包括iOS與iPadOS，以及macOS等皆釋出安全更新版，距離27.3版發布僅相隔約一週。其中最受到關注的是iOS 27.3.1與iPadOS 27.3.1，本次一共修補3個漏洞，分別存在於MobileBackup、WebKit，以及BoringSS"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:bec88525bb78",
+   "kind": "news",
+   "title": "雀巢證實遭駭，外洩資料可能涉及逾百萬個帳號",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181556",
+   "pts": [
+    "先前傳出知名食品公司雀巢疑似遭駭事件，已獲該公司證實。雀巢於12月10日公告指出，已發現未經授權的第三方存取部分該公司資料，內容包括員工資訊，以及部分消費者與合作夥伴資料，目前仍在釐清遭存取資料的完整範圍。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:eb9070eeab5c",
+   "kind": "news",
+   "title": "OpenAI推出GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181555",
+   "pts": [
+    "OpenAI周一（12/21）宣布推出新一代資安模型GPT-6.2 Cyber，強化自主漏洞探索、修補及驗證能力，大幅減少資安研究過程所需的人為介入，同時也將透過資安計畫Daybreak，放寬旗下3款通用AI模型執行資安研究任務的限制。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2b7f512e4e24",
+   "kind": "news",
+   "title": "法國ANSSI提出PQC轉型過渡建議，ECC至少採用384位元、RSA至少3072位元，將修訂主要密碼學指引",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181554",
+   "pts": [
+    "近期密碼學研究進展引發各界對現行公鑰密碼學技術的安全疑慮，除了瀏覽器業者、FIDO聯盟及W3C相繼採取因應措施，國際間也有政府資安主管機關開始提出更具體的因應建議。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8c87fd36ad44",
+   "kind": "news",
+   "title": "日本政府示警2027新年長假資安風險，若無法及時因應漏洞，可預防性暫停非必要系統運作",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "PHP"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181550",
+   "pts": [
+    "繼日本首相高市早苗今年10月針對PHP重大資安漏洞發布貼文，提出若難以及時修補漏洞，可考慮暫停網站運作的建議之後，日本政府如今也針對企業長假期間的資安防護，提出預防性停機的建議。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:022cb464eafa",
+   "kind": "news",
+   "title": "Broadcom修補VMware平臺13個漏洞，包含涉及攻擊者可能突破虛擬機器隔離的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "VMware"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181551",
+   "pts": [
+    "Broadcom於12月17日發布VMware平臺的資安公告，一共修補13個漏洞，影響VMware ESX、vCenter、Workstation、Fusion及Remote Console等產品，包括三個CVSS評分同為9.3分，涉及虛擬機器逃逸（VM Escape）風險的重大漏洞CVE-2026"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a850a2ada811",
+   "kind": "news",
+   "title": "Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181549",
+   "pts": [
+    "Samba繼12月10日修補可能讓攻擊者冒用其他使用者身分存取檔案的重大SMB權限漏洞後，於12月17日再次發布更新，一共修補15個漏洞，包括涉及伺服器記憶體資訊洩漏，以及Active Directory網域控制站的LDAP服務堆積緩衝區溢位的重大漏洞，涵蓋Samba 4.25、4.24及4.23等"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:ece9deba006f",
+   "kind": "news",
+   "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181547",
+   "pts": [
+    "當政府機關發現有人冒用合法身分存取資料，若當下立即切斷連線，民眾正在使用的服務可能跟著中斷。然而，若等到業務主管確認影響範圍再動手因應，屆時資料可能已經外流。對此，微軟亞太區首席資安顧問團隊負責人Mick Dunne認為，機關首長和業務主管須在攻擊發生前，就決定何時可以中斷服務。 Mick Dunn"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c25a1cfa913b",
+   "kind": "news",
+   "title": "Akamai旗下Guardicore技術環境遭未經授權存取，已通知客戶並展開調查",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181544",
+   "pts": [
+    "根據以色列媒體Calcalist旗下科技新聞網站CTech報導，12月20日Akamai著手調查一起未經授權存取事件，攻擊者曾進入Guardicore的技術環境，該公司將這起事件描述為有限範圍的未授權存取。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:537059d48d03",
+   "kind": "news",
+   "title": "印度國營銀行遭駭，逾9億盧比遭非法移轉，警方調查指向OTP及交易核准機制",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T09:01:06+00:00",
+   "first_seen": "2026-12-22T09:01:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181543",
+   "pts": [
+    "印度近日發生一起值得金融業高度關注的資安事故，當地一家國營銀行遭駭，據警方初步調查，攻擊者在短短數日內執行逾千筆未經授權的轉帳交易，非法移轉約9.25億盧比（約新臺幣3.31億元）。值得注意的是，攻擊者疑似直接入侵銀行系統，使一次性密碼（OTP）驗證及交易雙人覆核兩道重要的安全控管機制失效。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:df8217404f5e",
    "kind": "news",
@@ -453,6 +821,31 @@
     "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers"
    ],
    "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-114015",
+   "kind": "cve",
+   "title": "憑證機構 漏洞 CVE-2026-114015",
+   "sub": "CVE-2026-114015 · CVSS 8.1",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "cvss": 8.1,
+   "published": "2026-12-21T21:18:01+00:00",
+   "first_seen": "2026-12-22T09:01:04+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114015",
+   "pts": [
+    "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, H"
+   ],
+   "fix": "原文：This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.",
    "ai": false
   },
   {
@@ -1683,7 +2076,7 @@
   {
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
-   "title": "AI 平台沙箱逃逸與執行漏洞",
+   "title": "AI 平台多項遠端執行漏洞",
    "sub": "25 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1724,16 +2117,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "影響 ServiceNow AI Platform 與 IBM Langflow OSS 1.0.0-1.13.1，可沙箱逃逸或執行程式。",
-    "目前尚未遭利用；**ServiceNow 未驗證即可遠端利用，IBM Langflow 亦可奪管理權或注入指令**。"
+    "ServiceNow AI Platform與IBM Langflow OSS 1.0.0-1.13.1可遭**遠端執行程式碼**或繞過驗證。",
+    "目前尚無遭利用紀錄（CVSS 9.3）；部分漏洞無須驗證即可觸發，部分需具備登入權限或誘騙互動。"
    ],
-   "fix": "ServiceNow 已為託管執行個體部署更新。",
+   "fix": "ServiceNow 已於託管執行個體部署更新；IBM Langflow 尚無修補資訊。",
    "ai": true
   },
   {
    "id": "grp:VMware:2026-12-18",
    "kind": "group",
-   "title": "VMware 多個高風險漏洞",
+   "title": "VMware 多項程式碼執行漏洞",
    "sub": "6 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1755,11 +2148,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149556",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 9.3。",
-    "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with admi"
+    "VMware ESX/Workstation/Fusion/vCenter/Remote Console可遭**主機端執行程式碼**或注入命令。",
+    "目前尚無遭利用紀錄（CVSS 9.3）；多需具備虛擬機管理員或備份寫入權限、啟用特定功能或誘騙點擊連結。"
    ],
-   "fix": "升級至 26H2 以上（依原文擷取）",
-   "ai": false
+   "fix": "vCenter 9.1.x.x 升級至 9.1.2.0100；Workstation 26H1 及 Fusion 26H1 升級至 26H2。",
+   "ai": true
   },
   {
    "id": "tw:c7f654c1ed62",
@@ -1813,7 +2206,7 @@
   {
    "id": "grp:PHP:2026-12-17",
    "kind": "group",
-   "title": "PHP 多個高風險漏洞",
+   "title": "PHP 多項注入與記憶體毀損漏洞",
    "sub": "8 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1837,11 +2230,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-8928",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.3。",
-    "MySQL string escaping bypass with the gb18030 charset can lead to SQL injection. The MySQL native driver (mysqlnd) does not escape a gb18030"
+    "影響 PHP mysqlnd、Apache 模組、OPcache JIT 等元件，**可導致 SQL 注入、命令注入、記憶體毀損或阻斷服務**。",
+    "目前尚無遭利用紀錄（CVSS 9.3）；於特定字元集、Apache 模組、ZTS 建置或 CGI/FPM 等環境下觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:0f07b01a5c94",
@@ -2240,7 +2633,7 @@
   {
    "id": "CVE-2026-131524",
    "kind": "cve",
-   "title": "Cisco Secure Firewall Adaptive Security ",
+   "title": "Cisco 防火牆遠端執行漏洞",
    "sub": "CVE-2026-131524 · CVSS 10.0",
    "sev": "crit",
    "kev": true,
@@ -2257,16 +2650,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
    "pts": [
-    "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat D",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "Cisco Secure Firewall ASA 與 FTD 軟體存在緩衝區溢位，可造成當機或以 root 遠端執行程式碼。",
+    "CVSS 10.0 且**已遭實際利用**；遠端未經驗證攻擊者發送特製 HTTP 請求即可觸發，可能完全控制設備。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
+   "ai": true
   },
   {
    "id": "grp:Linux:2026-12-17",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心多項子系統漏洞",
    "sub": "16 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2298,11 +2691,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
-    "同日公布 16 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
+    "影響 Linux 核心 nvme、NFSv4、smb、xfrm 與 ext4 等子系統，**可能導致記憶體異常或原則繞過**。",
+    "目前尚無遭利用紀錄（CVSS 9.8）；涵蓋儲存、檔案系統與網路封包處理等多個核心模組。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:793459541c91",
@@ -2748,7 +3141,7 @@
   {
    "id": "CVE-2026-137554",
    "kind": "cve",
-   "title": "憑證機構 漏洞 CVE-2026-137554",
+   "title": "動態憑證後端權限驗證缺失漏洞",
    "sub": "CVE-2026-137554 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -2765,10 +3158,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137554",
    "pts": [
-    "The dynamic-certificate backend does not perform authorization checks on LDAP operations that modify the server's NSS certificate trust stor"
+    "dynamic-certificate 後端未對 LDAP 操作檢查授權，**可讓攻擊者竄改 NSS 憑證信任庫或冒用身分**。",
+    "目前尚無遭利用紀錄（CVSS 9.8）；未經驗證的網路用戶端即可新增不受信任 CA、修改存取控制或繞過驗證。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-119786",
@@ -3436,11 +3830,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "影響 Chrome 159.0.8154.107 以前版本，含多項元件漏洞，**可導致沙箱內外遠端執行任意程式碼**。",
-    "包含 10 個 CVE，CVSS 9.6，目前尚未遭利用；遠端攻擊者可藉特製 HTML 頁面觸發，部分須先入侵渲染程序。"
+    "同日公布 185 個漏洞，最高 CVSS 9.6。",
+    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2024-3157",
