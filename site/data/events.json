@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:47:49+00:00",
+ "generated": "2026-12-22T21:58:39+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,6 +335,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "AI 平台多項高風險漏洞",
+    "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
+   },
+   {
     "title": "SonicWall 備份驗證漏洞",
     "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
    },
@@ -343,12 +347,8 @@
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    },
    {
-    "title": "AI 平台多項高風險漏洞",
-    "desc": "目前尚未遭利用。攻擊者可藉 DNS rebinding、未驗證 URL 或惡意 Referer 等途徑觸發，涵蓋未授權存取與供應鏈注入。"
-   },
-   {
-    "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環",
-    "desc": "Ivanti近日揭露旗下雲端IT服務管理（ITSM）平臺發生資安事件，攻擊者利用ARTEX等AI工具自動化濫用產品正常功能，入侵Ivanti雲端環境，並存取客戶提供給ITSM整合服"
+    "title": "AI 平台 漏洞 CVE-2026-158192",
+    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    }
   ],
   "ai": false
@@ -361,6 +361,31 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "CVE-2026-158192",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-158192",
+   "sub": "CVE-2026-158192 · CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-158192"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-22T21:18:10+00:00",
+   "first_seen": "2026-12-22T22:04:15+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
+   "pts": [
+    "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:c0261ac9cf25",
    "kind": "news",
@@ -965,11 +990,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
    "pts": [
-    "影響 DeepSeek-Reasonix 1.34.0 前版、RHOAI、NVIDIA Dynamo 及 Arize Phoenix，**可致執行程式碼或權限提升**。",
-    "目前尚未遭利用。攻擊者可藉 DNS rebinding、未驗證 URL 或惡意 Referer 等途徑觸發，涵蓋未授權存取與供應鏈注入。"
+    "同日公布 4 個漏洞，最高 CVSS 9.9。",
+    "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that checks neither Host nor Origin heade"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:ed03b580b873",
@@ -2241,11 +2266,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "ServiceNow AI Platform與IBM Langflow OSS 1.0.0-1.13.1可遭**遠端執行程式碼**或繞過驗證。",
-    "目前尚無遭利用紀錄（CVSS 9.3）；部分漏洞無須驗證即可觸發，部分需具備登入權限或誘騙互動。"
+    "同日公布 25 個漏洞，最高 CVSS 9.3。",
+    "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
    ],
-   "fix": "ServiceNow 已於託管執行個體部署更新；IBM Langflow 尚無修補資訊。",
-   "ai": true
+   "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
+   "ai": false
   },
   {
    "id": "grp:VMware:2026-12-18",
