@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:58:48+00:00",
+ "generated": "2026-12-22T01:26:50+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -327,28 +327,28 @@
   "date": "2026-12-22",
   "items": [
    {
-    "title": "SQL Server 漏洞 CVE-2026-156308",
-    "desc": "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary"
+    "title": "SQL Server：go-mysql 程式當機漏洞",
+    "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
-    "title": "SonicWall 漏洞 CVE-2026-155756",
-    "desc": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backu"
+    "title": "SonicWall 備份驗證漏洞",
+    "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
    },
    {
-    "title": "Oracle 多個高風險漏洞",
-    "desc": "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported versio"
+    "title": "Oracle 開源專案連線漏洞",
+    "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unau"
-   },
-   {
-    "title": "Citrix 漏洞 CVE-2026-119786",
-    "desc": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one()"
+    "title": "Linux：【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行",
+    "desc": "本日新聞焦點 ● 國泰世華網銀及智能助理服務遭駭客攻擊，攻擊規模及手法仍待釐清 ● GitHub證實遭駭客竊取4,300個內部儲存庫，部分有客戶提供的資訊 ● Linux eBPF"
    },
    {
     "title": "其他：資安署揭委外廠商遭駭事件，駭客盜用廠商客服帳號企圖以DLL側載攻擊入侵機關",
     "desc": "政府機關與委外廠商之間，往往透過電子郵件、通訊軟體及線上報修系統等管道進行業務聯繫及技術支援，這些管道也可能成為駭客發動社交工程攻擊的途徑。資安署12月21日發布115年11月資通"
+   },
+   {
+    "title": "其他：日本遊戲大廠Konami揭露資料外洩事故，影響逾20年網路商店用戶個資",
+    "desc": "日本遊戲大廠Konami於12月17日揭露資安事件，指出旗下線上商店Konami Style遭到駭客未經授權存取，可能導致多達224萬筆會員註冊資料及600萬筆配送交易紀錄外洩。受"
    }
   ],
   "ai": false
@@ -361,6 +361,125 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:df8217404f5e",
+   "kind": "news",
+   "title": "Palo Alto Networks併購Clutch Security，擴大身分安全布局，強化AI代理的身分識別及存取權限控管",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Palo Alto"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T01:32:31+00:00",
+   "first_seen": "2026-12-22T01:32:31+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181509",
+   "pts": [
+    "美國資安業者Palo Alto Networks於12月17日宣布，已簽署正式協議，將併購專注於AI代理及非人類身分（Non-Human Identity，NHI）安全的業者Clutch Security，計畫將相關技術納入旗下AI安全平臺Prisma AIRS，並與身分安全平臺Idira整合，預計"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a357144eace2",
+   "kind": "news",
+   "title": "法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T01:32:31+00:00",
+   "first_seen": "2026-12-22T01:32:31+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181493",
+   "pts": [
+    "歐盟理事會12月14日宣布，對伊朗伊斯蘭革命衛隊旗下網路攻擊單位Shahid Kaveh及3名軍方人員實施制裁。歐盟指控該單位曾對法國及其他國家的工業控制系統（ICS）發動大規模破壞性網路攻擊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:58954fcc38bd",
+   "kind": "news",
+   "title": "分析2027年資安威脅發展趨勢，Check Point點出AI加速漏洞利用、AI代理治理缺口與資料竄改風險",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T01:32:31+00:00",
+   "first_seen": "2026-12-22T01:32:31+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181490",
+   "pts": [
+    "資安業者Check Point於12月14日發布2027年十大資安趨勢預測，認為隨著AI進一步加快駭客利用漏洞的速度，企業將更難在攻擊發生前完成漏洞修補。如何在無法立即修補漏洞的情況下防範攻擊，將成為企業資安防禦的重點。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-138610",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-138610",
+   "sub": "CVE-2026-138610 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-138610"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-22T01:18:07+00:00",
+   "first_seen": "2026-12-22T01:32:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138610",
+   "pts": [
+    "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers"
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-156855",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-156855",
+   "sub": "CVE-2026-156855 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-156855"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-21T19:19:08+00:00",
+   "first_seen": "2026-12-22T01:32:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156855",
+   "pts": [
+    "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that checks neither Host nor Origin heade"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:ed03b580b873",
    "kind": "news",
@@ -456,7 +575,7 @@
   {
    "id": "CVE-2026-156308",
    "kind": "cve",
-   "title": "SQL Server 漏洞 CVE-2026-156308",
+   "title": "go-mysql 程式當機漏洞",
    "sub": "CVE-2026-156308 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -473,10 +592,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156308",
    "pts": [
-    "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in mysql/rowdata.go that slices binary protocol r"
+    "影響 go-mysql 1.17.1 以前版本，因未檢查封包長度，**可導致用戶端應用程式當機**。",
+    "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:e33b497cc5b7",
@@ -941,7 +1061,7 @@
   {
    "id": "CVE-2026-155756",
    "kind": "cve",
-   "title": "SonicWall 漏洞 CVE-2026-155756",
+   "title": "SonicWall 備份驗證漏洞",
    "sub": "CVE-2026-155756 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -958,15 +1078,42 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155756",
    "pts": [
-    "A condition in the R1Soft Server Backup and Continuity Backup Manager agent authentication process involving predictable pseudorandom values"
+    "影響 R1Soft Server Backup 與 Continuity Backup 代理程式，**未經驗證的遠端攻擊者可偽冒並執行指令**。",
+    "目前尚未遭利用（CVSS 9.8）；因認證使用可預測的偽隨機值，暴露於公開網路的代理程式易受遠端連線攻擊。"
    ],
-   "fix": "原文：This issue is addressed in R1Soft Server Backup version 6.18.8.275 and Continuity Backup Agent versions 6.18.8.275 (Linux) and 6.18.8.274 (Windows).",
-   "ai": false
+   "fix": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-154282",
+   "kind": "cve",
+   "title": "GitLab 套件庫權限繞過漏洞",
+   "sub": "CVE-2026-154282 · CVSS 8.8",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-154282"
+   ],
+   "cvss": 8.8,
+   "published": "2026-12-20T21:15:15+00:00",
+   "first_seen": "2026-12-22T01:32:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154282",
+   "pts": [
+    "GitLab 套件庫未檢查帳號是否已停用，**已停用管理員仍可讀取、發布與刪除所有套件**。",
+    "尚未遭利用（CVSS 8.8）；攻擊者須持有停用前建立的存取權杖或密碼，已停用非管理員亦可列出映像檔名稱。"
+   ],
+   "fix": "",
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-21",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台多項高風險漏洞",
    "sub": "4 個 CVE · 最高 CVSS 8.9",
    "sev": "high",
    "kev": false,
@@ -986,16 +1133,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 8.9。",
-    "Summary Anyone who can get a Livebook user to open a notebook and execute a cell that renders a Kino.JS widget can run script on the Liveboo"
+    "影響 Livebook、LiteLLM、Unstract 與 Portkey AI Gateway，**可致未授權存取、SSRF 及金鑰外洩**。",
+    "包含 4 個 CVE，尚未遭利用（CVSS 最高 8.9）；部分漏洞可由未經身分驗證的攻擊者透過網路直接觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Oracle:2026-12-21",
    "kind": "group",
-   "title": "Oracle 多個高風險漏洞",
+   "title": "Oracle 開源專案連線漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1013,16 +1160,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127465",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "Vulnerability in the OpenGrok product of Oracle Open Source Projects. The supported version that is affected is 1.15.0. Easily exploitable v"
+    "影響 OpenGrok 1.15.0 與 Oracle OCI CLI 3.94.1，**未經驗證的攻擊者可透過 HTTP 入侵**。",
+    "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-118130",
    "kind": "cve",
-   "title": "nginx 漏洞 CVE-2026-118130",
+   "title": "WordPress外掛上傳漏洞",
    "sub": "CVE-2026-118130 · CVSS 8.1",
    "sev": "high",
    "kev": false,
@@ -1039,10 +1186,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118130",
    "pts": [
-    "The Gravity Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 3.2.2 via the upload_tmp"
+    "WordPress 的 Gravity Forms 外掛 3.2.2 以下版本存在檔案上傳漏洞，**可讓攻擊者遠端執行程式碼**。",
+    "尚未遭利用（CVSS 8.1）；須同時滿足誤設空副檔名、可繞過上傳欄位及未以 .htaccess 阻擋 PHP（如 nginx）。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:6bf4f8e90d49",
@@ -1070,7 +1218,7 @@
   {
    "id": "grp:AI 平台:2026-12-19",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台認證與執行漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1088,11 +1236,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155908",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.3。",
-    "Agenta before 0.133.2 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to gain administrator"
+    "影響 Agenta (0.133.2) 與 ComfyUI-Easy-Use (1.3.6-1.4.2)，可致管理權限外洩或執行程式碼。",
+    "目前尚未遭利用；**Agenta 若未設 AGENTA_AUTH_KEY 或留預設值即可遠端重設密碼**，後者須透過特製工作流觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:dba58baf21ff",
@@ -1446,8 +1594,8 @@
   {
    "id": "grp:Chrome:2026-12-18",
    "kind": "group",
-   "title": "Chrome 多個高風險漏洞",
-   "sub": "10 個 CVE · 最高 CVSS 9.6",
+   "title": "Chrome 沙箱逃逸漏洞",
+   "sub": "12 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -1464,7 +1612,9 @@
     "CVE-2026-155252",
     "CVE-2026-155253",
     "CVE-2026-155254",
-    "CVE-2026-155255"
+    "CVE-2026-155255",
+    "CVE-2026-155412",
+    "CVE-2026-155413"
    ],
    "cvss": 9.6,
    "published": "2026-12-17T20:18:34+00:00",
@@ -1472,11 +1622,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
-    "同日公布 10 個漏洞，最高 CVSS 9.6。",
-    "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox v"
+    "影響 Google Chrome 159.0.8154.112 前版本（含 Android），**遠端攻擊者可突破沙箱執行任意程式碼**。",
+    "目前尚未遭利用（CVSS 9.6）；攻擊者可透過特製 HTML 網頁、社交工程誘騙安裝擴充功能或同機 Android 應用程式觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-152654",
@@ -1507,7 +1657,7 @@
   {
    "id": "CVE-2026-143945",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-143945",
+   "title": "Node.js 遠端執行漏洞",
    "sub": "CVE-2026-143945 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -1524,15 +1674,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143945",
    "pts": [
-    "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSO"
+    "影響 Node.js 26.x 的 V8 JSON 解析器，**遠端未驗證攻擊者可使程序崩潰並執行任意程式碼**。",
+    "目前尚未遭利用（CVSS 9.8）；僅需傳送深層巢狀畸形 JSON 至 JSON.parse() 即可觸發，攔截錯誤仍會損毀記憶體。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台沙箱逃逸與執行漏洞",
    "sub": "25 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -1573,11 +1724,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "同日公布 25 個漏洞，最高 CVSS 9.3。",
-    "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
+    "影響 ServiceNow AI Platform 與 IBM Langflow OSS 1.0.0-1.13.1，可沙箱逃逸或執行程式。",
+    "目前尚未遭利用；**ServiceNow 未驗證即可遠端利用，IBM Langflow 亦可奪管理權或注入指令**。"
    ],
-   "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
-   "ai": false
+   "fix": "ServiceNow 已為託管執行個體部署更新。",
+   "ai": true
   },
   {
    "id": "grp:VMware:2026-12-18",
@@ -3084,7 +3235,7 @@
   {
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
-   "title": "Chrome 多個高風險漏洞",
+   "title": "Chrome 遠端執行程式碼漏洞",
    "sub": "185 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -3285,16 +3436,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 185 個漏洞，最高 CVSS 9.6。",
-    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
+    "影響 Chrome 159.0.8154.107 以前版本，含多項元件漏洞，**可導致沙箱內外遠端執行任意程式碼**。",
+    "包含 10 個 CVE，CVSS 9.6，目前尚未遭利用；遠端攻擊者可藉特製 HTML 頁面觸發，部分須先入侵渲染程序。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2024-3157",
    "kind": "cve",
-   "title": "Google Chromium Out-of-Bounds Write Vuln",
+   "title": "Chromium 越界寫入漏洞",
    "sub": "CVE-2024-3157 · CVSS 9.6",
    "sev": "crit",
    "kev": true,
@@ -3311,16 +3462,16 @@
    "src": "CISA KEV",
    "url": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html",
    "pts": [
-    "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromi",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Chromium 及 Chrome、Edge、Opera 等瀏覽器，合成元件越界寫入漏洞可讓攻擊者執行沙箱逃逸。",
+    "CVE-2024-3157（CVSS 9.6）**已遭實際利用**；須已入侵 GPU 程序的遠端攻擊者搭配特定 UI 手勢方能觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true
   },
   {
    "id": "kevgrp:Veeam:2026-12-16",
    "kind": "group",
-   "title": "Veeam 多個已遭利用漏洞",
+   "title": "Veeam 路徑遍歷與驗證繞過",
    "sub": "2 個 CVE",
    "sev": "crit",
    "kev": true,
@@ -3338,16 +3489,16 @@
    "src": "CISA KEV",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "pts": [
-    "**同日有 2 個漏洞列入 CISA KEV 已遭利用清單**。",
-    "Veeam Service Provider Console Path Traversal Vulnerability: Veeam Service Provider Console contains a path traversal vulnerability that cou"
+    "影響 Veeam Service Provider Console，路徑遍歷可寫入任意檔案並**可能遠端執行程式碼**，另有驗證繞過漏洞。",
+    "包含 CVE-2026-58072 與 CVE-2026-58073，已遭利用；未經身分驗證的攻擊者可藉驗證繞過冒充受管代理程式。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true
   },
   {
    "id": "kevgrp:Apache:2026-12-16",
    "kind": "group",
-   "title": "Apache 多個已遭利用漏洞",
+   "title": "Apache 編碼與驗證漏洞",
    "sub": "2 個 CVE",
    "sev": "crit",
    "kev": true,
@@ -3365,16 +3516,16 @@
    "src": "CISA KEV",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "pts": [
-    "**同日有 2 個漏洞列入 CISA KEV 已遭利用清單**。",
-    "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability: Apache HTTP Server contains an improper encoding or escaping of ou"
+    "影響 Apache HTTP Server 與 Tomcat，可執行伺服器組態允許但無法直接存取目錄之指令碼，且存在標頭輸入驗證不當。",
+    "CVE-2023-45648、CVE-2024-38474 **已遭利用**；未經驗證遠端攻擊者可送出無效 trailer 標頭觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true
   },
   {
    "id": "CVE-2026-41225",
    "kind": "cve",
-   "title": "F5 BIG-IP Incorrect Use of Privileged AP",
+   "title": "F5 特權 API 誤用漏洞",
    "sub": "CVE-2026-41225 · CVSS 8.6",
    "sev": "crit",
    "kev": true,
@@ -3391,11 +3542,11 @@
    "src": "CISA KEV",
    "url": "https://my.f5.com/manage/s/article/K000160916",
    "pts": [
-    "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated at",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 F5 BIG-IP 的 iControl REST，特權 API 使用不當**可讓攻擊者建立組態物件以執行任意指令**。",
+    "CVE-2026-41225（CVSS 8.6）已遭利用；須具備至少 Manager 角色之高權限已驗證攻擊者方能觸發。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false
+   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品",
+   "ai": true
   },
   {
    "id": "grp:Atlassian:2026-12-16",
@@ -3432,7 +3583,7 @@
   {
    "id": "grp:Oracle:2026-12-16",
    "kind": "group",
-   "title": "Oracle 多個高風險漏洞",
+   "title": "Oracle 多款產品網路漏洞",
    "sub": "58 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -3506,11 +3657,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
    "pts": [
-    "同日公布 58 個漏洞，最高 CVSS 9.9。",
-    "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that a"
+    "影響 Oracle Fusion Middleware、Database、Hyperion 多版本，**可經網路危害受影響產品**。",
+    "含 10 項 CVE，CVSS 9.9，尚未遭利用；未驗證或低權限攻擊者可經 T3、HTTP、LDAP 等網路協定輕易利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-152868",
@@ -3686,7 +3837,7 @@
   {
    "id": "CVE-2026-152115",
    "kind": "cve",
-   "title": "Apache 漏洞 CVE-2026-152115",
+   "title": "XWiki 巨集阻斷服務漏洞",
    "sub": "CVE-2026-152115 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -3703,10 +3854,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152115",
    "pts": [
-    "XWiki Pro Macros is a set of macros for XWiki. Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only"
+    "手動安裝的 XWiki Pro Macros 存在漏洞，**任何訪客皆可觸發伺服器高 CPU 負載或記憶體耗盡**。",
+    "尚未遭利用（CVSS 8.7）；僅影響手動安裝該巨集之實例，透過大型 JSON 選項或 Solr 查詢上限即可觸發。"
    ],
-   "fix": "原文：Pro Macros is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. Any user, including guests, can cause",
-   "ai": false
+   "fix": "升級至 XWiki Pro Macros 1.30.2；JSON 問題可調低 URL 長度上限緩解，Solr 查詢上限問題尚無緩解措施。",
+   "ai": true
   },
   {
    "id": "tw:a04d0b4e84f7",
@@ -3987,7 +4139,7 @@
   {
    "id": "CVE-2026-150227",
    "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-150227",
+   "title": "OpenClaw 程式碼執行漏洞",
    "sub": "CVE-2026-150227 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -4004,10 +4156,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150227",
    "pts": [
-    "OpenClaw before 2026.10.1 contains an arbitrary code execution vulnerability in skill install flows, where the workspace .env blocklist appl"
+    "影響 OpenClaw 2026.10.1 以前版本，因未過濾 Homebrew 環境變數，**安裝套件時可執行任意程式碼**。",
+    "尚未遭利用（CVSS 8.7）；須開啟含惡意 .env 檔的儲存庫並安裝 skill 觸發，為 CVE-2026-53819 不完整修補。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Node.js:2026-12-14",
@@ -6170,7 +6323,7 @@
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
    "title": "Chrome 遠端執行程式碼漏洞",
-   "sub": "11 個 CVE · 最高 CVSS 9.6",
+   "sub": "12 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -6181,6 +6334,7 @@
    "cves": [
     "CVE-2026-141710",
     "CVE-2026-141777",
+    "CVE-2026-141874",
     "CVE-2026-147881",
     "CVE-2026-147905",
     "CVE-2026-147906",
@@ -6197,7 +6351,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "同日公布 11 個漏洞，最高 CVSS 9.6。",
+    "同日公布 12 個漏洞，最高 CVSS 9.6。",
     "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
    ],
    "fix": "",
@@ -13845,9 +13999,9 @@
    "ransomware": false,
    "products": [
     "Cisco",
-    "Ivanti",
+    "SD-WAN",
     "SonicWall",
-    "SD-WAN"
+    "Ivanti"
    ],
    "cves": [
     "CVE-2026-115873",
@@ -13863,7 +14017,7 @@
     "尚未遭利用；需控制上游 API 分頁資料或以唯讀權限存取 Leader API 觸發（CVSS 9.3）。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "tw:07745c21e30f",
@@ -25537,32 +25691,6 @@
     "**此漏洞目前已被證實遭利用**，未經身份驗證的遠端攻擊者可直接發動攻擊。"
    ],
    "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
-   "ai": true
-  },
-  {
-   "id": "CVE-2026-114625",
-   "kind": "cve",
-   "title": "VeloCloud SQL 隱碼注入漏洞",
-   "sub": "CVE-2026-114625 · CVSS 9.4",
-   "sev": "crit",
-   "kev": true,
-   "ransomware": false,
-   "products": [
-    "SD-WAN"
-   ],
-   "cves": [
-    "CVE-2026-114625"
-   ],
-   "cvss": 9.4,
-   "published": "2026-10-23T00:00:00+00:00",
-   "first_seen": "2026-10-27T08:02:41+00:00",
-   "src": "CISA KEV",
-   "url": "https://www.arista.com/en/support/advisories-notices/security-advisory/24838-security-advisory-0199",
-   "pts": [
-    "Arista VeloCloud Orchestrator 地端版存在 CVE-2026-114625 SQL 隱碼注入漏洞，遠端攻擊者可存取特權功能並損害主機與資料。",
-    "**本漏洞 CVSS 評分為 9.4 且已知已遭利用**，目前未發現遭勒索軟體利用。"
-   ],
-   "fix": "",
    "ai": true
   }
  ]
