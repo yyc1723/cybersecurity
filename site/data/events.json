@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:55:36+00:00",
+ "generated": "2026-12-22T16:47:49+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,15 +324,15 @@
   }
  ],
  "todo": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
-   {
-    "title": "SQL Server：go-mysql 程式當機漏洞",
-    "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
-   },
    {
     "title": "IIS：美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
     "desc": "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似"
+   },
+   {
+    "title": "SQL Server：go-mysql 程式當機漏洞",
+    "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
     "title": "SonicWall 備份驗證漏洞",
@@ -343,12 +343,12 @@
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    },
    {
-    "title": "其他：法國700家超市冷凍、冷藏系統遭駭，歐盟制裁伊朗網軍及3名軍方人員",
-    "desc": "歐盟理事會12月14日宣布，對伊朗伊斯蘭革命衛隊旗下網路攻擊單位Shahid Kaveh及3名軍方人員實施制裁。歐盟指控該單位曾對法國及其他國家的工業控制系統（ICS）發動大規模破"
+    "title": "AI 平台多項高風險漏洞",
+    "desc": "目前尚未遭利用。攻擊者可藉 DNS rebinding、未驗證 URL 或惡意 Referer 等途徑觸發，涵蓋未授權存取與供應鏈注入。"
    },
    {
-    "title": "Ivanti 漏洞 CVE-2026-138610",
-    "desc": "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA befor"
+    "title": "Ivanti ITSM雲端服務遭AI攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環",
+    "desc": "Ivanti近日揭露旗下雲端IT服務管理（ITSM）平臺發生資安事件，攻擊者利用ARTEX等AI工具自動化濫用產品正常功能，入侵Ivanti雲端環境，並存取客戶提供給ITSM整合服"
    }
   ],
   "ai": false
@@ -361,6 +361,98 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:c0261ac9cf25",
+   "kind": "news",
+   "title": "兩家波蘭能源業者遭網攻，Orlen一度中斷油庫出貨，Tauron傳客戶個資疑外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T16:53:30+00:00",
+   "first_seen": "2026-12-22T16:53:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181579",
+   "pts": [
+    "12月17日波蘭兩家重要的能源公司Orlen與Tauron遭遇網路攻擊，導致營運出現中斷，資料可能因此外流。波蘭政府發言人Adam Szłapka表示，兩起事件情況嚴重，政府已啟動危機應變機制，但目前沒有資訊顯示兩起攻擊具有關聯。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:cbb87315de0d",
+   "kind": "news",
+   "title": "印度國營銀行Bank of India揭露兩起行動銀行App未經授權存取嘗試，肯亞分行核心銀行系統也預防性暫停運作",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T16:53:30+00:00",
+   "first_seen": "2026-12-22T16:53:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181574",
+   "pts": [
+    "印度金融業近日接連傳出資安事故，除了印度國營銀行Bank of Maharashtra發生的盜轉事件，另一家國營銀行Bank of India也在12月19日及21日於印度國家證券交易所（NSE）及孟買證券交易所（BSE）發布重大訊息，先後揭露其位於非洲的肯亞分行及烏干達子公司所提供的行動銀行服務出"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f6c4e3f48c59",
+   "kind": "news",
+   "title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T16:53:30+00:00",
+   "first_seen": "2026-12-22T16:53:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181575",
+   "pts": [
+    "身分驗證解決方案廠商Okta於12月17日，揭露鎖定美國半導體產業及媒體機構的AI自主攻擊活動，國家級駭客組織O-UNC-103使用ARTEX等AI自主攻擊框架（AOF）鎖定美國半導體產業及媒體機構，受害目標還涵蓋資料中心供應鏈、稀土供應商、AI與量子運算投資機構，以及美國聯邦監管機關等。Okta研"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5832b3bb8db9",
+   "kind": "news",
+   "title": "【資安日報】12月22日，Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-22T16:53:30+00:00",
+   "first_seen": "2026-12-22T16:53:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181565",
+   "pts": [
+    "本日新聞焦點 ● Samba存在重大漏洞，無須帳號就可取得敏感資料或執行任意程式碼 ● Broadcom修補VMware漏洞，含可能突破虛擬機器隔離的重大弱點 ● 印度國營銀行遭駭，逾9億盧比遭非法移轉，調查指向交易核准機制"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:d9bb36de6b4e",
    "kind": "news",
@@ -801,7 +893,7 @@
   {
    "id": "CVE-2026-138610",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-138610",
+   "title": "Ivanti 任意讀檔漏洞",
    "sub": "CVE-2026-138610 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -818,15 +910,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138610",
    "pts": [
-    "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers"
+    "影響 2026.2.0 前版本 openEQUELLA，**遠端攻擊者可讀取資料庫憑證與檔案**。",
+    "目前尚未遭利用，未經驗證攻擊者可向 /p/r/ 或 /icons/ 端點傳送 file: 等絕對路徑觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-114015",
    "kind": "cve",
-   "title": "憑證機構 漏洞 CVE-2026-114015",
+   "title": "憑證驗證網路攔截漏洞",
    "sub": "CVE-2026-114015 · CVSS 8.1",
    "sev": "high",
    "kev": false,
@@ -843,35 +936,40 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114015",
    "pts": [
-    "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, H"
+    "影響未更新的 Safari、iOS、macOS 等系統憑證驗證機制，**攻擊者可攔截網路流量**。",
+    "目前尚未遭利用，攻擊者須處於特權網路位置方能發動流量攔截。"
    ],
-   "fix": "原文：This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.",
-   "ai": false
+   "fix": "更新至 iOS/macOS/Safari 27.3.1、iOS 18.7.13、macOS 15.8.5、14.8.10 等已修補版本。",
+   "ai": true
   },
   {
-   "id": "CVE-2026-156855",
-   "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-156855",
-   "sub": "CVE-2026-156855 · CVSS 8.7",
-   "sev": "high",
+   "id": "grp:AI 平台:2026-12-22",
+   "kind": "group",
+   "title": "AI 平台多項高風險漏洞",
+   "sub": "4 個 CVE · 最高 CVSS 9.9",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
     "AI 平台"
    ],
    "cves": [
-    "CVE-2026-156855"
+    "CVE-2026-11599",
+    "CVE-2026-156855",
+    "CVE-2026-157865",
+    "CVE-2026-67463"
    ],
-   "cvss": 8.7,
+   "cvss": 9.9,
    "published": "2026-12-21T19:19:08+00:00",
    "first_seen": "2026-12-22T01:32:28+00:00",
    "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156855",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
    "pts": [
-    "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that checks neither Host nor Origin heade"
+    "影響 DeepSeek-Reasonix 1.34.0 前版、RHOAI、NVIDIA Dynamo 及 Arize Phoenix，**可致執行程式碼或權限提升**。",
+    "目前尚未遭利用。攻擊者可藉 DNS rebinding、未驗證 URL 或惡意 Referer 等途徑觸發，涵蓋未授權存取與供應鏈注入。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:ed03b580b873",
@@ -1506,7 +1604,7 @@
   {
    "id": "grp:AI 平台:2026-12-21",
    "kind": "group",
-   "title": "AI 平台多項高風險漏洞",
+   "title": "AI 平台認證繞過等漏洞",
    "sub": "4 個 CVE · 最高 CVSS 8.9",
    "sev": "high",
    "kev": false,
@@ -1526,8 +1624,8 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151203",
    "pts": [
-    "影響 Livebook、LiteLLM、Unstract 與 Portkey AI Gateway，**可致未授權存取、SSRF 及金鑰外洩**。",
-    "包含 4 個 CVE，尚未遭利用（CVSS 最高 8.9）；部分漏洞可由未經身分驗證的攻擊者透過網路直接觸發。"
+    "影響 LiteLLM、Unstract、Portkey 及 Livebook，**可致驗證繞過、SSRF 或金鑰外洩**。",
+    "目前尚未遭利用，攻擊者可藉網路連線、預設金鑰、API 金鑰或誘使開啟筆記本觸發。"
    ],
    "fix": "",
    "ai": true
@@ -1555,6 +1653,32 @@
    "pts": [
     "影響 OpenGrok 1.15.0 與 Oracle OCI CLI 3.94.1，**未經驗證的攻擊者可透過 HTTP 入侵**。",
     "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-124332",
+   "kind": "cve",
+   "title": "Windows TLS降級漏洞",
+   "sub": "CVE-2026-124332 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Windows Server"
+   ],
+   "cves": [
+    "CVE-2026-124332"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-20T20:38:31+00:00",
+   "first_seen": "2026-12-22T16:53:26+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124332",
+   "pts": [
+    "影響 Windows 10 及 Windows Server 2019 等舊版的 libcurl，**可能忽略 TLS 1.3 下限而降級**。",
+    "目前尚未遭利用，須使用 Schannel 後端且設定 TLS 1.3 最小版本但未設上限時才會觸發。"
    ],
    "fix": "",
    "ai": true
@@ -3167,7 +3291,7 @@
   {
    "id": "CVE-2026-119786",
    "kind": "cve",
-   "title": "Citrix 漏洞 CVE-2026-119786",
+   "title": "Citrix 記憶體存取漏洞",
    "sub": "CVE-2026-119786 · CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -3184,10 +3308,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119786",
    "pts": [
-    "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in xenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is us"
+    "影響 Citrix 的 Xen HVM 與 PVH 客體，因 IOMMU TLB 清除範圍不足，**可能讓客體存取未分配的記憶體**。",
+    "目前尚未遭利用。此漏洞（CVE-2026-119786）發生於 xenmem_add_to_physmap 等 hypercall 執行期間。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:c25482612b41",
@@ -3629,7 +3754,7 @@
   {
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
-   "title": "Chrome 遠端執行程式碼漏洞",
+   "title": "Chrome 遠端執行漏洞",
    "sub": "185 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -3830,11 +3955,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 185 個漏洞，最高 CVSS 9.6。",
-    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
+    "影響 Google Chrome 159.0.8154.107 前版，多個元件存在記憶體與型別混淆漏洞，**可讓遠端攻擊者執行任意程式碼**。",
+    "目前尚未遭利用。攻擊者可透過特製 HTML 頁面觸發，部分漏洞在渲染程序遭入侵後更可逃逸沙箱限制。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2024-3157",
@@ -4112,7 +4237,7 @@
   {
    "id": "grp:Apache:2026-12-16",
    "kind": "group",
-   "title": "Apache 多個高風險漏洞",
+   "title": "Apache 等驗證繞過漏洞",
    "sub": "13 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -4142,16 +4267,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118580",
    "pts": [
-    "同日公布 13 個漏洞，最高 CVSS 9.8。",
-    "Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when invalidAuthentication"
+    "影響 Apache Tomcat、Oracle 企業管理外掛及 Cyberwatch，**可致驗證繞過、請求走私或執行任意程式碼**。",
+    "目前尚未遭利用。部分漏洞可由低權限或遠端 HTTP 攻擊者觸發，Cyberwatch 則需由受監控資產的本機使用者觸發。"
    ],
-   "fix": "升級至 11.0.30、10.1.63、9.0.125 以上（依原文擷取）",
-   "ai": false
+   "fix": "Apache Tomcat 建議升級至 11.0.30、10.1.63 或 9.0.125 版本。",
+   "ai": true
   },
   {
    "id": "CVE-2025-33021",
    "kind": "cve",
-   "title": "SonicWall 漏洞 CVE-2025-33021",
+   "title": "SonicWall 遠端執行漏洞",
    "sub": "CVE-2025-33021 · CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -4168,10 +4293,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-33021",
    "pts": [
-    "An input validation vulnerability was discovered in ZTS' CLI and SFTP Log Services. The vulnerability could potentially lead to remote code "
+    "影響 SonicWall ZTS 的 CLI 與 SFTP 日誌服務，因輸入驗證缺陷，**可能導致遠端執行程式碼**。",
+    "目前尚未遭利用。此漏洞（CVE-2025-33021）不影響採用 Istio 架構的部署環境。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-151699",
@@ -4203,7 +4329,7 @@
   {
    "id": "grp:Cisco:2026-12-15",
    "kind": "group",
-   "title": "Cisco 多個高風險漏洞",
+   "title": "Cisco 等產品權限提升漏洞",
    "sub": "2 個 CVE · 最高 CVSS 10.0",
    "sev": "crit",
    "kev": false,
@@ -4222,11 +4348,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149352",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 10.0。",
-    "The alternative login for the factory reset accepts a fixed response outside the reset window. An unauthenticated attacker who reaches the m"
+    "影響 Cisco 與 SonicWall 產品，因重設登入與 XPath 過濾缺陷，**可讓攻擊者取得 SUPER_ADMIN 權限**。",
+    "目前尚未遭利用。未經驗證攻擊者連線管理連接埠可刪除管理帳號，已註冊用戶端亦可從內部服務取得權杖。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-152115",
@@ -4559,7 +4685,7 @@
   {
    "id": "grp:Node.js:2026-12-14",
    "kind": "group",
-   "title": "Node.js 多個高風險漏洞",
+   "title": "Node.js 套件阻斷與洩密",
    "sub": "3 個 CVE · 最高 CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -4578,11 +4704,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151499",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 8.7。",
-    "Parse Server before 9.12.0-alpha.7 contains a denial of service vulnerability that allows unauthenticated attackers to block the Node.js eve"
+    "影響 Parse Server 9.12.0-alpha.7 前及 Axios 特定版本，**可致阻斷服務或憑證標頭外洩**。",
+    "目前尚未遭利用，攻擊者可透過多層鍵值請求、惡意伺服器回應或控制子網域重導向觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-151414",
@@ -8899,7 +9025,7 @@
   {
    "id": "grp:PHP:2026-12-05",
    "kind": "group",
-   "title": "PHP HHVM 多重漏洞",
+   "title": "PHP HHVM 記憶體漏洞",
    "sub": "2 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -8917,11 +9043,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139939",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.8。",
-    "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data a"
+    "影響 1735d29efa5896352c357bdbf3ba54f471d5a0ef 前 HHVM，**可致釋放後使用或越界寫入**。",
+    "目前尚未遭利用；攻擊者可透過可控反序列化資料或特定字串大小觸發。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:00b69f2388b7",
