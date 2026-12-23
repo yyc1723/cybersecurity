@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:22:03+00:00",
+ "generated": "2026-12-23T10:02:51+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,6 +335,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
+   },
+   {
     "title": "AI 平台多項高風險漏洞",
     "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
    },
@@ -345,10 +349,6 @@
    {
     "title": "Oracle 開源專案連線漏洞",
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
-   },
-   {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    }
   ],
   "ai": false
@@ -361,6 +361,471 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:ec7095eb7d17",
+   "kind": "news",
+   "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181626",
+   "pts": [
+    "葡萄牙國營銀行Caixa Geral de Depósitos（CGD）於12月20日遭遇網路攻擊，不僅造成部分重要線上銀行服務中斷，也波及分行臨櫃業務。截至22日晚間，其網路銀行及行動銀行App仍未恢復運作，該行表示，暫停這些線上服務是基於安全考量所採取的預防性措施。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:e09c0359c8d8",
+   "kind": "news",
+   "title": "OpenRouter新增零資料留存驗證機制，持續檢測1,436個AI推論端點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181623",
+   "pts": [
+    "AI模型路由平臺OpenRouter於12月21日推出零資料留存驗證機制Verified ZDR，使用者可指定只將AI推論請求送往通過驗證的供應商，上線首日支援127款模型。該公司也定期檢測88家供應商的1,436個推論服務端點，追查提示詞外洩或遭挪用的跡象。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:075c84bd957f",
+   "kind": "news",
+   "title": "LastPass用戶小心網釣攻擊！有攻擊者偽造帳號安全通知，企圖即時攔截密碼與雙因素驗證碼",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181622",
+   "pts": [
+    "12月18日密碼管理服務LastPass對其用戶提出警告，他們發現最新一波假冒該公司的網釣活動LimoLane，攻擊者寄送帳號安全通知，利用使用者對帳號異常的疑慮，誘騙其點擊郵件中的連結，進入仿冒登入網頁，目的是挾持受害用戶的主密碼。這波攻擊自12月16日左右開始，LastPass與資安公司Dopp"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b4e9c41e11fd",
+   "kind": "news",
+   "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181620",
+   "pts": [
+    "12月18日英國資訊委員會（ICO）公布英國稅務暨海關總署（HMRC）2023年資料外洩事故的調查結果，指出事故造成的原因是該機關未妥善管理系統漏洞及監控資安事件，導致攻擊者利用已知漏洞CVE-2017-10271（CVSS嚴重程度為7.5分），成功入侵Oracle WebLogic伺服器，並竊得超"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2017-10271",
+   "kind": "cve",
+   "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬",
+   "sub": "CVE-2017-10271 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2017-10271"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181620",
+   "pts": [
+    "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are "
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "tw:c8152f66f7f6",
+   "kind": "news",
+   "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181614",
+   "pts": [
+    "英國國防部（Ministry of Defence，MoD）於12月17日公布一項AI資安工具的預計採購計畫，規畫建立一套對抗式機器學習（Adversarial Machine Learning，AML）工具組，測試不同人工智慧（AI）模型及架構可能存在的弱點，作為軍事AI系統部署前的安全驗證工具。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a8abf1e8abc1",
+   "kind": "news",
+   "title": "一臺家電出貨前，得過哪些資安關卡？看看Panasonic臺灣實驗室怎麼做！",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181616",
+   "pts": [
+    "一項已經排定出貨的產品，在上市前的資安測試中出了問題。事業單位決定暫停出貨。臺灣松下電器（Panasonic Taiwan）製品資訊安全中心網路實驗室負責人陳谷傑回憶，這一延，大約延了半年。陳谷傑沒透露是哪一項產品，也沒說當時發現了什麼漏洞。 一份寫著「高風險」的報告，能讓產品主管改變出貨計畫嗎？臺"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:7c62252f563c",
+   "kind": "news",
+   "title": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181615",
+   "pts": [
+    "數家韓國媒體報導，韓國國營企業韓國水力原子力公司（KHNP）日前發生網路攻擊事件，導致約17,000名員工的個人資訊外洩，但該公司強調不影響核電廠運作，核電資料也未外流。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:a5f68997debe",
+   "kind": "news",
+   "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181584",
+   "pts": [
+    "因應AI網攻威脅日益嚴峻，韓國政府將加強對國家核心技術產業的資安檢查。韓國產業通商部與科學技術資訊通信部於12月21日宣布成立跨部會專案小組，將透過實地檢查及技術保護輔導改善，主動發掘產業界的資安弱點，並協助企業迅速改善，以防範網路攻擊導致國家核心技術外洩。 韓國產業通商部指出，隨著AI輔助網路攻擊"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:51b407c98f03",
+   "kind": "news",
+   "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181611",
+   "pts": [
+    "美國司法部公布針對駭客組織ShinyHunters兩名成員的起訴內容，指控兩名法國籍嫌犯曾參與竊取超過60家企業資料，並共同經營地下駭客論壇BreachForums。其中一名嫌犯Adel Zohair El Mainy更被控以ShinyHunters名義勒索至少30個受害機構，索取超過3,000萬美"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:307dde5ac36b",
+   "kind": "news",
+   "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181610",
+   "pts": [
+    "12月21日開源路由器韌體OpenWrt釋出25.12.7版，修補路由器網頁管理介面存在13年的重大漏洞GHSA-788h-w5m4-j5xv（尚未登記CVE編號），攻擊者只要能連上管理介面，就可能不必登入，以root權限在路由器上執行指令。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:cf76f0666ca3",
+   "kind": "news",
+   "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181608",
+   "pts": [
+    "日本政府日前發布新年長假資安防護建議，提出預防性暫停非必要系統運作的風險因應選項。如今，日本也出現公務機構主動採取預防性停機措施的具體案例。日本厚生勞動省所管轄的獨立行政法人醫藥品醫療機器綜合機構（PMDA），於12月21日公布新年長假期間業務系統暫停運作計畫，為防範網路攻擊，將預防性暫停多項業務系"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:07e2200b24dc",
+   "kind": "news",
+   "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181606",
+   "pts": [
+    "駭客於12月22日濫用開源向量資料庫Milvus官方Python套件PyMilvus的自動化發布流程，將植入竊密程式的3.0.6版上架Python套件庫PyPI，企圖竊取雲端服務及AI開發工具的帳號憑證。由於竊密程式本身有錯誤，未能將蒐集到的資料傳出。 開發人員可透過PyMilvus以Python存"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8b3d62a38749",
+   "kind": "news",
+   "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181609",
+   "pts": [
+    "歐洲之星（Eurostar）及西班牙國鐵（Renfe）日前分別證實發生資安事件，前者旅客個資可能外洩，後者則已確認用戶個資遭竊。 歐洲之星營運連通法、英、比、荷及德國的高速鐵路。FrenchBreaches12月20日報導歐洲之星發送客戶通知信件告知資安事件，該公司已向法新社（AFP）證實此事。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:c40db0cb2930",
+   "kind": "news",
+   "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181605",
+   "pts": [
+    "全球會計及顧問業者Deloitte證實，其美國業務部門今年9月發生資安事件，攻擊者未經授權存取內部員工薪資紀錄，造成近39萬名員工個資與財務資訊暴露。根據Deloitte向德州總檢察長辦公室提交的資料，此次事件共影響389,450人，其中包含37,296名德州居民，Deloitte已向受影響員工寄發"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b55c9592c290",
+   "kind": "news",
+   "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181603",
+   "pts": [
+    "全球網頁標準組織W3C於12月21日公布資安事件，駭客在12月19日至20日期間，利用公開HTML驗證服務Nu HTML Checker的漏洞入侵內部基礎設施，並在約32小時內橫向移動至其他系統，取得多臺伺服器、組態管理系統及原始碼儲存庫的讀取權限，竊取帳號密碼雜湊值、會員資料、員工郵件及內部文件。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:5b14d974d717",
+   "kind": "news",
+   "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache",
+    "Java"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181602",
+   "pts": [
+    "Java Web應用程式伺服器軟體專案Apache Tomcat於12月15日揭露17個漏洞，涵蓋Tomcat 11、10及9系列，可能造成叢集通訊遭未經授權訊息干擾、服務阻斷、敏感資訊暴露及安全限制遭繞過，並發布Tomcat 11.0.30、10.1.63及9.0.125等版本修補這批漏洞。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b0d02cb54d65",
+   "kind": "news",
+   "title": "IKEA因第三方IT服務供應商被駭，歐洲多國及新加坡等地上百萬名客戶資料外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181601",
+   "pts": [
+    "瑞典家具巨擘IKEA近日說明，外部行銷服務平臺供應商Yotpo發生駭客入侵事件，導致歐洲多國及新加坡等地IKEA會員資料外洩，影響上百萬顧客。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9c394fee84eb",
+   "kind": "news",
+   "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181599",
+   "pts": [
+    "微軟執行長Satya Nadella在12月20日呼籲頂尖AI廠商，改變資安防禦應用的收費方式，以實際所需的運算資源成本取代按Token計價，並讓資安團隊自由搭配不同的AI模型，避免企業每逢更強大的模型問世，就得花更多錢才能維持原有的防護水準。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-144980",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-144980",
+   "sub": "CVE-2026-144980 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-23T06:18:08+00:00",
+   "first_seen": "2026-12-23T10:08:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "pts": [
+    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:f7f1487da5ea",
    "kind": "news",
@@ -505,6 +970,40 @@
    ],
    "fix": "",
    "ai": true
+  },
+  {
+   "id": "grp:Linux:2026-12-22",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "9 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-146257",
+    "CVE-2026-146264",
+    "CVE-2026-146267",
+    "CVE-2026-146269",
+    "CVE-2026-146275",
+    "CVE-2026-146304",
+    "CVE-2026-146310",
+    "CVE-2026-146327",
+    "CVE-2026-146330"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-22T14:19:31+00:00",
+   "first_seen": "2026-12-23T10:08:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146257",
+   "pts": [
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server-smbd_conn without a reference or lock smbd"
+   ],
+   "fix": "",
+   "ai": false
   },
   {
    "id": "tw:d9bb36de6b4e",

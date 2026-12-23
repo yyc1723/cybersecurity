@@ -17,6 +17,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
+   },
+   {
     "title": "AI 平台多項高風險漏洞",
     "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
    },
@@ -27,15 +31,619 @@
    {
     "title": "Oracle 開源專案連線漏洞",
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
-   },
-   {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:ec7095eb7d17",
+   "kind": "news",
+   "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "updated": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181626",
+   "pts": [
+    "葡萄牙國營銀行Caixa Geral de Depósitos（CGD）於12月20日遭遇網路攻擊，不僅造成部分重要線上銀行服務中斷，也波及分行臨櫃業務。截至22日晚間，其網路銀行及行動銀行App仍未恢復運作，該行表示，暫停這些線上服務是基於安全考量所採取的預防性措施。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "葡萄牙國營銀行CGD遭網路攻擊，預防性暫停網銀及App服務已逾兩天，分行臨櫃業務也受波及",
+    "desc": "葡萄牙國營銀行Caixa Geral de Depósitos（CGD）於12月20日遭遇網路攻擊，不僅造成部分重要線上銀行服務中斷，也波及分行臨櫃業務。截至22日晚間，其網路銀行及行動銀行App仍未恢復運作，該行表示，暫停這些線上服務是基於安全考量所採取的預防性措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e09c0359c8d8",
+   "kind": "news",
+   "title": "OpenRouter新增零資料留存驗證機制，持續檢測1,436個AI推論端點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "updated": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181623",
+   "pts": [
+    "AI模型路由平臺OpenRouter於12月21日推出零資料留存驗證機制Verified ZDR，使用者可指定只將AI推論請求送往通過驗證的供應商，上線首日支援127款模型。該公司也定期檢測88家供應商的1,436個推論服務端點，追查提示詞外洩或遭挪用的跡象。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "OpenRouter新增零資料留存驗證機制，持續檢測1,436個AI推論端點",
+    "desc": "AI模型路由平臺OpenRouter於12月21日推出零資料留存驗證機制Verified ZDR，使用者可指定只將AI推論請求送往通過驗證的供應商，上線首日支援127款模型。該公司也定期檢測88家供應商的1,436個推論服務端點，追查提示詞外洩或遭挪用的跡象。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:075c84bd957f",
+   "kind": "news",
+   "title": "LastPass用戶小心網釣攻擊！有攻擊者偽造帳號安全通知，企圖即時攔截密碼與雙因素驗證碼",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "updated": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181622",
+   "pts": [
+    "12月18日密碼管理服務LastPass對其用戶提出警告，他們發現最新一波假冒該公司的網釣活動LimoLane，攻擊者寄送帳號安全通知，利用使用者對帳號異常的疑慮，誘騙其點擊郵件中的連結，進入仿冒登入網頁，目的是挾持受害用戶的主密碼。這波攻擊自12月16日左右開始，LastPass與資安公司Dopp"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "LastPass用戶小心網釣攻擊！有攻擊者偽造帳號安全通知，企圖即時攔截密碼與雙因素驗證碼",
+    "desc": "12月18日密碼管理服務LastPass對其用戶提出警告，他們發現最新一波假冒該公司的網釣活動LimoLane，攻擊者寄送帳號安全通知，利用使用者對帳號異常的疑慮，誘騙其點擊郵件中的連結，進入仿冒登入網頁，目的是挾持受害用戶的主密碼。這波攻擊自12月16日左右開始，LastPass與資安公司Doppel合作調查相關惡意網址，並強調該公司不會透過郵件要求用戶提供主密碼，用戶切勿點選可疑的郵件連結，呼籲用戶採用FIDO2、WebAuthn通行密鑰，或實體安全金鑰等方式來加強身分驗證防護。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b4e9c41e11fd",
+   "kind": "news",
+   "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:30+00:00",
+   "updated": "2026-12-23T10:08:30+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181620",
+   "pts": [
+    "12月18日英國資訊委員會（ICO）公布英國稅務暨海關總署（HMRC）2023年資料外洩事故的調查結果，指出事故造成的原因是該機關未妥善管理系統漏洞及監控資安事件，導致攻擊者利用已知漏洞CVE-2017-10271（CVSS嚴重程度為7.5分），成功入侵Oracle WebLogic伺服器，並竊得超"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+    "desc": "12月18日英國資訊委員會（ICO）公布英國稅務暨海關總署（HMRC）2023年資料外洩事故的調查結果，指出事故造成的原因是該機關未妥善管理系統漏洞及監控資安事件，導致攻擊者利用已知漏洞CVE-2017-10271（CVSS嚴重程度為7.5分），成功入侵Oracle WebLogic伺服器，並竊得超過850萬人的個資。ICO認定HMRC違反英國GDPR有關個人資料安全及處理安全性的規定，並對其長達6年未修補漏洞的作法予以譴責。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2017-10271",
+   "kind": "cve",
+   "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬",
+   "sub": "CVE-2017-10271 · CVSS 7.5",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Oracle"
+   ],
+   "cves": [
+    "CVE-2017-10271"
+   ],
+   "cvss": 7.5,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome 報導",
+   "url": "https://www.ithome.com.tw/news/181620",
+   "pts": [
+    "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "name": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
+    "desc": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are affected are 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and 12.2.1.2.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3 to compromise Oracle WebLogic Server. Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.0 Base Score 7.5 (Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).",
+    "news": "12月18日英國資訊委員會（ICO）公布英國稅務暨海關總署（HMRC）2023年資料外洩事故的調查結果，指出事故造成的原因是該機關未妥善管理系統漏洞及監控資安事件，導致攻擊者利用已知漏洞CVE-2017-10271（CVSS嚴重程度為7.5分），成功入侵Oracle WebLogic伺服器，並竊得超過850萬人的個資。ICO認定HMRC違反英國GDPR有關個人資料安全及處理安全性的規定，並對其長達6年未修補漏洞的作法予以譴責。"
+   }
+  },
+  {
+   "id": "tw:c8152f66f7f6",
+   "kind": "news",
+   "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181614",
+   "pts": [
+    "英國國防部（Ministry of Defence，MoD）於12月17日公布一項AI資安工具的預計採購計畫，規畫建立一套對抗式機器學習（Adversarial Machine Learning，AML）工具組，測試不同人工智慧（AI）模型及架構可能存在的弱點，作為軍事AI系統部署前的安全驗證工具。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "英國國防部預告採購AI對抗式測試工具，強化軍事AI安全驗證",
+    "desc": "英國國防部（Ministry of Defence，MoD）於12月17日公布一項AI資安工具的預計採購計畫，規畫建立一套對抗式機器學習（Adversarial Machine Learning，AML）工具組，測試不同人工智慧（AI）模型及架構可能存在的弱點，作為軍事AI系統部署前的安全驗證工具。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a8abf1e8abc1",
+   "kind": "news",
+   "title": "一臺家電出貨前，得過哪些資安關卡？看看Panasonic臺灣實驗室怎麼做！",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181616",
+   "pts": [
+    "一項已經排定出貨的產品，在上市前的資安測試中出了問題。事業單位決定暫停出貨。臺灣松下電器（Panasonic Taiwan）製品資訊安全中心網路實驗室負責人陳谷傑回憶，這一延，大約延了半年。陳谷傑沒透露是哪一項產品，也沒說當時發現了什麼漏洞。 一份寫著「高風險」的報告，能讓產品主管改變出貨計畫嗎？臺"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "一臺家電出貨前，得過哪些資安關卡？看看Panasonic臺灣實驗室怎麼做！",
+    "desc": "一項已經排定出貨的產品，在上市前的資安測試中出了問題。事業單位決定暫停出貨。臺灣松下電器（Panasonic Taiwan）製品資訊安全中心網路實驗室負責人陳谷傑回憶，這一延，大約延了半年。陳谷傑沒透露是哪一項產品，也沒說當時發現了什麼漏洞。 一份寫著「高風險」的報告，能讓產品主管改變出貨計畫嗎？臺灣松下電器製品資訊安全中心技術負責人張智翔說，實驗室無法強制事業單位修改產品。所以，他得說明，漏洞一旦遭到利用，可能讓消費者家裡的機器無法使用，甚至使雲端平臺癱瘓，連帶影響公司營運與商譽。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7c62252f563c",
+   "kind": "news",
+   "title": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181615",
+   "pts": [
+    "數家韓國媒體報導，韓國國營企業韓國水力原子力公司（KHNP）日前發生網路攻擊事件，導致約17,000名員工的個人資訊外洩，但該公司強調不影響核電廠運作，核電資料也未外流。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "韓國國營水力核能發電公司遭網路攻擊，約1.7萬名員工個資外洩",
+    "desc": "數家韓國媒體報導，韓國國營企業韓國水力原子力公司（KHNP）日前發生網路攻擊事件，導致約17,000名員工的個人資訊外洩，但該公司強調不影響核電廠運作，核電資料也未外流。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a5f68997debe",
+   "kind": "news",
+   "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181584",
+   "pts": [
+    "因應AI網攻威脅日益嚴峻，韓國政府將加強對國家核心技術產業的資安檢查。韓國產業通商部與科學技術資訊通信部於12月21日宣布成立跨部會專案小組，將透過實地檢查及技術保護輔導改善，主動發掘產業界的資安弱點，並協助企業迅速改善，以防範網路攻擊導致國家核心技術外洩。 韓國產業通商部指出，隨著AI輔助網路攻擊"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "因應AI網攻威脅，韓國政府將針對半導體等國家核心技術產業展開資安檢查，主要合作廠商也納入範圍",
+    "desc": "因應AI網攻威脅日益嚴峻，韓國政府將加強對國家核心技術產業的資安檢查。韓國產業通商部與科學技術資訊通信部於12月21日宣布成立跨部會專案小組，將透過實地檢查及技術保護輔導改善，主動發掘產業界的資安弱點，並協助企業迅速改善，以防範網路攻擊導致國家核心技術外洩。 韓國產業通商部指出，隨著AI輔助網路攻擊等資安威脅日益嚴峻，企業對AI及雲端服務的運用，以及國內外營運據點與合作廠商之間的資訊系統串接也日益廣泛，個別企業的資安弱點不僅可能導致國家核心技術外洩，更可能對整體產業供應鏈構成威脅。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:51b407c98f03",
+   "kind": "news",
+   "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181611",
+   "pts": [
+    "美國司法部公布針對駭客組織ShinyHunters兩名成員的起訴內容，指控兩名法國籍嫌犯曾參與竊取超過60家企業資料，並共同經營地下駭客論壇BreachForums。其中一名嫌犯Adel Zohair El Mainy更被控以ShinyHunters名義勒索至少30個受害機構，索取超過3,000萬美"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "美國起訴兩名駭客組織ShinyHunters嫌犯，其中一人涉嫌勒索至少30家企業、索取逾3,000萬美元",
+    "desc": "美國司法部公布針對駭客組織ShinyHunters兩名成員的起訴內容，指控兩名法國籍嫌犯曾參與竊取超過60家企業資料，並共同經營地下駭客論壇BreachForums。其中一名嫌犯Adel Zohair El Mainy更被控以ShinyHunters名義勒索至少30個受害機構，索取超過3,000萬美元贖金。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:307dde5ac36b",
+   "kind": "news",
+   "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181610",
+   "pts": [
+    "12月21日開源路由器韌體OpenWrt釋出25.12.7版，修補路由器網頁管理介面存在13年的重大漏洞GHSA-788h-w5m4-j5xv（尚未登記CVE編號），攻擊者只要能連上管理介面，就可能不必登入，以root權限在路由器上執行指令。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞",
+    "desc": "12月21日開源路由器韌體OpenWrt釋出25.12.7版，修補路由器網頁管理介面存在13年的重大漏洞GHSA-788h-w5m4-j5xv（尚未登記CVE編號），攻擊者只要能連上管理介面，就可能不必登入，以root權限在路由器上執行指令。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:cf76f0666ca3",
+   "kind": "news",
+   "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181608",
+   "pts": [
+    "日本政府日前發布新年長假資安防護建議，提出預防性暫停非必要系統運作的風險因應選項。如今，日本也出現公務機構主動採取預防性停機措施的具體案例。日本厚生勞動省所管轄的獨立行政法人醫藥品醫療機器綜合機構（PMDA），於12月21日公布新年長假期間業務系統暫停運作計畫，為防範網路攻擊，將預防性暫停多項業務系"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本已有公部門機構宣布新年長假預防性停機，PMDA將暫停藥品電子申請及副作用線上通報等服務近一週",
+    "desc": "日本政府日前發布新年長假資安防護建議，提出預防性暫停非必要系統運作的風險因應選項。如今，日本也出現公務機構主動採取預防性停機措施的具體案例。日本厚生勞動省所管轄的獨立行政法人醫藥品醫療機器綜合機構（PMDA），於12月21日公布新年長假期間業務系統暫停運作計畫，為防範網路攻擊，將預防性暫停多項業務系統運作。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:07e2200b24dc",
+   "kind": "news",
+   "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181606",
+   "pts": [
+    "駭客於12月22日濫用開源向量資料庫Milvus官方Python套件PyMilvus的自動化發布流程，將植入竊密程式的3.0.6版上架Python套件庫PyPI，企圖竊取雲端服務及AI開發工具的帳號憑證。由於竊密程式本身有錯誤，未能將蒐集到的資料傳出。 開發人員可透過PyMilvus以Python存"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客濫用官方發布流程，向量資料庫Milvus的Python套件遭植入竊密程式",
+    "desc": "駭客於12月22日濫用開源向量資料庫Milvus官方Python套件PyMilvus的自動化發布流程，將植入竊密程式的3.0.6版上架Python套件庫PyPI，企圖竊取雲端服務及AI開發工具的帳號憑證。由於竊密程式本身有錯誤，未能將蒐集到的資料傳出。 開發人員可透過PyMilvus以Python存取Milvus向量資料庫，該套件在PyPI每月下載量約330萬次。此次遭植入竊密程式的3.0.6版上架約32分鐘，期間未指定版本安裝PyMilvus的開發人員，可能下載到該版本。測試用套件庫TestPyPI上的3.1.0rc122版也含有相同的竊密程式。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:8b3d62a38749",
+   "kind": "news",
+   "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181609",
+   "pts": [
+    "歐洲之星（Eurostar）及西班牙國鐵（Renfe）日前分別證實發生資安事件，前者旅客個資可能外洩，後者則已確認用戶個資遭竊。 歐洲之星營運連通法、英、比、荷及德國的高速鐵路。FrenchBreaches12月20日報導歐洲之星發送客戶通知信件告知資安事件，該公司已向法新社（AFP）證實此事。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "歐洲之星、西班牙國鐵接連遭駭，旅客個資恐外洩",
+    "desc": "歐洲之星（Eurostar）及西班牙國鐵（Renfe）日前分別證實發生資安事件，前者旅客個資可能外洩，後者則已確認用戶個資遭竊。 歐洲之星營運連通法、英、比、荷及德國的高速鐵路。FrenchBreaches12月20日報導歐洲之星發送客戶通知信件告知資安事件，該公司已向法新社（AFP）證實此事。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c40db0cb2930",
+   "kind": "news",
+   "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181605",
+   "pts": [
+    "全球會計及顧問業者Deloitte證實，其美國業務部門今年9月發生資安事件，攻擊者未經授權存取內部員工薪資紀錄，造成近39萬名員工個資與財務資訊暴露。根據Deloitte向德州總檢察長辦公室提交的資料，此次事件共影響389,450人，其中包含37,296名德州居民，Deloitte已向受影響員工寄發"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Deloitte美國員工薪資紀錄遭駭，近39萬人個資與薪酬資訊外洩",
+    "desc": "全球會計及顧問業者Deloitte證實，其美國業務部門今年9月發生資安事件，攻擊者未經授權存取內部員工薪資紀錄，造成近39萬名員工個資與財務資訊暴露。根據Deloitte向德州總檢察長辦公室提交的資料，此次事件共影響389,450人，其中包含37,296名德州居民，Deloitte已向受影響員工寄發資料外洩通知，說明事件經過及相關防護措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b55c9592c290",
+   "kind": "news",
+   "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181603",
+   "pts": [
+    "全球網頁標準組織W3C於12月21日公布資安事件，駭客在12月19日至20日期間，利用公開HTML驗證服務Nu HTML Checker的漏洞入侵內部基礎設施，並在約32小時內橫向移動至其他系統，取得多臺伺服器、組態管理系統及原始碼儲存庫的讀取權限，竊取帳號密碼雜湊值、會員資料、員工郵件及內部文件。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件及原始碼外洩",
+    "desc": "全球網頁標準組織W3C於12月21日公布資安事件，駭客在12月19日至20日期間，利用公開HTML驗證服務Nu HTML Checker的漏洞入侵內部基礎設施，並在約32小時內橫向移動至其他系統，取得多臺伺服器、組態管理系統及原始碼儲存庫的讀取權限，竊取帳號密碼雜湊值、會員資料、員工郵件及內部文件。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:5b14d974d717",
+   "kind": "news",
+   "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Apache",
+    "Java"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181602",
+   "pts": [
+    "Java Web應用程式伺服器軟體專案Apache Tomcat於12月15日揭露17個漏洞，涵蓋Tomcat 11、10及9系列，可能造成叢集通訊遭未經授權訊息干擾、服務阻斷、敏感資訊暴露及安全限制遭繞過，並發布Tomcat 11.0.30、10.1.63及9.0.125等版本修補這批漏洞。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Apache Tomcat修補17個漏洞，包含涉及叢集通訊及服務阻斷問題的重大漏洞",
+    "desc": "Java Web應用程式伺服器軟體專案Apache Tomcat於12月15日揭露17個漏洞，涵蓋Tomcat 11、10及9系列，可能造成叢集通訊遭未經授權訊息干擾、服務阻斷、敏感資訊暴露及安全限制遭繞過，並發布Tomcat 11.0.30、10.1.63及9.0.125等版本修補這批漏洞。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b0d02cb54d65",
+   "kind": "news",
+   "title": "IKEA因第三方IT服務供應商被駭，歐洲多國及新加坡等地上百萬名客戶資料外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181601",
+   "pts": [
+    "瑞典家具巨擘IKEA近日說明，外部行銷服務平臺供應商Yotpo發生駭客入侵事件，導致歐洲多國及新加坡等地IKEA會員資料外洩，影響上百萬顧客。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "IKEA因第三方IT服務供應商被駭，歐洲多國及新加坡等地上百萬名客戶資料外洩",
+    "desc": "瑞典家具巨擘IKEA近日說明，外部行銷服務平臺供應商Yotpo發生駭客入侵事件，導致歐洲多國及新加坡等地IKEA會員資料外洩，影響上百萬顧客。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:9c394fee84eb",
+   "kind": "news",
+   "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T10:08:30+00:00",
+   "first_seen": "2026-12-23T10:08:37+00:00",
+   "updated": "2026-12-23T10:08:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181599",
+   "pts": [
+    "微軟執行長Satya Nadella在12月20日呼籲頂尖AI廠商，改變資安防禦應用的收費方式，以實際所需的運算資源成本取代按Token計價，並讓資安團隊自由搭配不同的AI模型，避免企業每逢更強大的模型問世，就得花更多錢才能維持原有的防護水準。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "微軟執行長Nadella籲AI資安防禦改按運算成本計價，降低企業防護支出",
+    "desc": "微軟執行長Satya Nadella在12月20日呼籲頂尖AI廠商，改變資安防禦應用的收費方式，以實際所需的運算資源成本取代按Token計價，並讓資安團隊自由搭配不同的AI模型，避免企業每逢更強大的模型問世，就得花更多錢才能維持原有的防護水準。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-144980",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-144980",
+   "sub": "CVE-2026-144980 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-23T06:18:08+00:00",
+   "first_seen": "2026-12-23T10:08:28+00:00",
+   "updated": "2026-12-23T10:08:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "pts": [
+    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+    "refs": [
+     "https://jvn.jp/en/jp/JVN87281170/",
+     "https://movabletype.org/news/2026/12/mt-933-released.html",
+     "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+    ]
+   }
+  },
   {
    "id": "tw:f7f1487da5ea",
    "kind": "news",
@@ -225,6 +833,55 @@
     "title": "【資安日報】12月22日，Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
     "desc": "本日新聞焦點 ● Samba存在重大漏洞，無須帳號就可取得敏感資料或執行任意程式碼 ● Broadcom修補VMware漏洞，含可能突破虛擬機器隔離的重大弱點 ● 印度國營銀行遭駭，逾9億盧比遭非法移轉，調查指向交易核准機制",
     "summarize": true
+   }
+  },
+  {
+   "id": "grp:Linux:2026-12-22",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "9 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-146257",
+    "CVE-2026-146264",
+    "CVE-2026-146267",
+    "CVE-2026-146269",
+    "CVE-2026-146275",
+    "CVE-2026-146304",
+    "CVE-2026-146310",
+    "CVE-2026-146327",
+    "CVE-2026-146330"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-22T14:19:31+00:00",
+   "first_seen": "2026-12-23T10:08:28+00:00",
+   "updated": "2026-12-23T10:08:28+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146257",
+   "pts": [
+    "同日公布 9 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server-smbd_conn without a reference or lock smbd"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: don't use server->smbd_conn without a reference or lock\n\nsmbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show()\nused server->smbd_conn without any locking, while\ncifs_abort_connection() can destroy it via smbd_destroy() at any\ntime, which frees the smbd_connection and releases the smbdirect\nsocket.\n\nsmbd_register_mr() now uses the new smbd_get_socket() and\nsmbd_put_socket(), which take and drop a reference on the socket of\nserver->smbd_conn under server->srv_lock via smbdirect_socket_get()\nand smbdirect_socket_put(). Once the connection is destroyed, the\nsocket is no longer connected, so\nsmbdirect_connection_register_mr_io() fails gracefully. A registered\nmr has its own reference counting.\n\nsmbd_debug_proc_show() is called with cifs_tcp_ses_lock held, so it\nholds server->srv_lock instead, which prevents server->smbd_conn from\nbeing destroyed.\n\nsmbd_get_parameters() returned a pointer into the socket, which can't\nbe kept valid for the callers. Now it copies the parameters into a\ncaller-provided struct under server->srv_lock, so each caller gets its\nown stable snapshot. If there's no connection (anymore), the snapshot\nis filled with zeros. This also fixes a possible NULL pointer\ndereference in smb2_negotiate_wsize() and smb2_negotiate_rsize(),\nwhich called smbd_get_parameters(server->smbd_conn) without checking\nserver->smbd_conn, e.g. during a reconnect. The per-caller snapshot\nalso avoids a torn read, where a concurrent connection drop could zero\nthe parameters mid-use, e.g. underflowing a zero\nmax_fragmented_send_size in those functions or reading max_frmr_depth\nas 0.\n\nsmbd_send() is called under cifs_server_lock(), so it uses\nsmbdirect_socket_get_current_parameters() directly.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: smbdirect: don't let MR work requests miss the QP drain\n\nsmbdirect_connection_register_mr_io() and\nsmbdirect_connection_deregister_mr_io() check sc->status under\nmr->mutex and then post IB_WR_REG_MR or IB_WR_LOCAL_INV.\nsmbdirect_socket_destroy() changes the status and drains the QP\nwithout that mutex, it only waits for it later in\nsmbdirect_connection_destroy_mr_list():\n\nCPU0                     CPU1\nregister_mr_io()\n  mutex_lock(&mr->mutex)\n  status == CONNECTED\n                         smbdirect_socket_destroy()\n                           status = DISCONNECTED\n                           ib_drain_qp()\n                           destroy_mr_list()\n                             mutex_lock(&mr->mutex) [waits]\n  ib_post_send(REG_MR)\n  mutex_unlock(&mr->mutex)\n                             disable_locked(mr)\n                             mr->socket = NULL\n                             kref_put(&mr->kref)\n<send cq>\nmr_io_register_done()\n  schedule_cleanup(mr->socket == NULL)\n\nThe work request posted after the drain is flushed asynchronously, so\nits completion handler passes the NULL mr->socket to\nsmbdirect_socket_schedule_cleanup(), and if the caller already dropped\nthe last reference of the mr, the cqe is part of freed memory. The\nsame happens with IB_WR_LOCAL_INV from\nsmbdirect_connection_deregister_mr_io().\n\nTake and release each mr->mutex in smbdirect_socket_destroy() after\nthe status changed and before ib_drain_qp(), so a work request posted\nafter a status check that still saw CONNECTED is posted before the\ndrain, which then also runs its completion while the mr is still\nattached. Later callers see the new status under the mutex and don't\npost anything.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: smbdirect: don't deregister an MR before its registration completed\n\nIf the connection is no longer connected,\nsmbdirect_connection_deregister_mr_io() disables the mr right away,\nwhich deregisters mr->mr and unmaps its pages. But the QP is only\ndrained later by smbdirect_socket_destroy(), so the IB_WR_REG_MR that\nsmbdirect_connection_register_mr_io() posted for it may still be\npending:\n\nCPU0                                  CPU1\nsmbdirect_connection_register_mr_io()\n  ib_post_send(IB_WR_REG_MR)\n                                      smbdirect_socket_schedule_cleanup()\n                                        sc->status = SMBDIRECT_SOCKET_ERROR\nsmbdirect_connection_deregister_mr_io()\n  smbdirect_mr_io_disable_locked()\n    ib_dereg_mr(mr->mr)\n    ib_dma_unmap_sg()\n                                      the device processes or flushes\n                                      the IB_WR_REG_MR of the freed mr\n\nE.g. the cifs client deregisters the mr of a read or write that failed\nto send its request because the connection is being torn down, before\nsmbd_destroy() drained the QP. Providers like rxe keep the ib_mr\npointer of a pending IB_WR_REG_MR and use it when processing it.\n\nThe same happens if posting the IB_WR_LOCAL_INV fails.\n\nAs the IB_WR_REG_MR is signaled, count the posted ones that are not\nyet completed in mr->reg_pending and wait until it's 0 without holding\nmr->mutex before the mr is disabled. It's a counter and not a\ncompletion, as the IB_WR_REG_MR of an earlier registration of the same\nmr may not be polled yet, if the peer invalidated the mr remotely and\nit was registered again. The completions come from the device or from\nthe drain in smbdirect_socket_destroy(), which can take mr->mutex while\nwe wait.\n\nAlso read mr->socket only under mr->mutex, after checking that the mr\nis not disabled, as smbdirect_connection_destroy_mr_list() clears it.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: smbdirect: introduce smbdirect_connection_invalidate_rkey() and its logic\n\nWe remember all smbdirect_mr_io structures with their base_tag\nin a per connection xarray to find them again.\n\nThis keeps track of remote invalidations done by the peer\nand skips the IB_WR_LOCAL_INV in such a case.\n\nNote we now ignore the 'need_invalidate' argument\nof smbdirect_connection_register_mr_io(), it will\nbe removed in a follow up commit.\n\nThe logic to let the caller decide and pass in\n'need_invalidate' is wrong as there can be errors\nin the server, so that it may skip the remote invalidation.\n\nNow we explicitly track remote invalidations by\nlooking at the IB_WC_WITH_INVALIDATE flag in\nsmbdirect_connection_recv_io_done().\n\nRemote invalidations we can't match are only logged at the info\nlevel: they are races with our own deregistration or keys we don't\ntrack, the MR is then invalidated locally as before, and as error\nmessages a peer could flood the log with them.\n\nsmbdirect_mr_io_disable_locked() clears need_invalidate under\nsc->mr_io.all.lock before it deregisters mr->mr, so a concurrent\nsmbdirect_connection_invalidate_rkey() for a receive with\nIB_WC_WITH_INVALIDATE never looks at a deregistered mr->mr.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: compress: fix LZ77 match length on big-endian\n\nlz77_match_len() XORs two 64-bit words read with get_unaligned() and\ntakes count_trailing_zeros(diff) >> 3 as the number of equal leading\nbytes. That is only right when the words are read little-endian. On a\nbig-endian machine the lowest bits hold the last byte of the word, so\nthe result counts equal bytes from the wrong end and can be longer or\nshorter than the real match.\n\nA longer result makes the compressor emit a match that is not in the\ndata. A shorter one is worse. smb_lz77_compress() only checks that the\nfirst four bytes match, so when one of bytes 4-7 differs,\nlz77_match_len() can return 0, 1 or 2, and lz77_encode_match() computes\nlen - 3, which wraps. A length of 0 leaves @srcp where it is, the next\nlookup finds that same position, and the rest of the input is encoded\nas one match at distance 0. A length of 1 or 2 is encoded in 9 or 10\nbytes while the input advances by 1 or 2 bytes. The main loop does not\ncheck @dstp against the end of the buffer, because\nsmb_lz77_compressed_alloc_size() is meant to cover the worst case, so\ninput that hits this often writes far past the buffer.\n\nksmbd compresses READ responses, SMB2 header included, for any client\nthat negotiates LZ77 and sets SMB2_READFLAG_REQUEST_COMPRESSED. On a\nbig-endian server the header alone usually produces such a match, and\nthe response does not decompress to the file data. Most of the header\nfields involved are copied from the request, so a user who can write a\nfile can choose them so that the compressor reaches the file data and\noverflows a kernel heap buffer. The SMB client compresses WRITE data\nwith the same code.\n\nRead the words little-endian. Little-endian builds are unchanged.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme-multipath: delete the ANATT timer after draining ana_work\n\nnvme_mpath_stop() deletes the ANATT timer before cancelling ana_work.\nAn ana_work that is already past its controller state check can still\nread the ANA log and arm the timer after the timer was deleted. The\ncontroller is then freed with the timer armed, and nvme_anatt_timeout()\ndereferences the freed controller when it fires.\n\nCancel ana_work before deleting the timer so it cannot be armed again.\nAlso delete the timer in nvme_mpath_uninit() after draining ana_work:\ncommit 9b657c565984 (\"nvme: stop asynchronous event work before ANA\nteardown\") added the work drain there because ana_work has multiple\nproducers and nvme_mpath_stop() is skipped once ana_log_buf is NULL.\nThe timer needs the same treatment before the ANA resources are freed.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnvme-fc: fix use-after-free in nvme_fc_match_disconn_ls()\n\nCommit b71cbcf7d170e (\"nvme-fc: don't hold rport lock when putting ctrl\")\ndropped the rport lock inside the loop to put the reference of a\nnon-matching controller, because nvme_fc_ctrl_free() takes the rport\nlock to unlink the controller. But no iterator is sound across that\ndrop: with list_for_each_entry_safe() the prefetched next entry can be\nfreed in the window, and with a plain iterator the loop's own\nnvme_fc_ctrl_put() can be the final reference, freeing the current\nentry before the iterator reads its ->next pointer.\n\nThe reference dance is unnecessary in the first place. An entry cannot\nleave ctrl_list while rport->lock is held, as the final put unlinks it\nunder that very lock, so association_id can be inspected under\nctrl->lock without holding a reference. Take a reference only for the\nmatching controller, still under the rport lock, and hand it to the\ncaller as before. The loop then no longer needs to drop the lock at\nall, which also removes the reason the lock was dropped for in the\nfirst place.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: nxpwifi: validate tid in the RX reorder-table lookup\n\nThe RX reorder code uses the tid passed by its callers to index the\nMAX_NUM_TID-sized rx_reorder_tbl_ptr[] and rx_reorder_tbl_lock[]\narrays.  Several callers take the tid from a received frame or from a\nfirmware event and never validate it, so a tid >= MAX_NUM_TID accesses\nthe arrays out of bounds.\n\nValidate tid in nxpwifi_11n_get_rx_reorder_tbl() itself, so that every\ncaller is covered.  Also validate it at the entry of\nnxpwifi_11n_create_rx_reorder_tbl(): when the lookup returns NULL, the\ncreate path adds a new entry to the tid-indexed rx_reorder_tbl_ptr[]\nlist, which the lookup check cannot cover.\n\nIn nxpwifi_11n_rx_reorder_pkt(), the out-of-window drop check bounds\nseq_num by TWOPOW11 rather than by win_size.  The window advance that\nfollows keeps the computed pkt_index within win_size, but it does not\ntrigger when win_size == 1, so pkt_index can still run past the\nwin_size-sized tbl->rx_reorder_ptr[] flex array.  Bound pkt_index by\nwin_size before the array access.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: nxpwifi: bound the pairwise-cipher OUI walk to the IE length\n\nnxpwifi_search_oui_in_ie() walks as many 4-byte cipher suites as the\npairwise count in the RSN or WPA element of a beacon says, without\nchecking the count against the element length. An AP can send a short\nelement with a large count and make the walk read up to 1020 bytes past\nthe end of the kmemdup()ed beacon buffer.\n\nPass the number of element bytes available at the suite list and reject\na count that does not fit, as commit e667aee1c192 (\"wifi: mwifiex: bound\nthe pairwise-cipher OUI walk to the IE length\") did for mwifiex."
+    ]
    }
   },
   {
@@ -2595,7 +3252,7 @@
    "cvss": 9.3,
    "published": "2026-12-17T18:18:02+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-22T22:04:15+00:00",
+   "updated": "2026-12-23T10:08:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
@@ -2686,6 +3343,7 @@
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim's credentials, and potential administrative compromise.",
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header.",
      "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.",
+     "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
      "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
     ]
    }
@@ -37472,107 +38130,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-100281": [],
-  "CVE-2026-75938": [],
-  "CVE-2026-135518": [],
-  "CVE-2026-135527": [],
-  "CVE-2026-119223": [],
-  "CVE-2026-119225": [],
-  "CVE-2026-107691": [],
-  "CVE-2023-54424": [],
-  "CVE-2026-137186": [],
-  "CVE-2026-139990": [],
-  "CVE-2026-93329": [
-   "AI 平台"
-  ],
-  "CVE-2026-139998": [],
-  "CVE-2026-140008": [],
-  "CVE-2026-140010": [],
-  "CVE-2026-140095": [],
-  "CVE-2026-123817": [],
-  "CVE-2026-128127": [],
-  "CVE-2026-136189": [],
-  "CVE-2026-140033": [],
-  "CVE-2026-125019": [],
-  "CVE-2026-125088": [],
-  "CVE-2026-113526": [],
-  "CVE-2026-113532": [],
-  "CVE-2026-113534": [],
-  "CVE-2026-125735": [],
-  "CVE-2026-120674": [],
-  "CVE-2026-127302": [],
-  "CVE-2026-135791": [],
-  "CVE-2026-135796": [],
-  "CVE-2026-138436": [],
-  "CVE-2026-137183": [],
-  "CVE-2026-139989": [],
-  "CVE-2026-125203": [],
-  "CVE-2026-125209": [],
-  "CVE-2026-125229": [],
-  "CVE-2026-125233": [],
-  "CVE-2026-125244": [],
-  "CVE-2026-125250": [],
-  "CVE-2026-77672": [],
-  "CVE-2026-140094": [],
-  "CVE-2026-124997": [],
-  "CVE-2026-129107": [],
-  "CVE-2026-100051": [
-   "Linux"
-  ],
-  "CVE-2026-100100": [
-   "Linux"
-  ],
-  "CVE-2026-138816": [
-   "Linux"
-  ],
-  "CVE-2026-139112": [
-   "Linux"
-  ],
-  "CVE-2026-139113": [
-   "Linux"
-  ],
-  "CVE-2026-139115": [
-   "Linux"
-  ],
-  "CVE-2026-139120": [
-   "Linux"
-  ],
-  "CVE-2026-139121": [
-   "Linux"
-  ],
-  "CVE-2026-139768": [
-   "Linux"
-  ],
-  "CVE-2026-99858": [
-   "Linux"
-  ],
-  "CVE-2026-137285": [],
-  "CVE-2026-137286": [],
-  "CVE-2026-85259": [],
-  "CVE-2026-137287": [],
-  "CVE-2026-137288": [],
-  "CVE-2026-137289": [],
-  "CVE-2026-49929": [],
-  "CVE-2026-58831": [],
-  "CVE-2026-58888": [],
-  "CVE-2026-58896": [
-   "Chrome"
-  ],
-  "CVE-2026-58897": [],
-  "CVE-2026-58982": [],
-  "CVE-2026-58983": [],
-  "CVE-2026-59024": [],
-  "CVE-2026-142005": [
-   "Ivanti"
-  ],
-  "CVE-2026-126756": [],
-  "CVE-2026-136043": [],
-  "CVE-2026-104695": [],
-  "CVE-2026-86154": [],
-  "CVE-2026-128856": [],
-  "CVE-2026-137290": [],
-  "CVE-2026-135599": [],
-  "CVE-2026-113880": [],
   "CVE-2026-16010": [],
   "CVE-2026-59367": [],
   "CVE-2026-18377": [],
@@ -40967,10 +41524,139 @@
   "CVE-2026-132429": [],
   "CVE-2026-132464": [],
   "CVE-2026-132554": [],
-  "CVE-2026-140227": []
+  "CVE-2026-140227": [],
+  "CVE-2026-133008": [],
+  "CVE-2026-146269": [
+   "Linux"
+  ],
+  "CVE-2026-125986": [],
+  "CVE-2026-86613": [],
+  "CVE-2026-97218": [],
+  "CVE-2026-97220": [],
+  "CVE-2026-139968": [],
+  "CVE-2026-157121": [],
+  "CVE-2026-157122": [],
+  "CVE-2026-144413": [],
+  "CVE-2026-118520": [],
+  "CVE-2026-158483": [],
+  "CVE-2026-109451": [],
+  "CVE-2026-147763": [],
+  "CVE-2026-15504": [],
+  "CVE-2026-146257": [
+   "Linux"
+  ],
+  "CVE-2026-146264": [
+   "Linux"
+  ],
+  "CVE-2026-146267": [
+   "Linux"
+  ],
+  "CVE-2026-146275": [
+   "Linux"
+  ],
+  "CVE-2026-146327": [
+   "Linux"
+  ],
+  "CVE-2026-146330": [
+   "Linux"
+  ],
+  "CVE-2026-144980": [
+   "Ivanti"
+  ],
+  "CVE-2026-157120": [],
+  "CVE-2026-158145": [],
+  "CVE-2026-156462": [],
+  "CVE-2026-156463": [],
+  "CVE-2026-138779": [],
+  "CVE-2026-154041": [],
+  "CVE-2026-133614": [],
+  "CVE-2026-149704": [],
+  "CVE-2026-126718": [],
+  "CVE-2026-147727": [],
+  "CVE-2026-147759": [],
+  "CVE-2026-149718": [],
+  "CVE-2026-146304": [
+   "Linux"
+  ],
+  "CVE-2026-146310": [
+   "Linux"
+  ],
+  "CVE-2026-146249": [
+   "Linux"
+  ],
+  "CVE-2026-146253": [
+   "Linux"
+  ],
+  "CVE-2026-146303": [
+   "Linux"
+  ],
+  "CVE-2026-146339": [
+   "Linux"
+  ],
+  "CVE-2026-146340": [
+   "Linux"
+  ],
+  "CVE-2026-146341": [
+   "Linux"
+  ],
+  "CVE-2026-146343": [
+   "Linux"
+  ],
+  "CVE-2026-140228": [],
+  "CVE-2026-158149": [],
+  "CVE-2026-158150": [],
+  "CVE-2026-158151": [],
+  "CVE-2026-146307": [
+   "Linux"
+  ],
+  "CVE-2026-115511": [],
+  "CVE-2026-136940": [],
+  "CVE-2026-141369": [],
+  "CVE-2026-151991": [],
+  "CVE-2026-97021": [],
+  "CVE-2026-149806": [],
+  "CVE-2026-151988": [],
+  "CVE-2026-138762": [],
+  "CVE-2026-138763": [],
+  "CVE-2026-138757": [],
+  "CVE-2026-138759": [],
+  "CVE-2026-138761": [],
+  "CVE-2026-132852": [],
+  "CVE-2026-158644": [],
+  "CVE-2026-146284": [
+   "Linux"
+  ],
+  "CVE-2026-146285": [
+   "Linux"
+  ],
+  "CVE-2026-146286": [
+   "Linux"
+  ],
+  "CVE-2026-146287": [
+   "Linux"
+  ],
+  "CVE-2026-146288": [
+   "Linux"
+  ],
+  "CVE-2026-146289": [
+   "Linux"
+  ],
+  "CVE-2026-146325": [
+   "Linux"
+  ],
+  "CVE-2026-146326": [
+   "Linux"
+  ],
+  "CVE-2026-158501": [],
+  "CVE-2026-82167": [],
+  "CVE-2026-146293": [
+   "Linux"
+  ],
+  "CVE-2026-143896": [],
+  "CVE-2026-126702": []
  },
- "nvd_last": "2026-12-23T02:22:03+00:00",
- "kev_last": "2026-12-23T02:22:03+00:00",
+ "nvd_last": "2026-12-23T10:02:51+00:00",
+ "kev_last": "2026-12-23T10:02:51+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
