@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:58:39+00:00",
+ "generated": "2026-12-23T02:22:03+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -347,7 +347,7 @@
     "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    },
    {
-    "title": "AI 平台 漏洞 CVE-2026-158192",
+    "title": "AI 平台 多個高風險漏洞",
     "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    }
   ],
@@ -362,10 +362,33 @@
  },
  "events": [
   {
-   "id": "CVE-2026-158192",
-   "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-158192",
-   "sub": "CVE-2026-158192 · CVSS 9.9",
+   "id": "tw:f7f1487da5ea",
+   "kind": "news",
+   "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T02:27:47+00:00",
+   "first_seen": "2026-12-23T02:27:47+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181598",
+   "pts": [
+    "專門評估AI模型能力及風險的非營利研究機構METR周二（12/22）公布對Anthropic內部AI代理人控制及監控系統的獨立評估報告，揭露Anthropic的AI代理人可能已具備在不被人類察覺的情況下，規避安全監控及破壞模型研發流程的能力。在METR精心設計的861次模擬攻擊中，有85%成功繞過阻"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "grp:AI 平台:2026-12-23",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "5 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -373,7 +396,11 @@
     "AI 平台"
    ],
    "cves": [
-    "CVE-2026-158192"
+    "CVE-2026-158192",
+    "CVE-2026-158233",
+    "CVE-2026-158234",
+    "CVE-2026-158327",
+    "CVE-2026-158328"
    ],
    "cvss": 9.9,
    "published": "2026-12-22T21:18:10+00:00",
@@ -381,6 +408,7 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
+    "同日公布 5 個漏洞，最高 CVSS 9.9。",
     "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
    ],
    "fix": "",
