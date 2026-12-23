@@ -17,6 +17,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "Ivanti 漏洞 CVE-2026-144980",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    },
@@ -27,15 +31,54 @@
    {
     "title": "AI 平台多項高風險漏洞",
     "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
-   },
-   {
-    "title": "SonicWall 備份驗證漏洞",
-    "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "grp:AI 平台:2026-12-24",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "6 個 CVE · 最高 CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-127068",
+    "CVE-2026-128880",
+    "CVE-2026-128883",
+    "CVE-2026-133123",
+    "CVE-2026-158226",
+    "CVE-2026-158229"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-23T20:19:33+00:00",
+   "first_seen": "2026-12-23T23:03:21+00:00",
+   "updated": "2026-12-23T23:03:21+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
+   "pts": [
+    "同日公布 6 個漏洞，最高 CVSS 8.6。",
+    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
+   ],
+   "fix": "升級至 v0.3.0 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body and evaluates allowed_tools against the header value. Because the node did not strip or authenticate this header on Envoy endpoints, a caller holding a task-attenuated Biscuit restricted by allowed_tools can set X-Mesh-Mcp-Tool to an allowed tool while invoking a disallowed tool in the JSON-RPC body. An ext_authz check without a request body also bypassed allowed_tools enforcement. Fixed in v0.3.0 by ignoring X-Mesh-Mcp-Tool, reading the MCP tool exclusively from the request body, and denying POST requests to MCP services when no body is provided under an allowed_tools task rule.",
+     "Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). When an egress destination pinned no audience, resolveEgressAudience accepted the caller-supplied audience verbatim, including an audience pinned for a different brokered destination (such as a GCP Workload Identity Pool provider or sts.amazonaws.com). An enrolled node authorized for a broker-less destination could mint a signed border JWT accepted by another destination's cloud IAM trust policy, bypassing served_by, task attenuation, and standing policy for that destination. Fixed in v0.3.0 by deriving the border JWT audience exclusively from egress policy and rejecting any request whose requested or default audience conflicts with another destination's pinned audience.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization."
+    ]
+   }
+  },
   {
    "id": "tw:aa7bebbc3e96",
    "kind": "news",
@@ -644,8 +687,8 @@
    "kind": "cve",
    "title": "Ivanti 漏洞 CVE-2026-144980",
    "sub": "CVE-2026-144980 · CVSS 8.7",
-   "sev": "high",
-   "kev": false,
+   "sev": "crit",
+   "kev": true,
    "ransomware": false,
    "products": [
     "Ivanti"
@@ -656,13 +699,14 @@
    "cvss": 8.7,
    "published": "2026-12-23T06:18:08+00:00",
    "first_seen": "2026-12-23T10:08:28+00:00",
-   "updated": "2026-12-23T10:08:28+00:00",
+   "updated": "2026-12-23T23:03:22+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
    "pts": [
-    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa"
+    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
    ],
-   "fix": "",
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
    "ai": false,
    "ai_ver": 0,
    "raw": {
@@ -671,7 +715,11 @@
      "https://jvn.jp/en/jp/JVN87281170/",
      "https://movabletype.org/news/2026/12/mt-933-released.html",
      "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
-    ]
+    ],
+    "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "vendor": "Six Apart",
+    "product": "Movable Type"
    }
   },
   {
@@ -726,7 +774,7 @@
    "cvss": 9.9,
    "published": "2026-12-22T21:18:10+00:00",
    "first_seen": "2026-12-22T22:04:15+00:00",
-   "updated": "2026-12-23T17:24:37+00:00",
+   "updated": "2026-12-23T23:03:21+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
@@ -745,7 +793,9 @@
      "Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server's configured AWS credentials.",
      "DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin requests to the admin API to read and change settings and invoke /api/settings/mcp/test to execute attacker-supplied MCP server commands on the host.",
      "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData.",
-     "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers."
+     "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers.",
+     "The sandbox-router accepts requests from any namespace and proxies them to any sandbox without checking whether the caller is allowed to use that sandbox. This lets tenants access the HTTPS and GRPC services of another tenant sandbox. A default configuration does not require credentials.",
+     "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server."
     ]
    }
   },
@@ -4144,7 +4194,7 @@
    "cvss": 9.8,
    "published": "2026-12-16T16:19:06+00:00",
    "first_seen": "2026-12-17T16:42:35+00:00",
-   "updated": "2026-12-23T17:24:37+00:00",
+   "updated": "2026-12-23T23:03:21+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
@@ -4172,6 +4222,8 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: RFCOMM: Hold the listener across child unlink\n\nrfcomm_sk_state_change() saves the listener pointer, unlinks a closed\nunaccepted child, and then notifies the listener. Once the child is no\nlonger on the accept queue, listener release can finish without waiting\nfor that callback:\n\n  RFCOMM callback                   Listener release\n  lock child socket\n  save parent\n  bt_accept_unlink(child)\n                                    drain the empty accept queue\n                                    drop the last listener reference\n  parent->sk_data_ready(parent)\n\nTake a listener reference before unlinking and release it after the\nnotification. Track that reference separately from SOCK_ZAPPED so a\ndifferent state does not release a reference it never acquired. Drop\nthe DLC lock before either socket can be destroyed.\n\nThe excerpt below retains the headline and stack traces.\n\nKeep the socket reference across accept-queue unlink, as commit\n4bd0b274054f (\"Bluetooth: fix UAF in bt_accept_dequeue()\") does for\nthe dequeued socket.\n\nKASAN report as below:\n\n    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0\n    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75\n\n    Call Trace:\n     <TASK>\n     dump_stack_lvl+0x93/0xd0\n     print_report+0xce/0x630\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __virt_addr_valid+0x20d/0x410\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     kasan_report+0xe0/0x110\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     rfcomm_sk_state_change+0x3a4/0x3f0\n     __rfcomm_dlc_close+0x1a6/0x6d0\n     rfcomm_run+0x1b7c/0x5390\n     ? __pfx_rfcomm_run+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_woken_wake_function+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? lock_release+0xc8/0x280\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? trace_hardirqs_on+0x18/0x160\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __kthread_parkme+0x175/0x220\n     ? __pfx_rfcomm_run+0x10/0x10\n     kthread+0x34f/0x460\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork+0x659/0x940\n     ? __pfx_ret_from_fork+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __switch_to+0x74f/0xf80\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork_asm+0x1a/0x30\n     </TASK>\n\n    Allocated by task 513:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     __kasan_kmalloc+0xaa/0xb0\n     __kmalloc_noprof+0x2d7/0x770\n     sk_prot_alloc+0x13e/0x260\n     sk_alloc+0x37/0xb40\n     bt_sock_alloc+0x40/0x3b0\n     rfcomm_sock_alloc.constprop.0+0x56/0x290\n     rfcomm_sock_create+0xe6/0x170\n     bt_sock_create+0x171/0x330\n     __sock_create+0x2c4/0x730\n     __sys_socket+0x141/0x210\n     __x64_sys_socket+0x77/0xc0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f\n\n    Freed by task 515:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     kasan_save_free_info+0x3b/0x60\n     __kasan_slab_free+0x5f/0x80\n     kfree+0x307/0x580\n     __sk_destruct+0x64f/0x790\n     sk_destruct+0xb3/0xd0\n     __sk_free+0xdd/0x370\n     sk_free+0x51/0x80\n     rfcomm_sock_kill+0x108/0x310\n     rfcomm_sock_release+0x122/0x1a0\n     __sock_release+0xb8/0x270\n     sock_close+0x21/0x30\n     __fput+0x39f/0xa60\n     fput_close_sync+0xff/0x200\n     __x64_sys_close+0x8c/0xf0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nNFSv4/flexfiles: Hold a device node reference for layoutstats encoding\n\nff_layout_mirror_prepare_stats() records a stripe's device under i_lock,\nbut the layoutstats/layoutreturn XDR encode runs later and dereferences\nthe mirror's pinned device node (for the DS netaddr) with no reference\nof its own.  Once a CHANGE notification can re-point the pinned node,\nthat read becomes use-after-free.\n\nTake a node reference at prepare time and carry it with the stripe in a\nper-devinfo nfs4_ff_layoutstat_priv, released in\nff_layout_free_layoutstats().  The priv entries live alongside the\ndevinfo array: co-allocated for LAYOUTSTATS, an additional member of\nnfs4_flexfile_layoutreturn_args for LAYOUTRETURN.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb.",
+     "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+     "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
@@ -38167,97 +38219,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-137330": [],
-  "CVE-2026-138723": [],
-  "CVE-2026-142487": [],
-  "CVE-2026-142489": [],
-  "CVE-2026-76812": [],
-  "CVE-2026-18543": [
-   "Ivanti",
-   "SonicWall"
-  ],
-  "CVE-2026-80325": [],
-  "CVE-2026-80326": [],
-  "CVE-2026-60051": [],
-  "CVE-2026-137834": [],
-  "CVE-2026-137835": [],
-  "CVE-2026-137836": [],
-  "CVE-2026-137837": [],
-  "CVE-2026-93648": [],
-  "CVE-2026-133343": [],
-  "CVE-2026-143966": [],
-  "CVE-2026-77291": [],
-  "CVE-2026-125615": [],
-  "CVE-2026-108044": [],
-  "CVE-2026-76092": [],
-  "CVE-2026-138722": [],
-  "CVE-2026-142243": [],
-  "CVE-2026-142319": [],
-  "CVE-2026-142691": [],
-  "CVE-2026-129771": [],
-  "CVE-2026-138244": [],
-  "CVE-2026-140422": [
-   "AI 平台"
-  ],
-  "CVE-2026-142041": [],
-  "CVE-2026-142239": [],
-  "CVE-2026-142245": [],
-  "CVE-2026-142254": [],
-  "CVE-2026-142327": [],
-  "CVE-2026-138114": [],
-  "CVE-2026-136858": [],
-  "CVE-2026-119356": [],
-  "CVE-2026-115689": [],
-  "CVE-2026-144233": [],
-  "CVE-2026-126725": [],
-  "CVE-2026-103383": [],
-  "CVE-2026-76099": [],
-  "CVE-2026-142200": [],
-  "CVE-2026-123210": [],
-  "CVE-2026-75519": [],
-  "CVE-2026-138697": [],
-  "CVE-2026-138710": [],
-  "CVE-2026-142181": [],
-  "CVE-2026-142488": [],
-  "CVE-2026-136612": [],
-  "CVE-2026-126924": [],
-  "CVE-2026-120069": [
-   "AI 平台"
-  ],
-  "CVE-2026-120601": [
-   "AI 平台"
-  ],
-  "CVE-2026-122088": [
-   "AI 平台"
-  ],
-  "CVE-2026-18168": [],
-  "CVE-2026-108183": [],
-  "CVE-2026-105103": [],
-  "CVE-2026-105104": [],
-  "CVE-2026-120353": [],
-  "CVE-2026-129817": [],
-  "CVE-2026-124294": [],
-  "CVE-2026-120362": [],
-  "CVE-2026-143152": [
-   "Linux",
-   "Synology"
-  ],
-  "CVE-2026-143156": [
-   "Linux"
-  ],
-  "CVE-2026-18155": [],
-  "CVE-2026-18158": [],
-  "CVE-2026-18160": [],
-  "CVE-2026-130609": [],
-  "CVE-2026-45262": [],
-  "CVE-2026-77526": [],
-  "CVE-2026-121827": [],
-  "CVE-2026-144737": [],
-  "CVE-2026-132063": [],
-  "CVE-2026-129109": [],
-  "CVE-2026-145025": [],
-  "CVE-2026-145039": [],
-  "CVE-2026-136358": [],
   "CVE-2026-136369": [],
   "CVE-2026-136376": [],
   "CVE-2026-145040": [],
@@ -41680,10 +41641,97 @@
   "CVE-2026-158960": [],
   "CVE-2026-158961": [],
   "CVE-2026-156583": [],
-  "CVE-2026-126058": []
+  "CVE-2026-126058": [],
+  "CVE-2026-129498": [],
+  "CVE-2026-129499": [],
+  "CVE-2026-156971": [],
+  "CVE-2026-156972": [],
+  "CVE-2026-156974": [],
+  "CVE-2026-110722": [],
+  "CVE-2026-93392": [],
+  "CVE-2026-97153": [],
+  "CVE-2026-158987": [],
+  "CVE-2026-155818": [],
+  "CVE-2026-155832": [],
+  "CVE-2026-159120": [],
+  "CVE-2026-158986": [],
+  "CVE-2026-155723": [],
+  "CVE-2026-140326": [],
+  "CVE-2026-52728": [],
+  "CVE-2026-158196": [],
+  "CVE-2026-158985": [],
+  "CVE-2026-104482": [],
+  "CVE-2026-158983": [],
+  "CVE-2026-159003": [],
+  "CVE-2026-155829": [],
+  "CVE-2026-157200": [],
+  "CVE-2026-157201": [],
+  "CVE-2026-159031": [],
+  "CVE-2026-158545": [],
+  "CVE-2026-155833": [],
+  "CVE-2026-158226": [
+   "AI 平台"
+  ],
+  "CVE-2026-158229": [
+   "AI 平台"
+  ],
+  "CVE-2026-159121": [],
+  "CVE-2026-155258": [],
+  "CVE-2026-17127": [],
+  "CVE-2026-120760": [],
+  "CVE-2026-127068": [
+   "AI 平台"
+  ],
+  "CVE-2026-159041": [],
+  "CVE-2026-159042": [],
+  "CVE-2026-102614": [],
+  "CVE-2026-102749": [],
+  "CVE-2026-158119": [],
+  "CVE-2026-156869": [],
+  "CVE-2026-112549": [],
+  "CVE-2026-113911": [],
+  "CVE-2026-158991": [],
+  "CVE-2026-102839": [],
+  "CVE-2026-155831": [],
+  "CVE-2026-133123": [
+   "AI 平台"
+  ],
+  "CVE-2026-112436": [],
+  "CVE-2026-112458": [],
+  "CVE-2026-132466": [],
+  "CVE-2026-137688": [],
+  "CVE-2026-76065": [],
+  "CVE-2026-158900": [],
+  "CVE-2026-11924": [],
+  "CVE-2026-12096": [],
+  "CVE-2026-13296": [],
+  "CVE-2026-158317": [],
+  "CVE-2026-18820": [],
+  "CVE-2026-158195": [],
+  "CVE-2026-128880": [
+   "AI 平台"
+  ],
+  "CVE-2026-128883": [
+   "AI 平台"
+  ],
+  "CVE-2026-118361": [],
+  "CVE-2026-151656": [],
+  "CVE-2026-158641": [],
+  "CVE-2026-112583": [],
+  "CVE-2026-155801": [],
+  "CVE-2026-10614": [],
+  "CVE-2026-12499": [],
+  "CVE-2026-158538": [],
+  "CVE-2026-158543": [],
+  "CVE-2026-158948": [],
+  "CVE-2026-158553": [],
+  "CVE-2026-50531": [],
+  "CVE-2026-112581": [],
+  "CVE-2026-158889": [],
+  "CVE-2026-158934": []
  },
- "nvd_last": "2026-12-23T17:19:00+00:00",
- "kev_last": "2026-12-23T17:19:00+00:00",
+ "nvd_last": "2026-12-23T22:57:45+00:00",
+ "kev_last": "2026-12-23T22:57:45+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",

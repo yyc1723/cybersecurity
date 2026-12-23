@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:19:00+00:00",
+ "generated": "2026-12-23T22:57:45+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,6 +335,10 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
+    "title": "Ivanti 漏洞 CVE-2026-144980",
+    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+   },
+   {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    },
@@ -345,10 +349,6 @@
    {
     "title": "AI 平台多項高風險漏洞",
     "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
-   },
-   {
-    "title": "SonicWall 備份驗證漏洞",
-    "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
    }
   ],
   "ai": false
@@ -361,6 +361,37 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "grp:AI 平台:2026-12-24",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "6 個 CVE · 最高 CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-127068",
+    "CVE-2026-128880",
+    "CVE-2026-128883",
+    "CVE-2026-133123",
+    "CVE-2026-158226",
+    "CVE-2026-158229"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-23T20:19:33+00:00",
+   "first_seen": "2026-12-23T23:03:21+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
+   "pts": [
+    "同日公布 6 個漏洞，最高 CVSS 8.6。",
+    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
+   ],
+   "fix": "升級至 v0.3.0 以上（依原文擷取）",
+   "ai": false
+  },
   {
    "id": "tw:aa7bebbc3e96",
    "kind": "news",
@@ -829,8 +860,8 @@
    "kind": "cve",
    "title": "Ivanti 漏洞 CVE-2026-144980",
    "sub": "CVE-2026-144980 · CVSS 8.7",
-   "sev": "high",
-   "kev": false,
+   "sev": "crit",
+   "kev": true,
    "ransomware": false,
    "products": [
     "Ivanti"
@@ -844,9 +875,10 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
    "pts": [
-    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa"
+    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
    ],
-   "fix": "",
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
    "ai": false
   },
   {
