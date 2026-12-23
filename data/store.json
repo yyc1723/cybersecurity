@@ -6,7 +6,7 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
    {
     "title": "IIS：美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
@@ -21,21 +21,51 @@
     "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
    },
    {
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use"
+   },
+   {
     "title": "AI 平台多項高風險漏洞",
     "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
    },
    {
     "title": "SonicWall 備份驗證漏洞",
     "desc": "升級至 6.18.8.275（Windows 代理為 6.18.8.274）；限制 TCP 1167 埠僅供受信任管理網路連線。"
-   },
-   {
-    "title": "Oracle 開源專案連線漏洞",
-    "desc": "目前尚未遭利用（CVSS 9.8）；兩項漏洞均容易透過網路利用，其中 Oracle OCI CLI 漏洞需搭配使用者互動。"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:aa7bebbc3e96",
+   "kind": "news",
+   "title": "【資安日報】12月23日，W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件等資料外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-23T17:24:39+00:00",
+   "first_seen": "2026-12-23T17:24:39+00:00",
+   "updated": "2026-12-23T17:24:39+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181618",
+   "pts": [
+    "本日新聞焦點 ● W3C網站遭入侵達32小時，帳號密碼雜湊值、內部郵件等資料外洩 ● 疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構 ● 兩家波蘭能源業者遭網攻，Orlen一度中斷出貨，Tauron個資疑外洩"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月23日，W3C網站遭駭客入侵達32小時，帳號密碼雜湊值、內部郵件等資料外洩",
+    "desc": "本日新聞焦點 ● W3C網站遭入侵達32小時，帳號密碼雜湊值、內部郵件等資料外洩 ● 疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構 ● 兩家波蘭能源業者遭網攻，Orlen一度中斷出貨，Tauron個資疑外洩",
+    "summarize": true
+   }
+  },
   {
    "id": "tw:ec7095eb7d17",
    "kind": "news",
@@ -678,7 +708,7 @@
    "id": "grp:AI 平台:2026-12-23",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "5 個 CVE · 最高 CVSS 9.9",
+   "sub": "6 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -690,16 +720,17 @@
     "CVE-2026-158233",
     "CVE-2026-158234",
     "CVE-2026-158327",
-    "CVE-2026-158328"
+    "CVE-2026-158328",
+    "CVE-2026-158901"
    ],
    "cvss": 9.9,
    "published": "2026-12-22T21:18:10+00:00",
    "first_seen": "2026-12-22T22:04:15+00:00",
-   "updated": "2026-12-23T02:27:44+00:00",
+   "updated": "2026-12-23T17:24:37+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
-    "同日公布 5 個漏洞，最高 CVSS 9.9。",
+    "同日公布 6 個漏洞，最高 CVSS 9.9。",
     "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
    ],
    "fix": "",
@@ -711,7 +742,10 @@
      "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData.",
      "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers.",
      "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server.",
-     "Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server's configured AWS credentials."
+     "Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server's configured AWS credentials.",
+     "DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin requests to the admin API to read and change settings and invoke /api/settings/mcp/test to execute attacker-supplied MCP server commands on the host.",
+     "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData.",
+     "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers."
     ]
    }
   },
@@ -4110,15 +4144,15 @@
    "cvss": 9.8,
    "published": "2026-12-16T16:19:06+00:00",
    "first_seen": "2026-12-17T16:42:35+00:00",
-   "updated": "2026-12-21T19:04:26+00:00",
+   "updated": "2026-12-23T17:24:37+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
-    "影響 Linux 核心 nvme、NFSv4、smb、xfrm 與 ext4 等子系統，**可能導致記憶體異常或原則繞過**。",
-    "目前尚無遭利用紀錄（CVSS 9.8）；涵蓋儲存、檔案系統與網路封包處理等多個核心模組。"
+    "同日公布 16 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4138,6 +4172,8 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: RFCOMM: Hold the listener across child unlink\n\nrfcomm_sk_state_change() saves the listener pointer, unlinks a closed\nunaccepted child, and then notifies the listener. Once the child is no\nlonger on the accept queue, listener release can finish without waiting\nfor that callback:\n\n  RFCOMM callback                   Listener release\n  lock child socket\n  save parent\n  bt_accept_unlink(child)\n                                    drain the empty accept queue\n                                    drop the last listener reference\n  parent->sk_data_ready(parent)\n\nTake a listener reference before unlinking and release it after the\nnotification. Track that reference separately from SOCK_ZAPPED so a\ndifferent state does not release a reference it never acquired. Drop\nthe DLC lock before either socket can be destroyed.\n\nThe excerpt below retains the headline and stack traces.\n\nKeep the socket reference across accept-queue unlink, as commit\n4bd0b274054f (\"Bluetooth: fix UAF in bt_accept_dequeue()\") does for\nthe dequeued socket.\n\nKASAN report as below:\n\n    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0\n    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75\n\n    Call Trace:\n     <TASK>\n     dump_stack_lvl+0x93/0xd0\n     print_report+0xce/0x630\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __virt_addr_valid+0x20d/0x410\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     kasan_report+0xe0/0x110\n     ? rfcomm_sk_state_change+0x3a4/0x3f0\n     rfcomm_sk_state_change+0x3a4/0x3f0\n     __rfcomm_dlc_close+0x1a6/0x6d0\n     rfcomm_run+0x1b7c/0x5390\n     ? __pfx_rfcomm_run+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_woken_wake_function+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? lock_release+0xc8/0x280\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? trace_hardirqs_on+0x18/0x160\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __kthread_parkme+0x175/0x220\n     ? __pfx_rfcomm_run+0x10/0x10\n     kthread+0x34f/0x460\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork+0x659/0x940\n     ? __pfx_ret_from_fork+0x10/0x10\n     ? srso_alias_return_thunk+0x5/0xfbef5\n     ? __switch_to+0x74f/0xf80\n     ? __pfx_kthread+0x10/0x10\n     ret_from_fork_asm+0x1a/0x30\n     </TASK>\n\n    Allocated by task 513:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     __kasan_kmalloc+0xaa/0xb0\n     __kmalloc_noprof+0x2d7/0x770\n     sk_prot_alloc+0x13e/0x260\n     sk_alloc+0x37/0xb40\n     bt_sock_alloc+0x40/0x3b0\n     rfcomm_sock_alloc.constprop.0+0x56/0x290\n     rfcomm_sock_create+0xe6/0x170\n     bt_sock_create+0x171/0x330\n     __sock_create+0x2c4/0x730\n     __sys_socket+0x141/0x210\n     __x64_sys_socket+0x77/0xc0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f\n\n    Freed by task 515:\n     kasan_save_stack+0x33/0x60\n     kasan_save_track+0x14/0x30\n     kasan_save_free_info+0x3b/0x60\n     __kasan_slab_free+0x5f/0x80\n     kfree+0x307/0x580\n     __sk_destruct+0x64f/0x790\n     sk_destruct+0xb3/0xd0\n     __sk_free+0xdd/0x370\n     sk_free+0x51/0x80\n     rfcomm_sock_kill+0x108/0x310\n     rfcomm_sock_release+0x122/0x1a0\n     __sock_release+0xb8/0x270\n     sock_close+0x21/0x30\n     __fput+0x39f/0xa60\n     fput_close_sync+0xff/0x200\n     __x64_sys_close+0x8c/0xf0\n     do_syscall_64+0x115/0x6a0\n     entry_SYSCALL_64_after_hwframe+0x77/0x7f",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nNFSv4/flexfiles: Hold a device node reference for layoutstats encoding\n\nff_layout_mirror_prepare_stats() records a stripe's device under i_lock,\nbut the layoutstats/layoutreturn XDR encode runs later and dereferences\nthe mirror's pinned device node (for the DS netaddr) with no reference\nof its own.  Once a CHANGE notification can re-point the pinned node,\nthat read becomes use-after-free.\n\nTake a node reference at prepare time and carry it with the stripe in a\nper-devinfo nfs4_ff_layoutstat_priv, released in\nff_layout_free_layoutstats().  The priv entries live alongside the\ndevinfo array: co-allocated for LAYOUTSTATS, an additional member of\nnfs4_flexfile_layoutreturn_args for LAYOUTRETURN.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb.",
+     "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+     "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039."
     ]
@@ -16963,7 +16999,7 @@
    "cvss": 9.8,
    "published": "2026-11-30T14:17:18+00:00",
    "first_seen": "2026-12-01T19:19:46+00:00",
-   "updated": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-23T17:24:37+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100026",
    "pts": [
@@ -17020,7 +17056,8 @@
      "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf, cpumap: Hold the device of frames in the queue\n\nA frame that is redirected to another CPU waits in the queue of the cpumap\nentry with a plain pointer to the device it came from, and an skb from\ngeneric XDP with skb->dev.  Nothing keeps that device.  Closing and\nunregistering it waits for its NAPI and for RCU, but not for the kthread\nof the entry.  If the kthread is late by more than that, since its CPU is\nbusy with something of a higher priority, it builds skbs for a device that\nhas been freed and hands them to the stack:\n\n  BUG: KASAN: use-after-free in dev_gro_receive+0x1f51/0x2b30\n  Read of size 8 at addr ffff88800a7340b0 by task cpumap/1/map:1/54\n\nTake a reference to the device for each entry of the queue.  The kthread\ncannot drop it at the end of the batch, since its GRO node may keep the skb\nfor longer.  Let it note the devices and drop the references behind a full\nGRO flush, which it does whenever the queue is empty, and from now on also\nwhen it has noted about 2048 of them.\n\nA device whose frames are stuck in a queue is now unregistered only when\nthe kthread has got to them.  RTNL is not held meanwhile, but if the device\ngoes with its network namespace, the cleanup of all namespaces waits.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Use the frame mem type in devmap egress XDP\n\nA devmap egress program that removes a whole fragment of a redirected\nxdp_frame with bpf_xdp_adjust_tail() or bpf_xdp_pull_data() frees it\nwith page_frag_free() whatever the frame's memory type is. For a\nMEM_TYPE_PAGE_POOL frame from a page_pool based driver this drops the\npage reference owned by the pool while the pool still accounts the\nfragment (\"page_pool leak\" bad page, leaked pp reference).\n\nkernel/bpf/devmap.c:dev_map_bpf_prog_run() points xdp.rxq at an\non-stack\n\n    struct xdp_rxq_info rxq = { .dev = rx_dev };\n\nwhose mem.type is 0, i.e. MEM_TYPE_PAGE_SHARED, and\nnet/core/filter.c:bpf_xdp_shrink_data() releases frags according to\nrxq->mem.type. cpumap, which runs programs on xdp_frames the same way,\nalready copies xdpf->mem_type into its private rxq for each frame.\n\nWith 9000 byte frames from virtio_net and an egress program that cuts the\nfragments off:\n\n  BUG: Bad page state in process swapper/3  pfn:10660b\n  page dumped because: page_pool leak\n   bad_page+0xbd/0x190\n   __free_frozen_pages+0x5c7/0x900\n   bpf_xdp_adjust_tail+0x3be/0x480\n   bpf_prog_dad43f894a3faff7_egress+0x15c/0x1cd\n   dev_map_bpf_prog_run+0x288/0x610\n\nThe pool waits for these pages for ever when its device is gone. That is\nthe harmless case. A page of the pool can hold more than one fragment\nwhile its refcount is 1: the first page_frag_free() frees it under the\nfragment which is still in use, and the second one runs into\n\n  page dumped because: VM_BUG_ON_PAGE(page_ref_count(page) == 0)\n  kernel BUG at include/linux/mm.h:1846!\n\nveth is not affected. It takes references of its own on the pages and\nredirects the frame as MEM_TYPE_PAGE_SHARED.\n\nFix by setting rxq.mem.type from each frame before running the devmap\nprogram, as cpu_map_bpf_prog_run_xdp() does.",
      "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer\n\n__l2cap_ecred_conn_rsp_defer() > __l2cap_chan_list_id() accesses\nconn->chan_l which is guarded by conn->lock. The lock fails to be held\nwhen calling from l2cap_sock.c.\n\nFix by using l2cap_chan_conn_lock(), and taking the locks in required\norder l2cap_conn::lock > l2cap_chan::lock > sk.  Leave fast path with\nsk->sk_state precheck.  Move the L2CAP defer handling to\nl2cap_sock_defer().\n\nThe code should also take l2cap_chan_lock() for sibling channels, but\nthat needs separate fix due to lock nesting.",
-     "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-mq: set up a queue under tag_list_lock\n\nblk_mq_init_allocated_queue() only takes tag_list_lock at the end, when\nit adds the queue to the set. Before that it sizes the queue by\nset->nr_hw_queues, hands out set->tags[], maps by set->map[], and\nblk_mq_map_swqueue() frees tags of the set. An update clearing the maps\nat that time makes the new queue free tags that all the other queues\nshare. An NVMe controller reset during a namespace scan does exactly\nthat.\n\nTake the lock before the first look at the set. An update can be part of\nerror handling, so the allocations under the lock must not wait for IO:\nmemalloc_noio_save(), as in add_disk_fwnode()."
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-mq: set up a queue under tag_list_lock\n\nblk_mq_init_allocated_queue() only takes tag_list_lock at the end, when\nit adds the queue to the set. Before that it sizes the queue by\nset->nr_hw_queues, hands out set->tags[], maps by set->map[], and\nblk_mq_map_swqueue() frees tags of the set. An update clearing the maps\nat that time makes the new queue free tags that all the other queues\nshare. An NVMe controller reset during a namespace scan does exactly\nthat.\n\nTake the lock before the first look at the set. An update can be part of\nerror handling, so the allocations under the lock must not wait for IO:\nmemalloc_noio_save(), as in add_disk_fwnode().",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer\n\n__l2cap_ecred_conn_rsp_defer() > __l2cap_chan_list_id() accesses\nconn->chan_l which is guarded by conn->lock. The lock fails to be held\nwhen calling from l2cap_sock.c.\n\nFix by using l2cap_chan_conn_lock(), and taking the locks in required\norder l2cap_conn::lock > l2cap_chan::lock > sk.  Leave fast path with\nsk->sk_state precheck.  Move the L2CAP defer handling to\nl2cap_sock_defer().\n\nThe code should also take l2cap_chan_lock() for sibling channels, but\nthat needs separate fix due to lock nesting."
     ]
    }
   },
@@ -38130,93 +38167,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-16010": [],
-  "CVE-2026-59367": [],
-  "CVE-2026-18377": [],
-  "CVE-2026-128050": [
-   "Ivanti"
-  ],
-  "CVE-2026-137291": [],
-  "CVE-2026-137292": [],
-  "CVE-2026-137293": [],
-  "CVE-2026-136666": [],
-  "CVE-2026-132092": [],
-  "CVE-2026-142155": [],
-  "CVE-2026-136936": [],
-  "CVE-2026-141591": [],
-  "CVE-2026-142150": [],
-  "CVE-2026-108043": [],
-  "CVE-2026-137294": [],
-  "CVE-2026-137295": [],
-  "CVE-2026-140083": [],
-  "CVE-2026-141471": [],
-  "CVE-2026-118856": [
-   "憑證/CA"
-  ],
-  "CVE-2026-59411": [],
-  "CVE-2026-59414": [],
-  "CVE-2026-59417": [],
-  "CVE-2026-119231": [],
-  "CVE-2026-69178": [],
-  "CVE-2026-69179": [],
-  "CVE-2026-77612": [],
-  "CVE-2026-124324": [],
-  "CVE-2026-122093": [],
-  "CVE-2026-140409": [],
-  "CVE-2026-137296": [],
-  "CVE-2026-16011": [],
-  "CVE-2026-118391": [],
-  "CVE-2026-133555": [],
-  "CVE-2026-125130": [],
-  "CVE-2026-49928": [],
-  "CVE-2026-119067": [],
-  "CVE-2026-130319": [],
-  "CVE-2026-125670": [],
-  "CVE-2026-125682": [],
-  "CVE-2026-125684": [],
-  "CVE-2026-142065": [],
-  "CVE-2026-142096": [],
-  "CVE-2026-142097": [],
-  "CVE-2026-85253": [],
-  "CVE-2026-50240": [],
-  "CVE-2026-119543": [],
-  "CVE-2026-135507": [],
-  "CVE-2026-135511": [],
-  "CVE-2026-135512": [],
-  "CVE-2026-135514": [],
-  "CVE-2026-135524": [],
-  "CVE-2026-135526": [],
-  "CVE-2026-138716": [],
-  "CVE-2026-138718": [],
-  "CVE-2026-141353": [],
-  "CVE-2026-115550": [
-   "AI 平台"
-  ],
-  "CVE-2026-115555": [
-   "AI 平台"
-  ],
-  "CVE-2026-119106": [],
-  "CVE-2026-121835": [],
-  "CVE-2026-75119": [],
-  "CVE-2026-125618": [],
-  "CVE-2026-141455": [],
-  "CVE-2026-88253": [],
-  "CVE-2026-93646": [],
-  "CVE-2026-139938": [
-   "PHP"
-  ],
-  "CVE-2026-131965": [],
-  "CVE-2026-138715": [],
-  "CVE-2026-138717": [],
-  "CVE-2026-138720": [],
-  "CVE-2026-138721": [],
-  "CVE-2026-143151": [
-   "Linux"
-  ],
-  "CVE-2026-97633": [],
-  "CVE-2026-129715": [],
-  "CVE-2026-97692": [],
-  "CVE-2026-133347": [],
   "CVE-2026-137330": [],
   "CVE-2026-138723": [],
   "CVE-2026-142487": [],
@@ -41653,10 +41603,87 @@
    "Linux"
   ],
   "CVE-2026-143896": [],
-  "CVE-2026-126702": []
+  "CVE-2026-126702": [],
+  "CVE-2026-158912": [],
+  "CVE-2026-158921": [],
+  "CVE-2026-158923": [],
+  "CVE-2026-14284": [],
+  "CVE-2026-19235": [],
+  "CVE-2026-125351": [],
+  "CVE-2026-158924": [],
+  "CVE-2026-17205": [],
+  "CVE-2026-19180": [],
+  "CVE-2026-158779": [],
+  "CVE-2026-158535": [],
+  "CVE-2026-158813": [],
+  "CVE-2026-158879": [],
+  "CVE-2026-158883": [],
+  "CVE-2026-158897": [],
+  "CVE-2026-154967": [],
+  "CVE-2026-154989": [],
+  "CVE-2026-158537": [],
+  "CVE-2026-158539": [],
+  "CVE-2026-158540": [],
+  "CVE-2026-158933": [],
+  "CVE-2026-123821": [],
+  "CVE-2026-158947": [],
+  "CVE-2026-158827": [],
+  "CVE-2026-13261": [],
+  "CVE-2026-16820": [],
+  "CVE-2026-19495": [],
+  "CVE-2026-16995": [],
+  "CVE-2026-148811": [],
+  "CVE-2026-152492": [],
+  "CVE-2026-152493": [],
+  "CVE-2026-152518": [],
+  "CVE-2026-13123": [],
+  "CVE-2026-158760": [],
+  "CVE-2026-158908": [],
+  "CVE-2026-158191": [],
+  "CVE-2026-158941": [],
+  "CVE-2027-20594": [],
+  "CVE-2026-123822": [],
+  "CVE-2026-158714": [],
+  "CVE-2026-158720": [],
+  "CVE-2026-158716": [],
+  "CVE-2026-158774": [],
+  "CVE-2026-158807": [],
+  "CVE-2026-158821": [],
+  "CVE-2026-158825": [],
+  "CVE-2026-158876": [],
+  "CVE-2026-158885": [],
+  "CVE-2026-158886": [],
+  "CVE-2026-158887": [],
+  "CVE-2026-158888": [],
+  "CVE-2026-158891": [],
+  "CVE-2026-158901": [
+   "AI 平台"
+  ],
+  "CVE-2026-158942": [],
+  "CVE-2026-158949": [],
+  "CVE-2026-158950": [],
+  "CVE-2026-158959": [],
+  "CVE-2026-158533": [],
+  "CVE-2026-158534": [],
+  "CVE-2026-158536": [],
+  "CVE-2026-158803": [],
+  "CVE-2026-158819": [],
+  "CVE-2026-158943": [],
+  "CVE-2026-158944": [],
+  "CVE-2026-158951": [],
+  "CVE-2026-158812": [],
+  "CVE-2026-158814": [],
+  "CVE-2026-158881": [],
+  "CVE-2026-158544": [],
+  "CVE-2026-158952": [],
+  "CVE-2026-158953": [],
+  "CVE-2026-158960": [],
+  "CVE-2026-158961": [],
+  "CVE-2026-156583": [],
+  "CVE-2026-126058": []
  },
- "nvd_last": "2026-12-23T10:02:51+00:00",
- "kev_last": "2026-12-23T10:02:51+00:00",
+ "nvd_last": "2026-12-23T17:19:00+00:00",
+ "kev_last": "2026-12-23T17:19:00+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
