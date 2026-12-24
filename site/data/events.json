@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:39:10+00:00",
+ "generated": "2026-12-24T17:45:31+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
    {
     "title": "IIS：美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
@@ -361,6 +361,29 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:b2718ed5f4dd",
+   "kind": "news",
+   "title": "資安院發布企業產品資安漏洞管理實務電子書，收錄8大模擬案例，揭企業漏洞管理三大缺口",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T17:51:10+00:00",
+   "first_seen": "2026-12-24T17:51:10+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181660",
+   "pts": [
+    "為強化國內企業的產品資安應變能力，數位發展部資通安全署（資安署）與國家資通安全研究院（資安院）12月24日公布今年實地訪視30家國內企業的成果，發現73%的企業尚未將漏洞處理程序文件化、58%未建立正式的漏洞揭露流程，另有38%未明確界定應變小組權責。為協助企業改善這些問題，資安院同步發布《企業產品"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:986279cbcbe9",
    "kind": "news",
@@ -3139,7 +3162,7 @@
   {
    "id": "grp:Chrome:2026-12-18",
    "kind": "group",
-   "title": "Chrome 遠端執行漏洞",
+   "title": "Chrome 多項遠端執行漏洞",
    "sub": "12 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -3167,11 +3190,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
-    "同日公布 12 個漏洞，最高 CVSS 9.6。",
-    "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox v"
+    "影響 Chrome 159.0.8154.112 以前版本及 Android 版，**可於沙盒外遠端執行任意程式碼**。",
+    "目前尚無遭利用或勒索軟體攻擊紀錄，攻擊者可透過特製網頁、擴充功能或共裝應用程式觸發，CVSS 達 9.6。"
    ],
-   "fix": "",
-   "ai": false
+   "fix": "將 Google Chrome 升級至 159.0.8154.112 以上版本。",
+   "ai": true
   },
   {
    "id": "CVE-2026-152654",
@@ -4983,11 +5006,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "同日公布 185 個漏洞，最高 CVSS 9.6。",
-    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
+    "影響 Chrome 159.0.8154.107 以前版本，涵蓋 V8 與 PDF 等元件，**可於沙盒外遠端執行任意程式碼**。",
+    "目前尚無遭利用或勒索軟體攻擊紀錄，攻擊者可透過特製網頁觸發，部分漏洞須先入侵算繪程序，CVSS 達 9.6。"
    ],
-   "fix": "",
-   "ai": false
+   "fix": "將 Google Chrome 升級至 159.0.8154.107 以上版本。",
+   "ai": true
   },
   {
    "id": "CVE-2024-3157",
