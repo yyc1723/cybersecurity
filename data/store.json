@@ -17,31 +17,241 @@
     "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
    },
    {
-    "title": "Ivanti 漏洞 CVE-2026-144980",
-    "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
+    "title": "AI 平台授權繞過與執行漏洞",
+    "desc": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "Source review identified potential unauthenticated cross-namespace access through Agent Sa"
+    "title": "Ivanti：Movable Type 洩漏",
+    "desc": "依原廠公告套用修補或緩解措施並遵循 CISA BOD 26-04 指引，無法修補時停用該產品"
    },
    {
-    "title": "Linux 核心 多個高風險漏洞",
-    "desc": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use"
+    "title": "AI 平台多項未驗證存取漏洞",
+    "desc": "目前尚未遭利用；多數漏洞無須身分驗證即可從遠端觸發，CVSS 最高達 9.9。"
    },
    {
-    "title": "AI 平台多項高風險漏洞",
-    "desc": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve "
+    "title": "Linux 核心多項驅動漏洞",
+    "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    }
   ],
   "ai": false
  },
  "events": [
   {
+   "id": "tw:516580177f4e",
+   "kind": "news",
+   "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:05+00:00",
+   "updated": "2026-12-24T03:20:05+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181635",
+   "pts": [
+    "網路安全業者Cloudflare周二（12/22）公布最新調查，指出過去一個月來AI輔助網路攻擊急遽增加，自12月1日以來，該公司的資安事件應變小組接獲的求助量暴增3,000%。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Cloudflare揭露AI自動化網攻激增，資安事件應變求助量暴增3,000%",
+    "desc": "網路安全業者Cloudflare周二（12/22）公布最新調查，指出過去一個月來AI輔助網路攻擊急遽增加，自12月1日以來，該公司的資安事件應變小組接獲的求助量暴增3,000%。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7bfa658ddbee",
+   "kind": "news",
+   "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:11+00:00",
+   "updated": "2026-12-24T03:20:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181634",
+   "pts": [
+    "12月23日晚間股市公開資訊觀測站接連有3家上市櫃公司公告資安事件，分別為餐飲服務公司揚秦（2755）、"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "揚秦、宜鼎、研華揭露資訊系統遭受攻擊",
+    "desc": "12月23日晚間股市公開資訊觀測站接連有3家上市櫃公司公告資安事件，分別為餐飲服務公司揚秦（2755）、",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0f3460101aa4",
+   "kind": "news",
+   "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:20+00:00",
+   "updated": "2026-12-24T03:20:20+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181632",
+   "pts": [
+    "企業導入AI代理（AI Agent）的速度持續加快，但身分識別、存取控制及事故責任歸屬等治理措施卻明顯落後。資安公司Gravitee近日發布調查報告《State of AI Agent Security 2026》指出，近九成企業尚未正式指定負責AI代理行為的人員，僅6%的企業能在1小時內撤銷失控A"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限",
+    "desc": "企業導入AI代理（AI Agent）的速度持續加快，但身分識別、存取控制及事故責任歸屬等治理措施卻明顯落後。資安公司Gravitee近日發布調查報告《State of AI Agent Security 2026》指出，近九成企業尚未正式指定負責AI代理行為的人員，僅6%的企業能在1小時內撤銷失控AI代理對所有系統的存取權限，凸顯企業在部署自主運作的AI系統時，仍缺乏有效的控制與應變能力。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f52f5ff508cc",
+   "kind": "news",
+   "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:32+00:00",
+   "updated": "2026-12-24T03:20:32+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181617",
+   "pts": [
+    "LiteLLM開發商BerriAI於12月18日針對LiteLLM Proxy發布5份資安公告，其中2份列為重大風險、3份列為高風險。風險最高的漏洞為GHSA-6g5v-v6mm-qqfv，CVSS評分達9.9分，攻擊者只要持有一組有效的Virtual Key，就能藉此接管AI閘道器。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理執行安全",
+    "desc": "LiteLLM開發商BerriAI於12月18日針對LiteLLM Proxy發布5份資安公告，其中2份列為重大風險、3份列為高風險。風險最高的漏洞為GHSA-6g5v-v6mm-qqfv，CVSS評分達9.9分，攻擊者只要持有一組有效的Virtual Key，就能藉此接管AI閘道器。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:1e86d0e34225",
+   "kind": "news",
+   "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:38+00:00",
+   "updated": "2026-12-24T03:20:38+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181585",
+   "pts": [
+    "AI加快了資安漏洞的發現速度，也能協助企業應變，但企業修補漏洞及調整既有資安管理作法的速度未必能跟上。網路設備暨資安業者思科（Cisco）發布2027年五大資安趨勢預測，該公司資安產品管理副總裁Anton Chuvakin認為，AI雖然降低了企業發現資安漏洞及建立AI代理的成本，但企業若要改變既有營"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "剖析2027年五大資安趨勢，思科警示老舊設備曝險難改善，AI代理身分與供應鏈安全成挑戰",
+    "desc": "AI加快了資安漏洞的發現速度，也能協助企業應變，但企業修補漏洞及調整既有資安管理作法的速度未必能跟上。網路設備暨資安業者思科（Cisco）發布2027年五大資安趨勢預測，該公司資安產品管理副總裁Anton Chuvakin認為，AI雖然降低了企業發現資安漏洞及建立AI代理的成本，但企業若要改變既有營運及資安管理作法，仍須投入大量時間與資源。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:5f02b1fe3e97",
+   "kind": "news",
+   "title": "開放安全AI聯盟通過SAFE 1.0治理文件，建立跨組織AI資安事件通報與共享機制",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:19:53+00:00",
+   "first_seen": "2026-12-24T03:20:44+00:00",
+   "updated": "2026-12-24T03:20:44+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181537",
+   "pts": [
+    "開放安全AI聯盟（Open Secure AI Alliance，OSAIA）開始建立跨組織的AI資安事件通報機制。該聯盟由Nvidia與多家科技業者共同發起，今年9月加入Linux基金會（The Linux Foundation）。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "開放安全AI聯盟通過SAFE 1.0治理文件，建立跨組織AI資安事件通報與共享機制",
+    "desc": "開放安全AI聯盟（Open Secure AI Alliance，OSAIA）開始建立跨組織的AI資安事件通報機制。該聯盟由Nvidia與多家科技業者共同發起，今年9月加入Linux基金會（The Linux Foundation）。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d8fb89643cbe",
+   "kind": "news",
+   "title": "因應量子與 AI 雙重威脅，NIST 公布後量子密碼遷移路線圖、我國主管機關同步推進",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T03:02:00+00:00",
+   "first_seen": "2026-12-24T03:19:56+00:00",
+   "updated": "2026-12-24T03:19:56+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11624-8ccc3-1.html",
+   "pts": [
+    "隨著量子運算與人工智慧（AI）技術快速演進，現行公鑰密碼體系正面臨前所未有的潛在威脅，全球政府與關鍵基礎設施產業正全面加速後量子密碼（Post-Quantum Cryptography, PQC）的標準制定與遷移部署。近期美國國家標準暨技術研究院（NIST）正式發布遷移路線圖報告、美國跨部會國安機構"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "因應量子與 AI 雙重威脅，NIST 公布後量子密碼遷移路線圖、我國主管機關同步推進",
+    "desc": "隨著量子運算與人工智慧（AI）技術快速演進，現行公鑰密碼體系正面臨前所未有的潛在威脅，全球政府與關鍵基礎設施產業正全面加速後量子密碼（Post-Quantum Cryptography, PQC）的標準制定與遷移部署。近期美國國家標準暨技術研究院（NIST）正式發布遷移路線圖報告、美國跨部會國安機構發表聯合聲明，我國發展部數位產業署（數產署） 與金融監督管理委員會（金管會） 亦陸續推出產業及金融業遷移指引，顯示後量子密碼轉型已正式從技術研究邁入治理與實務落地的關鍵階段。 量子運算與前沿技術雙重推進，「先蒐集、後解密」風險浮現 現行廣泛使用的RSA、ECC等公鑰密碼演算法，其安全性建立在大整數質因數分解或橢圓曲線離散對數的數學難題上。然而，未來一旦具備足夠規模的容錯量子電腦出現，Shor 演算法即可在多項式時間內破解此類加密機制；至於對稱式加密（如 AES-128），雖不會全面失效，但在 Grover 演算法影響下有效安全強度將減半，實務上建議升級至 AES-256 並加長雜湊值長度。 值得注意的是，這項威脅並非遙遠的未來式。國內外指引皆警告，攻擊者目前已可透過「先蒐集、後解密」（Harvest Now, Decrypt Later, HNDL）手法，預先攔截並儲存加密通訊與機密資料，待量子運算成熟後再行破解。此外，金融領域亦須防範「現在信任、稍後偽造」（Trust Now, Forge Later, TNFL）風險，避免現階段可信的數位簽章與憑證未來遭偽造，進而衝擊交易安全、資料機密性、完整性及金融機構的營運穩定性。 國際標準與法規時程明確：NIST IR 8547 正式上路 在國際標準方面，NIST 繼 2024 年 8 月發布首批聯邦後量子密碼標準後，於 2026 年 10 月 27 日正式發布《後量子密碼標準遷移指引》（NIST IR 8547）。此份報告明確盤點易受量子攻擊的現行標準，並規劃技術替代路線與時程。NIST 建議，組織可優先將高度敏感或需長期保密的資料遷移至 FIPS 203 標準，或在過渡期間採用結合傳統加密與 PQC 的「混合模式」（Hybrid Approach），同時搭配 NIST 國家網路安全卓越中心（NCCoE）推動的密碼可視性架構與實務藍圖。 我國產官學研齊力布局：數產署、金管會發布專責遷移指引 為協助國內產業接軌國際趨勢，我國主管機關已陸續推出相關政策與指引。數產署攜手後量子資安產業聯盟（PQC-CIA），發布我國首版《後量子密碼遷移指引》，推動臺灣產業達成「PQC Ready」目標；此外，金管會正式發布《金融業後量子密碼遷移參考指引》，提出涵蓋董事會層級治理、密碼物料清單（CBOM）建置、加密敏捷性提升、樞紐機構統籌生態系協作、量子風險與遷移時間評估、採購及供應鏈管理，以及測試切換與營運韌性等七大策略方向。在推動時程上，",
+    "summarize": true
+   }
+  },
+  {
    "id": "grp:AI 平台:2026-12-24",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
-   "sub": "6 個 CVE · 最高 CVSS 8.6",
-   "sev": "high",
+   "title": "AI 平台授權繞過與執行漏洞",
+   "sub": "8 個 CVE · 最高 CVSS 9.6",
+   "sev": "crit",
    "kev": false,
    "ransomware": false,
    "products": [
@@ -52,22 +262,24 @@
     "CVE-2026-128880",
     "CVE-2026-128883",
     "CVE-2026-133123",
+    "CVE-2026-154691",
+    "CVE-2026-154786",
     "CVE-2026-158226",
     "CVE-2026-158229"
    ],
-   "cvss": 8.6,
+   "cvss": 9.6,
    "published": "2026-12-23T20:19:33+00:00",
    "first_seen": "2026-12-23T23:03:21+00:00",
-   "updated": "2026-12-23T23:03:21+00:00",
+   "updated": "2026-12-24T03:19:47+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 8.6。",
-    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
+    "影響 Google Agent Mesh、IBM ContextForge 與 Open WebUI，可致**繞過授權與執行腳本**。",
+    "目前尚未遭利用；部分漏洞須通過身分驗證或具備 API 權杖方可觸發，CVSS 最高達 9.6。"
    ],
-   "fix": "升級至 v0.3.0 以上（依原文擷取）",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body and evaluates allowed_tools against the header value. Because the node did not strip or authenticate this header on Envoy endpoints, a caller holding a task-attenuated Biscuit restricted by allowed_tools can set X-Mesh-Mcp-Tool to an allowed tool while invoking a disallowed tool in the JSON-RPC body. An ext_authz check without a request body also bypassed allowed_tools enforcement. Fixed in v0.3.0 by ignoring X-Mesh-Mcp-Tool, reading the MCP tool exclusively from the request body, and denying POST requests to MCP services when no body is provided under an allowed_tools task rule.",
@@ -75,7 +287,9 @@
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
-     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization."
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4."
     ]
    }
   },
@@ -232,7 +446,7 @@
   {
    "id": "CVE-2017-10271",
    "kind": "cve",
-   "title": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬",
+   "title": "WebLogic伺服器接管漏洞",
    "sub": "CVE-2017-10271 · CVSS 7.5",
    "sev": "note",
    "kev": false,
@@ -250,11 +464,12 @@
    "src": "iThome 報導",
    "url": "https://www.ithome.com.tw/news/181620",
    "pts": [
-    "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are "
+    "影響WebLogic 10.3.6.0.0、12.1.3.0.0、12.2.1.1.0及12.2.1.2.0，**可導致伺服器遭接管**。",
+    "CVSS為7.5分，未經驗證攻擊者可經T3網路存取利用；2023年英國HMRC曾因未修補此漏洞遭入侵外洩逾850萬人個資。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "name": "英國稅務機關因等候資料中心搬遷而未及時修補WebLogic漏洞，結果導致850萬筆聯絡紀錄遭竊",
     "desc": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are affected are 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and 12.2.1.2.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3 to compromise Oracle WebLogic Server. Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.0 Base Score 7.5 (Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).",
@@ -685,7 +900,7 @@
   {
    "id": "CVE-2026-144980",
    "kind": "cve",
-   "title": "Ivanti 漏洞 CVE-2026-144980",
+   "title": "Movable Type 洩漏",
    "sub": "CVE-2026-144980 · CVSS 8.7",
    "sev": "crit",
    "kev": true,
@@ -703,12 +918,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
    "pts": [
-    "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive informa",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "影響 Movable Type，存在可觀察差異漏洞，可能讓未經身分驗證的遠端攻擊者取得敏感資訊。",
+    "**此漏洞已遭實際利用**，無須身分驗證即可從遠端發動攻擊，CVSS 評分為 8.7。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
-   "ai_ver": 0,
+   "fix": "依原廠公告套用修補或緩解措施並遵循 CISA BOD 26-04 指引，無法修補時停用該產品",
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
     "refs": [
@@ -755,7 +970,7 @@
   {
    "id": "grp:AI 平台:2026-12-23",
    "kind": "group",
-   "title": "AI 平台 多個高風險漏洞",
+   "title": "AI 平台多項未驗證存取漏洞",
    "sub": "6 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -778,12 +993,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 9.9。",
-    "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
+    "影響 Agent Sandbox、Flowise、SGLang、Dify 與 DeepTutor，可致**資訊外洩、阻斷服務或跨命名空間存取**。",
+    "目前尚未遭利用；多數漏洞無須身分驗證即可從遠端觸發，CVSS 最高達 9.9。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.",
@@ -796,6 +1011,41 @@
      "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers.",
      "The sandbox-router accepts requests from any namespace and proxies them to any sandbox without checking whether the caller is allowed to use that sandbox. This lets tenants access the HTTPS and GRPC services of another tenant sandbox. A default configuration does not require credentials.",
      "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server."
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-155099",
+   "kind": "cve",
+   "title": "Java 元件記憶體安全漏洞",
+   "sub": "CVE-2026-155099 · CVSS 9.5",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Java"
+   ],
+   "cves": [
+    "CVE-2026-155099"
+   ],
+   "cvss": 9.5,
+   "published": "2026-12-22T18:19:38+00:00",
+   "first_seen": "2026-12-24T03:19:47+00:00",
+   "updated": "2026-12-24T03:19:47+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099",
+   "pts": [
+    "Ops Manager 內含的第三方 Java 執行環境存在記憶體安全弱點，目前尚未確認有任何已發布版本受影響。",
+    "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，**但未證實影響機密性、完整性或可用性**。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 2,
+   "raw": {
+    "desc": "A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integrity, or availability of Ops Manager has been shown, and no released Ops Manager version has been confirmed to include an affected runtime.",
+    "refs": [
+     "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029",
+     "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903"
     ]
    }
   },
@@ -922,7 +1172,7 @@
   {
    "id": "grp:Linux:2026-12-22",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心多項驅動漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -948,12 +1198,12 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146257",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server-smbd_conn without a reference or lock smbd"
+    "影響 Linux 核心 SMB、NVMe 與 nxpwifi 驅動程式，存在**記憶體釋放後使用與鎖定異常**等問題。",
+    "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    ],
    "fix": "",
-   "ai": false,
-   "ai_ver": 0,
+   "ai": true,
+   "ai_ver": 2,
    "raw": {
     "descs": [
      "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb: client: don't use server->smbd_conn without a reference or lock\n\nsmbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show()\nused server->smbd_conn without any locking, while\ncifs_abort_connection() can destroy it via smbd_destroy() at any\ntime, which frees the smbd_connection and releases the smbdirect\nsocket.\n\nsmbd_register_mr() now uses the new smbd_get_socket() and\nsmbd_put_socket(), which take and drop a reference on the socket of\nserver->smbd_conn under server->srv_lock via smbdirect_socket_get()\nand smbdirect_socket_put(). Once the connection is destroyed, the\nsocket is no longer connected, so\nsmbdirect_connection_register_mr_io() fails gracefully. A registered\nmr has its own reference counting.\n\nsmbd_debug_proc_show() is called with cifs_tcp_ses_lock held, so it\nholds server->srv_lock instead, which prevents server->smbd_conn from\nbeing destroyed.\n\nsmbd_get_parameters() returned a pointer into the socket, which can't\nbe kept valid for the callers. Now it copies the parameters into a\ncaller-provided struct under server->srv_lock, so each caller gets its\nown stable snapshot. If there's no connection (anymore), the snapshot\nis filled with zeros. This also fixes a possible NULL pointer\ndereference in smb2_negotiate_wsize() and smb2_negotiate_rsize(),\nwhich called smbd_get_parameters(server->smbd_conn) without checking\nserver->smbd_conn, e.g. during a reconnect. The per-caller snapshot\nalso avoids a torn read, where a concurrent connection drop could zero\nthe parameters mid-use, e.g. underflowing a zero\nmax_fragmented_send_size in those functions or reading max_frmr_depth\nas 0.\n\nsmbd_send() is called under cifs_server_lock(), so it uses\nsmbdirect_socket_get_current_parameters() directly.",
@@ -1614,7 +1864,7 @@
   {
    "id": "grp:AI 平台:2026-12-22",
    "kind": "group",
-   "title": "AI 平台多項高風險漏洞",
+   "title": "AI 平台注入與權限提升漏洞",
    "sub": "4 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -1635,11 +1885,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
    "pts": [
-    "同日公布 4 個漏洞，最高 CVSS 9.9。",
-    "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that checks neither Host nor Origin heade"
+    "影響 DeepSeek-Reasonix、RHOAI、NVIDIA Dynamo、Arize Phoenix，可致**執行程式碼**。",
+    "尚未遭利用；部分無須驗證即可觸發，並含權限提升與資料竄改風險，CVSS 最高 9.9。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -3161,7 +3411,7 @@
   {
    "id": "grp:Chrome:2026-12-18",
    "kind": "group",
-   "title": "Chrome 沙箱逃逸漏洞",
+   "title": "Chrome 遠端執行漏洞",
    "sub": "12 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -3186,14 +3436,14 @@
    "cvss": 9.6,
    "published": "2026-12-17T20:18:34+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-22T01:32:28+00:00",
+   "updated": "2026-12-24T03:19:47+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
-    "影響 Google Chrome 159.0.8154.112 前版本（含 Android），**遠端攻擊者可突破沙箱執行任意程式碼**。",
-    "目前尚未遭利用（CVSS 9.6）；攻擊者可透過特製 HTML 網頁、社交工程誘騙安裝擴充功能或同機 Android 應用程式觸發。"
+    "Google Chrome 159.0.8154.112 以前版本存在釋放後使用等漏洞，**可導致沙盒內外遠端執行程式碼**。",
+    "目前尚未發現遭利用（CVSS 9.6）；遠端攻擊者可透過特製 HTML 網頁、惡意擴充功能或共裝 App 觸發。"
    ],
-   "fix": "",
+   "fix": "升級 Google Chrome 至 159.0.8154.112 以上版本。",
    "ai": true,
    "ai_ver": 2,
    "raw": {
@@ -3222,7 +3472,10 @@
      "Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Integer overflow in Scroll in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
      "Inappropriate implementation in Maglev in Google Chrome prior to 154.0.8037.57 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)",
-     "Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Medium)"
+     "Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Medium)",
+     "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to read memory inside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -3298,7 +3551,7 @@
   {
    "id": "grp:AI 平台:2026-12-18",
    "kind": "group",
-   "title": "AI 平台多項遠端執行漏洞",
+   "title": "AI 平台遠端執行程式碼漏洞",
    "sub": "25 個 CVE · 最高 CVSS 9.3",
    "sev": "crit",
    "kev": false,
@@ -3340,11 +3593,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
    "pts": [
-    "同日公布 25 個漏洞，最高 CVSS 9.3。",
-    "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unau"
+    "ServiceNow AI Platform與IBM Langflow OSS 1.0.0-1.13.1**可遭遠端執行程式碼或越權**。",
+    "目前尚未發現遭利用（CVSS 9.3）；部分漏洞無須驗證即可觸發，其餘需已驗證帳號或惡意元件。"
    ],
-   "fix": "原文：This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hoste",
-   "ai": false,
+   "fix": "ServiceNow 已針對託管執行個體部署更新。",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -4198,11 +4451,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145952",
    "pts": [
-    "同日公布 16 個漏洞，最高 CVSS 9.8。",
-    "In the Linux kernel, the following vulnerability has been resolved: nvme: reject a controller type change on reinitialization nvme_init_iden"
+    "Linux 核心 nvme、smb、xfrm 及 ext4 等元件含漏洞，**可能導致資料遺失或安全性原則繞過**。",
+    "目前尚未發現遭利用（CVSS 9.8）；涵蓋核心儲存、網路與檔案系統模組，部分需特定連線或 I/O 狀態觸發。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -5449,7 +5702,7 @@
   {
    "id": "grp:Chrome:2026-12-16",
    "kind": "group",
-   "title": "Chrome 遠端執行漏洞",
+   "title": "Chrome 多項遠端執行漏洞",
    "sub": "185 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -5647,14 +5900,14 @@
    "cvss": 9.6,
    "published": "2026-12-16T00:23:32+00:00",
    "first_seen": "2026-12-16T01:20:06+00:00",
-   "updated": "2026-12-22T09:01:04+00:00",
+   "updated": "2026-12-24T03:19:47+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "影響 Google Chrome 159.0.8154.107 前版，多個元件存在記憶體與型別混淆漏洞，**可讓遠端攻擊者執行任意程式碼**。",
-    "目前尚未遭利用。攻擊者可透過特製 HTML 頁面觸發，部分漏洞在渲染程序遭入侵後更可逃逸沙箱限制。"
+    "Google Chrome 159.0.8154.107 以前版本存在 V8 型別混淆及釋放後使用漏洞，**可導致遠端執行程式碼**。",
+    "目前尚未發現遭利用（CVSS 9.6）；攻擊者可透過特製 HTML 網頁觸發，部分漏洞需先攻陷轉譯器程序。"
    ],
-   "fix": "",
+   "fix": "升級 Google Chrome 至 159.0.8154.107 以上版本。",
    "ai": true,
    "ai_ver": 2,
    "raw": {
@@ -6395,7 +6648,9 @@
      "Use after free in Selection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Use after free in WebCodecs in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)"
+     "Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Use after free in MediaCapture in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -8680,7 +8935,7 @@
   {
    "id": "CVE-2026-145705",
    "kind": "cve",
-   "title": "微軟 IIS 資訊洩漏漏洞",
+   "title": "IIS 遠端資訊洩漏漏洞",
    "sub": "CVE-2026-145705 · CVSS 7.5",
    "sev": "crit",
    "kev": true,
@@ -8699,11 +8954,11 @@
    "src": "TWCERT 報導",
    "url": "https://www.twcert.org.tw/tw/cp-104-11575-fc726-1.html",
    "pts": [
-    "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+    "Windows Server 與 IIS 的 HTTP.sys 元件含越界讀取漏洞（CVE-2026-145705），可導致資訊洩漏。",
+    "**此漏洞已遭利用**（CVSS 7.5）；未經授權的攻擊者可透過網路遠端發動攻擊，影響連網暴露資產。"
    ],
-   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
-   "ai": false,
+   "fix": "套用微軟 2026 年 12 月 8 日例行安全性更新（含 Windows 與 .NET Framework），或依原廠公告緩解，無法修補時停用該產品。",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
@@ -9172,7 +9427,7 @@
   {
    "id": "grp:AI 平台:2026-12-11",
    "kind": "group",
-   "title": "AI 平台多項高風險漏洞",
+   "title": "AI 平台隔離與範本注入漏洞",
    "sub": "3 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -9192,11 +9447,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
    "pts": [
-    "同日公布 3 個漏洞，最高 CVSS 9.9。",
-    "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Pri"
+    "Kubeflow Model Registry、NewClaw與LocalAI 4.2.0-5.2.0**含隔離、金鑰與範本注入漏洞**。",
+    "目前尚未發現遭利用（CVSS 9.9）；前兩者分別影響 0.3.11 前與 2.0.1 前版本，LocalAI 可透過惡意模型觸發。"
    ],
-   "fix": "原文：This issue is fixed in0.3.11.",
-   "ai": false,
+   "fix": "升級 Kubeflow Model Registry 至 0.3.11 以上、NewClaw 至 2.0.1 以上版本。",
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -9335,7 +9590,7 @@
   {
    "id": "grp:Citrix:2026-12-10",
    "kind": "group",
-   "title": "Citrix 多項產品漏洞",
+   "title": "Citrix產品越界寫入漏洞",
    "sub": "7 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
@@ -9359,11 +9614,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141110",
    "pts": [
-    "同日公布 7 個漏洞，最高 CVSS 9.4。",
-    "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
+    "影響NetScaler ADC、Gateway、SVM及SecurAccess、EPA用戶端多個舊版本，含越界寫入漏洞。",
+    "含CVE-2026-141110等7項漏洞，**CVSS為9.4分**，目前未遭利用亦無勒索軟體利用紀錄，原文未載明利用條件。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10075,7 +10330,7 @@
   {
    "id": "grp:Fortinet:2026-12-10",
    "kind": "group",
-   "title": "Fortinet 多產品安全漏洞",
+   "title": "Fortinet驗證繞過等漏洞",
    "sub": "9 個 CVE · 最高 CVSS 9.8",
    "sev": "crit",
    "kev": false,
@@ -10101,11 +10356,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
-    "同日公布 9 個漏洞，最高 CVSS 9.8。",
-    "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, Fo"
+    "影響FortiWeb、FortiAnalyzer、FortiSIEM等特定版本，**可致驗證繞過、未授權存取與指令注入**。",
+    "含CVE-2026-142383等9項漏洞，CVSS達9.8分，部分可遠端未經驗證利用，目前尚無遭利用紀錄。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10501,7 +10756,7 @@
   {
    "id": "grp:Windows Server:2026-12-09",
    "kind": "group",
-   "title": "Chrome 遠端執行程式碼漏洞",
+   "title": "Chrome沙盒外遠端執行漏洞",
    "sub": "12 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -10531,11 +10786,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141710",
    "pts": [
-    "同日公布 12 個漏洞，最高 CVSS 9.6。",
-    "Out of bounds write in ANGLE in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outsi"
+    "影響Windows環境Chrome 159.0.8154.58前版本，含越界寫入、釋放後使用等漏洞，**可於沙盒外執行任意程式碼**。",
+    "含CVE-2026-141710等10項漏洞，CVSS達9.6分，可藉特製HTML、網路流量或社交工程觸發，目前未遭利用。"
    ],
    "fix": "",
-   "ai": false,
+   "ai": true,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -10886,7 +11141,7 @@
    "cvss": 9.6,
    "published": "2026-12-09T07:21:15+00:00",
    "first_seen": "2026-12-09T21:07:39+00:00",
-   "updated": "2026-12-22T01:32:28+00:00",
+   "updated": "2026-12-24T03:19:47+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141680",
    "pts": [
@@ -11514,7 +11769,9 @@
      "Buffer overflow in Autofill in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
      "Incorrect reference resolution in DevTools in Google Chrome on on Mac prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
      "Missing authorization in Core in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "Improper state validation in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to bypass web origin policy into a privileged page via a crafted HTML page. (Chromium security severity: High)"
+     "Improper state validation in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to bypass web origin policy into a privileged page via a crafted HTML page. (Chromium security severity: High)",
+     "Use after free in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+     "Out of bounds write in ANGLE in Google Chrome on Android prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)"
     ]
    }
   },
@@ -38219,59 +38476,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-136369": [],
-  "CVE-2026-136376": [],
-  "CVE-2026-145040": [],
-  "CVE-2026-145051": [],
-  "CVE-2026-145055": [],
-  "CVE-2026-47677": [],
-  "CVE-2026-77432": [],
-  "CVE-2026-77308": [],
-  "CVE-2026-145153": [],
-  "CVE-2026-140365": [
-   "AI 平台"
-  ],
-  "CVE-2026-144579": [],
-  "CVE-2026-144598": [],
-  "CVE-2026-144956": [],
-  "CVE-2026-136364": [],
-  "CVE-2026-145038": [],
-  "CVE-2026-144591": [],
-  "CVE-2026-118966": [],
-  "CVE-2026-81135": [],
-  "CVE-2026-139866": [],
-  "CVE-2026-145179": [],
-  "CVE-2026-62360": [],
-  "CVE-2026-144410": [],
-  "CVE-2026-113970": [],
-  "CVE-2026-77418": [],
-  "CVE-2026-136368": [],
-  "CVE-2026-137408": [],
-  "CVE-2026-144965": [],
-  "CVE-2026-145021": [],
-  "CVE-2026-145028": [],
-  "CVE-2026-145031": [],
-  "CVE-2026-145034": [],
-  "CVE-2026-145042": [],
-  "CVE-2026-145060": [],
-  "CVE-2026-145062": [],
-  "CVE-2026-145069": [],
-  "CVE-2026-145077": [
-   "AI 平台"
-  ],
-  "CVE-2026-145079": [],
-  "CVE-2026-145081": [],
-  "CVE-2026-145082": [],
-  "CVE-2026-145085": [],
-  "CVE-2026-145091": [],
-  "CVE-2026-145157": [],
-  "CVE-2026-145164": [],
-  "CVE-2026-145165": [],
-  "CVE-2026-145182": [],
-  "CVE-2026-145191": [],
-  "CVE-2026-140424": [],
-  "CVE-2026-141327": [],
-  "CVE-2026-141328": [],
   "CVE-2026-141342": [],
   "CVE-2026-132799": [],
   "CVE-2026-142098": [],
@@ -41728,10 +41932,70 @@
   "CVE-2026-50531": [],
   "CVE-2026-112581": [],
   "CVE-2026-158889": [],
-  "CVE-2026-158934": []
+  "CVE-2026-158934": [],
+  "CVE-2026-159152": [],
+  "CVE-2026-159194": [],
+  "CVE-2026-154786": [
+   "AI 平台"
+  ],
+  "CVE-2026-155099": [
+   "Java"
+  ],
+  "CVE-2026-159138": [],
+  "CVE-2026-159153": [],
+  "CVE-2026-159159": [],
+  "CVE-2026-159160": [],
+  "CVE-2026-159174": [],
+  "CVE-2026-102883": [],
+  "CVE-2026-159134": [],
+  "CVE-2026-159139": [],
+  "CVE-2026-159141": [],
+  "CVE-2026-159146": [],
+  "CVE-2026-159162": [],
+  "CVE-2026-159169": [],
+  "CVE-2026-159177": [],
+  "CVE-2026-159182": [],
+  "CVE-2026-159132": [],
+  "CVE-2026-159133": [],
+  "CVE-2026-159154": [],
+  "CVE-2026-159157": [],
+  "CVE-2026-159168": [],
+  "CVE-2026-159173": [],
+  "CVE-2026-159176": [],
+  "CVE-2026-102545": [],
+  "CVE-2026-159184": [],
+  "CVE-2026-159181": [],
+  "CVE-2026-154691": [
+   "AI 平台"
+  ],
+  "CVE-2026-102889": [],
+  "CVE-2026-159156": [],
+  "CVE-2026-154784": [
+   "AI 平台"
+  ],
+  "CVE-2026-138377": [],
+  "CVE-2025-13517": [],
+  "CVE-2026-108393": [],
+  "CVE-2026-55560": [],
+  "CVE-2026-138376": [],
+  "CVE-2026-151769": [],
+  "CVE-2026-159155": [],
+  "CVE-2026-100393": [],
+  "CVE-2026-102840": [],
+  "CVE-2026-159088": [],
+  "CVE-2026-159135": [],
+  "CVE-2026-159163": [],
+  "CVE-2026-159170": [],
+  "CVE-2026-159172": [],
+  "CVE-2026-159185": [],
+  "CVE-2026-159204": [
+   "AI 平台"
+  ],
+  "CVE-2026-159137": [],
+  "CVE-2026-125615": []
  },
- "nvd_last": "2026-12-23T22:57:45+00:00",
- "kev_last": "2026-12-23T22:57:45+00:00",
+ "nvd_last": "2026-12-24T03:16:09+00:00",
+ "kev_last": "2026-12-24T03:16:09+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -41877,6 +42141,16 @@
   "tw:6349ae0204b6",
   "tw:954bb13d7b4a",
   "tw:9596018a7b5a",
-  "tw:45d60ae3cdb4"
+  "tw:45d60ae3cdb4",
+  "tw:57bd965146d2",
+  "tw:302befc26044",
+  "tw:713f3ed88b01",
+  "tw:f40bfc3d865f",
+  "tw:da2b3b2c634c",
+  "tw:a6ca70899346",
+  "tw:b73e68242e40",
+  "tw:629d47c10c68",
+  "tw:5f92365f1e5d",
+  "tw:4eb5fb1ec90f"
  ]
 }
