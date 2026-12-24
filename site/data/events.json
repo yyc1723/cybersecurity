@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:16:09+00:00",
+ "generated": "2026-12-24T10:39:10+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -347,8 +347,8 @@
     "desc": "目前尚未遭利用；多數漏洞無須身分驗證即可從遠端觸發，CVSS 最高達 9.9。"
    },
    {
-    "title": "Linux 核心多項驅動漏洞",
-    "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
+    "title": "Java 元件記憶體安全漏洞",
+    "desc": "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，但未證實影響機密性、完整性或可用性。"
    }
   ],
   "ai": false
@@ -361,6 +361,236 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:986279cbcbe9",
+   "kind": "news",
+   "title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:41:07+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181662",
+   "pts": [
+    "GitHub於12月22日及23日更新憑證掃描（Secret Scanning）功能，將GitLab CI/CD管線觸發權杖、Docker Swarm解鎖金鑰等8類憑證納入推送保護（Push Protection）預設攔截範圍。啟用推送保護後，開發人員若誤將這些憑證寫入程式碼，GitHub會在推送至"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:94e01a6e53cc",
+   "kind": "news",
+   "title": "2027年政府共契將鼓勵廠商揭露PSIRT機制，資安署從採購帶動產品資安",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:41:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181661",
+   "pts": [
+    "2027年將至，政府機關透過共同供應契約（簡稱共契）採購資通訊產品時，除了功能、規格及價格，屆時將會多一項參考資訊：廠商是否建立產品資安事件應變小組（Product Security Incident Response Team，PSIRT）機制。數位發展部資通安全署今日（12月24日）舉辦記者會時"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:79c68e504ad6",
+   "kind": "news",
+   "title": "【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日本政府建議長假非必要系統預防性停機",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:41:28+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181655",
+   "pts": [
+    "近期國內外金融業資安情勢不平靜，這一週又接連發生多起資安事件，涉及不同層面的資安風險，其中臺灣國泰世華銀行遭駭客攻擊的事件最受矚目，多名客戶收到非本人發起的身分驗證簡訊，該行指出此次攻擊不僅針對網路銀行，也涉及智能助理阿發服務；國際間，印度馬哈拉施特拉銀行發生約9.25億盧比遭非法移轉的事件，警方初"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:afc38c7bc1eb",
+   "kind": "news",
+   "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:41:46+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181652",
+   "pts": [
+    "本日新聞焦點 ● 近萬項可疑AI技能湧入skills.sh，攻擊者搶占排行散布竊資程式 ● 美歐130家國防業者遭鎖定，另有JFrog Artifactory遭AI大規模掃描 ● LiteLLM爆9.9分重大漏洞，企業AI閘道器恐遭接管，危及AI代理安全"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:87ece7d31849",
+   "kind": "news",
+   "title": "卡內基美隆大學開源GHOSTS框架，可模擬企業員工日常操作供資安演練",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:41:55+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181649",
+   "pts": [
+    "美國卡內基美隆大學軟體工程研究所（Software Engineering Institute，SEI）開發開源框架GHOSTS（General Human-Oriented Synthetic Teammates and Systems），可在電腦網路中建立大量模擬使用者，重現企業員工日常使用電腦"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:dd2224082372",
+   "kind": "news",
+   "title": "Unit 42與多所大學合作發現DNSSEC快取汙染漏洞，偽造回應可能通過驗證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:42:07+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181646",
+   "pts": [
+    "Palo Alto Networks威脅研究團隊Unit 42與美國多所大學合作，發現DNS安全擴充協定（DNSSEC）存在多項安全缺陷，可能讓攻擊者透過快取汙染，讓偽造的DNS回應通過驗證。DNSSEC原本是為了防止DNS紀錄遭到竄改，透過數位簽章讓DNS解析器驗證回應來源及完整性，並以Authe"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:f9826ca1316d",
+   "kind": "news",
+   "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:42:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181642",
+   "pts": [
+    "資安業者Palo Alto Networks周三（12/23）宣布將併購以色列AI資安新創Terra Security，計畫將AI代理人驅動的攻擊性資安（Offensive Security）技術整合至旗下資安平臺，以迎戰日益猖獗的AI自動化網路攻擊。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:4f9d2fc3747c",
+   "kind": "news",
+   "title": "ServiceNow AI平臺沙箱逃逸漏洞已遭利用，攻擊者無須登入就可能執行任意程式碼",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:42:25+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181640",
+   "pts": [
+    "企業工作流程管理平臺ServiceNow於12月16日指出，旗下AI平臺ServiceNow AI Platform存在3個漏洞，涵蓋未經身分驗證的沙箱逃逸、不當存取控制及跨網站指令碼（XSS）等問題。其中，最嚴重的是CVE-2026-138442，ServiceNow特別提及修補前已發現少數利用此"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:b7266d5b74f9",
+   "kind": "news",
+   "title": "近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:42:34+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181638",
+   "pts": [
+    "資安業者JFrog於12月21日揭露命名為LeaderboardCoup的攻擊行動，指出Vercel營運的AI代理技能目錄平臺skills.sh遭到濫用，攻擊者大量散布夾帶惡意程式的技能，企圖透過熱門排行榜吸引開發者安裝。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:428d5453d30c",
+   "kind": "news",
+   "title": "美歐逾130家航太國防供應鏈遭鎖定，駭客透過AI大規模掃描JFrog Artifactory伺服器",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-24T10:41:04+00:00",
+   "first_seen": "2026-12-24T10:42:40+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181637",
+   "pts": [
+    "資安公司Hunt.io揭露透過AI代理執行自動化偵察及漏洞利用的攻擊活動，留下大量簡體中文文件的駭客鎖定美國與歐洲超過130家航太及國防供應鏈組織，涵蓋國防承包商、零組件供應商及武器製造商，利用Hermes與ARTEX兩套AI自主滲透測試框架，自動蒐集資產資訊、分析漏洞及執行攻擊，駭客甚至進一步在其"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:516580177f4e",
    "kind": "news",
@@ -2937,11 +3167,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155242",
    "pts": [
-    "Google Chrome 159.0.8154.112 以前版本存在釋放後使用等漏洞，**可導致沙盒內外遠端執行程式碼**。",
-    "目前尚未發現遭利用（CVSS 9.6）；遠端攻擊者可透過特製 HTML 網頁、惡意擴充功能或共裝 App 觸發。"
+    "同日公布 12 個漏洞，最高 CVSS 9.6。",
+    "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox v"
    ],
-   "fix": "升級 Google Chrome 至 159.0.8154.112 以上版本。",
-   "ai": true
+   "fix": "",
+   "ai": false
   },
   {
    "id": "CVE-2026-152654",
@@ -4753,11 +4983,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153096",
    "pts": [
-    "Google Chrome 159.0.8154.107 以前版本存在 V8 型別混淆及釋放後使用漏洞，**可導致遠端執行程式碼**。",
-    "目前尚未發現遭利用（CVSS 9.6）；攻擊者可透過特製 HTML 網頁觸發，部分漏洞需先攻陷轉譯器程序。"
+    "同日公布 185 個漏洞，最高 CVSS 9.6。",
+    "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a c"
    ],
-   "fix": "升級 Google Chrome 至 159.0.8154.107 以上版本。",
-   "ai": true
+   "fix": "",
+   "ai": false
   },
   {
    "id": "CVE-2024-3157",
