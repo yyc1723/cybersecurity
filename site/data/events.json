@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T17:45:31+00:00",
+ "generated": "2026-12-24T22:56:31+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -331,12 +331,8 @@
     "desc": "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似"
    },
    {
-    "title": "SQL Server：go-mysql 程式當機漏洞",
-    "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
-   },
-   {
     "title": "AI 平台授權繞過與執行漏洞",
-    "desc": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。"
+    "desc": "升級至 v0.3.0 以上（依原文擷取）"
    },
    {
     "title": "Ivanti：Movable Type 洩漏",
@@ -349,6 +345,10 @@
    {
     "title": "Java 元件記憶體安全漏洞",
     "desc": "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，但未證實影響機密性、完整性或可用性。"
+   },
+   {
+    "title": "Linux 核心多項驅動漏洞",
+    "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    }
   ],
   "ai": false
@@ -802,11 +802,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "影響 Google Agent Mesh、IBM ContextForge 與 Open WebUI，可致**繞過授權與執行腳本**。",
-    "目前尚未遭利用；部分漏洞須通過身分驗證或具備 API 權杖方可觸發，CVSS 最高達 9.6。"
+    "同日公布 8 個漏洞，最高 CVSS 9.6。",
+    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
    ],
-   "fix": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。",
-   "ai": true
+   "fix": "升級至 v0.3.0 以上（依原文擷取）",
+   "ai": false
   },
   {
    "id": "tw:aa7bebbc3e96",

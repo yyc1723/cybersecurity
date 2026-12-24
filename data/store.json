@@ -13,12 +13,8 @@
     "desc": "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似"
    },
    {
-    "title": "SQL Server：go-mysql 程式當機漏洞",
-    "desc": "尚未遭利用（CVE-2026-156308，CVSS 8.2）；攻擊者需控制 MySQL 伺服器或連線並傳送截斷資料列。"
-   },
-   {
     "title": "AI 平台授權繞過與執行漏洞",
-    "desc": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。"
+    "desc": "升級至 v0.3.0 以上（依原文擷取）"
    },
    {
     "title": "Ivanti：Movable Type 洩漏",
@@ -31,6 +27,10 @@
    {
     "title": "Java 元件記憶體安全漏洞",
     "desc": "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，但未證實影響機密性、完整性或可用性。"
+   },
+   {
+    "title": "Linux 核心多項驅動漏洞",
+    "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    }
   ],
   "ai": false
@@ -600,15 +600,15 @@
    "cvss": 9.6,
    "published": "2026-12-23T20:19:33+00:00",
    "first_seen": "2026-12-23T23:03:21+00:00",
-   "updated": "2026-12-24T03:19:47+00:00",
+   "updated": "2026-12-24T23:00:28+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "影響 Google Agent Mesh、IBM ContextForge 與 Open WebUI，可致**繞過授權與執行腳本**。",
-    "目前尚未遭利用；部分漏洞須通過身分驗證或具備 API 權杖方可觸發，CVSS 最高達 9.6。"
+    "同日公布 8 個漏洞，最高 CVSS 9.6。",
+    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
    ],
-   "fix": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。",
-   "ai": true,
+   "fix": "升級至 v0.3.0 以上（依原文擷取）",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -619,6 +619,8 @@
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4."
     ]
    }
@@ -38811,61 +38813,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-141047": [],
-  "CVE-2026-141050": [],
-  "CVE-2026-136071": [],
-  "CVE-2026-141056": [],
-  "CVE-2026-116527": [],
-  "CVE-2026-123045": [],
-  "CVE-2026-137773": [],
-  "CVE-2026-89272": [],
-  "CVE-2026-89273": [],
-  "CVE-2026-92988": [],
-  "CVE-2026-94248": [],
-  "CVE-2026-141060": [],
-  "CVE-2026-144937": [],
-  "CVE-2026-136037": [],
-  "CVE-2026-138480": [],
-  "CVE-2026-138545": [],
-  "CVE-2026-144988": [],
-  "CVE-2026-144990": [],
-  "CVE-2026-144994": [],
-  "CVE-2026-136049": [],
-  "CVE-2026-130620": [],
-  "CVE-2026-136014": [],
-  "CVE-2026-136106": [],
-  "CVE-2026-137885": [],
-  "CVE-2026-138129": [],
-  "CVE-2026-135956": [],
-  "CVE-2026-135996": [],
-  "CVE-2026-135997": [],
-  "CVE-2026-136047": [],
-  "CVE-2026-136107": [],
-  "CVE-2026-144181": [],
-  "CVE-2026-145558": [],
-  "CVE-2026-145572": [],
-  "CVE-2026-141087": [],
-  "CVE-2026-144489": [],
-  "CVE-2026-142141": [],
-  "CVE-2026-96433": [],
-  "CVE-2026-81216": [],
-  "CVE-2026-138459": [],
-  "CVE-2026-145556": [],
-  "CVE-2026-144991": [],
-  "CVE-2026-144993": [],
-  "CVE-2026-93359": [],
-  "CVE-2026-142275": [],
-  "CVE-2026-142475": [],
-  "CVE-2026-144939": [],
-  "CVE-2026-142491": [],
-  "CVE-2026-142320": [],
-  "CVE-2026-81133": [],
-  "CVE-2026-81137": [],
-  "CVE-2026-145571": [],
-  "CVE-2026-145563": [],
-  "CVE-2026-145564": [],
-  "CVE-2026-141598": [],
-  "CVE-2026-142199": [],
   "CVE-2026-142217": [],
   "CVE-2026-142230": [],
   "CVE-2026-145080": [],
@@ -42320,10 +42267,69 @@
   "CVE-2026-138777": [],
   "CVE-2026-159037": [],
   "CVE-2026-159038": [],
-  "CVE-2026-138121": []
+  "CVE-2026-138121": [],
+  "CVE-2026-159562": [],
+  "CVE-2026-159564": [],
+  "CVE-2026-159568": [],
+  "CVE-2026-159580": [],
+  "CVE-2026-159574": [],
+  "CVE-2026-159548": [],
+  "CVE-2026-159571": [],
+  "CVE-2026-159566": [],
+  "CVE-2026-159577": [],
+  "CVE-2026-159572": [],
+  "CVE-2026-113918": [],
+  "CVE-2026-159570": [],
+  "CVE-2026-159579": [],
+  "CVE-2026-159575": [],
+  "CVE-2026-132362": [],
+  "CVE-2026-132410": [],
+  "CVE-2026-124757": [],
+  "CVE-2026-113996": [],
+  "CVE-2026-114006": [],
+  "CVE-2026-132333": [],
+  "CVE-2026-132348": [],
+  "CVE-2026-156914": [],
+  "CVE-2026-159552": [],
+  "CVE-2026-159594": [],
+  "CVE-2026-130570": [
+   "AI 平台"
+  ],
+  "CVE-2026-132543": [],
+  "CVE-2026-132544": [],
+  "CVE-2026-50533": [],
+  "CVE-2026-50535": [],
+  "CVE-2026-61796": [],
+  "CVE-2026-156000": [],
+  "CVE-2025-71506": [],
+  "CVE-2026-159599": [],
+  "CVE-2026-159555": [],
+  "CVE-2026-159556": [],
+  "CVE-2026-159565": [],
+  "CVE-2026-159569": [],
+  "CVE-2026-159576": [],
+  "CVE-2026-159581": [],
+  "CVE-2026-132444": [],
+  "CVE-2026-145392": [],
+  "CVE-2026-145420": [],
+  "CVE-2026-77211": [],
+  "CVE-2026-77231": [],
+  "CVE-2026-155945": [],
+  "CVE-2026-81752": [],
+  "CVE-2026-130558": [
+   "AI 平台"
+  ],
+  "CVE-2026-102838": [],
+  "CVE-2026-159440": [],
+  "CVE-2026-159511": [],
+  "CVE-2026-159567": [],
+  "CVE-2026-112589": [],
+  "CVE-2026-132354": [],
+  "CVE-2026-132356": [],
+  "CVE-2026-145375": []
  },
- "nvd_last": "2026-12-24T17:45:31+00:00",
- "kev_last": "2026-12-24T17:45:31+00:00",
+ "nvd_last": "2026-12-24T22:56:31+00:00",
+ "kev_last": "2026-12-24T22:56:31+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -42492,6 +42498,8 @@
   "tw:c84362bf0719",
   "tw:fb5d8dfb714d",
   "tw:d650a0723f2d",
-  "tw:b8051b43d3cb"
+  "tw:b8051b43d3cb",
+  "tw:dc54587edf07",
+  "tw:39f2f216dfa5"
  ]
 }
