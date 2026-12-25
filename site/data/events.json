@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T03:08:40+00:00",
+ "generated": "2026-12-25T10:35:27+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -327,10 +327,6 @@
   "date": "2026-12-25",
   "items": [
    {
-    "title": "IIS：美國司法部緊急通訊系統傳出遭駭，員工電話及簡訊資料疑遭存取",
-    "desc": "繼美國多個聯邦機構與地方政府遭駭客利用NemesIIS漏洞攻擊後，美國司法部（DOJ）也傳出緊急通訊系統遭入侵。以色列資安公司Gambit Security研究人員發現，攻擊者疑似"
-   },
-   {
     "title": "AI 平台授權繞過與執行漏洞",
     "desc": "升級至 v0.3.0 以上（依原文擷取）"
    },
@@ -349,6 +345,10 @@
    {
     "title": "Linux 核心多項驅動漏洞",
     "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
+   },
+   {
+    "title": "其他：【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日",
+    "desc": "近期國內外金融業資安情勢不平靜，這一週又接連發生多起資安事件，涉及不同層面的資安風險，其中臺灣國泰世華銀行遭駭客攻擊的事件最受矚目，多名客戶收到非本人發起的身分驗證簡訊，該行指出此"
    }
   ],
   "ai": false
@@ -361,6 +361,98 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:7e63d20856c9",
+   "kind": "news",
+   "title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-25T10:39:23+00:00",
+   "first_seen": "2026-12-25T10:39:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181677",
+   "pts": [
+    "列印管理軟體業者PaperCut於12月24日發布資安警告，駭客已利用AI串連多個漏洞，攻擊對外開放的PaperCut NG及MF伺服器。由於安全更新預計12月29日才會釋出，該公司呼籲管理人員立即封鎖來自網際網路的連線，並檢查伺服器是否有遭入侵的跡象。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:df90618de203",
+   "kind": "news",
+   "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-25T10:39:23+00:00",
+   "first_seen": "2026-12-25T10:39:35+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181678",
+   "pts": [
+    "Google DeepMind本週公布Security Oversight Agent（安全監督代理人）的研究，結合預設安全政策、環境檢查和AI推理的多層架構取代單一AI監控器（AI Monitor），在AI代理人採取行動前進行檢查，使開源攻擊框架的攻擊成功率降至原本的四分之一。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:20d95044de5d",
+   "kind": "news",
+   "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-25T10:39:23+00:00",
+   "first_seen": "2026-12-25T10:39:50+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181673",
+   "pts": [
+    "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及超低廉的攻擊成本。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:1f43652402cf",
+   "kind": "news",
+   "title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-25T10:39:23+00:00",
+   "first_seen": "2026-12-25T10:39:59+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181668",
+   "pts": [
+    "Anthropic於12月22日公布開源軟體漏洞掃描工具OSS Scanner的初步成果，該工具在兩個月內通報12,253個經Anthropic評為高風險或重大等級的漏洞，開源專案維護者已修補其中4,378個，修補率達36%。 從10月15日發送首批報告至12月15日，OSS Scanner共通報8"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:f4e6b88ada79",
    "kind": "news",
