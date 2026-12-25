@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:35:27+00:00",
+ "generated": "2026-12-25T17:46:56+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,11 +324,11 @@
   }
  ],
  "todo": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
    {
-    "title": "AI 平台授權繞過與執行漏洞",
-    "desc": "升級至 v0.3.0 以上（依原文擷取）"
+    "title": "AI 平台多項驗證與授權漏洞",
+    "desc": "將 Google Agent Mesh 升級至 v0.3.0。"
    },
    {
     "title": "Ivanti：Movable Type 洩漏",
@@ -347,8 +347,8 @@
     "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    },
    {
-    "title": "其他：【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日",
-    "desc": "近期國內外金融業資安情勢不平靜，這一週又接連發生多起資安事件，涉及不同層面的資安風險，其中臺灣國泰世華銀行遭駭客攻擊的事件最受矚目，多名客戶收到非本人發起的身分驗證簡訊，該行指出此"
+    "title": "其他：駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外",
+    "desc": "列印管理軟體業者PaperCut於12月24日發布資安警告，駭客已利用AI串連多個漏洞，攻擊對外開放的PaperCut NG及MF伺服器。由於安全更新預計12月29日才會釋出，該公"
    }
   ],
   "ai": false
@@ -893,7 +893,7 @@
   {
    "id": "grp:AI 平台:2026-12-24",
    "kind": "group",
-   "title": "AI 平台授權繞過與執行漏洞",
+   "title": "AI 平台多項驗證與授權漏洞",
    "sub": "8 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -917,11 +917,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.6。",
-    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
+    "Google Agent Mesh、IBM ContextForge MCP Gateway、Open WebUI含驗證繞過與指令碼漏洞。",
+    "最高 CVSS 9.6，目前尚無遭利用與勒索軟體利用紀錄；部分漏洞需經身分驗證或啟用特定功能。"
    ],
-   "fix": "升級至 v0.3.0 以上（依原文擷取）",
-   "ai": false
+   "fix": "**將 Google Agent Mesh 升級至 v0.3.0**。",
+   "ai": true
   },
   {
    "id": "tw:aa7bebbc3e96",
