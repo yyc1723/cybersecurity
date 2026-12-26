@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:01:17+00:00",
+ "generated": "2026-12-26T16:26:14+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,23 +324,15 @@
   }
  ],
  "todo": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
    {
     "title": "AI 平台多項驗證與授權漏洞",
     "desc": "將 Google Agent Mesh 升級至 v0.3.0。"
    },
    {
-    "title": "Ivanti：Movable Type 洩漏",
-    "desc": "依原廠公告套用修補或緩解措施並遵循 CISA BOD 26-04 指引，無法修補時停用該產品"
-   },
-   {
     "title": "Java 元件記憶體安全漏洞",
     "desc": "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，但未證實影響機密性、完整性或可用性。"
-   },
-   {
-    "title": "Linux 核心多項驅動漏洞",
-    "desc": "目前尚未傳出遭利用情事，CVSS 最高達 9.8。"
    },
    {
     "title": "其他：駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外",
@@ -349,6 +341,14 @@
    {
     "title": "其他：微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
     "desc": "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及"
+   },
+   {
+    "title": "其他：Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與",
+    "desc": "Anthropic於12月22日公布開源軟體漏洞掃描工具OSS Scanner的初步成果，該工具在兩個月內通報12,253個經Anthropic評為高風險或重大等級的漏洞，開源專案"
+   },
+   {
+    "title": "其他：【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日",
+    "desc": "近期國內外金融業資安情勢不平靜，這一週又接連發生多起資安事件，涉及不同層面的資安風險，其中臺灣國泰世華銀行遭駭客攻擊的事件最受矚目，多名客戶收到非本人發起的身分驗證簡訊，該行指出此"
    }
   ],
   "ai": false
@@ -26772,99 +26772,6 @@
     "**此漏洞已遭利用**。可串聯 CVE-2026-109618 及 CVE-2026-109619 進行攻擊。"
    ],
    "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
-   "ai": true
-  },
-  {
-   "id": "tw:ad95fcbf0211",
-   "kind": "news",
-   "title": "HPE修補網路作業系統ArubaOS 72個漏洞，含8個CVSS滿分重大漏洞",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-27T14:33:54+00:00",
-   "first_seen": "2026-10-27T14:33:54+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180002",
-   "pts": [
-    "HPE於10月22日公告修補Aruba網路作業系統ArubaOS（AOS）共72個漏洞，涵蓋企業無線網路使用的控制器、閘道器、無線AP及虛擬控制器等設備。受影響版本包括AOS-10的10.8.1.1、10.7.2.6、10.4.1.13及更早版本，以及AOS-8的8.13.3.0、8.10.0.23"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:2a95cb6bf93c",
-   "kind": "news",
-   "title": "雲端平臺Railway客戶環境變數遭解密，駭客疑鎖定AI服務金鑰",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-27T14:33:54+00:00",
-   "first_seen": "2026-10-27T14:33:54+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/179996",
-   "pts": [
-    "雲端應用程式部署平臺Railway公布資安事故初步調查結果，駭客入侵內部系統，部分客戶的機密環境變數已遭解密，約10萬個工作空間可能受到影響，最多占全體工作空間1.85%。Railway研判，攻擊者鎖定AI服務API金鑰，可能企圖用於模型蒸餾。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:62d48f39a0cc",
-   "kind": "news",
-   "title": "日本GMO旗下Onamae雲端桌面日前遭駭，證券及外匯交易帳戶傳異常，最新公告緊急要求用戶斷網關機",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-27T14:33:54+00:00",
-   "first_seen": "2026-10-27T14:33:54+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/179994",
-   "pts": [
-    "日本GMO集團旗下網際網路基礎設施業者GMO Internet發生資安事件，旗下主打外匯自動交易等用途的「Onamae.com Desktop Cloud」雲端桌面服務，遭到駭客入侵，部分客戶陸續反映證券及外匯交易帳戶出現未經授權的交易操作，後續亦確認客戶資料外洩。為了因應後續攻擊威脅，GMO在10"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:722797c14ca9",
-   "kind": "news",
-   "title": "【資安日報】10月27日，91APP遭駭事件查出ARTEX攻擊痕跡，顯示不只日韓，臺灣也出現相關攻擊案例",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Node.js",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-27T14:33:54+00:00",
-   "first_seen": "2026-10-27T14:33:54+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/179981",
-   "pts": [
-    "本日新聞焦點 ● 91APP遭駭事件發現ARTEX攻擊痕跡，顯示臺灣出現相關攻擊案例 ● eMudhra憑證事件波及Python，pip緊急更新，更新系統憑證仍不足 ● 不只影響Node.js，Node2Shell漏洞恐波及其他開發工具及應用程式"
-   ],
-   "fix": "",
    "ai": true
   }
  ]
