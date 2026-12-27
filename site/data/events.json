@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:26:14+00:00",
+ "generated": "2026-12-27T00:50:45+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -327,10 +327,6 @@
   "date": "2026-12-27",
   "items": [
    {
-    "title": "AI 平台多項驗證與授權漏洞",
-    "desc": "將 Google Agent Mesh 升級至 v0.3.0。"
-   },
-   {
     "title": "Java 元件記憶體安全漏洞",
     "desc": "尚未遭利用；特定 CPU 硬體上可透過網路未驗證輸入觸發，但未證實影響機密性、完整性或可用性。"
    },
@@ -349,6 +345,10 @@
    {
     "title": "其他：【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日",
     "desc": "近期國內外金融業資安情勢不平靜，這一週又接連發生多起資安事件，涉及不同層面的資安風險，其中臺灣國泰世華銀行遭駭客攻擊的事件最受矚目，多名客戶收到非本人發起的身分驗證簡訊，該行指出此"
+   },
+   {
+    "title": "AI 平台：【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平",
+    "desc": "本日新聞焦點 ● 近萬項可疑AI技能湧入skills.sh，攻擊者搶占排行散布竊資程式 ● 美歐130家國防業者遭鎖定，另有JFrog Artifactory遭AI大規模掃描 ● "
    }
   ],
   "ai": false
@@ -26720,58 +26720,6 @@
     "Linux基金會（The Linux Foundation）公布2026年開放資料基礎架構調查，發現58%受訪者關注資料基礎架構的資安漏洞風險，在各項風險中比例最高；法規遵循，以及資料在不同工具或環境中的暴露風險，則各有33%受訪者關注。在選擇資料平臺時，79%受訪者認為資安與法規遵循非常重要，比例"
    ],
    "fix": "",
-   "ai": true
-  },
-  {
-   "id": "CVE-2026-41709",
-   "kind": "cve",
-   "title": "VMware ESX 日誌不足漏洞",
-   "sub": "CVE-2026-41709 · CVSS 2.7",
-   "sev": "crit",
-   "kev": true,
-   "ransomware": false,
-   "products": [
-    "VMware"
-   ],
-   "cves": [
-    "CVE-2026-41709"
-   ],
-   "cvss": 2.7,
-   "published": "2026-10-28T00:00:00+00:00",
-   "first_seen": "2026-10-28T23:15:03+00:00",
-   "src": "CISA KEV",
-   "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017",
-   "pts": [
-    "Broadcom VMware ESX 存在日誌記錄不足漏洞，可讓具管理員權限的惡意人士執行特定操作而不留下日誌紀錄。",
-    "**此漏洞已遭利用**。攻擊條件為需要取得系統的管理員存取權限。"
-   ],
-   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
-   "ai": true
-  },
-  {
-   "id": "CVE-2026-46300",
-   "kind": "cve",
-   "title": "Linux Kernel 未初始化漏洞",
-   "sub": "CVE-2026-46300 · CVSS 7.8",
-   "sev": "crit",
-   "kev": true,
-   "ransomware": false,
-   "products": [
-    "Linux"
-   ],
-   "cves": [
-    "CVE-2026-46300"
-   ],
-   "cvss": 7.8,
-   "published": "2026-10-28T00:00:00+00:00",
-   "first_seen": "2026-10-28T23:15:09+00:00",
-   "src": "CISA KEV",
-   "url": "https://git.kernel.org/stable/c/3599e6b3cc1ada96883d496a50a210d3afbb6987",
-   "pts": [
-    "Linux Kernel 存在變數未初始化漏洞，可修改快取資料，並結合其他漏洞植入 PHP webshell 以 root 權限執行指令。",
-    "**此漏洞已遭利用**。可串聯 CVE-2026-109618 及 CVE-2026-109619 進行攻擊。"
-   ],
-   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
    "ai": true
   }
  ]
