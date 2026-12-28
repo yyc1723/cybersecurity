@@ -6,19 +6,11 @@
   "Dec-2026"
  ],
  "todo": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
    {
-    "title": "其他：駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外",
-    "desc": "列印管理軟體業者PaperCut於12月24日發布資安警告，駭客已利用AI串連多個漏洞，攻擊對外開放的PaperCut NG及MF伺服器。由於安全更新預計12月29日才會釋出，該公"
-   },
-   {
-    "title": "其他：微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
-    "desc": "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及"
-   },
-   {
-    "title": "其他：Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與",
-    "desc": "Anthropic於12月22日公布開源軟體漏洞掃描工具OSS Scanner的初步成果，該工具在兩個月內通報12,253個經Anthropic評為高風險或重大等級的漏洞，開源專案"
+    "title": "GitLab 漏洞 CVE-2026-160913",
+    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
     "title": "其他：MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊",
@@ -27,11 +19,421 @@
    {
     "title": "其他：Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆",
     "desc": "日本鐘錶大廠Casio（卡西歐）於12月22日公告，因使用的行銷與用戶互動平臺Yotpo系統被駭，導致日本、美國和英國用戶超過135萬筆資料可能外洩。"
+   },
+   {
+    "title": "Cisco 漏洞 CVE-2026-89170",
+    "desc": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user w"
+   },
+   {
+    "title": "其他：僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
+    "desc": "臺灣政府機關再傳個資外洩事件，這次涉及僑生獎學金申請資料。僑務委員會（僑委會）於12月24日揭露部分網站遭駭的事件，指出其獎學金申請相關資訊系統遭受網路攻擊，後續資安鑑識發現有資料"
+   },
+   {
+    "title": "其他：Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT",
+    "desc": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI輔助駭客工具ARTEX，為避免攻擊進一步擴大，院方於12月20日晚間主動關閉部分資訊系統，導致"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:38c6c3af52b5",
+   "kind": "news",
+   "title": "臺灣好市多870筆會員資料遭未經授權存取，其中511筆涉及身分證字號",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181727",
+   "pts": [
+    "臺灣大型連鎖量販業者好市多（Costco Taiwan）12月24日公布會員個資安全事件，指出近期資安團隊偵測到外部攻擊者透過盜用會員帳號，異常存取公司系統。好市多表示，發現事件後已立即啟動資安與個資保護應變機制，展開全面調查及風險控管。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "臺灣好市多870筆會員資料遭未經授權存取，其中511筆涉及身分證字號",
+    "desc": "臺灣大型連鎖量販業者好市多（Costco Taiwan）12月24日公布會員個資安全事件，指出近期資安團隊偵測到外部攻擊者透過盜用會員帳號，異常存取公司系統。好市多表示，發現事件後已立即啟動資安與個資保護應變機制，展開全面調查及風險控管。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:5cf477c5f04b",
+   "kind": "news",
+   "title": "Meta警告iPhone、iPad遭惡意軟體攻擊，僅瀏覽惡意網站就可能感染",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181726",
+   "pts": [
+    "Meta近日更新支援文件，警告資安團隊已發現有惡意軟體被用來感染執行舊版軟體的iPhone及iPad。攻擊者可能透過遭入侵的網站散布惡意程式碼，使用者只要瀏覽相關網站，就可能在沒有下載應用程式或點擊任何內容的情況下，讓裝置遭到感染。Meta強調，這類攻擊並非利用該公司應用程式的漏洞，而是針對iOS作"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Meta警告iPhone、iPad遭惡意軟體攻擊，僅瀏覽惡意網站就可能感染",
+    "desc": "Meta近日更新支援文件，警告資安團隊已發現有惡意軟體被用來感染執行舊版軟體的iPhone及iPad。攻擊者可能透過遭入侵的網站散布惡意程式碼，使用者只要瀏覽相關網站，就可能在沒有下載應用程式或點擊任何內容的情況下，讓裝置遭到感染。Meta強調，這類攻擊並非利用該公司應用程式的漏洞，而是針對iOS作業系統的弱點。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d5e78a1a8fa3",
+   "kind": "news",
+   "title": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181722",
+   "pts": [
+    "孟加拉金融業近日接連傳出網路攻擊事件，不僅造成部分客戶資金遭未經授權轉出，更使當地約半數銀行一度暫停線上金融服務。面對這波網攻事件，孟加拉央行已介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "孟加拉金融業接連遭網攻，近半銀行一度暫停線上服務，傳出5家金融機構遭盜轉約433萬美元",
+    "desc": "孟加拉金融業近日接連傳出網路攻擊事件，不僅造成部分客戶資金遭未經授權轉出，更使當地約半數銀行一度暫停線上金融服務。面對這波網攻事件，孟加拉央行已介入調查，當地媒體則進一步揭露，有4家銀行及1家行動金融服務業者遭資金盜轉，合計金額約5.4億孟加拉塔卡（約433萬美元、新臺幣1.43億元），其中部分款項已追回。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:9486d2b4bdec",
+   "kind": "news",
+   "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181721",
+   "pts": [
+    "馬來亞銀行新加坡子公司（Maybank Singapore）12月27日證實，旗下網路銀行Maybank2u SG網頁版發生資安事件，約1,160名客戶受到影響，其中138名客戶的資金遭盜轉，金額合計22萬7,000新加坡元。該行已暫停網頁版網銀服務，並調整個人及企業客戶的線上轉帳限額。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "新加坡網銀發生資安事件，138名客戶資金遭盜轉",
+    "desc": "馬來亞銀行新加坡子公司（Maybank Singapore）12月27日證實，旗下網路銀行Maybank2u SG網頁版發生資安事件，約1,160名客戶受到影響，其中138名客戶的資金遭盜轉，金額合計22萬7,000新加坡元。該行已暫停網頁版網銀服務，並調整個人及企業客戶的線上轉帳限額。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7ae7be726966",
+   "kind": "news",
+   "title": "國際學術出版商發生資安事件，《自然》期刊網站及論文投稿系統停擺",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181715",
+   "pts": [
+    "國際學術出版商Springer Nature於12月24日發現資安事件，隨即主動關閉多個系統及平臺，旗下《自然》（Nature）期刊網站、學術文獻平臺SpringerLink及論文投稿系統SNAPP均無法使用，影響研究人員查閱文獻、投稿及同儕審查作業。該公司27日宣布，預計本周開始分階段恢復服務。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "國際學術出版商發生資安事件，《自然》期刊網站及論文投稿系統停擺",
+    "desc": "國際學術出版商Springer Nature於12月24日發現資安事件，隨即主動關閉多個系統及平臺，旗下《自然》（Nature）期刊網站、學術文獻平臺SpringerLink及論文投稿系統SNAPP均無法使用，影響研究人員查閱文獻、投稿及同儕審查作業。該公司27日宣布，預計本周開始分階段恢復服務。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:42eee984a6c3",
+   "kind": "news",
+   "title": "僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181716",
+   "pts": [
+    "臺灣政府機關再傳個資外洩事件，這次涉及僑生獎學金申請資料。僑務委員會（僑委會）於12月24日揭露部分網站遭駭的事件，指出其獎學金申請相關資訊系統遭受網路攻擊，後續資安鑑識發現有資料異常對外傳輸情形，顯示僑生個資可能已遭外洩。依據現有鑑識事證及系統資料使用情形綜合研判，可能涉及114及115年度約5,"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
+    "desc": "臺灣政府機關再傳個資外洩事件，這次涉及僑生獎學金申請資料。僑務委員會（僑委會）於12月24日揭露部分網站遭駭的事件，指出其獎學金申請相關資訊系統遭受網路攻擊，後續資安鑑識發現有資料異常對外傳輸情形，顯示僑生個資可能已遭外洩。依據現有鑑識事證及系統資料使用情形綜合研判，可能涉及114及115年度約5,400名僑生的獎學金申請資料。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:abc81e391404",
+   "kind": "news",
+   "title": "北韓駭客Lazarus散布後門BlindingCan，意圖竊取日本與菲律賓用戶的瀏覽器憑證",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181717",
+   "pts": [
+    "北韓駭客團體Lazarus橫行多年，在今年9月傳出拆分六大團隊從事不同類型活動後，最近資安公司Gen Digital發現最新攻擊，這些駭客重新改寫後門程式BlindingCan，然後於日本及菲律賓從事網路間諜活動，企圖竊取瀏覽器存放的憑證，以及側錄受害者鍵盤輸入的內容。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "北韓駭客Lazarus散布後門BlindingCan，意圖竊取日本與菲律賓用戶的瀏覽器憑證",
+    "desc": "北韓駭客團體Lazarus橫行多年，在今年9月傳出拆分六大團隊從事不同類型活動後，最近資安公司Gen Digital發現最新攻擊，這些駭客重新改寫後門程式BlindingCan，然後於日本及菲律賓從事網路間諜活動，企圖竊取瀏覽器存放的憑證，以及側錄受害者鍵盤輸入的內容。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d2ca3b806440",
+   "kind": "news",
+   "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181708",
+   "pts": [
+    "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI輔助駭客工具ARTEX，為避免攻擊進一步擴大，院方於12月20日晚間主動關閉部分資訊系統，導致電子病歷、預約，以及其他資訊服務受到影響，醫療團隊必須改採替代作業流程維持患者照護。事隔一週攻擊事故已初步得到控制，院方"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
+    "desc": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI輔助駭客工具ARTEX，為避免攻擊進一步擴大，院方於12月20日晚間主動關閉部分資訊系統，導致電子病歷、預約，以及其他資訊服務受到影響，醫療團隊必須改採替代作業流程維持患者照護。事隔一週攻擊事故已初步得到控制，院方正著手復原電子病歷系統Epic運作。 針對攻擊活動的因應過程，Orlando Health於12月23日已大幅遏止威脅，並開始分階段規畫系統復原。不過，由於涉及多項應用系統及第三方供應商，當時院方表示，恢復正常營運可能需要數天至數週。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d357d42626a5",
+   "kind": "news",
+   "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181707",
+   "pts": [
+    "本日新聞焦點 ● ARTEX冒充軍官及竊取敏感資料，美政府及其供應鏈遭AI代理攻擊 ● 韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客資料 ● 新加坡公立醫療集團約110萬人個資遭未授權存取"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+    "desc": "本日新聞焦點 ● ARTEX冒充軍官及竊取敏感資料，美政府及其供應鏈遭AI代理攻擊 ● 韓國海關入境申報網站遭疑似AI攻擊，可能外洩86萬旅客資料 ● 新加坡公立醫療集團約110萬人個資遭未授權存取",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:7534eea82220",
+   "kind": "news",
+   "title": "Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181706",
+   "pts": [
+    "駭客持續鎖定資安防護產品發動攻擊，不僅是防火牆等網路邊界防禦設備，就連資安管理平臺也接連傳出漏洞遭到利用的情況。資安業者Trellix於12月14日發布資安公告，揭露旗下端點安全產品Trellix Endpoint Security（HX）存在零時差漏洞，且已接獲少數客戶通報漏洞遭到利用。該公司陸續"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
+    "desc": "駭客持續鎖定資安防護產品發動攻擊，不僅是防火牆等網路邊界防禦設備，就連資安管理平臺也接連傳出漏洞遭到利用的情況。資安業者Trellix於12月14日發布資安公告，揭露旗下端點安全產品Trellix Endpoint Security（HX）存在零時差漏洞，且已接獲少數客戶通報漏洞遭到利用。該公司陸續採取因應措施，修補3項重大漏洞，並於12月16日更新資安公告，要求HX-DMZ設備的使用者立即斷網修補。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:6f27b89d78f7",
+   "kind": "news",
+   "title": "印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress網站，企圖植入Webshell",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-28T17:57:16+00:00",
+   "first_seen": "2026-12-28T17:57:16+00:00",
+   "updated": "2026-12-28T17:57:16+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181702",
+   "pts": [
+    "威脅情報公司Censys揭露大規模攻擊WordPress網站的活動，一名攻擊者利用印尼一所大學網路中的防火牆作為攻擊基礎設施，大規模掃描及利用WordPress檔案上傳外掛漏洞，試圖在網站植入名為Alfa Team的Webshell。研究人員取得攻擊者暴露在網路上的資料夾，發現其中包含1,103個檔"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress網站，企圖植入Webshell",
+    "desc": "威脅情報公司Censys揭露大規模攻擊WordPress網站的活動，一名攻擊者利用印尼一所大學網路中的防火牆作為攻擊基礎設施，大規模掃描及利用WordPress檔案上傳外掛漏洞，試圖在網站植入名為Alfa Team的Webshell。研究人員取得攻擊者暴露在網路上的資料夾，發現其中包含1,103個檔案，涵蓋掃描工具、Python攻擊程式、Shell指令碼、Webshell及目標清單。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-160913",
+   "kind": "cve",
+   "title": "GitLab 漏洞 CVE-2026-160913",
+   "sub": "CVE-2026-160913 · CVSS 9.9",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "GitLab"
+   ],
+   "cves": [
+    "CVE-2026-160913"
+   ],
+   "cvss": 9.9,
+   "published": "2026-12-28T17:25:07+00:00",
+   "first_seen": "2026-12-28T17:57:13+00:00",
+   "updated": "2026-12-28T17:57:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160913",
+   "pts": [
+    "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' backups and, as a Maintainer, delete other users' repositories or arbitrary files on the server via a symbolic link stored in the user's own backup repository and a crafted path in the restore, download, history and delete endpoints",
+    "refs": [
+     "https://gitlab.com/ikus-soft/rdiffweb/-/commit/6e0ac8df134bfea7810cfd0bb1b92dba93b83f94",
+     "https://gitlab.com/ikus-soft/rdiffweb/-/work_items/402"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-89170",
+   "kind": "cve",
+   "title": "Cisco 漏洞 CVE-2026-89170",
+   "sub": "CVE-2026-89170 · 尚未評分",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Cisco",
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-89170"
+   ],
+   "cvss": null,
+   "published": "2026-12-28T10:18:03+00:00",
+   "first_seen": "2026-12-28T17:57:13+00:00",
+   "updated": "2026-12-28T17:57:13+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89170",
+   "pts": [
+    "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attac"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attacker-controlled Python code.",
+    "refs": [
+     "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-89170/"
+    ]
+   }
+  },
   {
    "id": "tw:612ef0369f71",
    "kind": "news",
@@ -1137,15 +1539,15 @@
    "cvss": 9.6,
    "published": "2026-12-23T20:19:33+00:00",
    "first_seen": "2026-12-23T23:03:21+00:00",
-   "updated": "2026-12-24T23:00:28+00:00",
+   "updated": "2026-12-28T17:57:13+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "Google Agent Mesh、IBM ContextForge MCP Gateway、Open WebUI含驗證繞過與指令碼漏洞。",
-    "最高 CVSS 9.6，目前尚無遭利用與勒索軟體利用紀錄；部分漏洞需經身分驗證或啟用特定功能。"
+    "同日公布 8 個漏洞，最高 CVSS 9.6。",
+    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
    ],
-   "fix": "**將 Google Agent Mesh 升級至 v0.3.0**。",
-   "ai": true,
+   "fix": "升級至 v0.3.0 以上（依原文擷取）",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1158,7 +1560,11 @@
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
-     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4."
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4.",
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials."
     ]
    }
   },
@@ -1858,15 +2264,15 @@
    "cvss": 9.9,
    "published": "2026-12-22T21:18:10+00:00",
    "first_seen": "2026-12-22T22:04:15+00:00",
-   "updated": "2026-12-23T23:03:21+00:00",
+   "updated": "2026-12-28T17:57:13+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
-    "影響 Agent Sandbox、Flowise、SGLang、Dify 與 DeepTutor，可致**資訊外洩、阻斷服務或跨命名空間存取**。",
-    "目前尚未遭利用；多數漏洞無須身分驗證即可從遠端觸發，CVSS 最高達 9.9。"
+    "同日公布 6 個漏洞，最高 CVSS 9.9。",
+    "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -1879,7 +2285,10 @@
      "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData.",
      "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers.",
      "The sandbox-router accepts requests from any namespace and proxies them to any sandbox without checking whether the caller is allowed to use that sandbox. This lets tenants access the HTTPS and GRPC services of another tenant sandbox. A default configuration does not require credentials.",
-     "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server."
+     "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server.",
+     "The sandbox-router accepts requests from any namespace and proxies them to any sandbox without checking whether the caller is allowed to use that sandbox. This lets tenants access the HTTPS and GRPC services of another tenant sandbox. A default configuration does not require credentials.",
+     "DeepTutor through 1.7.7 contains a permissive CORS policy vulnerability that allows any origin with credentials when authentication is disabled by default, while require_admin() treats every caller as an administrator. Malicious web pages visited by users can send cross-origin requests to the admin API to read and change settings and invoke /api/settings/mcp/test to execute attacker-supplied MCP server commands on the host.",
+     "Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server's configured AWS credentials."
     ]
    }
   },
@@ -37153,552 +37562,10 @@
     ],
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
    }
-  },
-  {
-   "id": "tw:e5552e35630d",
-   "kind": "news",
-   "title": "千家臺灣中小企業採用，老牌印度協作軟體業者主打企業級AI、擴大在臺布局",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T16:57:23+00:00",
-   "first_seen": "2026-10-29T16:57:23+00:00",
-   "updated": "2026-10-29T16:57:23+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180077",
-   "pts": [
-    "老牌印度協作軟體公司Zoho今日來臺舉辦首次媒體說明會，要擴大在臺的產品推廣規模，主打企業級AI生產力與營運工具產品線，包括由大型語言模型（LLM）驅動的Zia Chat、可融入工作流程執行任務的Zia Agents，以及提供50多支應用程式的Zoho One一站式平臺。 Zoho亞太區董事總經理G"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "千家臺灣中小企業採用，老牌印度協作軟體業者主打企業級AI、擴大在臺布局",
-    "desc": "老牌印度協作軟體公司Zoho今日來臺舉辦首次媒體說明會，要擴大在臺的產品推廣規模，主打企業級AI生產力與營運工具產品線，包括由大型語言模型（LLM）驅動的Zia Chat、可融入工作流程執行任務的Zia Agents，以及提供50多支應用程式的Zoho One一站式平臺。 Zoho亞太區董事總經理Gibu Mathew透露，臺灣市場營收在過去一年成長了54%，目前已有1千多家臺灣中小企業導入Zoho服務。他也強調，Zoho旗下60多支應用程式皆自行開發、維運，比起企業選用不同廠牌軟體、來回切換登入，資安風險更低。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:56e90812df90",
-   "kind": "news",
-   "title": "行動App安全規範與技術持續更新，執行環境防護與白箱加密成焦點",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T16:57:23+00:00",
-   "first_seen": "2026-10-29T16:57:23+00:00",
-   "updated": "2026-10-29T16:57:23+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180072",
-   "pts": [
-    "行動應用安全雖是發展多年的成熟議題，但相關政策指引、國際標準與防護技術仍持續演進。近日，在臺代理Digital.ai應用程式防護解決方案的叡揚資訊，介紹這方面的政策與標準趨勢，以及白箱密碼學等技術進展，也讓我們進一步注意到行動應用安全領域的最新防護動向。 首先是政策與規範面的變化，叡揚資訊資安直屬事"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "行動App安全規範與技術持續更新，執行環境防護與白箱加密成焦點",
-    "desc": "行動應用安全雖是發展多年的成熟議題，但相關政策指引、國際標準與防護技術仍持續演進。近日，在臺代理Digital.ai應用程式防護解決方案的叡揚資訊，介紹這方面的政策與標準趨勢，以及白箱密碼學等技術進展，也讓我們進一步注意到行動應用安全領域的最新防護動向。 首先是政策與規範面的變化，叡揚資訊資安直屬事業處資安技術顧問李易潤表示，越南從今年3月開始，已將開機載入程式（Bootloader）等檢查納入行動銀行App的法規要求，這顯示部分國家已進一步針對行動App的執行環境訂出具體安全要求。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:fde2a3d22ec5",
-   "kind": "news",
-   "title": "AI降低App逆向分析門檻帶來資安挑戰，企業App安全策略須兼顧發布後防護",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T16:57:23+00:00",
-   "first_seen": "2026-10-29T16:57:23+00:00",
-   "updated": "2026-10-29T16:57:23+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180070",
-   "pts": [
-    "過去需要耗費大量時間的部分App逆向分析工作，如今可透過AI與自動化工具大幅加速。逆向工程雖可用於合法的資安研究與安全驗證，但若被攻擊者利用，也可能更快掌握App內部運作邏輯，進一步尋找繞過安全機制、竄改程式碼或重新封裝App的機會，讓既有加殼與程式碼保護機制面臨考驗。專精於App安全的Digita"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "AI降低App逆向分析門檻帶來資安挑戰，企業App安全策略須兼顧發布後防護",
-    "desc": "過去需要耗費大量時間的部分App逆向分析工作，如今可透過AI與自動化工具大幅加速。逆向工程雖可用於合法的資安研究與安全驗證，但若被攻擊者利用，也可能更快掌握App內部運作邏輯，進一步尋找繞過安全機制、竄改程式碼或重新封裝App的機會，讓既有加殼與程式碼保護機制面臨考驗。專精於App安全的Digital.ai與其臺灣代理商叡揚資訊，在臺介紹這方面的技術變化，並提出強化程式碼混淆，以及結合伺服器端動態風險回應等防禦新方向。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:535a030a7005",
-   "kind": "news",
-   "title": "【資安日報】10月29日，北韓駭客鎖定216臺PHP主機掃描PHP2Shell漏洞，臺灣列入目標範圍",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "PHP",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T16:57:23+00:00",
-   "first_seen": "2026-10-29T16:57:23+00:00",
-   "updated": "2026-10-29T16:57:23+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180068",
-   "pts": [
-    "本日新聞焦點 ● 北韓駭客鎖定216臺PHP主機掃描PHP2Shell漏洞，臺灣被列入目標 ● macOS 27.2仍未封鎖eMudhra問題憑證，Git與curl恐遭中間人攻擊 ● 中國駭客打造攻擊框架Silent Train，用於攻擊美國關鍵基礎設施"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "【資安日報】10月29日，北韓駭客鎖定216臺PHP主機掃描PHP2Shell漏洞，臺灣列入目標範圍",
-    "desc": "本日新聞焦點 ● 北韓駭客鎖定216臺PHP主機掃描PHP2Shell漏洞，臺灣被列入目標 ● macOS 27.2仍未封鎖eMudhra問題憑證，Git與curl恐遭中間人攻擊 ● 中國駭客打造攻擊框架Silent Train，用於攻擊美國關鍵基礎設施",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:f550a7f24f08",
-   "kind": "news",
-   "title": "Tailscale釋出1.104.4安全更新，修補SSH與Serve功能共4項漏洞",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180071",
-   "pts": [
-    "虛擬私人網路（VPN）服務Tailscale發布1.104.4版安全更新，修補先前揭露的SSH權限提升漏洞，並處理SSH記憶體耗盡，以及讓其他裝置存取本機服務的Serve功能所存在的權限檢查問題。此次更新涵蓋4項安全漏洞，可能造成一般使用者越權存取、主機遭接管，或導致Tailscale連線中斷。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "Tailscale釋出1.104.4安全更新，修補SSH與Serve功能共4項漏洞",
-    "desc": "虛擬私人網路（VPN）服務Tailscale發布1.104.4版安全更新，修補先前揭露的SSH權限提升漏洞，並處理SSH記憶體耗盡，以及讓其他裝置存取本機服務的Serve功能所存在的權限檢查問題。此次更新涵蓋4項安全漏洞，可能造成一般使用者越權存取、主機遭接管，或導致Tailscale連線中斷。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:636a90a20c3c",
-   "kind": "news",
-   "title": "甫修補的Oracle E-Business Suite重大漏洞遭到利用",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Oracle"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180067",
-   "pts": [
-    "上週Oracle發布今年第4次關鍵修補更新（CPU），修補超過1,200個漏洞，近期有漏洞遭到利用而引起資安公司注意。威脅情報公司Defused Cyber於10月27日，在他們的Oracle E-Business Suite（EBS）誘捕系統當中，首度偵測到嘗試利用CVE-2026-101767的"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "甫修補的Oracle E-Business Suite重大漏洞遭到利用",
-    "desc": "上週Oracle發布今年第4次關鍵修補更新（CPU），修補超過1,200個漏洞，近期有漏洞遭到利用而引起資安公司注意。威脅情報公司Defused Cyber於10月27日，在他們的Oracle E-Business Suite（EBS）誘捕系統當中，首度偵測到嘗試利用CVE-2026-101767的攻擊活動，呼籲EBS用戶應加快修補的速度。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:5f9b4353887a",
-   "kind": "news",
-   "title": "macOS 27.2未修補eMudhra憑證風險，Git與curl仍可能遭中間人攻擊",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180061",
-   "pts": [
-    "Apple於10月26日推出macOS 27.2，但系統內建的Git、curl及Python 3等工具，仍可能接受印度憑證業者eMudhra已撤銷的問題憑證。研究人員10月28日公布測試，顯示攻擊者若能攔截或重新導向網路連線，可能冒充GitHub等網站，讓開發者下載遭竄改的程式碼。Apple已確認相"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "macOS 27.2未修補eMudhra憑證風險，Git與curl仍可能遭中間人攻擊",
-    "desc": "Apple於10月26日推出macOS 27.2，但系統內建的Git、curl及Python 3等工具，仍可能接受印度憑證業者eMudhra已撤銷的問題憑證。研究人員10月28日公布測試，顯示攻擊者若能攔截或重新導向網路連線，可能冒充GitHub等網站，讓開發者下載遭竄改的程式碼。Apple已確認相關防護尚未完成，將透過後續macOS更新修正。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:512c22f20917",
-   "kind": "news",
-   "title": "PHP2Shell漏洞影響多家IT與OT廠商的產品，相關公告陸續出爐",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "PHP"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180047",
-   "pts": [
-    "由於PHP廣泛應用於各類IT系統，部分工業環境中的OT系統也可能採用PHP建置的網頁介面或管理平臺，因此，近期揭露與修補的PHP2Shell漏洞（CVE-2026-109618與CVE-2026-109619）不僅影響全球7成網站伺服器，同時對部分IT與OT產品供應商造成重大影響，許多人因此聯想到4"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "PHP2Shell漏洞影響多家IT與OT廠商的產品，相關公告陸續出爐",
-    "desc": "由於PHP廣泛應用於各類IT系統，部分工業環境中的OT系統也可能採用PHP建置的網頁介面或管理平臺，因此，近期揭露與修補的PHP2Shell漏洞（CVE-2026-109618與CVE-2026-109619）不僅影響全球7成網站伺服器，同時對部分IT與OT產品供應商造成重大影響，許多人因此聯想到4年前爆發的Log4Shell漏洞風暴。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:5b9685c2c5d1",
-   "kind": "news",
-   "title": "中國駭客Volt Typhoon綁架連網設備打造攻擊框架Silent Train，用於攻擊美國關鍵基礎設施",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180063",
-   "pts": [
-    "中國駭客組織Volt Typhoon的活動3年前首度浮上檯面，當時這些駭客綁架多個廠商的網路設備建立殭屍網路KV Botnet，藉此隱匿地攻擊美國關鍵基礎設施。然而，在殭屍網路遭到執法單位圍剿後，這些駭客建置更為隱密、複雜，且動態的攻擊基礎設施，持續從事相關活動。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "中國駭客Volt Typhoon綁架連網設備打造攻擊框架Silent Train，用於攻擊美國關鍵基礎設施",
-    "desc": "中國駭客組織Volt Typhoon的活動3年前首度浮上檯面，當時這些駭客綁架多個廠商的網路設備建立殭屍網路KV Botnet，藉此隱匿地攻擊美國關鍵基礎設施。然而，在殭屍網路遭到執法單位圍剿後，這些駭客建置更為隱密、複雜，且動態的攻擊基礎設施，持續從事相關活動。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:b3844267cfd4",
-   "kind": "news",
-   "title": "Adobe發布10月下半更新，修補8個Campaign Classic重大漏洞",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180059",
-   "pts": [
-    "10月27日Adobe發布10月第二次例行更新，為Campaign Classic、Adobe Connect、Creative Cloud，以及Substance 3D Painter提供修補程式。其中最值得留意的部分是行銷自動化平臺Campaign Classic，Adobe一口氣修補8個資安漏"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "Adobe發布10月下半更新，修補8個Campaign Classic重大漏洞",
-    "desc": "10月27日Adobe發布10月第二次例行更新，為Campaign Classic、Adobe Connect、Creative Cloud，以及Substance 3D Painter提供修補程式。其中最值得留意的部分是行銷自動化平臺Campaign Classic，Adobe一口氣修補8個資安漏洞，而且全部都是重大等級，該公司將其修補優先順序列為第2級（Priority 2），呼籲用戶儘速採取行動因應。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:f01963b47177",
-   "kind": "news",
-   "title": "Sony日本ISP、保險業務系統被駭，外洩258萬會員、38.5萬保戶個資",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180057",
-   "pts": [
-    "電子巨擘Sony集團（Sony Group）旗下網路通信服務部門Sony Network Communications本周一公告內部資料庫遭駭客入侵，使So-net及plala兩個品牌服務雙雙外洩會員資訊超過258萬筆，以及5.4萬會員郵件、密碼。Sony保險公司網站被駭則外洩保戶38.5萬筆個資。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "Sony日本ISP、保險業務系統被駭，外洩258萬會員、38.5萬保戶個資",
-    "desc": "電子巨擘Sony集團（Sony Group）旗下網路通信服務部門Sony Network Communications本周一公告內部資料庫遭駭客入侵，使So-net及plala兩個品牌服務雙雙外洩會員資訊超過258萬筆，以及5.4萬會員郵件、密碼。Sony保險公司網站被駭則外洩保戶38.5萬筆個資。 Sony Network Communications於10月23日確認So-net會員個資外洩，立即將伺服器下線並切斷攻擊者存取通道。24日該公司確認遭外流的會員類型和數量。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:2a720aa41fb8",
-   "kind": "news",
-   "title": "Linux核心、VMware ESX漏洞遭積極利用",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux",
-    "VMware"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180055",
-   "pts": [
-    "10月28日美國網路安全與基礎設施安全局（CISA）發布公告，他們更新了已遭利用漏洞名單（KEV）內容，根據遭到積極利用的證據增列兩個新漏洞。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "Linux核心、VMware ESX漏洞遭積極利用",
-    "desc": "10月28日美國網路安全與基礎設施安全局（CISA）發布公告，他們更新了已遭利用漏洞名單（KEV）內容，根據遭到積極利用的證據增列兩個新漏洞。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:37906e9c5bf4",
-   "kind": "news",
-   "title": "駭客宣稱竊走美國土安全部員工資料超過4萬筆",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180054",
-   "pts": [
-    "TechCrunch報導，一名駭客宣稱竊得超過4萬筆美國國土安全部（Department of Homeland Security）員工資料，包括和移民及邊境管制相關的探員個資。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "駭客宣稱竊走美國土安全部員工資料超過4萬筆",
-    "desc": "TechCrunch報導，一名駭客宣稱竊得超過4萬筆美國國土安全部（Department of Homeland Security）員工資料，包括和移民及邊境管制相關的探員個資。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:753e3ef962d9",
-   "kind": "news",
-   "title": "汽車零配件製造商橙的遭勒索軟體攻擊",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-29T10:00:19+00:00",
-   "first_seen": "2026-10-29T10:00:19+00:00",
-   "updated": "2026-10-29T10:00:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180053",
-   "pts": [
-    "汽車零配件製造商橙的（4554）於10月28日，於股市資訊公開觀測站發布重大訊息，部分位於區域網路環境的網路儲存設備，遭受勒索軟體攻擊，事發後資安團隊於第一時間立即啟動防禦機制與斷網隔離措施，並啟動相關資安應變機制，根據橙的初步評估，對公司整體營運不致有重大影響。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "汽車零配件製造商橙的遭勒索軟體攻擊",
-    "desc": "汽車零配件製造商橙的（4554）於10月28日，於股市資訊公開觀測站發布重大訊息，部分位於區域網路環境的網路儲存設備，遭受勒索軟體攻擊，事發後資安團隊於第一時間立即啟動防禦機制與斷網隔離措施，並啟動相關資安應變機制，根據橙的初步評估，對公司整體營運不致有重大影響。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "grp:QNAP:2026-10-29",
-   "kind": "group",
-   "title": "QNAP 硬編碼金鑰漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 8.7",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "QNAP"
-   ],
-   "cves": [
-    "CVE-2025-62839",
-    "CVE-2025-62841"
-   ],
-   "cvss": 8.7,
-   "published": "2026-10-29T08:16:59+00:00",
-   "first_seen": "2026-11-20T13:00:43+00:00",
-   "updated": "2026-11-20T13:00:43+00:00",
-   "src": "NVD",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-62839",
-   "pts": [
-    "影響 QNAP Hybrid Backup Sync，**硬編碼加密金鑰漏洞可讓遠端攻擊者破壞系統安全性**。",
-    "包含 CVE-2025-62839 與 CVE-2025-62841，CVSS 8.7，目前尚未遭利用。"
-   ],
-   "fix": "升級至 Hybrid Backup Sync 26.4.0.521 以上版本。",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "descs": [
-     "An use of hard-coded cryptographic key vulnerability has been reported to affect Hybrid Backup Sync. If exploited, the vulnerability could allow remote attackers to compromise the security of the system.\n\nWe have already fixed the vulnerability in the following version:\nHybrid Backup Sync 26.4.0.521 and later\nHybrid Backup Sync 26.4.1.563 and later",
-     "An use of hard-coded cryptographic key vulnerability has been reported to affect Hybrid Backup Sync. If exploited, the vulnerability could allow remote attackers to compromise the security of the system.\n\nWe have already fixed the vulnerability in the following version:\nHybrid Backup Sync 26.4.0.521 and later\nHybrid Backup Sync 26.4.1.563 and later"
-    ]
-   }
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-103934": [],
-  "CVE-2026-129311": [],
-  "CVE-2026-85282": [],
-  "CVE-2026-85283": [],
-  "CVE-2026-130526": [],
-  "CVE-2026-114765": [],
-  "CVE-2026-133354": [],
-  "CVE-2026-76112": [],
-  "CVE-2026-142511": [],
-  "CVE-2026-141373": [],
-  "CVE-2026-114747": [],
-  "CVE-2026-114748": [],
-  "CVE-2026-114771": [],
-  "CVE-2026-24224": [],
-  "CVE-2026-141275": [
-   "Ivanti"
-  ],
-  "CVE-2026-141271": [],
-  "CVE-2026-114766": [],
-  "CVE-2026-147030": [],
-  "CVE-2026-147065": [],
-  "CVE-2026-147068": [],
-  "CVE-2026-132152": [],
-  "CVE-2026-132183": [],
-  "CVE-2026-132184": [],
-  "CVE-2026-132186": [],
-  "CVE-2026-132187": [],
-  "CVE-2026-129183": [],
-  "CVE-2026-129189": [],
-  "CVE-2026-115306": [],
-  "CVE-2026-115666": [],
-  "CVE-2026-146996": [],
-  "CVE-2026-147170": [],
-  "CVE-2026-146765": [],
-  "CVE-2026-129112": [],
-  "CVE-2026-129165": [],
-  "CVE-2026-113473": [],
-  "CVE-2026-137830": [],
-  "CVE-2026-143944": [],
-  "CVE-2026-121879": [],
-  "CVE-2026-147374": [],
-  "CVE-2026-146763": [],
-  "CVE-2026-146764": [],
-  "CVE-2026-129093": [],
-  "CVE-2026-129184": [
-   "SonicWall"
-  ],
-  "CVE-2026-133164": [],
-  "CVE-2026-147502": [],
-  "CVE-2026-147524": [],
-  "CVE-2026-76636": [],
-  "CVE-2026-93887": [
-   "SonicWall"
-  ],
-  "CVE-2026-147579": [],
-  "CVE-2026-110796": [],
-  "CVE-2026-138008": [],
-  "CVE-2026-129483": [],
-  "CVE-2026-147017": [],
-  "CVE-2026-113479": [],
-  "CVE-2026-103596": [],
-  "CVE-2026-142510": [
-   "SonicWall"
-  ],
-  "CVE-2026-76638": [],
-  "CVE-2026-144499": [],
-  "CVE-2026-144500": [],
-  "CVE-2026-113476": [],
-  "CVE-2026-147279": [],
-  "CVE-2026-86558": [],
-  "CVE-2026-136785": [],
-  "CVE-2026-136790": [],
-  "CVE-2026-133110": [],
-  "CVE-2026-103599": [
-   "SonicWall"
-  ],
-  "CVE-2026-114750": [],
-  "CVE-2026-114751": [],
-  "CVE-2026-114753": [],
-  "CVE-2026-114755": [],
-  "CVE-2026-114760": [],
-  "CVE-2026-114764": [],
-  "CVE-2026-114772": [],
-  "CVE-2026-141501": [],
-  "CVE-2026-79765": [],
   "CVE-2026-48742": [],
   "CVE-2026-116375": [
    "OpenSSL"
@@ -40950,10 +40817,88 @@
   "CVE-2026-133125": [],
   "CVE-2026-145734": [],
   "CVE-2026-145756": [],
-  "CVE-2026-145758": []
+  "CVE-2026-145758": [],
+  "CVE-2026-160603": [],
+  "CVE-2026-145722": [],
+  "CVE-2026-89170": [
+   "Cisco",
+   "Ivanti"
+  ],
+  "CVE-2026-108040": [],
+  "CVE-2026-139910": [],
+  "CVE-2026-137904": [],
+  "CVE-2026-149663": [],
+  "CVE-2026-160829": [],
+  "CVE-2026-157923": [],
+  "CVE-2026-157948": [],
+  "CVE-2026-160819": [],
+  "CVE-2026-140889": [],
+  "CVE-2026-160872": [],
+  "CVE-2026-160873": [],
+  "CVE-2026-160887": [],
+  "CVE-2026-160938": [],
+  "CVE-2026-160954": [],
+  "CVE-2026-160967": [],
+  "CVE-2026-160850": [],
+  "CVE-2026-160861": [],
+  "CVE-2026-160826": [],
+  "CVE-2026-160890": [],
+  "CVE-2026-160891": [],
+  "CVE-2026-160897": [],
+  "CVE-2026-128529": [],
+  "CVE-2026-140888": [],
+  "CVE-2026-158931": [],
+  "CVE-2026-160847": [],
+  "CVE-2026-160960": [],
+  "CVE-2026-58221": [],
+  "CVE-2026-158930": [],
+  "CVE-2026-155828": [],
+  "CVE-2026-160912": [],
+  "CVE-2026-160825": [],
+  "CVE-2026-160836": [],
+  "CVE-2026-160839": [],
+  "CVE-2026-160877": [],
+  "CVE-2026-160880": [],
+  "CVE-2026-160881": [],
+  "CVE-2026-160889": [],
+  "CVE-2026-160898": [],
+  "CVE-2026-160920": [],
+  "CVE-2026-160946": [],
+  "CVE-2026-160955": [],
+  "CVE-2026-157926": [],
+  "CVE-2026-153758": [],
+  "CVE-2026-160870": [],
+  "CVE-2026-160932": [],
+  "CVE-2026-145723": [],
+  "CVE-2026-160845": [],
+  "CVE-2026-160846": [],
+  "CVE-2026-160859": [],
+  "CVE-2026-160863": [],
+  "CVE-2026-160952": [],
+  "CVE-2026-160888": [],
+  "CVE-2026-159707": [],
+  "CVE-2026-160766": [],
+  "CVE-2026-160860": [],
+  "CVE-2026-74924": [],
+  "CVE-2026-79628": [],
+  "CVE-2026-160824": [],
+  "CVE-2026-160841": [],
+  "CVE-2026-155942": [],
+  "CVE-2026-132490": [],
+  "CVE-2026-132537": [],
+  "CVE-2026-145421": [],
+  "CVE-2026-160835": [],
+  "CVE-2026-160956": [],
+  "CVE-2026-158269": [],
+  "CVE-2026-79711": [],
+  "CVE-2026-94237": [],
+  "CVE-2026-159083": [],
+  "CVE-2026-132552": [],
+  "CVE-2026-102691": [],
+  "CVE-2026-102733": []
  },
- "nvd_last": "2026-12-28T06:37:53+00:00",
- "kev_last": "2026-12-28T06:37:53+00:00",
+ "nvd_last": "2026-12-28T17:50:52+00:00",
+ "kev_last": "2026-12-28T17:50:52+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
