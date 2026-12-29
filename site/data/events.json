@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:02:59+00:00",
+ "generated": "2026-12-29T23:40:12+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,20 +335,20 @@
     "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
-    "title": "其他：Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
-    "desc": "12月27日Vim專案發布資安公告，他們在9.2.1608版修補高風險漏洞CVE-2026-160591，使用者只要在類Unix系統使用終端機版Vim，即使啟用預設的modelin"
+    "title": "AI 平台 漏洞 CVE-2026-162081",
+    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    },
    {
-    "title": "其他：工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
-    "desc": "資安研究員Sean Bales揭露一系列N-central零時差漏洞Able2Shell，導致N-able隨後關閉全球多個地區的代管服務，並要求自行架設的客戶暫時關閉伺服器因應；如"
+    "title": "Ivanti 漏洞 CVE-2026-63468",
+    "desc": "升級至 16.1.2 以上（依原文擷取）"
    },
    {
-    "title": "AI 平台：AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏",
-    "desc": "資安公司Lupovis於12月21日揭露，近期觀察到兩組攻擊團體鎖定開源AI閘道LiteLLM，企圖竊取企業儲存的AI模型供應商API金鑰。兩組攻擊者採取不同入侵途徑，一組從企業內"
+    "title": "其他：美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+    "desc": "美國懷俄明州12月接連發生4起資安事件，州長Mark Gordon於當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾與州政府員工的個資遭竊。州"
    },
    {
-    "title": "其他：iOS漏洞利用工具鏈入侵全球新聞網站，9家媒體遭植入惡意程式碼",
-    "desc": "今年3月，Google、Lookout與iVerify先後揭露iOS漏洞利用工具包Coruna、DarkSword，後續這些工具被上傳至GitHub，而多次出現在鎖定iPhone與"
+    "title": "AI 平台 漏洞 CVE-2026-161555",
+    "desc": "OpenClaw through 2026.12.23 contains an improper access control vulnerability in OpenShell"
    }
   ],
   "ai": false
@@ -361,6 +361,81 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "CVE-2026-63468",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-63468",
+   "sub": "CVE-2026-63468 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-63468"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-29T23:18:20+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
+   "pts": [
+    "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm admini"
+   ],
+   "fix": "升級至 16.1.2 以上（依原文擷取）",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-162149",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-162149",
+   "sub": "CVE-2026-162149 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-162149"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-29T22:19:33+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149",
+   "pts": [
+    "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs "
+   ],
+   "fix": "",
+   "ai": false
+  },
+  {
+   "id": "CVE-2026-162081",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-162081",
+   "sub": "CVE-2026-162081 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-162081"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-29T19:25:57+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
+   "pts": [
+    "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification b"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:2d42382ed00b",
    "kind": "news",
@@ -1291,7 +1366,7 @@
    "id": "CVE-2026-89170",
    "kind": "cve",
    "title": "Cisco 漏洞 CVE-2026-89170",
-   "sub": "CVE-2026-89170 · 尚未評分",
+   "sub": "CVE-2026-89170 · CVSS 8.8",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -1302,7 +1377,7 @@
    "cves": [
     "CVE-2026-89170"
    ],
-   "cvss": null,
+   "cvss": 8.8,
    "published": "2026-12-28T10:18:03+00:00",
    "first_seen": "2026-12-28T17:57:13+00:00",
    "src": "NVD",
@@ -9002,7 +9077,7 @@
     "含CVE-2026-142383等9項漏洞，CVSS達9.8分，部分可遠端未經驗證利用，目前尚無遭利用紀錄。"
    ],
    "fix": "",
-   "ai": true
+   "ai": false
   },
   {
    "id": "CVE-2026-109113",

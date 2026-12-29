@@ -17,25 +17,133 @@
     "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
-    "title": "其他：Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
-    "desc": "12月27日Vim專案發布資安公告，他們在9.2.1608版修補高風險漏洞CVE-2026-160591，使用者只要在類Unix系統使用終端機版Vim，即使啟用預設的modelin"
+    "title": "AI 平台 漏洞 CVE-2026-162081",
+    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    },
    {
-    "title": "其他：工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
-    "desc": "資安研究員Sean Bales揭露一系列N-central零時差漏洞Able2Shell，導致N-able隨後關閉全球多個地區的代管服務，並要求自行架設的客戶暫時關閉伺服器因應；如"
+    "title": "Ivanti 漏洞 CVE-2026-63468",
+    "desc": "升級至 16.1.2 以上（依原文擷取）"
    },
    {
-    "title": "AI 平台：AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏",
-    "desc": "資安公司Lupovis於12月21日揭露，近期觀察到兩組攻擊團體鎖定開源AI閘道LiteLLM，企圖竊取企業儲存的AI模型供應商API金鑰。兩組攻擊者採取不同入侵途徑，一組從企業內"
+    "title": "其他：美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+    "desc": "美國懷俄明州12月接連發生4起資安事件，州長Mark Gordon於當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾與州政府員工的個資遭竊。州"
    },
    {
-    "title": "其他：iOS漏洞利用工具鏈入侵全球新聞網站，9家媒體遭植入惡意程式碼",
-    "desc": "今年3月，Google、Lookout與iVerify先後揭露iOS漏洞利用工具包Coruna、DarkSword，後續這些工具被上傳至GitHub，而多次出現在鎖定iPhone與"
+    "title": "AI 平台 漏洞 CVE-2026-161555",
+    "desc": "OpenClaw through 2026.12.23 contains an improper access control vulnerability in OpenShell"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "CVE-2026-63468",
+   "kind": "cve",
+   "title": "Ivanti 漏洞 CVE-2026-63468",
+   "sub": "CVE-2026-63468 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Ivanti"
+   ],
+   "cves": [
+    "CVE-2026-63468"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-29T23:18:20+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
+   "pts": [
+    "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm admini"
+   ],
+   "fix": "升級至 16.1.2 以上（依原文擷取）",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy. XACMLPrivilegeUtils.createDefaultObject() invokes Class.forName(className).newInstance() before checking the entitlement type, so static initializers and no-argument constructors execute before a later instanceof check can reject the class. The ResourceAttributeUtil resource-attribute path exposes a related sink through the same import. A class must be present on the OpenAM classpath with a no-argument constructor, and importing a crafted policy can escalate policy-administration privileges to code execution on the OpenAM host. This issue is fixed in version 16.1.2.",
+    "refs": [
+     "https://github.com/OpenIdentityPlatform/OpenAM/commit/1f5a848402ed185ebc1614591ee69dcfdd2fd9cd",
+     "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
+     "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-f4gj-9m66-8rcx"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-162149",
+   "kind": "cve",
+   "title": "Node.js 漏洞 CVE-2026-162149",
+   "sub": "CVE-2026-162149 · CVSS 8.7",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Node.js"
+   ],
+   "cves": [
+    "CVE-2026-162149"
+   ],
+   "cvss": 8.7,
+   "published": "2026-12-29T22:19:33+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149",
+   "pts": [
+    "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs "
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs quadratic time and memory per entry name depth. Attackers can supply a crafted 64 KB archive with an entry name of tens of thousands of segments to block the Node.js event loop and consume gigabytes of memory.",
+    "refs": [
+     "https://github.com/cthackers/adm-zip/blob/v0.6.1/zipFile.js#L30-L54",
+     "https://github.com/cthackers/adm-zip/commit/66fd20952657445b30aba193a9c19999f0e10a5c",
+     "https://github.com/cthackers/adm-zip/releases/tag/v0.6.2",
+     "https://github.com/cthackers/adm-zip/security/advisories/GHSA-6jqc-qc69-x7x8",
+     "https://www.vulncheck.com/advisories/adm-zip-0.5.15-before-0.6.2-denial-of-service-via-deeply-nested-entry-names"
+    ]
+   }
+  },
+  {
+   "id": "CVE-2026-162081",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-162081",
+   "sub": "CVE-2026-162081 · CVSS 9.1",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-162081"
+   ],
+   "cvss": 9.1,
+   "published": "2026-12-29T19:25:57+00:00",
+   "first_seen": "2026-12-29T23:45:49+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
+   "pts": [
+    "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification b"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
+    "refs": [
+     "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L20-L30",
+     "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L232",
+     "https://github.com/coaidev/coai/issues/423",
+     "https://www.vulncheck.com/advisories/coai-through-4.0.0-improper-certificate-validation-via-newclient-in-utils-net-go"
+    ]
+   }
+  },
   {
    "id": "tw:2d42382ed00b",
    "kind": "news",
@@ -1254,7 +1362,7 @@
    "id": "CVE-2026-89170",
    "kind": "cve",
    "title": "Cisco 漏洞 CVE-2026-89170",
-   "sub": "CVE-2026-89170 · 尚未評分",
+   "sub": "CVE-2026-89170 · CVSS 8.8",
    "sev": "high",
    "kev": false,
    "ransomware": false,
@@ -1265,10 +1373,10 @@
    "cves": [
     "CVE-2026-89170"
    ],
-   "cvss": null,
+   "cvss": 8.8,
    "published": "2026-12-28T10:18:03+00:00",
    "first_seen": "2026-12-28T17:57:13+00:00",
-   "updated": "2026-12-28T17:57:13+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89170",
    "pts": [
@@ -2389,7 +2497,7 @@
    "cvss": 9.6,
    "published": "2026-12-23T20:19:33+00:00",
    "first_seen": "2026-12-23T23:03:21+00:00",
-   "updated": "2026-12-29T02:01:08+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
@@ -2417,7 +2525,9 @@
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
-     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials."
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
+     "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body and evaluates allowed_tools against the header value. Because the node did not strip or authenticate this header on Envoy endpoints, a caller holding a task-attenuated Biscuit restricted by allowed_tools can set X-Mesh-Mcp-Tool to an allowed tool while invoking a disallowed tool in the JSON-RPC body. An ext_authz check without a request body also bypassed allowed_tools enforcement. Fixed in v0.3.0 by ignoring X-Mesh-Mcp-Tool, reading the MCP tool exclusively from the request body, and denying POST requests to MCP services when no body is provided under an allowed_tools task rule.",
+     "Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). When an egress destination pinned no audience, resolveEgressAudience accepted the caller-supplied audience verbatim, including an audience pinned for a different brokered destination (such as a GCP Workload Identity Pool provider or sts.amazonaws.com). An enrolled node authorized for a broker-less destination could mint a signed border JWT accepted by another destination's cloud IAM trust policy, bypassing served_by, task attenuation, and standing policy for that destination. Fixed in v0.3.0 by deriving the border JWT audience exclusively from egress policy and rejecting any request whose requested or default audience conflicts with another destination's pinned audience."
     ]
    }
   },
@@ -12492,7 +12602,7 @@
    "cvss": 9.8,
    "published": "2026-12-09T22:17:45+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-21T19:04:26+00:00",
+   "updated": "2026-12-29T23:45:49+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
@@ -12500,7 +12610,7 @@
     "含CVE-2026-142383等9項漏洞，CVSS達9.8分，部分可遠端未經驗證利用，目前尚無遭利用紀錄。"
    ],
    "fix": "",
-   "ai": true,
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "descs": [
@@ -12534,7 +12644,8 @@
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
-     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+     "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.13, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.13 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests."
     ]
    }
   },
@@ -37903,111 +38014,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-137278": [],
-  "CVE-2026-146431": [],
-  "CVE-2026-147495": [],
-  "CVE-2026-147500": [],
-  "CVE-2026-148869": [],
-  "CVE-2026-148897": [],
-  "CVE-2026-148912": [],
-  "CVE-2026-148923": [],
-  "CVE-2026-148924": [],
-  "CVE-2026-148942": [],
-  "CVE-2026-148946": [],
-  "CVE-2026-149027": [
-   "AI 平台"
-  ],
-  "CVE-2026-149064": [],
-  "CVE-2026-149074": [],
-  "CVE-2026-149077": [],
-  "CVE-2026-149087": [],
-  "CVE-2026-149091": [
-   "AI 平台"
-  ],
-  "CVE-2026-149095": [],
-  "CVE-2026-149105": [],
-  "CVE-2026-149106": [
-   "AI 平台"
-  ],
-  "CVE-2026-21614": [],
-  "CVE-2026-33927": [],
-  "CVE-2026-33928": [],
-  "CVE-2026-35511": [],
-  "CVE-2026-42330": [
-   "AI 平台"
-  ],
-  "CVE-2026-63624": [],
-  "CVE-2026-74831": [],
-  "CVE-2026-77513": [],
-  "CVE-2026-81857": [],
-  "CVE-2026-82687": [],
-  "CVE-2026-82711": [],
-  "CVE-2026-84453": [],
-  "CVE-2026-85480": [],
-  "CVE-2026-87049": [],
-  "CVE-2026-122249": [],
-  "CVE-2026-122251": [],
-  "CVE-2026-149140": [
-   "AI 平台"
-  ],
-  "CVE-2026-138609": [],
-  "CVE-2026-138613": [
-   "Ivanti"
-  ],
-  "CVE-2026-147812": [],
-  "CVE-2026-149203": [],
-  "CVE-2026-149204": [],
-  "CVE-2026-96785": [],
-  "CVE-2026-28333": [],
-  "CVE-2026-63631": [
-   "AI 平台"
-  ],
-  "CVE-2026-93415": [],
-  "CVE-2026-146677": [],
-  "CVE-2026-94302": [],
-  "CVE-2026-94303": [],
-  "CVE-2026-130807": [
-   "Apache"
-  ],
-  "CVE-2026-137827": [
-   "Apache"
-  ],
-  "CVE-2026-126961": [],
-  "CVE-2026-127238": [],
-  "CVE-2026-149771": [],
-  "CVE-2026-96779": [
-   "AI 平台"
-  ],
-  "CVE-2026-108987": [],
-  "CVE-2026-108991": [],
-  "CVE-2026-48182": [
-   "Linux"
-  ],
-  "CVE-2026-69053": [
-   "Linux"
-  ],
-  "CVE-2026-148958": [],
-  "CVE-2026-144879": [],
-  "CVE-2026-86004": [],
-  "CVE-2026-136772": [],
-  "CVE-2026-141957": [],
-  "CVE-2026-111186": [],
-  "CVE-2026-141126": [],
-  "CVE-2026-86048": [],
-  "CVE-2026-141110": [
-   "Citrix"
-  ],
-  "CVE-2026-149431": [],
-  "CVE-2026-149437": [],
-  "CVE-2026-149438": [],
-  "CVE-2026-149491": [],
-  "CVE-2026-141122": [
-   "Citrix"
-  ],
-  "CVE-2026-141123": [
-   "Citrix"
-  ],
-  "CVE-2026-123004": [],
   "CVE-2026-141960": [],
   "CVE-2026-135497": [],
   "CVE-2026-141111": [
@@ -41234,10 +41240,89 @@
   "CVE-2026-160791": [],
   "CVE-2026-161939": [],
   "CVE-2026-161954": [],
-  "CVE-2026-132404": []
+  "CVE-2026-132404": [],
+  "CVE-2026-146782": [],
+  "CVE-2026-149380": [],
+  "CVE-2026-160349": [],
+  "CVE-2026-160350": [],
+  "CVE-2026-137445": [],
+  "CVE-2026-146890": [],
+  "CVE-2026-149383": [],
+  "CVE-2026-149384": [],
+  "CVE-2026-149386": [],
+  "CVE-2026-148953": [],
+  "CVE-2026-154290": [],
+  "CVE-2026-159183": [],
+  "CVE-2026-61395": [],
+  "CVE-2026-156475": [],
+  "CVE-2026-151086": [],
+  "CVE-2026-154397": [],
+  "CVE-2026-136273": [],
+  "CVE-2026-155543": [],
+  "CVE-2026-155547": [],
+  "CVE-2026-155550": [],
+  "CVE-2026-155551": [],
+  "CVE-2026-155553": [],
+  "CVE-2026-155555": [],
+  "CVE-2026-155556": [],
+  "CVE-2026-155561": [],
+  "CVE-2026-155567": [],
+  "CVE-2026-155603": [],
+  "CVE-2026-155605": [],
+  "CVE-2026-155606": [],
+  "CVE-2026-155610": [],
+  "CVE-2026-155611": [],
+  "CVE-2026-155617": [],
+  "CVE-2026-155693": [],
+  "CVE-2026-162051": [],
+  "CVE-2026-162065": [],
+  "CVE-2026-162078": [],
+  "CVE-2026-126502": [],
+  "CVE-2026-61522": [],
+  "CVE-2026-65691": [],
+  "CVE-2026-89014": [],
+  "CVE-2026-89015": [],
+  "CVE-2026-162163": [],
+  "CVE-2026-162164": [],
+  "CVE-2026-161531": [],
+  "CVE-2026-162076": [],
+  "CVE-2026-161295": [],
+  "CVE-2026-162279": [],
+  "CVE-2026-162280": [],
+  "CVE-2026-162050": [],
+  "CVE-2026-162058": [],
+  "CVE-2026-162081": [
+   "AI 平台"
+  ],
+  "CVE-2026-162148": [],
+  "CVE-2026-162152": [],
+  "CVE-2026-63468": [
+   "Ivanti"
+  ],
+  "CVE-2026-118033": [],
+  "CVE-2026-97684": [],
+  "CVE-2026-159126": [],
+  "CVE-2026-158688": [],
+  "CVE-2026-118506": [],
+  "CVE-2026-146869": [],
+  "CVE-2026-146871": [],
+  "CVE-2026-149385": [],
+  "CVE-2026-148989": [],
+  "CVE-2026-149112": [],
+  "CVE-2026-158212": [],
+  "CVE-2026-128840": [],
+  "CVE-2026-135274": [],
+  "CVE-2026-135460": [],
+  "CVE-2026-110271": [],
+  "CVE-2026-155545": [],
+  "CVE-2026-155549": [],
+  "CVE-2026-155554": [],
+  "CVE-2026-155563": [],
+  "CVE-2026-155601": [],
+  "CVE-2026-155614": []
  },
- "nvd_last": "2026-12-29T18:02:59+00:00",
- "kev_last": "2026-12-29T18:02:59+00:00",
+ "nvd_last": "2026-12-29T23:40:12+00:00",
+ "kev_last": "2026-12-29T23:40:12+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
