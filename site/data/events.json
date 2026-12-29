@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T09:38:06+00:00",
+ "generated": "2026-12-29T18:02:59+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
    {
     "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，",
@@ -335,20 +335,20 @@
     "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
-    "title": "OpenSSH 漏洞 CVE-2026-161184",
-    "desc": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-mid"
+    "title": "其他：Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
+    "desc": "12月27日Vim專案發布資安公告，他們在9.2.1608版修補高風險漏洞CVE-2026-160591，使用者只要在類Unix系統使用終端機版Vim，即使啟用預設的modelin"
    },
    {
-    "title": "其他：僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
-    "desc": "臺灣政府機關再傳個資外洩事件，這次涉及僑生獎學金申請資料。僑務委員會（僑委會）於12月24日揭露部分網站遭駭的事件，指出其獎學金申請相關資訊系統遭受網路攻擊，後續資安鑑識發現有資料"
+    "title": "其他：工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
+    "desc": "資安研究員Sean Bales揭露一系列N-central零時差漏洞Able2Shell，導致N-able隨後關閉全球多個地區的代管服務，並要求自行架設的客戶暫時關閉伺服器因應；如"
    },
    {
-    "title": "其他：Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT",
-    "desc": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI輔助駭客工具ARTEX，為避免攻擊進一步擴大，院方於12月20日晚間主動關閉部分資訊系統，導致"
+    "title": "AI 平台：AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏",
+    "desc": "資安公司Lupovis於12月21日揭露，近期觀察到兩組攻擊團體鎖定開源AI閘道LiteLLM，企圖竊取企業儲存的AI模型供應商API金鑰。兩組攻擊者採取不同入侵途徑，一組從企業內"
    },
    {
-    "title": "其他：Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
-    "desc": "駭客持續鎖定資安防護產品發動攻擊，不僅是防火牆等網路邊界防禦設備，就連資安管理平臺也接連傳出漏洞遭到利用的情況。資安業者Trellix於12月14日發布資安公告，揭露旗下端點安全產"
+    "title": "其他：iOS漏洞利用工具鏈入侵全球新聞網站，9家媒體遭植入惡意程式碼",
+    "desc": "今年3月，Google、Lookout與iVerify先後揭露iOS漏洞利用工具包Coruna、DarkSword，後續這些工具被上傳至GitHub，而多次出現在鎖定iPhone與"
    }
   ],
   "ai": false
@@ -361,6 +361,123 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:2d42382ed00b",
+   "kind": "news",
+   "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T18:08:45+00:00",
+   "first_seen": "2026-12-29T18:08:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181788",
+   "pts": [
+    "數發部今天（12/29）公布個人化資料自主運用平臺（MyData）重大資安事件，研判駭客利用AI工具繞過MyData身分驗證機制，透過與內政部戶政系統介接的應用程式介面（API），以少量、多次的方式取得戶籍及國民身分證相關資料，經判斷可能有45萬8,986戶的資料遭不當下載。值得注意的是，存在弱點的"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:8169966d1f21",
+   "kind": "news",
+   "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T18:08:45+00:00",
+   "first_seen": "2026-12-29T18:08:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181785",
+   "pts": [
+    "美國懷俄明州12月接連發生4起資安事件，州長Mark Gordon於當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾與州政府員工的個資遭竊。州政府研判，最近兩起網攻都有AI輔助的跡象，攻擊者還試圖竊取伺服器的加密金鑰。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:95f7233b957b",
+   "kind": "news",
+   "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T18:08:45+00:00",
+   "first_seen": "2026-12-29T18:08:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181782",
+   "pts": [
+    "法國AI業者Mistral AI於12月24日通知受影響的使用者，旗下AI程式開發工具Vibe Code與工作助理Vibe Work使用的部分雲端沙箱遭到未授權存取，使用者的原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響的使用者撤銷並更換可能曾存放於沙箱中的存取憑證，並檢查帳號有無異常活動。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:9314822a4bec",
+   "kind": "news",
+   "title": "八大公股銀行強化交易安全，一銀、彰銀導入「搖手機」確認實體操作，防範遠端操控手機盜轉",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T18:08:45+00:00",
+   "first_seen": "2026-12-29T18:08:45+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181761",
+   "pts": [
+    "因應近期國內接連發生網銀盜轉事件，八大公股銀行正陸續強化網路銀行及行動銀行的交易安全驗證機制。財政部近期已指示各行庫研議非約定轉帳改採生物辨識，並針對不支援生物辨識功能的手機研擬配套措施。目前各行庫均已展開相關規畫，其中第一銀行及彰化銀行已分別於12月16日及21日導入手機搖動驗證機制，其他相關防護"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "CVE-2026-161555",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-161555",
+   "sub": "CVE-2026-161555 · CVSS 8.6",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-161555"
+   ],
+   "cvss": 8.6,
+   "published": "2026-12-29T12:19:27+00:00",
+   "first_seen": "2026-12-29T18:08:42+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161555",
+   "pts": [
+    "OpenClaw through 2026.12.23 contains an improper access control vulnerability in OpenShellFsBridge that allows sandboxed agents to access ho"
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:f610882890b0",
    "kind": "news",
@@ -26429,124 +26546,6 @@
    "url": "https://www.ithome.com.tw/news/180118",
    "pts": [
     "HPE本週宣布整合旗下的三大網路解決方案，涵蓋2015年併購Aruba Networks後續發展的雲端網路管理平臺Aruba Central，源自2020年併購Silver Peak所取得的"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:796541ef7301",
-   "kind": "news",
-   "title": "群暉NAS遭C3RB3R勒索軟體攻擊，原廠呼籲用戶盡速更新DSM系統",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Synology"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-30T15:57:11+00:00",
-   "first_seen": "2026-10-30T15:57:11+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180115",
-   "pts": [
-    "群暉（Synology）於10月29日公告說明近期發生針對旗下NAS設備的C3RB3R勒索攻擊事件，攻擊者利用2024年12月已修補的資安漏洞"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:e94e56018418",
-   "kind": "news",
-   "title": "【資安週報】1027～1030，PHP2Shell、Brotli2Shell衝擊擴大，91APP與Amadeus遭駭影響持續浮現",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "PHP",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-30T15:57:11+00:00",
-   "first_seen": "2026-10-30T15:57:11+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180112",
-   "pts": [
-    "回顧本週資安動態，PHP2Shell與Brotli2Shell兩項重大漏洞的影響持續受到關注，由於兩者影響範圍廣泛，從下游軟體與產品陸續發布修補更新、產業界展開緊急應變，到實際攻擊活動相繼曝光，以及研究人員持續追查漏洞成因與利用手法，相關發展引發全球資安界高度關注。此外，印度數位憑證業者eMudhr"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:a7321be750b3",
-   "kind": "news",
-   "title": "GitLab、思科防火牆漏洞遭積極利用",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "GitLab"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-30T15:57:11+00:00",
-   "first_seen": "2026-10-30T15:57:11+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180113",
-   "pts": [
-    "10月29日美國網路安全與基礎設施安全局（CISA）警告，他們已掌握兩個漏洞遭到積極利用的證據，這些漏洞是GitLab整數溢位漏洞CVE-2026-97229，以及存在於思科ASA和FTD防火牆的阻斷服務漏洞"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:bde49397961a",
-   "kind": "news",
-   "title": "PHP2Shell與Linux核心漏洞被串連利用，中國駭客藉此取得25臺防火牆root權限",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux",
-    "PHP"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-30T15:57:11+00:00",
-   "first_seen": "2026-10-30T15:57:11+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180111",
-   "pts": [
-    "10月26日以色列資安新創Dream Security揭露一起不尋常的攻擊活動，使用簡體中文的駭客疑似借助AI的力量，串連統稱為PHP2Shell的重大漏洞CVE-2026-109618與CVE-2026-109619，以及Linux核心本機權限提升（LPE）漏洞Fragnesia（CVE-2026"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:2d2fe539419a",
-   "kind": "news",
-   "title": "【資安日報】10月30日，DEVCORE研究員公布在Pwn2Own競賽揭露的Edge攻擊鏈，串連5個弱點突破瀏覽器防護機制",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Windows Server",
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-10-30T15:57:11+00:00",
-   "first_seen": "2026-10-30T15:57:11+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180104",
-   "pts": [
-    "本日新聞焦點 ● DEVCORE研究員串連5個弱點突破Edge瀏覽器防護機制 ● 微軟發布Windows緊急更新，移除eMudhra問題憑證的預設信任 ● Tailscale釋出1.104.4安全更新，修補SSH與Serve功能共4項漏洞"
    ],
    "fix": "",
    "ai": true
