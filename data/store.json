@@ -13,29 +13,152 @@
     "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
-    "title": "其他：MongoDB修補Ops Manager重大漏洞，涉及可能導致未經驗證攻擊",
-    "desc": "MongoDB近日陸續揭露旗下產品的14個資安漏洞，其中兩個是影響資料庫管理平臺Ops Manager的重大漏洞，可能讓未經驗證的攻擊者取得其他使用者帳號權限，甚至接管最高權限的G"
-   },
-   {
-    "title": "其他：Casio受行銷平臺Yotpo遭駭事件波及，日、美、英線上商店逾135萬筆",
-    "desc": "日本鐘錶大廠Casio（卡西歐）於12月22日公告，因使用的行銷與用戶互動平臺Yotpo系統被駭，導致日本、美國和英國用戶超過135萬筆資料可能外洩。"
-   },
-   {
-    "title": "Cisco 漏洞 CVE-2026-89170",
-    "desc": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user w"
-   },
-   {
     "title": "其他：僑委會獎學金申請系統遭駭，發現資料異常外傳，約5,400名僑生個資恐外洩",
     "desc": "臺灣政府機關再傳個資外洩事件，這次涉及僑生獎學金申請資料。僑務委員會（僑委會）於12月24日揭露部分網站遭駭的事件，指出其獎學金申請相關資訊系統遭受網路攻擊，後續資安鑑識發現有資料"
    },
    {
     "title": "其他：Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT",
     "desc": "美國佛羅里達州醫療體系Orlando Health證實遭遇網路攻擊，並指出攻擊涉及AI輔助駭客工具ARTEX，為避免攻擊進一步擴大，院方於12月20日晚間主動關閉部分資訊系統，導致"
+   },
+   {
+    "title": "其他：Trellix EDR管理設備3項重大漏洞遭利用，已列入歐盟KEV清單",
+    "desc": "駭客持續鎖定資安防護產品發動攻擊，不僅是防火牆等網路邊界防禦設備，就連資安管理平臺也接連傳出漏洞遭到利用的情況。資安業者Trellix於12月14日發布資安公告，揭露旗下端點安全產"
+   },
+   {
+    "title": "其他：印尼大學網路環境的開源防火牆遭利用，大規模鎖定具有漏洞的WordPress",
+    "desc": "威脅情報公司Censys揭露大規模攻擊WordPress網站的活動，一名攻擊者利用印尼一所大學網路中的防火牆作為攻擊基礎設施，大規模掃描及利用WordPress檔案上傳外掛漏洞，試"
+   },
+   {
+    "title": "Cisco 漏洞 CVE-2026-89170",
+    "desc": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user w"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:a23f962299d3",
+   "kind": "news",
+   "title": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T02:01:11+00:00",
+   "first_seen": "2026-12-29T02:01:11+00:00",
+   "updated": "2026-12-29T02:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181694",
+   "pts": [
+    "使用Ubuntu 26.10、Kali Linux Rolling及Debian不穩定版與測試版的企業，須確認Linux排程工具anacron的套件版本。Google資安研究人員於12月24日揭露，他們在稽核Debian軟體套件時，發現anacron早在2025年12月就遭植入後門，受影響的Debi"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Linux排程工具anacron遭植入後門長達一年，波及Ubuntu 26.10及Kali Linux，攻擊者可藉此取得root權限",
+    "desc": "使用Ubuntu 26.10、Kali Linux Rolling及Debian不穩定版與測試版的企業，須確認Linux排程工具anacron的套件版本。Google資安研究人員於12月24日揭露，他們在稽核Debian軟體套件時，發現anacron早在2025年12月就遭植入後門，受影響的Debian套件版本為2.3-46至2.3-53。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:731656a54bf8",
+   "kind": "news",
+   "title": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T02:01:11+00:00",
+   "first_seen": "2026-12-29T02:01:11+00:00",
+   "updated": "2026-12-29T02:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181650",
+   "pts": [
+    "美國創投業者Andreessen Horowitz（a16z）旗下Frontier團隊公布2027年科技發展趨勢展望，針對AI、密碼學及軟體開發等領域提出25項觀察與預測。在資安方面，a16z預期資安人員將運用欺敵技術因應AI代理發動的網路攻擊，企業將更加重視外部AI代理的操作權限管理，而密碼學系統"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "a16z展望2027年資安趨勢，欺敵技術、外部AI代理權限管理與密碼學敏捷性成焦點",
+    "desc": "美國創投業者Andreessen Horowitz（a16z）旗下Frontier團隊公布2027年科技發展趨勢展望，針對AI、密碼學及軟體開發等領域提出25項觀察與預測。在資安方面，a16z預期資安人員將運用欺敵技術因應AI代理發動的網路攻擊，企業將更加重視外部AI代理的操作權限管理，而密碼學系統的設計將更著重於演算法的替換能力。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:76b138d874b3",
+   "kind": "news",
+   "title": "GitHub推送保護新增3類Anthropic OAuth憑證攔截，防範AI服務授權權杖外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T02:01:11+00:00",
+   "first_seen": "2026-12-29T02:01:11+00:00",
+   "updated": "2026-12-29T02:01:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181725",
+   "pts": [
+    "GitHub於12月26日更新憑證掃描功能，將Anthropic OAuth存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。開發人員若誤將上述憑證寫入程式碼，在啟用推送保護的情況下，GitHub會在程式碼寫入遠端儲存庫前攔截。 開發人員透過OAuth授權機制串接AI服務時，應用程式"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "GitHub推送保護新增3類Anthropic OAuth憑證攔截，防範AI服務授權權杖外洩",
+    "desc": "GitHub於12月26日更新憑證掃描功能，將Anthropic OAuth存取權杖、更新權杖及用戶端機密等3類憑證納入推送保護預設攔截範圍。開發人員若誤將上述憑證寫入程式碼，在啟用推送保護的情況下，GitHub會在程式碼寫入遠端儲存庫前攔截。 開發人員透過OAuth授權機制串接AI服務時，應用程式可憑存取權杖，在使用者授權範圍內存取資源。用戶端機密則供授權伺服器驗證應用程式身分。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "CVE-2026-161184",
+   "kind": "cve",
+   "title": "OpenSSH 漏洞 CVE-2026-161184",
+   "sub": "CVE-2026-161184 · CVSS 8.2",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "OpenSSH"
+   ],
+   "cves": [
+    "CVE-2026-161184"
+   ],
+   "cvss": 8.2,
+   "published": "2026-12-28T18:19:54+00:00",
+   "first_seen": "2026-12-29T02:01:08+00:00",
+   "updated": "2026-12-29T02:01:08+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161184",
+   "pts": [
+    "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "desc": "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This occurs because of a missing krb5_kuserok and use of the wrong principal for cache initialization.",
+    "refs": [
+     "https://www.openssh.org/releasenotes.html#10.7"
+    ]
+   }
+  },
   {
    "id": "tw:38c6c3af52b5",
    "kind": "news",
@@ -1539,7 +1662,7 @@
    "cvss": 9.6,
    "published": "2026-12-23T20:19:33+00:00",
    "first_seen": "2026-12-23T23:03:21+00:00",
-   "updated": "2026-12-28T17:57:13+00:00",
+   "updated": "2026-12-29T02:01:08+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
@@ -1563,6 +1686,9 @@
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4.",
      "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
+     "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
+     "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
      "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials."
     ]
@@ -4766,7 +4892,7 @@
    "title": "SonicWall SMA 認證繞過漏洞",
    "sub": "CVE-2026-152654 · CVSS 9.8",
    "sev": "crit",
-   "kev": false,
+   "kev": true,
    "ransomware": false,
    "products": [
     "SonicWall"
@@ -4777,21 +4903,25 @@
    "cvss": 9.8,
    "published": "2026-12-17T20:18:28+00:00",
    "first_seen": "2026-12-17T21:20:11+00:00",
-   "updated": "2026-12-20T22:30:29+00:00",
+   "updated": "2026-12-29T02:01:08+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
    "pts": [
-    "SonicWall SMA 1000 系列韌體 12.4.x 存在 REST API 認證繞過漏洞，攻擊者可讀取設定並變更資安相關設定。",
-    "目前尚未發現遭利用跡象。未經身分驗證的遠端攻擊者若能連線管理介面即可利用，**若 SSH 可連線恐遭接管底層作業系統**。"
+    "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnera",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
    ],
-   "fix": "",
-   "ai": true,
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false,
    "ai_ver": 2,
    "raw": {
     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
     "refs": [
      "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024"
-    ]
+    ],
+    "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "vendor": "SonicWall",
+    "product": "SMA1000 Appliances"
    }
   },
   {
@@ -37526,123 +37656,10 @@
     "desc": "資安業者Forever Security近日揭露一起利用惡意Markdown檔案攻擊AI程式開發代理的事件。研究人員在客戶電腦的下載資料夾發現惡意AGENTS.md檔案，攻擊者企圖誘使OpenAI Codex修改設定並安裝名為function-color的惡意NPM套件，但資安防護系統阻止了套件安裝。AGENTS.md是供AI程式開發代理讀取的Markdown指引檔，攻擊者將惡意指令藏入其中。",
     "summarize": true
    }
-  },
-  {
-   "id": "kevgrp:Ivanti:2026-10-30",
-   "kind": "group",
-   "title": "Ivanti 權限提升漏洞",
-   "sub": "2 個 CVE",
-   "sev": "crit",
-   "kev": true,
-   "ransomware": false,
-   "products": [
-    "Ivanti"
-   ],
-   "cves": [
-    "CVE-2026-111357",
-    "CVE-2026-118527"
-   ],
-   "cvss": null,
-   "published": "2026-10-30T00:00:00+00:00",
-   "first_seen": "2026-10-30T20:48:45+00:00",
-   "updated": "2026-10-30T20:48:45+00:00",
-   "src": "CISA KEV",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "pts": [
-    "影響 Ivanti Connect Secure，包含可預測識別碼與驗證缺失漏洞，可導致檔案上傳或權限提升。",
-    "**此漏洞目前已被證實遭利用**，遠端或本地已驗證攻擊者可利用或串聯漏洞。"
-   ],
-   "fix": "依原廠公告套用修補或緩解措施，無法修補時停用該產品。",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "descs": [
-     "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability: Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-     "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability: Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527."
-    ],
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   }
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-48742": [],
-  "CVE-2026-116375": [
-   "OpenSSL"
-  ],
-  "CVE-2026-129475": [],
-  "CVE-2026-141165": [],
-  "CVE-2026-132874": [],
-  "CVE-2026-147356": [],
-  "CVE-2026-147357": [],
-  "CVE-2026-147358": [],
-  "CVE-2026-147359": [],
-  "CVE-2026-136774": [],
-  "CVE-2026-136463": [],
-  "CVE-2026-136464": [],
-  "CVE-2026-136465": [],
-  "CVE-2026-136466": [],
-  "CVE-2026-136467": [],
-  "CVE-2026-136468": [],
-  "CVE-2026-136469": [],
-  "CVE-2026-136470": [],
-  "CVE-2026-141168": [],
-  "CVE-2026-141475": [],
-  "CVE-2026-77631": [],
-  "CVE-2026-129245": [],
-  "CVE-2026-141488": [],
-  "CVE-2026-110801": [],
-  "CVE-2024-35233": [],
-  "CVE-2025-3274": [],
-  "CVE-2026-136805": [],
-  "CVE-2026-115493": [],
-  "CVE-2026-116462": [],
-  "CVE-2026-141500": [],
-  "CVE-2026-138263": [],
-  "CVE-2026-146623": [],
-  "CVE-2026-121277": [],
-  "CVE-2026-121279": [],
-  "CVE-2026-132886": [],
-  "CVE-2026-133508": [],
-  "CVE-2026-133509": [],
-  "CVE-2026-136471": [],
-  "CVE-2026-132868": [],
-  "CVE-2026-132869": [],
-  "CVE-2026-136472": [],
-  "CVE-2026-136473": [],
-  "CVE-2026-135522": [],
-  "CVE-2026-135575": [],
-  "CVE-2026-133741": [],
-  "CVE-2026-135076": [],
-  "CVE-2026-105101": [],
-  "CVE-2026-147027": [],
-  "CVE-2026-147029": [],
-  "CVE-2026-147032": [],
-  "CVE-2026-147033": [],
-  "CVE-2026-147035": [],
-  "CVE-2026-147036": [],
-  "CVE-2026-147038": [],
-  "CVE-2026-147039": [],
-  "CVE-2026-147040": [],
-  "CVE-2026-147046": [],
-  "CVE-2026-147048": [],
-  "CVE-2026-147050": [],
-  "CVE-2026-147051": [],
-  "CVE-2026-147053": [],
-  "CVE-2026-147054": [],
-  "CVE-2026-147056": [],
-  "CVE-2026-147060": [],
-  "CVE-2026-147061": [],
-  "CVE-2026-147066": [],
-  "CVE-2026-147067": [],
-  "CVE-2026-147069": [],
-  "CVE-2026-147070": [],
-  "CVE-2026-147071": [],
-  "CVE-2026-147072": [],
-  "CVE-2026-147074": [],
-  "CVE-2026-147075": [],
-  "CVE-2026-118044": [],
-  "CVE-2026-128839": [],
   "CVE-2026-144060": [],
   "CVE-2026-83824": [],
   "CVE-2026-84454": [],
@@ -40895,10 +40912,97 @@
   "CVE-2026-159083": [],
   "CVE-2026-132552": [],
   "CVE-2026-102691": [],
-  "CVE-2026-102733": []
+  "CVE-2026-102733": [],
+  "CVE-2026-161178": [],
+  "CVE-2026-161180": [],
+  "CVE-2026-161262": [],
+  "CVE-2026-161268": [],
+  "CVE-2026-161273": [],
+  "CVE-2026-161281": [],
+  "CVE-2026-161211": [],
+  "CVE-2026-161269": [],
+  "CVE-2026-124821": [],
+  "CVE-2026-160917": [],
+  "CVE-2026-160357": [],
+  "CVE-2026-160777": [],
+  "CVE-2026-160778": [],
+  "CVE-2026-160619": [],
+  "CVE-2026-160620": [],
+  "CVE-2026-115737": [],
+  "CVE-2026-161175": [],
+  "CVE-2026-161190": [],
+  "CVE-2026-120029": [],
+  "CVE-2026-147839": [],
+  "CVE-2026-160785": [],
+  "CVE-2026-160790": [],
+  "CVE-2026-161174": [],
+  "CVE-2026-161201": [],
+  "CVE-2026-158185": [],
+  "CVE-2026-158422": [],
+  "CVE-2026-154396": [],
+  "CVE-2026-161184": [
+   "OpenSSH"
+  ],
+  "CVE-2026-160782": [],
+  "CVE-2026-161265": [],
+  "CVE-2026-161277": [],
+  "CVE-2026-161279": [],
+  "CVE-2026-161280": [],
+  "CVE-2026-149000": [],
+  "CVE-2026-120030": [],
+  "CVE-2026-113923": [],
+  "CVE-2026-132377": [],
+  "CVE-2026-145387": [],
+  "CVE-2026-145423": [],
+  "CVE-2026-155043": [],
+  "CVE-2026-161194": [],
+  "CVE-2026-161196": [],
+  "CVE-2026-161198": [],
+  "CVE-2026-161185": [],
+  "CVE-2026-152001": [],
+  "CVE-2026-161176": [],
+  "CVE-2026-161183": [],
+  "CVE-2026-161188": [],
+  "CVE-2026-161203": [],
+  "CVE-2026-161287": [],
+  "CVE-2026-161291": [],
+  "CVE-2026-161292": [],
+  "CVE-2026-161304": [],
+  "CVE-2026-160621": [
+   "Cisco",
+   "Ivanti",
+   "Citrix",
+   "SonicWall",
+   "GitLab"
+  ],
+  "CVE-2026-132539": [],
+  "CVE-2026-128528": [
+   "AI 平台"
+  ],
+  "CVE-2026-145759": [],
+  "CVE-2026-138593": [],
+  "CVE-2026-138596": [],
+  "CVE-2026-138589": [],
+  "CVE-2026-159117": [],
+  "CVE-2026-161164": [],
+  "CVE-2026-161284": [],
+  "CVE-2026-161286": [],
+  "CVE-2026-161288": [],
+  "CVE-2026-161290": [],
+  "CVE-2026-161318": [],
+  "CVE-2026-161319": [],
+  "CVE-2026-161320": [],
+  "CVE-2026-130564": [
+   "AI 平台"
+  ],
+  "CVE-2026-19242": [],
+  "CVE-2026-154976": [],
+  "CVE-2026-48730": [],
+  "CVE-2026-46422": [],
+  "CVE-2026-160949": []
  },
- "nvd_last": "2026-12-28T17:50:52+00:00",
- "kev_last": "2026-12-28T17:50:52+00:00",
+ "nvd_last": "2026-12-29T01:55:30+00:00",
+ "kev_last": "2026-12-29T01:55:30+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
