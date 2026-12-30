@@ -9,33 +9,123 @@
   "date": "2026-12-30",
   "items": [
    {
-    "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，",
-    "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
-   },
-   {
     "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種",
     "desc": "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及"
+   },
+   {
+    "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，",
+    "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
    },
    {
     "title": "Ivanti 漏洞 CVE-2026-63468",
     "desc": "升級至 16.1.2 以上（依原文擷取）"
    },
    {
-    "title": "GitLab 漏洞 CVE-2026-160913",
-    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
-   },
-   {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    },
    {
-    "title": "Node.js 漏洞 CVE-2026-162149",
-    "desc": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability i"
+    "title": "GitLab 漏洞 CVE-2026-160913",
+    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
+   },
+   {
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy sk"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:c459df4f941e",
+   "kind": "news",
+   "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T15:18:09+00:00",
+   "first_seen": "2026-12-30T15:18:09+00:00",
+   "updated": "2026-12-30T15:18:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181804",
+   "pts": [
+    "美國雲端人才招募系統業者iCIMS證實內部網路遭入侵，自12月17日起暫停所有服務。該公司於29日公布復原時程，預計明年1月上旬才開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資是否外洩，仍在調查中。 iCIMS在全球有數千家企業及組織採用其服務，企業可透過該平臺建置徵才"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+    "desc": "美國雲端人才招募系統業者iCIMS證實內部網路遭入侵，自12月17日起暫停所有服務。該公司於29日公布復原時程，預計明年1月上旬才開始分批恢復服務，部分客戶恐長達一個月無法使用招募系統。至於求職者及員工個資是否外洩，仍在調查中。 iCIMS在全球有數千家企業及組織採用其服務，企業可透過該平臺建置徵才網站、刊登職缺及收取履歷，並利用求職者追蹤系統（ATS）管理招募流程，辦理新進員工報到。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c0a79fe39875",
+   "kind": "news",
+   "title": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T15:18:09+00:00",
+   "first_seen": "2026-12-30T15:18:09+00:00",
+   "updated": "2026-12-30T15:18:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181803",
+   "pts": [
+    "AWS旗下雲端運算服務Amazon EC2新增依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。 AMI（Amazon Machine Image）是建立EC2虛擬機器的範本，包含作業系統、應用程式及相關設定。企業可事先安裝所需軟體"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
+    "desc": "AWS旗下雲端運算服務Amazon EC2新增依組織架構控管虛擬機器映像檔來源的功能，企業可將整個組織或特定組織單位列入白名單，無須逐一列出提供映像檔的AWS帳號。 AMI（Amazon Machine Image）是建立EC2虛擬機器的範本，包含作業系統、應用程式及相關設定。企業可事先安裝所需軟體、完成資安設定，再將虛擬機器製成映像檔，分享給各部門建立相同的運算環境。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:4c53199baa71",
+   "kind": "news",
+   "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T15:18:09+00:00",
+   "first_seen": "2026-12-30T15:18:09+00:00",
+   "updated": "2026-12-30T15:18:09+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181805",
+   "pts": [
+    "本日新聞焦點 ● MyData近46萬戶戶籍資料疑外洩，數發部將強化API安全 ● 駭客竊走Google Gemini 4 Hydrogen、Carbon部分版本程式碼 ● Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+    "desc": "本日新聞焦點 ● MyData近46萬戶戶籍資料疑外洩，數發部將強化API安全 ● 駭客竊走Google Gemini 4 Hydrogen、Carbon部分版本程式碼 ● Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
+    "summarize": true
+   }
+  },
   {
    "id": "tw:d8f36bc6b474",
    "kind": "news",
@@ -442,7 +532,7 @@
    "id": "grp:AI 平台:2026-12-30",
    "kind": "group",
    "title": "AI 平台 多個高風險漏洞",
-   "sub": "2 個 CVE · 最高 CVSS 9.1",
+   "sub": "4 個 CVE · 最高 CVSS 9.1",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -451,16 +541,18 @@
    ],
    "cves": [
     "CVE-2026-162081",
-    "CVE-2026-162161"
+    "CVE-2026-162161",
+    "CVE-2026-162368",
+    "CVE-2026-162369"
    ],
    "cvss": 9.1,
    "published": "2026-12-29T19:25:57+00:00",
    "first_seen": "2026-12-29T23:45:49+00:00",
-   "updated": "2026-12-30T06:34:19+00:00",
+   "updated": "2026-12-30T15:18:07+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 9.1。",
+    "同日公布 4 個漏洞，最高 CVSS 9.1。",
     "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification b"
    ],
    "fix": "",
@@ -469,7 +561,9 @@
    "raw": {
     "descs": [
      "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
-     "RAGFlow 0.26.2 before 0.27.3 and 1.0.0-rc1 before 1.0.0-rc3 contains a missing authorization vulnerability allowing any authenticated user to read and modify system-wide settings via /api/v1/system/variables. Attackers can read secrets like mail.password and point sandbox.local.python_bin at /bin/sh so CodeExec agent nodes run commands as root in the API container."
+     "RAGFlow 0.26.2 before 0.27.3 and 1.0.0-rc1 before 1.0.0-rc3 contains a missing authorization vulnerability allowing any authenticated user to read and modify system-wide settings via /api/v1/system/variables. Attackers can read secrets like mail.password and point sandbox.local.python_bin at /bin/sh so CodeExec agent nodes run commands as root in the API container.",
+     "In Mage AI, any authenticated user can execute operating system commands through the version control API, regardless of their assigned role. VersionControlFilePolicy defines override_permission_condition=lambda _policy: True, which unconditionally grants access when the primary Editor-role check fails. The command field then passes through shlex.split() and ' '.join() into asyncio.create_subprocess_shell(), preserving shell metacharacters.\n\nThis issue affects all versions of Mage AI (mage-ai). No fix is available at the time of publication.",
+     "In Mage AI, an authenticated user can read or write files outside the project directory when platform mode is active. The request path filter checks for ../ after one URL decode, but FileContentResource.member() decodes the path parameter again, so a double-encoded sequence %252e%252e%252f passes the initial check and becomes ../ at the filesystem operation. In addition, the ensure_file_is_in_project() boundary check returns early without validation when project_platform_activated() is true.\n\nThis issue affects all versions of Mage AI (mage-ai). No fix is available at the time of publication."
     ]
    }
   },
@@ -594,6 +688,41 @@
    }
   },
   {
+   "id": "grp:Linux:2026-12-30",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 8.4",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-161637",
+    "CVE-2026-161656"
+   ],
+   "cvss": 8.4,
+   "published": "2026-12-29T16:20:07+00:00",
+   "first_seen": "2026-12-30T15:18:07+00:00",
+   "updated": "2026-12-30T15:18:07+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161637",
+   "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 8.4。",
+    "In the Linux kernel, the following vulnerability has been resolved: gpiolib: fix stack out-of-bounds access in gpiochip_add_hog() In gpiochi"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ngpiolib: fix stack out-of-bounds access in gpiochip_add_hog()\n\nIn gpiochip_add_hog(), parsing a device tree with an excessively large\n\"#gpio-cells\" property causes a stack out-of-bounds write when populating\nthe GPIO specification.\n\nThe value read from #gpio-cells is used to copy the values into right\nplaces in struct fwnode_reference_args but that struct's args field is\nan array of size NR_FWNODE_REFERENCE_ARGS so a value larger than it will\nmake the loop write past the end of that array.\n\nIf #gpio-cells is 0, we can trigger a divide-by-zero later when\ncalculating the actual number of hogs.\n\nIf #gpio-cells is 1, we can also perform an out-of-bounds read of\nthe \"gpios\" array.\n\nReject #gpio-cells larger than NR_FWNODE_REFERENCE_ARGS, lower than 1\nand make sure #gpio-cells is larger than 1 before checking the\nactive-low flag.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: make room for the tunnel header in skb_segment_list()\n\nskb_segment_list() pushes each frag_list member back to the outer MAC\nheader and copies the tunnel headers in front of it, but never checks\nthat the member has the headroom. A fraglist GRO packet forwarded into\na tunnel and segmented in software then hits skb_under_panic() on IPIP,\nand on VXLAN the copy writes before the member's head (KASAN:\nslab-out-of-bounds write in skb_segment_list()).\n\nCall skb_cow_head() on each member before pushing it."
+    ]
+   }
+  },
+  {
    "id": "CVE-2026-161555",
    "kind": "cve",
    "title": "AI 平台 漏洞 CVE-2026-161555",
@@ -627,6 +756,59 @@
      "https://github.com/openclaw/openclaw/blob/v2026.12.23/extensions/openshell/src/fs-bridge.ts#L53-L100",
      "https://github.com/openclaw/openclaw/blob/v2026.12.23/extensions/openshell/src/mirror.ts#L14-L16",
      "https://github.com/openclaw/openclaw/commit/22664e7f80372a1cbcd144b7c8e81805a43cda1b"
+    ]
+   }
+  },
+  {
+   "id": "grp:Linux:2026-12-29",
+   "kind": "group",
+   "title": "Linux 核心 多個高風險漏洞",
+   "sub": "11 個 CVE · 最高 CVSS 9.8",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Linux"
+   ],
+   "cves": [
+    "CVE-2026-157713",
+    "CVE-2026-157721",
+    "CVE-2026-157741",
+    "CVE-2026-157755",
+    "CVE-2026-157765",
+    "CVE-2026-157805",
+    "CVE-2026-157839",
+    "CVE-2026-157840",
+    "CVE-2026-161597",
+    "CVE-2026-161599",
+    "CVE-2026-161612"
+   ],
+   "cvss": 9.8,
+   "published": "2026-12-29T12:19:07+00:00",
+   "first_seen": "2026-12-30T15:18:07+00:00",
+   "updated": "2026-12-30T15:18:07+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157713",
+   "pts": [
+    "同日公布 11 個漏洞，最高 CVSS 9.8。",
+    "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb"
+   ],
+   "fix": "",
+   "ai": false,
+   "ai_ver": 0,
+   "raw": {
+    "descs": [
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nxdp: Size zero-copy skbs from the data, not the frame size\n\nxdp_build_skb_from_zc() gives the skb head the frame size of the XSk\nbuffer, with the skb shared info at its end. Only multi-buffer pools\nreserve tailroom, so a device may fill a single-buffer XSk frame to its\nend. Packet data then overwrites the whole shared info of the new skb,\n320 bytes on x86_64, its flags, frag list and destructor_arg included.\nWith 2K chunks, no UMEM headroom and the default MTU, a 1514 byte frame\nthat XDP passes on ice, idpf or gve needs 256 + 1514 + 320 = 2090 bytes\nand gets 2048, and the sender controls the first 48 bytes.\n\nThe copies of the head and the fragments also round the length up to\n16 bytes, and read and write past the data, with 4K chunks past the\nend of the page.\n\nSize the head from the data, and copy the exact length. Heads larger\nthan a page come from kmalloc, not the page pool.\n\nFound again by an AI code review agent, and the 2K case by reading the\ncode. Reproduced out of tree, with a test module and the AF_XDP\npage-pool RFC on fbnic in QEMU.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends IPv4. Such a socket holds the LOOPBACK4_IPV6 placeholder\n(127.0.0.6) in those fields, which a remote sender can write in the\nquoted header, and a UDP socket bound to :: is found by port alone.\n\nThe IPv4 handler then acts on the IPv6 socket. A Fragmentation Needed\ncaches an IPv4 route in it, which the next IPv6 transmit reads as an\nrt6_info, 32 bytes past the end of the rtable:\n\n  BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020\n  Read of size 8 at addr ff110000110c19d0 by task v4mapped_rtable/239\n\nA destination unreachable aborts a pending IPv6 handshake, and\nipv4_sk_update_pmtu() reads a cached rt6_info as an rtable.\n\nThis is remotely reachable in at least three ways. A TCP child that\ncookie_v6_check() creates from an ACK with a v4-mapped source address is\nhashed by the placeholder (2^29 guesses for the cookie). An ordinary IPv6\nconnection is found the same way if its hash equals the hash of the\nplaceholder tuple (2^32 attempts, as long as nothing leaks the keys).\nThe third way is an L2TP tunnel socket over UDP/IPv6 bound to ::, which\nis found by port alone.\n\nFix this where the handlers act on the socket:\n- tcp_v4_err() ignores the error if the socket sends IPv6: its\n  icsk_af_ops build an IPv6 header, or it is a request made from an\n  IPv6 SYN. The address alone is not enough, as an IPv6 connection can\n  have a v4-mapped local address.\n- udp_err() and __udp4_lib_err_encap() ignore an IPv6 socket whose\n  local address is neither :: nor v4-mapped, and ipv4_sk_update_pmtu()\n  leaves a cached route of another family alone. The latter covers an\n  unconnected kernel L2TP socket bound to ::, which sends IPv6.\n\nAlso, make mptcpv6_handle_mapped() and mptcp_subflow_tcp_fallback() use\nWRITE_ONCE() so this can't introduce a data race with tcp_v4_err(),\nwhich now reads icsk_af_ops even while the user owns the socket.\n\nTested on v7.4-rc7 and on stable 7.3, 6.18, 6.12, 6.6 and 6.1 with KASAN.\nWithout the patch, a forged ICMPv4 error triggers the report above\nthrough each of the three routes; with it, none do. v4-mapped sockets\nand dual-stack sockets that send IPv4 still get their ICMP errors.\n\nI found the second and third remote routes during an LLM-based variant\nanalysis of netdev patches that had KASAN reports. Hyunwoo Kim found the\nfirst route.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: s390: vsie: Drop shadow gmaps when a memslot is deleted or moved\n\nShadow gmaps map host frames directly and do not hold references to\nthem; they rely on vsie unshadow events from the parent gmap to stay\nconsistent. When a memslot is deleted or moved, dat_delete_slot()\nremoves the parent entries with the raw exchange helpers, which do not\nraise unshadow events, and kvm_arch_flush_shadow_memslot() is empty.\n\nOnce userspace unmaps the memory of the old slot, the mmu notifier finds\nno memslot and does nothing, the host frames are freed, and existing\nshadow gmaps still map them. A nested guest (guest 3) can then read and\nwrite freed host memory.\n\nRemove all shadow gmaps right after the parent entries of the old slot\nhave been removed, still under kvm->mmu_lock and before the ioctl\nreturns, so before userspace can unmap the memory. Memslot deletion is\nrare; vSIE recreates shadows on demand.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: arm64: nv: Update the shadow MMU's VMID for AT emulation\n\nThere is a missing kvm_arm_vmid_update() before the __load_stage2()\nin __kvm_at_s1e01_fast().  The bug affects nested virtualization on\narm64.\n\nIn KVM a \"stage 2\" refers to the VM's page table mappings. The\n__kvm_at_s1e01_fast() function emulates the AT instruction, which\ntranslates a virtual address the way the MMU would and returns the\nresult.\n\nEach stage 2 has a VMID, which the hardware uses to tag TLB and\nwalk-cache entries, so that one VM never uses another's entries.  There\nare only 2^8 or 2^16 VMIDs, which is quite limited, so vmid.c hands\nthem out by generation.  When they run out, a rollover starts a new\ngeneration and flushes the TLBs: the VMIDs active on a CPU at that\nmoment are kept, and every other VMID can be given to another VM.\n\nThe kvm_arm_vmid_update() function checks the VMID's generation, takes\na new VMID if it is from an old generation, and marks it as active on\nthis CPU.  Without this, the shadow MMU's VMID could be an old one that\nnow belongs to another VM, or a rollover on another CPU could hand it\nto another VM while we are using it.  Either way the AT fills TLB entries\ntagged with another VM's VMID.\n\nTo fix this, call kvm_arm_vmid_update() to update the VMID before loading\nthe shadow stage 2.  That marks it as active on the CPU.  Then at the end\nof the function, undo that.  Restore the original VMID as active while\nchecking for and handling rollover.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa/mlx5: Bound the KLM count of the user MR\n\ncreate_user_mr() builds one indirect MKey that covers the whole vhost\nIOTLB. It fills each gap between two mappings with null KLMs, one per\nGiB, and never checks the total number of KLMs against the device\nlimit, MLX5_CAP_GEN(log_max_klm_list_size).\n\nWith a virtio-IOMMU the guest chooses the IOVAs: the VMM (QEMU)\nforwards each map the guest makes to the vhost-vDPA device. If the\nguest maps one page at IOVA 0 and one at IOVA 2^58, the driver needs\nmore than 2^28 KLMs. create_indirect_key() computes the buffer size in\nan int, which overflows: the driver allocates 336 bytes, and\nfill_indir() then writes 16 bytes per KLM, 4 GiB in total, far past\nthe end of the buffer.\n\nFor a huge gap the count is also wrong: the number of null KLMs of one\ngap does not fit in the int that holds it, and rounding the gap up to\nwhole GiB wraps.\n\nRefuse a map that needs more KLMs than the device supports, or more\nthan fit in a CREATE_MKEY command, before any key is created. A normal\nguest is unaffected: memory at 0-3 GiB and 4-68 GiB needs 68 KLMs.\n\nFound by an LLM code review agent auditing vhost-vDPA backends. We have\nno mlx5 hardware, so the fix is untested on it.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fix IPv4/IPv6 type confusion on receive\n\ntcp_v6_early_demux() attaches the found socket's cached input route\nwithout checking its family. A v4-mapped socket caches an IPv4 route\nand is hashed by its IPv4 tuple, so an IPv6 packet from ::ffff:R to\n::ffff:L whose IPv6 hash collides with that hash gets the rtable and is\npassed to ip_local_deliver(). Later packets in the same receive list to\nthat destination inherit the route through the route hint, so IPv4 code\nparses IPv6 headers chosen by the sender.\n\nA follower that IPv4 sees as the final ACK of an IPv4 handshake on a\ndual-stack listener creates an IPv6 child that ends up holding an IPv4\nroute. Its next transmit reads rt6i_idev past the object and increments\na per-CPU counter through the value read:\n\n  BUG: KASAN: slab-out-of-bounds in ip6_xmit+0x141/0x1020\n  Read of size 8 at addr ff110000127e36d0 by task python3/265\n\nTwo followers that IPv4 reassembles into a datagram shorter than the\nIPv6 transport offset make skb->len wrap: an ICMP port unreachable then\nquotes 511 bytes from past the received frame to an address the sender\nchooses. Others reach BUG() in __skb_pull() or a NULL pointer\ndereference in ipv6_dup_options().\n\nThe sender must be on the same link and find a colliding tuple. Without\nthe hash keys that is about 2^32 candidates, and a half-open ICMPv6\nprobe serves as an oracle that tests each one without completing a\nconnection. Once a colliding tuple is found, a sender can use it as\nmany times as they want.\n\nA local user who can create a user namespace can skip the search: the\norder of /proc/net/tcp, /proc/net/tcp6 and the tcp_metrics dump gives\naway the keys of its own network namespace. That leak is out of the\nscope of this fix.\n\ntcp_v4_early_demux() can likewise attach an IPv6 route to an IPv4\npacket when ip6_dst_check() ignores the cookie.\n\nWithout early demux, the same packets still reach tcp_v6_rcv() when\n::ffff:L is routed locally, as with a transparent proxy's local ::/0\ntable or in a user's own network namespace. The established lookup then\nhands them to the v4-mapped socket or its request: a backlogged segment\nis processed by tcp_v4_do_rcv(), and an ACK completing an IPv4 request\ntakes the IPv6 branch of tcp_v6_syn_recv_sock().\n\nFix early demux like commit 5636e6732056 (\"udp: do not use a\ncross-family sk_rx_dst in early demux\"): only use the cached route if\nits family matches the packet. Drop TCP segments with a v4-mapped source\nin tcp_v6_rcv(): tcp_v6_conn_request() already refuses them on a SYN,\nso no IPv6 connection can have such a peer.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nocteontx2-af: cn20k: fix X2 rule in X4 slot matching all traffic\n\nIn dynamic profile, ntuple slots are X4 but an X2-sized rule is written\ninto them with the key type ignored. This was applied to both banks, so\nbank 1 (KW4-KW7, all wildcard) could match on its own and steer every\nRX packet to the rule's action, ignoring channel and VLAN.\n\nIgnore the key type only in bank 0 and keep the X4 key type in\nbank 1.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: grgpio: reject irqmap values outside the uirqs array\n\ngrgpio_probe() takes the index of the underlying irq that serves a line\nfrom the irqmap property and stores it in lirq->index, which is used to\nindex priv->uirqs[].  The previous patch made sure that the property is\nlong enough to be read; this one bounds the values themselves.\n\n\tfor (i = 0; i < gc->ngpio; i++) {\n\t\tlirq = &priv->lirqs[i];\n\t\tlirq->index = irqmap[i];\n\n\t\tif (lirq->index < 0)\n\t\t\tcontinue;\n\n\t\tret = platform_get_irq(ofdev, lirq->index);\n\t\tif (ret <= 0)\n\t\t\tcontinue;\n\n\t\tpriv->uirqs[lirq->index].uirq = ret;\n\t\tatomic_set(&priv->uirqs[lirq->index].refcnt, 0);\n\t}\n\nuirqs[] holds GRGPIO_MAX_NGPIO (32) entries and the property value is\nnot bounded.  A value between 32 and 127 passes the \"no irq\" test and\nboth assignments write past the end of the array.  grgpio_irq_map(),\nwhich a consumer reaches through gpiod_to_irq(), takes the address of\npriv->uirqs[index] as well, so such a value hands it a pointer outside\nthe array.\n\nA value of 0x100 fails in a different way: lirq->index is an s8, so the\nstore truncates it to 0 and the line silently moves to the first\nunderlying irq.\n\nIgnore the values that do not name one of the underlying irqs, and leave\nthose lines without an irq.\n\nA userspace copy of the probe, given irqmap = <100> for a chip with 32\nlines and a platform with interrupt entries to match, is reported by\nAddressSanitizer:\n\n  ERROR: AddressSanitizer: heap-buffer-overflow\n  WRITE of size 1\n\nuirqs[100] sits 800 bytes into the 256-byte array, and the same input\nmakes no access outside it once the values are checked.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\ngpio: davinci: Validate ngpio against MAX_REGS_BANKS in davinci_gpio_probe()\n\ndavinci_gpio_probe() validates nirq against MAX_INT_PER_BANK (32) but\nnever bounds ngpio against MAX_REGS_BANKS (5, supporting at most 160\nGPIOs).  A larger ti,ngpio value causes out-of-bounds reads past\noffset_array[] and out-of-bounds writes past chips->regs[] and\nchips->context[].\n\nReject ngpio values greater than MAX_REGS_BANKS * 32 with -EINVAL and\nsize offset_array with MAX_REGS_BANKS.",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nDrivers: hv: util: Fix transport teardown on util_probe() failure\n\nCommit 07a756a49f4b (\"Drivers: hv: util: Avoid accessing a ringbuffer\nnot initialized yet\") moved the creation of the KVP and VSS transports\nafter vmbus_open(). util_probe() still calls srv->util_deinit() when\nvmbus_open() or util_init_transport() fails, and hv_kvp_deinit() and\nhv_vss_deinit() destroy hvt unconditionally.\n\nOn the first probe, or when hvutil_transport_init() has failed, hvt is\nNULL and hvutil_transport_destroy() dereferences it.  After an unbind,\nhvt still points to the transport freed by util_remove(), so a failed\nre-probe frees it a second time.\n\nSkip the destroy when there is no transport and clear hvt after it.\n\n[hamza: drop last 2 lines of commit message]",
+     "In the Linux kernel, the following vulnerability has been resolved:\n\nvlan: Inherit rx_uses_md_dst in the MACsec offload ops\n\nFor an offloaded MACsec device on top of a VLAN, handle_not_macsec()\nreads rx_uses_md_dst from the VLAN's macsec_ops, which forward to the\nreal device but leave the flag unset. Frames the hardware did not\ndecrypt are then not skipped and reach the MACsec device through the\ndestination address, multicast and promiscuous fallback, although the\nreal device marks decrypted frames with a MACsec metadata dst.\n\nAdd a second set of VLAN ops with the flag set and use it when the real\ndevice's ops have it set. The flag cannot be set for all VLANs:\nocteontx2 also offloads MACsec on VLANs and does not use a metadata\ndst, so its frames must keep using the fallback.\n\nThe issue was confirmed by reading the code. It was not triggered, as\nthat needs an mlx5 NIC with MACsec offload and a MACsec device on a\nVLAN. The fix was compile-tested only, not runtime tested and not\ntested on hardware.\n\nFound by a static analysis tool."
     ]
    }
   },
@@ -38374,85 +38556,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-127925": [],
-  "CVE-2026-144346": [],
-  "CVE-2026-144010": [],
-  "CVE-2026-144012": [],
-  "CVE-2026-141170": [],
-  "CVE-2026-143984": [],
-  "CVE-2026-144041": [],
-  "CVE-2026-141082": [],
-  "CVE-2026-143989": [],
-  "CVE-2026-80468": [],
-  "CVE-2026-125936": [],
-  "CVE-2026-150314": [],
-  "CVE-2026-150315": [],
-  "CVE-2026-150319": [],
-  "CVE-2026-150320": [],
-  "CVE-2026-150336": [],
-  "CVE-2026-150338": [],
-  "CVE-2026-150339": [],
-  "CVE-2026-150340": [],
-  "CVE-2026-150342": [],
-  "CVE-2026-150346": [],
-  "CVE-2026-150350": [],
-  "CVE-2026-91031": [],
-  "CVE-2026-125937": [],
-  "CVE-2026-150337": [],
-  "CVE-2026-132226": [],
-  "CVE-2026-56105": [],
-  "CVE-2026-150341": [],
-  "CVE-2026-121840": [],
-  "CVE-2026-121844": [],
-  "CVE-2026-150331": [],
-  "CVE-2026-150333": [],
-  "CVE-2026-150334": [],
-  "CVE-2026-150344": [],
-  "CVE-2026-110538": [],
-  "CVE-2026-144056": [],
-  "CVE-2026-141081": [],
-  "CVE-2026-147299": [],
-  "CVE-2026-137331": [],
-  "CVE-2026-150208": [],
-  "CVE-2026-144168": [],
-  "CVE-2026-148128": [],
-  "CVE-2026-148129": [],
-  "CVE-2026-114773": [],
-  "CVE-2026-114775": [],
-  "CVE-2026-147397": [],
-  "CVE-2026-146769": [],
-  "CVE-2026-149399": [],
-  "CVE-2026-131823": [],
-  "CVE-2026-55757": [],
-  "CVE-2026-92201": [],
-  "CVE-2026-134908": [],
-  "CVE-2026-12603": [],
-  "CVE-2026-22667": [],
-  "CVE-2026-150002": [],
-  "CVE-2026-150135": [],
-  "CVE-2026-150205": [],
-  "CVE-2026-150206": [],
-  "CVE-2026-150207": [],
-  "CVE-2026-150264": [],
-  "CVE-2026-150265": [],
-  "CVE-2026-126929": [],
-  "CVE-2026-72002": [],
-  "CVE-2026-150304": [],
-  "CVE-2026-150310": [],
-  "CVE-2026-150311": [],
-  "CVE-2026-150312": [],
-  "CVE-2026-150325": [],
-  "CVE-2026-137167": [],
-  "CVE-2026-141676": [],
-  "CVE-2026-11955": [],
-  "CVE-2026-12368": [],
-  "CVE-2026-137009": [],
-  "CVE-2026-84979": [],
-  "CVE-2026-84981": [],
-  "CVE-2026-84984": [],
-  "CVE-2026-62261": [
-   "Ivanti"
-  ],
   "CVE-2026-84976": [],
   "CVE-2026-86037": [],
   "CVE-2025-8387": [],
@@ -41677,10 +41780,103 @@
   "CVE-2026-87717": [],
   "CVE-2026-162118": [],
   "CVE-2020-15175": [],
-  "CVE-2026-149358": []
+  "CVE-2026-149358": [],
+  "CVE-2026-159389": [],
+  "CVE-2026-160458": [],
+  "CVE-2026-159722": [],
+  "CVE-2026-157155": [],
+  "CVE-2026-158502": [],
+  "CVE-2026-158972": [],
+  "CVE-2026-162399": [],
+  "CVE-2026-159730": [],
+  "CVE-2026-159755": [],
+  "CVE-2026-160019": [],
+  "CVE-2026-157741": [
+   "Linux"
+  ],
+  "CVE-2026-157840": [
+   "Linux"
+  ],
+  "CVE-2026-162355": [],
+  "CVE-2026-162356": [],
+  "CVE-2026-157129": [],
+  "CVE-2026-159673": [],
+  "CVE-2026-159675": [],
+  "CVE-2026-159735": [],
+  "CVE-2026-159752": [],
+  "CVE-2026-159305": [],
+  "CVE-2026-159678": [],
+  "CVE-2026-159725": [],
+  "CVE-2026-159748": [],
+  "CVE-2026-162121": [],
+  "CVE-2026-162122": [],
+  "CVE-2026-162124": [],
+  "CVE-2026-162129": [],
+  "CVE-2026-162432": [],
+  "CVE-2026-162484": [],
+  "CVE-2026-162487": [],
+  "CVE-2026-147485": [],
+  "CVE-2026-159746": [],
+  "CVE-2026-156502": [],
+  "CVE-2026-162435": [],
+  "CVE-2026-162357": [],
+  "CVE-2026-159298": [],
+  "CVE-2026-152317": [],
+  "CVE-2026-162436": [],
+  "CVE-2026-162438": [],
+  "CVE-2026-158489": [],
+  "CVE-2026-159720": [],
+  "CVE-2026-159729": [],
+  "CVE-2026-162528": [],
+  "CVE-2026-162538": [],
+  "CVE-2026-119750": [],
+  "CVE-2026-157755": [
+   "Linux"
+  ],
+  "CVE-2026-157765": [
+   "Linux"
+  ],
+  "CVE-2026-157805": [
+   "Linux"
+  ],
+  "CVE-2026-157839": [
+   "Linux"
+  ],
+  "CVE-2026-162369": [
+   "AI 平台"
+  ],
+  "CVE-2026-162429": [],
+  "CVE-2026-162431": [],
+  "CVE-2026-162433": [],
+  "CVE-2026-162437": [],
+  "CVE-2026-162444": [],
+  "CVE-2026-162485": [],
+  "CVE-2026-162486": [],
+  "CVE-2026-113637": [],
+  "CVE-2026-113640": [],
+  "CVE-2026-147486": [],
+  "CVE-2026-162418": [],
+  "CVE-2026-89220": [],
+  "CVE-2026-162492": [],
+  "CVE-2026-162530": [],
+  "CVE-2026-162531": [],
+  "CVE-2026-162535": [],
+  "CVE-2026-147812": [],
+  "CVE-2026-157721": [
+   "Linux"
+  ],
+  "CVE-2026-162368": [
+   "AI 平台"
+  ],
+  "CVE-2026-162443": [],
+  "CVE-2026-152376": [],
+  "CVE-2026-159891": [],
+  "CVE-2026-162131": [],
+  "CVE-2026-162428": [],
+  "CVE-2026-162453": []
  },
- "nvd_last": "2026-12-30T06:30:53+00:00",
- "kev_last": "2026-12-30T06:30:53+00:00",
+ "nvd_last": "2026-12-30T15:12:30+00:00",
+ "kev_last": "2026-12-30T15:12:30+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
