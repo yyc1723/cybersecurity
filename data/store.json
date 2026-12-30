@@ -13,29 +13,359 @@
     "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
    },
    {
-    "title": "GitLab 漏洞 CVE-2026-160913",
-    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
-   },
-   {
-    "title": "AI 平台 漏洞 CVE-2026-162081",
-    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
+    "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種",
+    "desc": "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及"
    },
    {
     "title": "Ivanti 漏洞 CVE-2026-63468",
     "desc": "升級至 16.1.2 以上（依原文擷取）"
    },
    {
-    "title": "其他：美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
-    "desc": "美國懷俄明州12月接連發生4起資安事件，州長Mark Gordon於當地時間12月28日簽署行政命令，宣布進入緊急狀態，動員國民兵協助應變，並證實部分民眾與州政府員工的個資遭竊。州"
+    "title": "GitLab 漏洞 CVE-2026-160913",
+    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    },
    {
-    "title": "AI 平台 漏洞 CVE-2026-161555",
-    "desc": "OpenClaw through 2026.12.23 contains an improper access control vulnerability in OpenShell"
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
+   },
+   {
+    "title": "Node.js 漏洞 CVE-2026-162149",
+    "desc": "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability i"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:d8f36bc6b474",
+   "kind": "news",
+   "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭供應商波及，5家業者就牽涉74起",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:34:37+00:00",
+   "updated": "2026-12-30T06:34:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181802",
+   "pts": [
+    "資安廠商SOCRadar於12月29日公布報告，統計2026年10月30日至12月28日期間，全球銀行及信用合作社發生的232起資安事件，涉及52個國家，並指出其中115起事件與第三方供應商有關，接近總數的一半，光是五家供應商就牽涉其中74起事件，約占供應商相關事件的64%。這代表單一供應商遭到入侵"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭供應商波及，5家業者就牽涉74起",
+    "desc": "資安廠商SOCRadar於12月29日公布報告，統計2026年10月30日至12月28日期間，全球銀行及信用合作社發生的232起資安事件，涉及52個國家，並指出其中115起事件與第三方供應商有關，接近總數的一半，光是五家供應商就牽涉其中74起事件，約占供應商相關事件的64%。這代表單一供應商遭到入侵或發生資料外洩，可能同時波及多家使用其服務的金融機構，讓供應鏈成為銀行資安防護的重要風險來源。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:35e4073bafc1",
+   "kind": "news",
+   "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "IIS"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:34:43+00:00",
+   "updated": "2026-12-30T06:34:43+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181800",
+   "pts": [
+    "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及控制（C2）框架NukeRAT。資安公司ReversingLabs於12月23日公布分析報告指出，該框架於今年11月6日"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+    "desc": "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及控制（C2）框架NukeRAT。資安公司ReversingLabs於12月23日公布分析報告指出，該框架於今年11月6日GitHub公開上架，研究人員分析今年8月29日至12月23日觀察到的118個相關檔案，依據程式碼特徵歸納出61種不同建置版本，顯示NukeRAT已被持續測試及修改。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:abb4aec3a6a9",
+   "kind": "news",
+   "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Citrix"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:34:52+00:00",
+   "updated": "2026-12-30T06:34:52+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181799",
+   "pts": [
+    "Citrix本週一（12/28）公告，聖誕假期內Citrix Endpoint Management（CEM）雲端服務營運環境遭駭客利用Apache Axis漏洞入侵，部分客戶資料遭複製。業者已經移除攻擊者的存取管道、在新伺服器上重建CEM雲端環境、輪替金鑰，並通知受影響的客戶。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+    "desc": "Citrix本週一（12/28）公告，聖誕假期內Citrix Endpoint Management（CEM）雲端服務營運環境遭駭客利用Apache Axis漏洞入侵，部分客戶資料遭複製。業者已經移除攻擊者的存取管道、在新伺服器上重建CEM雲端環境、輪替金鑰，並通知受影響的客戶。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f9ab14a120fa",
+   "kind": "news",
+   "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:01+00:00",
+   "updated": "2026-12-30T06:35:01+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181794",
+   "pts": [
+    "今年10月及11月，歐洲多國接連發生超市冷凍冷藏設備遭駭事件，使這類設備的資安防護備受關注。如今，義大利冷凍空調控制設備業者Carel Industries（Carel）於12月21日發布資安公告，公開揭露旗下boss系列監控設備存在重大安全漏洞CVE-2026-149358，CVSS 4.0風險評"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+    "desc": "今年10月及11月，歐洲多國接連發生超市冷凍冷藏設備遭駭事件，使這類設備的資安防護備受關注。如今，義大利冷凍空調控制設備業者Carel Industries（Carel）於12月21日發布資安公告，公開揭露旗下boss系列監控設備存在重大安全漏洞CVE-2026-149358，CVSS 4.0風險評分為9.3。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:cfe5fa1a30eb",
+   "kind": "news",
+   "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:11+00:00",
+   "updated": "2026-12-30T06:35:11+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181796",
+   "pts": [
+    "美國AI資安新創Wakefield周二（12/29）揭露，旗下AI代理人發現了Linux廣泛採用的GNU C標準函式庫（glibc）存在一個可追溯至26年前的安全漏洞，允許本機低權限使用者無須輸入密碼即可取得root最高權限，影響多個主流Linux發行版。 glibc為Linux系統的核心函式庫之一"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+    "desc": "美國AI資安新創Wakefield周二（12/29）揭露，旗下AI代理人發現了Linux廣泛採用的GNU C標準函式庫（glibc）存在一個可追溯至26年前的安全漏洞，允許本機低權限使用者無須輸入密碼即可取得root最高權限，影響多個主流Linux發行版。 glibc為Linux系統的核心函式庫之一，提供記憶體管理、檔案存取、網路通訊、字元編碼轉換及多語言支援等基本功能，為Debian、Ubuntu、Red Hat Enterprise Linux（RHEL）及Fedora等主流Linux發行版所採用。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c1ce1aa164cf",
+   "kind": "news",
+   "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:17+00:00",
+   "updated": "2026-12-30T06:35:17+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181795",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月29日將4個漏洞新增至已知遭利用漏洞（KEV）目錄，分別影響IT服務管理平臺GLPI及其外掛GenericObject、工業與商用空調冷凍設備管理系統CAREL boss Supervisors，以及網頁文件驗證工具Nu Html Checker。CI"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "CISA新增4個已遭利用漏洞至KEV，涵蓋GLPI、CAREL及Nu Html Checker",
+    "desc": "美國網路安全與基礎設施安全局（CISA）於12月29日將4個漏洞新增至已知遭利用漏洞（KEV）目錄，分別影響IT服務管理平臺GLPI及其外掛GenericObject、工業與商用空調冷凍設備管理系統CAREL boss Supervisors，以及網頁文件驗證工具Nu Html Checker。CISA指出，這些漏洞已有遭利用的證據，要求美國聯邦文職行政機關於2027年1月1日完成修補或採取緩解措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:4a7991ddcbe4",
+   "kind": "news",
+   "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:23+00:00",
+   "updated": "2026-12-30T06:35:23+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181793",
+   "pts": [
+    "12月29日Google公告其雲端測試環境在聖誕假期遭到駭客入侵，關於Gemini 4 Hydrogen和Carbon這兩款已廣泛開放使用的AI模型，有部分版本程式碼遭竊。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+    "desc": "12月29日Google公告其雲端測試環境在聖誕假期遭到駭客入侵，關於Gemini 4 Hydrogen和Carbon這兩款已廣泛開放使用的AI模型，有部分版本程式碼遭竊。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c7a23f66ca34",
+   "kind": "news",
+   "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:29+00:00",
+   "updated": "2026-12-30T06:35:29+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181792",
+   "pts": [
+    "數發部昨日（12月29日）揭露MyData系統服務量異常升高，研判有疑似個資外洩情形。數發部今天再度發布新聞稿，宣布自12月30日上午10時起開放MyData個人資料查詢服務，並公布該服務的網址https://check.moda.gov.tw，讓民眾確認自身資料是否受到此次個資外洩事件影響。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "數發部開放MyData個資外洩事件查詢服務，民眾可上網確認是否受影響",
+    "desc": "數發部昨日（12月29日）揭露MyData系統服務量異常升高，研判有疑似個資外洩情形。數發部今天再度發布新聞稿，宣布自12月30日上午10時起開放MyData個人資料查詢服務，並公布該服務的網址https://check.moda.gov.tw，讓民眾確認自身資料是否受到此次個資外洩事件影響。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:f48287990a61",
+   "kind": "news",
+   "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:35+00:00",
+   "updated": "2026-12-30T06:35:35+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181791",
+   "pts": [
+    "近期多國政府接連傳出資安事故，日本也發生政府數位服務系統遭駭事件，恐造成大量民眾個資外洩。日本數位廳於12月25日公布資安事故調查進展，指出透過政府數位服務平臺Mynaportal提供的電子申請系統及法人設立等一站式服務系統遭未經授權存取，可能導致約30萬人的個資外洩。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+    "desc": "近期多國政府接連傳出資安事故，日本也發生政府數位服務系統遭駭事件，恐造成大量民眾個資外洩。日本數位廳於12月25日公布資安事故調查進展，指出透過政府數位服務平臺Mynaportal提供的電子申請系統及法人設立等一站式服務系統遭未經授權存取，可能導致約30萬人的個資外洩。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:3ee66fdf8e95",
+   "kind": "news",
+   "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:41+00:00",
+   "updated": "2026-12-30T06:35:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181790",
+   "pts": [
+    "開源網路監控工具Cacti於12月27日發布資安公告，揭露重大身分驗證繞過漏洞GHSA-qpc4-4j9q-wc9g，CVSS風險分數為9.8。若企業採用Nginx搭配PHP-FPM部署Cacti，且Nginx未檢查請求存取的PHP檔案是否存在，攻擊者可能無須登入即可建立管理員帳號。這項漏洞影響Ca"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+    "desc": "開源網路監控工具Cacti於12月27日發布資安公告，揭露重大身分驗證繞過漏洞GHSA-qpc4-4j9q-wc9g，CVSS風險分數為9.8。若企業採用Nginx搭配PHP-FPM部署Cacti，且Nginx未檢查請求存取的PHP檔案是否存在，攻擊者可能無須登入即可建立管理員帳號。這項漏洞影響Cacti 1.2.0至1.2.31版及開發分支，目前尚未提供正式修補版本。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fa91cf489379",
+   "kind": "news",
+   "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-30T06:34:28+00:00",
+   "first_seen": "2026-12-30T06:35:47+00:00",
+   "updated": "2026-12-30T06:35:47+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181735",
+   "pts": [
+    "回顧2026年資安威脅發展，資安業者SentinelOne指出，駭客已利用AI代理（AI Agent）加快網路入侵速度，留給企業偵測威脅及採取應變措施的時間也因此縮短，駭客甚至企圖干擾AI資安分析工具的運作。2026年也接連發生重大漏洞在揭露後短時間內遭到利用、開源軟體供應鏈遭駭，以及AI模型突破測"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化",
+    "desc": "回顧2026年資安威脅發展，資安業者SentinelOne指出，駭客已利用AI代理（AI Agent）加快網路入侵速度，留給企業偵測威脅及採取應變措施的時間也因此縮短，駭客甚至企圖干擾AI資安分析工具的運作。2026年也接連發生重大漏洞在揭露後短時間內遭到利用、開源軟體供應鏈遭駭，以及AI模型突破測試環境隔離限制等資安事件。",
+    "summarize": true
+   }
+  },
   {
    "id": "CVE-2026-63468",
    "kind": "cve",
@@ -109,10 +439,10 @@
    }
   },
   {
-   "id": "CVE-2026-162081",
-   "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-162081",
-   "sub": "CVE-2026-162081 · CVSS 9.1",
+   "id": "grp:AI 平台:2026-12-30",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "2 個 CVE · 最高 CVSS 9.1",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -120,27 +450,26 @@
     "AI 平台"
    ],
    "cves": [
-    "CVE-2026-162081"
+    "CVE-2026-162081",
+    "CVE-2026-162161"
    ],
    "cvss": 9.1,
    "published": "2026-12-29T19:25:57+00:00",
    "first_seen": "2026-12-29T23:45:49+00:00",
-   "updated": "2026-12-29T23:45:49+00:00",
+   "updated": "2026-12-30T06:34:19+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
    "pts": [
+    "同日公布 2 個漏洞，最高 CVSS 9.1。",
     "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification b"
    ],
    "fix": "",
    "ai": false,
    "ai_ver": 0,
    "raw": {
-    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
-    "refs": [
-     "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L20-L30",
-     "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L232",
-     "https://github.com/coaidev/coai/issues/423",
-     "https://www.vulncheck.com/advisories/coai-through-4.0.0-improper-certificate-validation-via-newclient-in-utils-net-go"
+    "descs": [
+     "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
+     "RAGFlow 0.26.2 before 0.27.3 and 1.0.0-rc1 before 1.0.0-rc3 contains a missing authorization vulnerability allowing any authenticated user to read and modify system-wide settings via /api/v1/system/variables. Attackers can read secrets like mail.password and point sandbox.local.python_bin at /bin/sh so CodeExec agent nodes run commands as root in the API container."
     ]
    }
   },
@@ -868,6 +1197,36 @@
    "raw": {
     "title": "Google加速Android後量子密碼學轉型，從晶片安全開機延伸至應用程式簽署",
     "desc": "Google正從硬體層級著手，加速Android生態系統的後量子密碼學（Post-Quantum Cryptography，PQC）轉型。Google於12月公布相關技術部署進展，已在Pixel 11導入後量子安全開機機制，並與裝置製造商及晶片業者合作，推動後續推出的Android裝置採用硬體支援的PQC防護機制。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e2f6ceb89285",
+   "kind": "news",
+   "title": "2026年AI資安年度回顧：從輔助攻擊走向自主化入侵",
+   "sub": "TWCERT/CC 資安新聞",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-29T09:14:00+00:00",
+   "first_seen": "2026-12-30T06:34:31+00:00",
+   "updated": "2026-12-30T06:34:31+00:00",
+   "src": "TWCERT/CC 資安新聞",
+   "url": "https://www.twcert.org.tw/tw/cp-104-11645-c0290-1.html",
+   "pts": [
+    "Google威脅情資小組(GTIG)與Mandiant於2026年11月16日發布研究報告，指出攻擊者運用AI技術，由生成攻擊程式碼與提供技術諮詢，逐步轉向利用AI Agent自主搜尋漏洞、執行入侵及調整攻擊策略。相關攻擊已影響政府、金融、零售及科技等產業，近半年來臺灣亦有企業因自動化攻擊導致個人資"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "2026年AI資安年度回顧：從輔助攻擊走向自主化入侵",
+    "desc": "Google威脅情資小組(GTIG)與Mandiant於2026年11月16日發布研究報告，指出攻擊者運用AI技術，由生成攻擊程式碼與提供技術諮詢，逐步轉向利用AI Agent自主搜尋漏洞、執行入侵及調整攻擊策略。相關攻擊已影響政府、金融、零售及科技等產業，近半年來臺灣亦有企業因自動化攻擊導致個人資料外洩。攻擊者同時利用AI服務從事憑證竊取、資源盜用及資訊操弄等活動。 AI 攻擊手法與技術演進 綜合整理2026年公開的資安事件，AI相關攻擊可依其運用方式區分為代理式自動化入侵、AI輔助攻擊與惡意程式開發、針對AI系統及供應鏈的攻擊，以及深偽詐騙與認知作戰。 在代理式自動化入侵方面，攻擊者利用 ARTEX、Cairn、CyberStrikeAI、Strix等框架，整合大型語言模型與既有滲透測試工具，自動執行目標偵察、漏洞掃描及入侵嘗試，並依執行結果調整攻擊策略。常見入侵途徑包含對外服務漏洞、應用程式介面(API)授權缺失、弱密碼及外洩憑證。取得初始存取權限後，攻擊者進一步執行權限提升、橫向移動、植入後門及資料竊取，部分案例亦涉及勒索軟體部署。 在AI輔助攻擊方面，攻擊者利用生成式AI分析程式碼、尋找漏洞、開發漏洞利用程式，以及修改惡意程式與釣魚內容。部分案例顯示，攻擊者已能利用AI協助發掘零時差漏洞，並縮短漏洞研究至實際利用所需的時間。 針對AI系統的攻擊則包含提示注入(Prompt Injection)、模型竊取、身分驗證繞過及AI服務憑證竊取。攻擊者可將惡意指令藏於網頁或檔案中，誘使AI代理執行未經授權的操作。此外，攻擊者亦透過竊取雲端及AI服務金鑰，盜用大型語言模型資源(LLMJacking)，使受害組織承擔額外運算費用。 AI供應鏈攻擊則逐漸擴及第三方套件、技能擴充套件(Skills)、模型情境協定(MCP)伺服器及AI程式開發工具。攻擊者透過植入惡意程式或竄改設定檔，使AI Agent在載入專案或呼叫工具時，執行非預期操作，進而造成原始碼、憑證及機敏資料外洩。 深偽詐騙與認知作戰方面，攻擊者利用AI合成影音、複製聲音及大量生成文字內容，假冒企業主管、政府官員或特定人士，進行社交工程、金融詐騙及不實訊息散布。 圖片來源：TWCERT/CC自行整理 整體觀察顯示，AI 並 未取代既有網路攻擊手法 ，而是降低攻擊技術門檻、縮短攻擊所需時間，並提升多目標並行攻擊的能力。同時，AI系統本身的工具權限、服務憑證及第三方元件，也成為新的攻擊面。 代理式攻擊框架加速漏洞利用 臺灣某電商平台技術服務業者於2026年10月發布調查報告，確認攻擊者利用ARTEX自動化攻擊框架，透過存在安全漏洞的第三方工具進入內部網路，進而取得訂單資料庫的存取權限。該業者雖已阻斷入侵活動，但整體事件最大可能影響範圍涉及上千家品牌與上百萬名民眾，遭存取的資料包含姓名、電話、配送地址、電子郵件",
     "summarize": true
    }
   },
@@ -12602,7 +12961,7 @@
    "cvss": 9.8,
    "published": "2026-12-09T22:17:45+00:00",
    "first_seen": "2026-12-10T09:46:10+00:00",
-   "updated": "2026-12-29T23:45:49+00:00",
+   "updated": "2026-12-30T06:34:19+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "pts": [
@@ -12645,6 +13004,7 @@
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
      "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.13, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.13 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.",
      "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.13, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.13 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests."
     ]
    }
@@ -38014,57 +38374,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-141960": [],
-  "CVE-2026-135497": [],
-  "CVE-2026-141111": [
-   "Citrix"
-  ],
-  "CVE-2026-141112": [
-   "Citrix"
-  ],
-  "CVE-2026-141113": [
-   "Citrix"
-  ],
-  "CVE-2026-149307": [],
-  "CVE-2026-149466": [],
-  "CVE-2026-149483": [],
-  "CVE-2026-149308": [],
-  "CVE-2026-149309": [],
-  "CVE-2026-149667": [],
-  "CVE-2026-100284": [],
-  "CVE-2026-129519": [],
-  "CVE-2026-145783": [],
-  "CVE-2026-55756": [],
-  "CVE-2026-57482": [],
-  "CVE-2026-149920": [],
-  "CVE-2026-149967": [],
-  "CVE-2026-149991": [],
-  "CVE-2026-18407": [],
-  "CVE-2026-129747": [],
-  "CVE-2026-137800": [],
-  "CVE-2026-142347": [],
-  "CVE-2026-149411": [],
-  "CVE-2026-149676": [],
-  "CVE-2026-149710": [],
-  "CVE-2026-10728": [],
-  "CVE-2026-144878": [],
-  "CVE-2026-133559": [],
-  "CVE-2026-133567": [],
-  "CVE-2026-28334": [],
-  "CVE-2026-55868": [],
-  "CVE-2026-55869": [],
-  "CVE-2026-57591": [],
-  "CVE-2026-57592": [],
-  "CVE-2026-141215": [],
-  "CVE-2026-149408": [],
-  "CVE-2026-149959": [],
-  "CVE-2026-57593": [],
-  "CVE-2026-141202": [],
-  "CVE-2026-144156": [],
-  "CVE-2026-144054": [],
-  "CVE-2026-125938": [],
-  "CVE-2026-136494": [],
-  "CVE-2026-136498": [],
   "CVE-2026-127925": [],
   "CVE-2026-144346": [],
   "CVE-2026-144010": [],
@@ -41319,10 +41628,59 @@
   "CVE-2026-155554": [],
   "CVE-2026-155563": [],
   "CVE-2026-155601": [],
-  "CVE-2026-155614": []
+  "CVE-2026-155614": [],
+  "CVE-2026-161581": [],
+  "CVE-2026-130001": [],
+  "CVE-2026-123067": [],
+  "CVE-2026-127004": [],
+  "CVE-2026-152615": [],
+  "CVE-2026-158204": [],
+  "CVE-2026-158205": [],
+  "CVE-2026-158207": [],
+  "CVE-2023-54432": [],
+  "CVE-2026-161538": [],
+  "CVE-2026-160792": [],
+  "CVE-2026-162061": [],
+  "CVE-2026-162082": [],
+  "CVE-2026-162146": [],
+  "CVE-2026-162149": [],
+  "CVE-2026-162161": [
+   "AI 平台"
+  ],
+  "CVE-2026-160199": [],
+  "CVE-2026-162052": [],
+  "CVE-2026-162155": [],
+  "CVE-2026-162158": [],
+  "CVE-2026-162317": [],
+  "CVE-2026-162324": [],
+  "CVE-2026-148127": [],
+  "CVE-2026-136597": [],
+  "CVE-2026-161472": [],
+  "CVE-2026-136270": [],
+  "CVE-2026-162169": [],
+  "CVE-2026-89018": [],
+  "CVE-2026-155689": [],
+  "CVE-2026-155690": [],
+  "CVE-2026-155692": [],
+  "CVE-2026-155696": [],
+  "CVE-2026-155697": [],
+  "CVE-2026-162048": [],
+  "CVE-2026-162110": [],
+  "CVE-2026-162252": [],
+  "CVE-2026-162278": [],
+  "CVE-2026-161883": [],
+  "CVE-2026-160796": [],
+  "CVE-2026-162079": [],
+  "CVE-2026-162303": [],
+  "CVE-2026-162073": [],
+  "CVE-2026-162289": [],
+  "CVE-2026-87717": [],
+  "CVE-2026-162118": [],
+  "CVE-2020-15175": [],
+  "CVE-2026-149358": []
  },
- "nvd_last": "2026-12-29T23:40:12+00:00",
- "kev_last": "2026-12-29T23:40:12+00:00",
+ "nvd_last": "2026-12-30T06:30:53+00:00",
+ "kev_last": "2026-12-30T06:30:53+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
@@ -41509,6 +41867,9 @@
   "tw:f3d87b984c0b",
   "tw:c2d12cafbf03",
   "tw:2e2d43edd1b2",
-  "tw:644baf7b2477"
+  "tw:644baf7b2477",
+  "tw:9e73bf731e1d",
+  "tw:b1ca9b6068b5",
+  "tw:cfb5f7a7c573"
  ]
 }
