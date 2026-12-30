@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T15:12:30+00:00",
+ "generated": "2026-12-30T23:43:12+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,7 +324,7 @@
   }
  ],
  "todo": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
    {
     "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種",
@@ -343,12 +343,12 @@
     "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    },
    {
-    "title": "GitLab 漏洞 CVE-2026-160913",
-    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
-   },
-   {
     "title": "Linux 核心 多個高風險漏洞",
     "desc": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy sk"
+   },
+   {
+    "title": "GitLab 漏洞 CVE-2026-160913",
+    "desc": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdi"
    }
   ],
   "ai": false
@@ -361,6 +361,31 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "CVE-2026-160460",
+   "kind": "cve",
+   "title": "AI 平台 漏洞 CVE-2026-160460",
+   "sub": "CVE-2026-160460 · CVSS 9.4",
+   "sev": "crit",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "AI 平台"
+   ],
+   "cves": [
+    "CVE-2026-160460"
+   ],
+   "cvss": 9.4,
+   "published": "2026-12-30T17:18:11+00:00",
+   "first_seen": "2026-12-30T23:48:49+00:00",
+   "src": "NVD",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160460",
+   "pts": [
+    "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions "
+   ],
+   "fix": "",
+   "ai": false
+  },
   {
    "id": "tw:c459df4f941e",
    "kind": "news",
@@ -682,6 +707,32 @@
    ],
    "fix": "",
    "ai": true
+  },
+  {
+   "id": "CVE-2026-149566",
+   "kind": "cve",
+   "title": "Broadcom VMware vCenter OS Command Injec",
+   "sub": "CVE-2026-149566 · CVSS 7.2",
+   "sev": "crit",
+   "kev": true,
+   "ransomware": false,
+   "products": [
+    "VMware"
+   ],
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "cvss": 7.2,
+   "published": "2026-12-30T00:00:00+00:00",
+   "first_seen": "2026-12-30T23:48:56+00:00",
+   "src": "CISA KEV",
+   "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+   "pts": [
+    "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with a",
+    "**已列入 CISA KEV 已遭利用清單**，請優先處理。"
+   ],
+   "fix": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。",
+   "ai": false
   },
   {
    "id": "CVE-2026-63468",
