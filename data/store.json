@@ -17,10 +17,6 @@
     "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
    },
    {
-    "title": "AI 平台 漏洞 CVE-2026-160460",
-    "desc": "An issue has been discovered in Langfuse that, under certain conditions, could allow an au"
-   },
-   {
     "title": "Broadcom VMware vCenter OS Command Injec",
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
@@ -31,11 +27,585 @@
    {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
+   },
+   {
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy sk"
    }
   ],
   "ai": false
  },
  "events": [
+  {
+   "id": "tw:49e43121bd1d",
+   "kind": "news",
+   "title": "突顯PQC產品競爭優勢，普鴻強調基礎架構、應用服務及資安三合一，兼顧攻擊面縮減及密碼學敏捷性",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181809",
+   "pts": [
+    "近期後量子密碼學（PQC）成為資安市場的熱門焦點，普鴻資訊12月29日召開法說會，在揭露PQC產品在金融業、政府及醫療院所等領域的市場導入進展之餘，該公司董事長林群國也進一步說明普鴻在PQC領域的技術發展，以及與其他業者在產品架構上的差異。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "突顯PQC產品競爭優勢，普鴻強調基礎架構、應用服務及資安三合一，兼顧攻擊面縮減及密碼學敏捷性",
+    "desc": "近期後量子密碼學（PQC）成為資安市場的熱門焦點，普鴻資訊12月29日召開法說會，在揭露PQC產品在金融業、政府及醫療院所等領域的市場導入進展之餘，該公司董事長林群國也進一步說明普鴻在PQC領域的技術發展，以及與其他業者在產品架構上的差異。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:fa0199f9c97c",
+   "kind": "news",
+   "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181855",
+   "pts": [
+    "美國國家安全局（NSA）12月2日發布〈立即採取行動邁向後量子〉（Immediate Actions to Push Toward Post-Quantum，PP-26-4956）資安指引，敦促國家安全系統（National Security Systems，NSS）的擁有者、營運者及供應商，立即採"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+    "desc": "美國國家安全局（NSA）12月2日發布〈立即採取行動邁向後量子〉（Immediate Actions to Push Toward Post-Quantum，PP-26-4956）資安指引，敦促國家安全系統（National Security Systems，NSS）的擁有者、營運者及供應商，立即採取行動，加速轉向後量子密碼學（PQC）。首要工作就是盤點現行密碼學技術，找出哪些系統使用需要更換或強化的演算法，再決定升級順序。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:b64fa1b82f00",
+   "kind": "news",
+   "title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181848",
+   "pts": [
+    "網通設備業者Ubiquiti於12月30日發布安全公告，修補UniFi OS共10項漏洞，其中3項為重大漏洞，CVSS風險評分最高達9.6分。攻擊者在特定條件下可繞過身分驗證存取設備，也可能利用其他漏洞取得敏感資訊，進而竄改外部目錄服務中的使用者帳號。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
+    "desc": "網通設備業者Ubiquiti於12月30日發布安全公告，修補UniFi OS共10項漏洞，其中3項為重大漏洞，CVSS風險評分最高達9.6分。攻擊者在特定條件下可繞過身分驗證存取設備，也可能利用其他漏洞取得敏感資訊，進而竄改外部目錄服務中的使用者帳號。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:0e341972c18b",
+   "kind": "news",
+   "title": "日本瑞穗、仙台及Kirayaka等3家銀行暫停網銀服務，因應新年長假資安風險，另有銀行暫停App或轉帳服務",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181853",
+   "pts": [
+    "日本金融業祭出預防性停機措施！日本大型銀行瑞穗銀行（Mizuho Bank），以及地方銀行仙台銀行（Sendai Bank）、Kirayaka銀行，於12月29日至31日先後宣布，為確保系統安全，在新年長假期間暫停網路銀行服務。此外，大光銀行也宣布暫停銀行App服務，DOCOMO SMTB網路銀行及"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本瑞穗、仙台及Kirayaka等3家銀行暫停網銀服務，因應新年長假資安風險，另有銀行暫停App或轉帳服務",
+    "desc": "日本金融業祭出預防性停機措施！日本大型銀行瑞穗銀行（Mizuho Bank），以及地方銀行仙台銀行（Sendai Bank）、Kirayaka銀行，於12月29日至31日先後宣布，為確保系統安全，在新年長假期間暫停網路銀行服務。此外，大光銀行也宣布暫停銀行App服務，DOCOMO SMTB網路銀行及SBJ銀行則針對轉帳服務採取限制措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:785cb2673e7c",
+   "kind": "news",
+   "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181852",
+   "pts": [
+    "亞都麗緻大飯店的經營者亞都麗緻於12月30日晚間發布重大訊息，代子公司麗緻管理顧問公司公告疑似會員個資外洩事件。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "亞都麗緻子公司委外會員管理系統疑似個資外洩",
+    "desc": "亞都麗緻大飯店的經營者亞都麗緻於12月30日晚間發布重大訊息，代子公司麗緻管理顧問公司公告疑似會員個資外洩事件。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:10a2617287ce",
+   "kind": "news",
+   "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181849",
+   "pts": [
+    "日本數位廳上周公布政府共用AI平臺「源內」（GENAI）的最新使用統計，自今年10月20日向各中央政府機關導入AI代理人使用環境以來，AI代理人的使用次數快速成長，12月7日當周首度超越一般對話式AI聊天功能，12月14日當周平均每個工作日的執行次數更達到4.7萬次，高於一般AI聊天的4萬次。 日本"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
+    "desc": "日本數位廳上周公布政府共用AI平臺「源內」（GENAI）的最新使用統計，自今年10月20日向各中央政府機關導入AI代理人使用環境以來，AI代理人的使用次數快速成長，12月7日當周首度超越一般對話式AI聊天功能，12月14日當周平均每個工作日的執行次數更達到4.7萬次，高於一般AI聊天的4萬次。 日本數位廳認為，政府使用AI正從向AI尋求建議，逐漸轉向由AI代為執行部分行政業務。此外，因應AI代理人的自主運作特性，日本數位廳也提出政府生成式AI採購及應用指引的修訂方向草案，將從6個面向強化AI代理人的資安及治理措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:297686241633",
+   "kind": "news",
+   "title": "Cyfirma倡議外部威脅態勢管理ETLM作法，結合早期預警與產業專屬欺敵技術",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181787",
+   "pts": [
+    "隨著駭客利用AI加速網路攻擊的各個環節，企業如何將資安防禦的時間點進一步提前，已成為值得關注的課題。總部設於新加坡及日本東京的資安業者Cyfirma，近日在臺說明其外部威脅態勢管理（External Threat Landscape Management，ETLM）作法，並闡述其先發制人式的資安防禦"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Cyfirma倡議外部威脅態勢管理ETLM作法，結合早期預警與產業專屬欺敵技術",
+    "desc": "隨著駭客利用AI加速網路攻擊的各個環節，企業如何將資安防禦的時間點進一步提前，已成為值得關注的課題。總部設於新加坡及日本東京的資安業者Cyfirma，近日在臺說明其外部威脅態勢管理（External Threat Landscape Management，ETLM）作法，並闡述其先發制人式的資安防禦思維。該公司強調從攻擊者的角度審視企業面臨的資安風險，藉由整合多項資安技術，力求在駭客策畫攻擊的階段就能掌握相關動向，協助企業提前採取防護措施。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:ed520e84ac19",
+   "kind": "news",
+   "title": "澳洲試辦IDLock身分保護服務，民眾可自行封鎖證件驗證防止身分遭冒用",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181846",
+   "pts": [
+    "為降低身分證件遺失、遭竊或個資外洩衍生的身分冒用及詐騙風險，澳洲政府於12月7日啟動身分保護服務IDLock的試辦計畫，約有1,000名民眾參與為期6周的測試，預計於2027年擴大至全國使用。民眾未來可透過政府共用服務平臺myGov，自行設定護照、駕照、健保卡等身分證件是否允許透過政府證件驗證服務（"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "澳洲試辦IDLock身分保護服務，民眾可自行封鎖證件驗證防止身分遭冒用",
+    "desc": "為降低身分證件遺失、遭竊或個資外洩衍生的身分冒用及詐騙風險，澳洲政府於12月7日啟動身分保護服務IDLock的試辦計畫，約有1,000名民眾參與為期6周的測試，預計於2027年擴大至全國使用。民眾未來可透過政府共用服務平臺myGov，自行設定護照、駕照、健保卡等身分證件是否允許透過政府證件驗證服務（Document Verification Service，DVS）進行驗證，並在有人使用或嘗試使用其證件資料進行身分驗證時，收到近乎即時的通知。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:3d6174cf2ba1",
+   "kind": "news",
+   "title": "【資安週報】1228～1231，政府MyData近46萬戶戶籍資料疑外洩，Cloudflare揭12月以來資安事件應變求助量暴增30倍",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181841",
+   "pts": [
+    "2026年歲末，國內外政府及金融業接連傳出重大資安事件，最受國人關切的是政府MyData平臺近46萬戶戶籍資料疑似外洩，數發部研判駭客利用AI工具繞過身分驗證機制，而多次資安檢測未能發現弱點及事後通知方式，均引發外界議論。針對通知機制，數發部原先表示，考量疑似外流資料不包含手機號碼、電子郵件地址等聯"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安週報】1228～1231，政府MyData近46萬戶戶籍資料疑外洩，Cloudflare揭12月以來資安事件應變求助量暴增30倍",
+    "desc": "2026年歲末，國內外政府及金融業接連傳出重大資安事件，最受國人關切的是政府MyData平臺近46萬戶戶籍資料疑似外洩，數發部研判駭客利用AI工具繞過身分驗證機制，而多次資安檢測未能發現弱點及事後通知方式，均引發外界議論。針對通知機制，數發部原先表示，考量疑似外流資料不包含手機號碼、電子郵件地址等聯絡資訊，以及郵寄通知可能衍生仿冒詐騙風險，因而採取網站查詢而非個別通知當事人的方式，12月31日經行政院長卓榮泰要求主動通知當事人後，數發部表示將與內政部合作寄發紙本通知信。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:71939a1837fd",
+   "kind": "news",
+   "title": "南韓已完成約3千個核心系統資安檢查，明年1月將提前部署自主資安AI模型",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181845",
+   "pts": [
+    "因應AI網路攻擊威脅日益增加，南韓總統府國家安保室周二（12/29）公布資安防禦措施的最新進展，目前已完成金融、電信及公部門約3,000個核心資訊系統的資安檢查，並利用AI檢測及強化電力、水資源、交通等關鍵基礎設施的資安防禦能力。南韓政府也將加速國產資安專用AI模型的開發，追加GPU等運算資源，在原"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "南韓已完成約3千個核心系統資安檢查，明年1月將提前部署自主資安AI模型",
+    "desc": "因應AI網路攻擊威脅日益增加，南韓總統府國家安保室周二（12/29）公布資安防禦措施的最新進展，目前已完成金融、電信及公部門約3,000個核心資訊系統的資安檢查，並利用AI檢測及強化電力、水資源、交通等關鍵基礎設施的資安防禦能力。南韓政府也將加速國產資安專用AI模型的開發，追加GPU等運算資源，在原訂2027年7月完成模型開發前，提前於明年1月將階段性版本投入實際應用，以建立可利用AI即時因應網路攻擊的防禦機制。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:89de8a45602e",
+   "kind": "news",
+   "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181838",
+   "pts": [
+    "針對MyData重大資安事件，行政院長卓榮泰今天（12/31）在行政院會要求全面檢討MyData的功能及安全性，並依照《個人資料保護法》規定通知當事人。數發部長林宜敬宣布，接下來將與內政部合作，主動寄發紙本通知信給所有疑似個資遭外洩的當事人，但對於外界關心的損害賠償問題，林宜敬並未當場承諾賠償，而是"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護",
+    "desc": "針對MyData重大資安事件，行政院長卓榮泰今天（12/31）在行政院會要求全面檢討MyData的功能及安全性，並依照《個人資料保護法》規定通知當事人。數發部長林宜敬宣布，接下來將與內政部合作，主動寄發紙本通知信給所有疑似個資遭外洩的當事人，但對於外界關心的損害賠償問題，林宜敬並未當場承諾賠償，而是強調公務機關負損害賠償責任的前提是違反個資法。此外，林宜敬也揭露，數發部今年11月曾自行利用一套美系先進AI資安模型檢測MyData，仍未發現漏洞，直到事發後改用另一套AI資安模型才發現。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a4e4a8846fa8",
+   "kind": "news",
+   "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181839",
+   "pts": [
+    "本日新聞焦點 ● Apache軟體基金會遭駭，Syncope展示環境成入侵破口 ● 日本數位廳電子申請系統、檔案共享系統接連被駭，大量個資恐外洩 ● 美政府首度點名受AI威脅的密碼演算法，籲加速移轉至後量子密碼學"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+    "desc": "本日新聞焦點 ● Apache軟體基金會遭駭，Syncope展示環境成入侵破口 ● 日本數位廳電子申請系統、檔案共享系統接連被駭，大量個資恐外洩 ● 美政府首度點名受AI威脅的密碼演算法，籲加速移轉至後量子密碼學",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:4f29790d951e",
+   "kind": "news",
+   "title": "Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181829",
+   "pts": [
+    "企業雲端軟體業者Zoho於12月30日揭露資安事件，兩名員工因社交工程攻擊而遭駭客入侵工作帳號，駭客利用其中一個帳號竊取部分客戶資料，可能包括發票、付款及合約資訊。Zoho提醒其客戶，駭客可能冒充該公司人員，利用真實的發票資訊或續約日期誘騙客戶付款。 駭客盜用員工帳號後，從Zoho保存客戶紀錄的系統"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩",
+    "desc": "企業雲端軟體業者Zoho於12月30日揭露資安事件，兩名員工因社交工程攻擊而遭駭客入侵工作帳號，駭客利用其中一個帳號竊取部分客戶資料，可能包括發票、付款及合約資訊。Zoho提醒其客戶，駭客可能冒充該公司人員，利用真實的發票資訊或續約日期誘騙客戶付款。 駭客盜用員工帳號後，從Zoho保存客戶紀錄的系統複製資料，可能外洩的個人資料包括客戶姓名、職稱、電子郵件地址及電話號碼，還有任職公司的名稱及地址。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:3afcb504705e",
+   "kind": "news",
+   "title": "傳Anthropic阻止駭客竊取Claude程式碼、敏感資料的行動",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181836",
+   "pts": [
+    "路透社引述消息人士報導，Anthropic近日偵測並阻止企圖竊取Claude模型資料的行動，未發現任何資料外洩。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "傳Anthropic阻止駭客竊取Claude程式碼、敏感資料的行動",
+    "desc": "路透社引述消息人士報導，Anthropic近日偵測並阻止企圖竊取Claude模型資料的行動，未發現任何資料外洩。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:a43e04f1bdb3",
+   "kind": "news",
+   "title": "日本數位廳電子申請系統、檔案共享系統接連被駭，恐有大量個資外洩",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181833",
+   "pts": [
+    "日本數位廳本週分別公告，透過公眾服務入口網站MyNaportal使用的電子申請系統及法人設立等一站式服務，以及政府解決方案服務（Government Solution Service，GSS）的檔案共享服務遭到未經授權的存取，警告可能有大量個資外洩。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "日本數位廳電子申請系統、檔案共享系統接連被駭，恐有大量個資外洩",
+    "desc": "日本數位廳本週分別公告，透過公眾服務入口網站MyNaportal使用的電子申請系統及法人設立等一站式服務，以及政府解決方案服務（Government Solution Service，GSS）的檔案共享服務遭到未經授權的存取，警告可能有大量個資外洩。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:d41e2a4cf2a6",
+   "kind": "news",
+   "title": "和泰汽車委外教育訓練平臺遭駭，部分員工個資外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181830",
+   "pts": [
+    "和泰汽車（和泰車）於12月30日發布重大訊息，表示委外教育訓練平臺服務廠商緯育公司發生資安事件。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "和泰汽車委外教育訓練平臺遭駭，部分員工個資外洩",
+    "desc": "和泰汽車（和泰車）於12月30日發布重大訊息，表示委外教育訓練平臺服務廠商緯育公司發生資安事件。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:014bcf89bbeb",
+   "kind": "news",
+   "title": "Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "憑證/CA"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181828",
+   "pts": [
+    "Apache軟體基金會（Apache Software Foundation，ASF）於12月21日發布公告，證實部分內部基礎設施遭到未經授權存取，ASF於12月8日發現攻擊者透過展示用的Apache Syncope環境入侵，進而存取部分內部系統、備份資料，以及儲存在其中的憑證。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+    "desc": "Apache軟體基金會（Apache Software Foundation，ASF）於12月21日發布公告，證實部分內部基礎設施遭到未經授權存取，ASF於12月8日發現攻擊者透過展示用的Apache Syncope環境入侵，進而存取部分內部系統、備份資料，以及儲存在其中的憑證。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:c60dfd861d5e",
+   "kind": "news",
+   "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "VMware"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181827",
+   "pts": [
+    "美國網路安全與基礎設施安全局（CISA）於12月30日將8個漏洞新增至已知遭利用漏洞（KEV）目錄，涵蓋端點安全管理設備Trellix HX Console、列印管理系統PaperCut NG/MF，以及VMware vCenter。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "CISA新增8項已遭利用漏洞至KEV，涵蓋Trellix、PaperCut與VMware vCenter",
+    "desc": "美國網路安全與基礎設施安全局（CISA）於12月30日將8個漏洞新增至已知遭利用漏洞（KEV）目錄，涵蓋端點安全管理設備Trellix HX Console、列印管理系統PaperCut NG/MF，以及VMware vCenter。",
+    "summarize": true
+   }
+  },
+  {
+   "id": "tw:e21eea9fa9a7",
+   "kind": "news",
+   "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
+   "sub": "iThome",
+   "sev": "note",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2026-12-31T11:03:41+00:00",
+   "first_seen": "2026-12-31T11:03:41+00:00",
+   "updated": "2026-12-31T11:03:41+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181826",
+   "pts": [
+    "韓國媒體DailySecure報導，11月聲稱駭入三星集團的勒索軟體組織Hyflock於12月28日釋出了部分資料，還要資安公司Check Point確認資料真實性。"
+   ],
+   "fix": "",
+   "ai": true,
+   "ai_ver": 0,
+   "raw": {
+    "title": "聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性",
+    "desc": "韓國媒體DailySecure報導，11月聲稱駭入三星集團的勒索軟體組織Hyflock於12月28日釋出了部分資料，還要資安公司Check Point確認資料真實性。",
+    "summarize": true
+   }
+  },
   {
    "id": "tw:48c8959c5e32",
    "kind": "news",
@@ -97,10 +667,10 @@
    }
   },
   {
-   "id": "CVE-2026-160460",
-   "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-160460",
-   "sub": "CVE-2026-160460 · CVSS 9.4",
+   "id": "grp:AI 平台:2026-12-31",
+   "kind": "group",
+   "title": "AI 平台 多個高風險漏洞",
+   "sub": "3 個 CVE · 最高 CVSS 9.4",
    "sev": "crit",
    "kev": false,
    "ransomware": false,
@@ -108,25 +678,28 @@
     "AI 平台"
    ],
    "cves": [
-    "CVE-2026-160460"
+    "CVE-2026-160460",
+    "CVE-2026-162891",
+    "CVE-2026-162908"
    ],
    "cvss": 9.4,
    "published": "2026-12-30T17:18:11+00:00",
    "first_seen": "2026-12-30T23:48:49+00:00",
-   "updated": "2026-12-30T23:48:49+00:00",
+   "updated": "2026-12-31T11:03:38+00:00",
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160460",
    "pts": [
+    "同日公布 3 個漏洞，最高 CVSS 9.4。",
     "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions "
    ],
    "fix": "",
    "ai": false,
    "ai_ver": 0,
    "raw": {
-    "desc": "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.",
-    "refs": [
-     "https://github.com/langfuse/langfuse/releases/tag/v3.227.3",
-     "https://github.com/langfuse/langfuse/releases/tag/v4.106.0"
+    "descs": [
+     "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.",
+     "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+     "Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google modules. The value is used directly as the host of outbound Vertex AI / Gemini requests, and the operator's Google credential is attached unconditionally as a bearer token. A user with schema-write access can set apiEndpoint in a class's moduleConfig, and a user with only query access can supply it as an inline parameter in a generative-google GraphQL request, causing the server to send the Google API key, or, when USE_GOOGLE_AUTH is enabled, a cloud-platform-scoped GCP OAuth2 access token, to an attacker-controlled host (SSRF). The existing baseURL validation added for other providers did not cover this field."
     ]
    }
   },
@@ -38701,87 +39274,6 @@
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-150712": [],
-  "CVE-2026-150457": [],
-  "CVE-2026-126307": [],
-  "CVE-2026-150666": [],
-  "CVE-2026-120972": [],
-  "CVE-2026-150654": [],
-  "CVE-2026-140329": [],
-  "CVE-2026-121654": [],
-  "CVE-2026-130644": [],
-  "CVE-2026-150288": [],
-  "CVE-2026-150420": [],
-  "CVE-2026-150685": [],
-  "CVE-2026-150670": [],
-  "CVE-2026-134320": [],
-  "CVE-2026-150603": [],
-  "CVE-2026-92614": [],
-  "CVE-2026-132253": [],
-  "CVE-2026-150678": [],
-  "CVE-2026-151019": [],
-  "CVE-2026-151021": [],
-  "CVE-2026-151025": [],
-  "CVE-2026-151029": [],
-  "CVE-2026-151034": [],
-  "CVE-2026-151035": [],
-  "CVE-2026-151036": [],
-  "CVE-2026-151040": [],
-  "CVE-2026-151041": [],
-  "CVE-2026-151042": [],
-  "CVE-2026-150761": [],
-  "CVE-2026-148855": [],
-  "CVE-2026-144121": [],
-  "CVE-2026-144123": [],
-  "CVE-2026-148655": [],
-  "CVE-2026-148658": [],
-  "CVE-2026-148661": [],
-  "CVE-2026-150561": [],
-  "CVE-2026-150602": [],
-  "CVE-2026-151073": [],
-  "CVE-2026-151064": [],
-  "CVE-2026-148743": [],
-  "CVE-2026-148749": [],
-  "CVE-2026-148761": [],
-  "CVE-2026-148795": [],
-  "CVE-2026-148796": [],
-  "CVE-2026-148797": [],
-  "CVE-2026-148799": [],
-  "CVE-2026-148803": [],
-  "CVE-2026-148818": [],
-  "CVE-2026-148819": [],
-  "CVE-2026-151066": [],
-  "CVE-2026-151059": [],
-  "CVE-2026-151063": [
-   "AI 平台"
-  ],
-  "CVE-2026-151067": [],
-  "CVE-2026-150724": [],
-  "CVE-2026-151061": [],
-  "CVE-2026-151068": [],
-  "CVE-2026-111176": [],
-  "CVE-2026-150725": [],
-  "CVE-2026-151062": [],
-  "CVE-2026-151060": [],
-  "CVE-2026-150763": [],
-  "CVE-2026-150765": [],
-  "CVE-2026-136086": [],
-  "CVE-2026-141003": [],
-  "CVE-2026-148745": [],
-  "CVE-2026-148756": [],
-  "CVE-2026-148775": [],
-  "CVE-2026-148777": [],
-  "CVE-2026-150717": [],
-  "CVE-2026-144105": [],
-  "CVE-2026-148781": [],
-  "CVE-2026-150723": [],
-  "CVE-2026-148787": [],
-  "CVE-2026-134923": [],
-  "CVE-2026-145705": [
-   "Windows Server",
-   "IIS"
-  ],
-  "CVE-2026-151154": [],
   "CVE-2026-150795": [],
   "CVE-2026-151155": [],
   "CVE-2026-151181": [],
@@ -42015,10 +42507,91 @@
   "CVE-2026-162836": [],
   "CVE-2026-162872": [],
   "CVE-2026-162873": [],
-  "CVE-2026-160618": []
+  "CVE-2026-160618": [],
+  "CVE-2026-128801": [],
+  "CVE-2026-128802": [],
+  "CVE-2026-128803": [],
+  "CVE-2026-128804": [],
+  "CVE-2026-128805": [],
+  "CVE-2026-128806": [],
+  "CVE-2026-128807": [],
+  "CVE-2026-128808": [],
+  "CVE-2026-128809": [],
+  "CVE-2026-128810": [],
+  "CVE-2026-128811": [],
+  "CVE-2026-128812": [],
+  "CVE-2026-128813": [],
+  "CVE-2026-128814": [],
+  "CVE-2026-128815": [],
+  "CVE-2026-128816": [],
+  "CVE-2026-162920": [],
+  "CVE-2026-162910": [],
+  "CVE-2022-51038": [],
+  "CVE-2026-162879": [],
+  "CVE-2026-162891": [
+   "AI 平台"
+  ],
+  "CVE-2026-162896": [],
+  "CVE-2026-162911": [],
+  "CVE-2026-52351": [],
+  "CVE-2026-162635": [],
+  "CVE-2026-128800": [],
+  "CVE-2026-152453": [],
+  "CVE-2026-162739": [],
+  "CVE-2026-162740": [],
+  "CVE-2026-162900": [],
+  "CVE-2026-162901": [],
+  "CVE-2026-162918": [],
+  "CVE-2026-162888": [],
+  "CVE-2026-162892": [],
+  "CVE-2026-162880": [],
+  "CVE-2026-162887": [],
+  "CVE-2026-159843": [],
+  "CVE-2026-159880": [],
+  "CVE-2026-159892": [],
+  "CVE-2026-159092": [],
+  "CVE-2026-159819": [],
+  "CVE-2026-159823": [],
+  "CVE-2026-145377": [],
+  "CVE-2026-162883": [],
+  "CVE-2026-162884": [],
+  "CVE-2026-162899": [],
+  "CVE-2026-52352": [],
+  "CVE-2027-21409": [],
+  "CVE-2027-21410": [],
+  "CVE-2026-162897": [],
+  "CVE-2026-162885": [],
+  "CVE-2026-162908": [
+   "AI 平台"
+  ],
+  "CVE-2026-152486": [],
+  "CVE-2026-162643": [],
+  "CVE-2026-145403": [],
+  "CVE-2026-162881": [
+   "AI 平台"
+  ],
+  "CVE-2026-154266": [],
+  "CVE-2026-159876": [],
+  "CVE-2026-159844": [],
+  "CVE-2026-159881": [],
+  "CVE-2026-132528": [],
+  "CVE-2026-145439": [],
+  "CVE-2026-161315": [],
+  "CVE-2026-161317": [],
+  "CVE-2026-162913": [],
+  "CVE-2025-71508": [],
+  "CVE-2026-162893": [],
+  "CVE-2026-159846": [],
+  "CVE-2026-159882": [],
+  "CVE-2026-159773": [],
+  "CVE-2026-159797": [],
+  "CVE-2026-159808": [],
+  "CVE-2026-159811": [],
+  "CVE-2026-159817": [],
+  "CVE-2026-159821": []
  },
- "nvd_last": "2026-12-31T02:43:28+00:00",
- "kev_last": "2026-12-31T02:43:28+00:00",
+ "nvd_last": "2026-12-31T10:58:01+00:00",
+ "kev_last": "2026-12-31T10:58:01+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
