@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:26:27+00:00",
+ "generated": "2027-01-01T23:39:34+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -1388,7 +1388,7 @@
   {
    "id": "CVE-2026-162149",
    "kind": "cve",
-   "title": "Node.js 漏洞 CVE-2026-162149",
+   "title": "Node.js 阻斷服務漏洞",
    "sub": "CVE-2026-162149 · CVSS 8.7",
    "sev": "high",
    "kev": false,
@@ -1405,10 +1405,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162149",
    "pts": [
-    "adm-zip 0.5.15 before 0.6.2 contains an inefficient algorithmic complexity vulnerability in makeTemporaryFolders() in zipFile.js that costs "
+    "影響 Node.js 的 adm-zip 0.5.15 至 0.6.2 前版本，**可導致事件迴圈阻塞與數 GB 記憶體耗盡**。",
+    "攻擊者僅需提供特製的 64 KB 壓縮檔即可觸發（CVSS 8.7），目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:AI 平台:2026-12-30",
@@ -1534,7 +1535,7 @@
   {
    "id": "grp:Linux:2026-12-30",
    "kind": "group",
-   "title": "Linux 核心 多個高風險漏洞",
+   "title": "Linux 核心越界寫入漏洞",
    "sub": "2 個 CVE · 最高 CVSS 8.4",
    "sev": "high",
    "kev": false,
@@ -1552,16 +1553,16 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161637",
    "pts": [
-    "同日公布 2 個漏洞，最高 CVSS 8.4。",
-    "In the Linux kernel, the following vulnerability has been resolved: gpiolib: fix stack out-of-bounds access in gpiochip_add_hog() In gpiochi"
+    "影響 Linux 核心 gpiolib 與網路子系統，**解析異常裝置樹或處理隧道封包時可引發越界寫入與記憶體異常**。",
+    "CVSS 最高 8.4，包含 2 個 CVE，核心已釋出修正程式，目前尚未遭利用或用於勒索軟體。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-161555",
    "kind": "cve",
-   "title": "AI 平台 漏洞 CVE-2026-161555",
+   "title": "OpenClaw 存取控制漏洞",
    "sub": "CVE-2026-161555 · CVSS 8.6",
    "sev": "high",
    "kev": false,
@@ -1578,10 +1579,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161555",
    "pts": [
-    "OpenClaw through 2026.12.23 contains an improper access control vulnerability in OpenShellFsBridge that allows sandboxed agents to access ho"
+    "影響 OpenClaw 至 2026.12.23 版，沙箱代理可繞過隔離存取主機 .git 目錄，**讀取憑證或執行任意命令**。",
+    "當主機執行 Git 指令時將以操作員權限觸發惡意 hook（CVSS 8.6），目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "grp:Linux:2026-12-29",
@@ -2151,7 +2153,7 @@
   {
    "id": "CVE-2026-161184",
    "kind": "cve",
-   "title": "OpenSSH 漏洞 CVE-2026-161184",
+   "title": "OpenSSH 票證替換漏洞",
    "sub": "CVE-2026-161184 · CVSS 8.2",
    "sev": "high",
    "kev": false,
@@ -2168,10 +2170,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161184",
    "pts": [
-    "sshd in OpenSSH before 10.7 sometimes allows ticket substitution attacks by man-in-the-middle attackers between the server and its KDC. This"
+    "影響 OpenSSH 10.7 前版本的 sshd，因缺少驗證且快取初始化主體錯誤，**可能遭中間人進行票證替換攻擊**。",
+    "需由位於伺服器與 KDC 間的中間人發動攻擊（CVSS 8.2），目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "tw:38c6c3af52b5",
@@ -3309,7 +3312,7 @@
   {
    "id": "grp:AI 平台:2026-12-24",
    "kind": "group",
-   "title": "AI 平台多項驗證與授權漏洞",
+   "title": "AI 平台多項權限繞過漏洞",
    "sub": "8 個 CVE · 最高 CVSS 9.6",
    "sev": "crit",
    "kev": false,
@@ -3333,11 +3336,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
    "pts": [
-    "同日公布 8 個漏洞，最高 CVSS 9.6。",
-    "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy"
+    "影響 Google Agent Mesh、IBM ContextForge 與 Open WebUI 等產品，**可導致驗證繞過、跨租戶存取或腳本執行**。",
+    "CVSS 最高 9.6，涵蓋 8 個 CVE，部分漏洞需登入或特定設定；目前尚未遭利用。"
    ],
-   "fix": "升級至 v0.3.0 以上（依原文擷取）",
-   "ai": false
+   "fix": "Google Agent Mesh 升級至 v0.3.0；其餘未提供修補資訊。",
+   "ai": true
   },
   {
    "id": "tw:aa7bebbc3e96",
@@ -3855,7 +3858,7 @@
   {
    "id": "grp:AI 平台:2026-12-23",
    "kind": "group",
-   "title": "AI 平台多項未驗證存取漏洞",
+   "title": "AI 平台未驗證存取漏洞",
    "sub": "6 個 CVE · 最高 CVSS 9.9",
    "sev": "crit",
    "kev": false,
@@ -3877,11 +3880,11 @@
    "src": "NVD",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192",
    "pts": [
-    "同日公布 6 個漏洞，最高 CVSS 9.9。",
-    "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configur"
+    "影響 Flowise、SGLang、Dify、DeepTutor 及 Agent Sandbox，**可導致機密外洩、未授權存取或阻斷服務**。",
+    "CVSS 最高 9.9，涵蓋 6 個 CVE，攻擊者多無須驗證即可遠端觸發；目前尚未遭利用。"
    ],
    "fix": "",
-   "ai": false
+   "ai": true
   },
   {
    "id": "CVE-2026-155099",
@@ -27295,99 +27298,6 @@
    "url": "https://www.ithome.com.tw/news/180074",
    "pts": [
     "網路設備與資安業者思科（Cisco）開源AI代理行為偵測工具Project Quarry，可分析AI代理執行任務期間的工具呼叫、工具執行結果及各項操作的先後順序，協助資安團隊辨識可疑行為。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:3309da34425f",
-   "kind": "news",
-   "title": "全球仍有逾萬臺GitLab執行個體暴露於兩個滿分漏洞威脅，臺灣也有46臺",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T18:24:19+00:00",
-   "first_seen": "2026-11-02T18:24:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180145",
-   "pts": [
-    "在GitLab於10月中、下旬，先後揭露與修補兩個CVSS滿分重大漏洞後，資安監測組織Shadowserver於11月2日示警，全球仍有大量GitLab執行個體暴露於這兩個漏洞的風險下，根據其掃描資料，全球每日約有3.9萬臺GitLab執行個體可直接從網際網路觀測，其中逾1.1萬臺仍受CVE-202"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:4502bfe36bdd",
-   "kind": "news",
-   "title": "日本防衛研究所分析AI網攻新威脅，從鎖定特定目標到跨系統、多手法攻擊，傳統政府資安應變通報面臨挑戰",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T18:24:19+00:00",
-   "first_seen": "2026-11-02T18:24:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180143",
-   "pts": [
-    "日本自今年9月以來接連發生未經授權存取及資料外洩事件，日本防衛省防衛研究所（NIDS）10月30日發布最新研究分析，指出AI帶來的主要變化並非攻擊技術突然大幅提升，而是能在短時間內擴大攻擊規模、加快攻擊節奏，也使既有資安通報與應變機制面臨挑戰。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:2f74e873a7dc",
-   "kind": "news",
-   "title": "駭客竄改第三方監控業者DNS紀錄，竊走Polymarket用戶270萬美元資產",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Java"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T18:24:19+00:00",
-   "first_seen": "2026-11-02T18:24:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180139",
-   "pts": [
-    "加密貨幣預測市場平臺Polymarket於10月29日再遭供應鏈攻擊，網站使用的第三方效能監控JavaScript遭惡意程式置換，攻擊者利用使用者已登入的交易工作階段出售交易部位、轉走資產。Polymarket在10月30日公布事故報告，確認遭竊金額為270萬美元，另將賠償120萬美元交易暫停造成的"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:5d890917ea7f",
-   "kind": "news",
-   "title": "【資安日報】11月2日，Binance遭竊約63億美元加密貨幣，創史上最大竊案，調查指向北韓駭客",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux",
-    "PHP"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T18:24:19+00:00",
-   "first_seen": "2026-11-02T18:24:19+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180134",
-   "pts": [
-    "本日新聞焦點 ● Binance遭竊63億美元加密貨幣，創最大竊案，調查指向北韓駭客 ● 串連PHP2Shell與Linux核心漏洞，中國駭客取得24臺防火牆root權限 ● Alpine Linux遭GitLab重大漏洞攻擊，重建基礎設施防範供應鏈風險"
    ],
    "fix": "",
    "ai": true
