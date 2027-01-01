@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:47:00+00:00",
+ "generated": "2027-01-01T00:37:46+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -361,6 +361,29 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:4538322998e7",
+   "kind": "news",
+   "title": "美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2027-01-01T00:42:39+00:00",
+   "first_seen": "2027-01-01T00:43:03+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181835",
+   "pts": [
+    "美國政府周三（12/30）發布聯合聲明，首度具體點名4類因超級智慧（Superintelligence，SI）研究進展而面臨安全風險的密碼學技術，呼籲各界加速移轉至後量子密碼學（Post-Quantum Cryptography，PQC），並立即針對其中最為脆弱的3類技術採取風險緩解措施。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:a2d1802f59da",
    "kind": "news",
