@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:37:46+00:00",
+ "generated": "2027-01-01T08:22:02+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -335,6 +335,10 @@
     "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
    },
    {
+    "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchang",
+    "desc": "Group-IB威脅情報團隊在2026年10月追蹤到一個其命名為CaravanCrawler的攻擊者，利用開源AI滲透測試框架，針對烏茲別克面向網際網路的整個位址空間展開攻擊。駭客"
+   },
+   {
     "title": "AI 平台 多個高風險漏洞",
     "desc": "An issue has been discovered in Langfuse that, under certain conditions, could allow an au"
    },
@@ -345,10 +349,6 @@
    {
     "title": "Ivanti 漏洞 CVE-2026-63468",
     "desc": "升級至 16.1.2 以上（依原文擷取）"
-   },
-   {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    }
   ],
   "ai": false
@@ -361,6 +361,98 @@
   "iThome": true
  },
  "events": [
+  {
+   "id": "tw:8fdb4e753a77",
+   "kind": "news",
+   "title": "37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2027-01-01T08:23:28+00:00",
+   "first_seen": "2027-01-01T08:23:31+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181863",
+   "pts": [
+    "專案管理平臺Basecamp開發商37signals揭露資安事件，有人利用該公司誤植於公開程式碼中的內部金鑰，讀取旗下多項服務約7.6萬個帳號的資料。該金鑰已公開超過一年，但37signals僅保留約一個月的存取紀錄，無法確認先前是否也有人利用該金鑰取得其客戶資料。 37signals表示，外部人士"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:df980a8ad89c",
+   "kind": "news",
+   "title": "新加坡警方2項電子服務因組態設定錯誤，導致逾200人個資外洩",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2027-01-01T08:23:28+00:00",
+   "first_seen": "2027-01-01T08:23:37+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181864",
+   "pts": [
+    "新加坡警方（Singapore Police Force，SPF）於12月30日公布正在調查涉及兩個警方電子服務系統、造成超過200人資料外洩的資安事件。"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:2fc76c385a88",
+   "kind": "news",
+   "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "Exchange"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2027-01-01T08:23:28+00:00",
+   "first_seen": "2027-01-01T08:23:49+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181860",
+   "pts": [
+    "Group-IB威脅情報團隊在2026年10月追蹤到一個其命名為CaravanCrawler的攻擊者，利用開源AI滲透測試框架，針對烏茲別克面向網際網路的整個位址空間展開攻擊。駭客利用AI代理人的安全防護缺口，使原本抗拒執行的AI代理人轉為遵從指令，攻擊尚未修補漏洞的Microsoft Exchan"
+   ],
+   "fix": "",
+   "ai": true
+  },
+  {
+   "id": "tw:01e9700251a0",
+   "kind": "news",
+   "title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+   "sub": "iThome",
+   "sev": "high",
+   "kev": false,
+   "ransomware": false,
+   "products": [
+    "其他"
+   ],
+   "cves": [],
+   "cvss": null,
+   "published": "2027-01-01T08:23:28+00:00",
+   "first_seen": "2027-01-01T08:23:55+00:00",
+   "src": "iThome",
+   "url": "https://www.ithome.com.tw/news/181859",
+   "pts": [
+    "資安業者Mooth及開發者jimmykane周四（12/31）分別揭露，macOS及Linux版ChatGPT Desktop會擅自上傳本機Git儲存庫中的程式碼及檔案。OpenAI已證實此一問題，且該問題已存在長達半年。"
+   ],
+   "fix": "",
+   "ai": true
+  },
   {
    "id": "tw:4538322998e7",
    "kind": "news",
@@ -27296,305 +27388,6 @@
    "url": "https://www.ithome.com.tw/news/180134",
    "pts": [
     "本日新聞焦點 ● Binance遭竊63億美元加密貨幣，創最大竊案，調查指向北韓駭客 ● 串連PHP2Shell與Linux核心漏洞，中國駭客取得24臺防火牆root權限 ● Alpine Linux遭GitLab重大漏洞攻擊，重建基礎設施防範供應鏈風險"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:025d73ec420d",
-   "kind": "news",
-   "title": "鑫傳及子公司遭駭客攻擊，部分檔案無法解密，影響內部作業系統運作",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180138",
-   "pts": [
-    "10月30日有線電視及寬頻服務廠商台灣數位光訊科技（台數科）發布資安重訊，透露該公司與子公司的部分資訊系統檔案遭到加密，影響內部系統運作；同一天台數科旗下的上櫃公司鑫傳國際多媒體科技（6856）也"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:55c6ff39dfa0",
-   "kind": "news",
-   "title": "台數科及子公司遭駭客攻擊，部分伺服器檔案遭加密",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180137",
-   "pts": [
-    "有線電視及寬頻服務廠商台灣數位光訊科技（台數科，股票代號6464）於10月30日，在股市公開資訊觀測站發布重大訊息，外部不明駭客對其與子公司的資訊系統發動網路攻擊，導致部分伺服器檔案遭惡意加密，內部作業的系統部分運作受到影響，初步評估沒有個資外洩，也沒有核心機密或重要文件外流，對公司營運及財務無重大"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:10524e4996c6",
-   "kind": "news",
-   "title": "康那香線上平臺委外服務廠商91APP遭駭，電商平臺訂單資料恐外洩",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180135",
-   "pts": [
-    "10月30日衛生用品廠商康那香（9919）於股市公開資訊觀測站發布重大訊息，其線上服務平臺的委外服務廠商91APP的資料庫遭受自動化攻擊，部分資料遭未經授權存取，其中包含康那香電子商城的訂單資料。康那香接獲通知後立即依據個資事故通報，並處理流程啟動應變機制，已依法向相關主管機關通報因應。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:a1e3508da5ed",
-   "kind": "news",
-   "title": "Ivanti再修補兩個ICS漏洞，CISA已列入KEV警告出現相關攻擊",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180131",
-   "pts": [
-    "Ivanti於10月29日更新安全公告，為SSL VPN設備Ivanti Connect Secure（ICS）額外修補兩個漏洞，分別為CVE-2026-111357與CVE-2026-118527。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:d883a9c512b3",
-   "kind": "news",
-   "title": "91APP遭駭波及臺灣無印良品，官網購物訂單資料恐外洩，日本MUJI App也傳不同資安事件",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180124",
-   "pts": [
-    "91APP遭駭事件波及眾多品牌客戶，該公司10月29日召開重大訊息記者會，公布最新調查結果，指出事件可能影響範圍最多達1,329家品牌。臺灣無印良品也於10月30日發表聲明，指出29日接獲第三方雲端服務商91APP通知，其訂單資料庫遭駭。由於MUJI無印良品官網購物的部分訂單資料存放於該資料庫，相關"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:c5fd8b82e42c",
-   "kind": "news",
-   "title": "日本公仔業者Good Smile Company遭駭，逾40萬張信用卡部分資料恐外洩，臺灣顧客也可能受影響",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180130",
-   "pts": [
-    "日本模型公仔業者Good Smile Company線上商店遭駭，逾40萬張信用卡的部分資訊可能外洩，更嚴重的是，付款頁面還遭到植入惡意程式，受此事件影響期間曾進行付款操作或將商品加入購物車的2,800名顧客，被列為完整信用卡資料可能外洩的對象。值得注意的是，收件地址位於臺灣的顧客雖不在完整信用卡資"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:3c99d50e0d36",
-   "kind": "news",
-   "title": "Alpine Linux遭GitLab重大漏洞攻擊，重建開發基礎設施防範供應鏈風險",
-   "sub": "iThome",
-   "sev": "high",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Linux"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180128",
-   "pts": [
-    "Alpine Linux專案於10月28日揭露其GitLab伺服器遭遇攻擊，迫使其關閉GitLab服務並重建伺服器。問題源自該專案未及時修補CVSS嚴重性達10.0分的GitLab漏洞CVE-2026-97229，導致攻擊者利用此漏洞發動攻擊。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:c137c2890f87",
-   "kind": "news",
-   "title": "Binance遭竊約63億美元加密貨幣，創史上最大竊案，調查指向北韓駭客",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180126",
-   "pts": [
-    "加密貨幣交易平臺Binance上周五公告10月29日發生資安事件，電子錢包遭人竊取63億美元等值token，但公司承諾會全額賠償。美國聯邦調查局（FBI）指北韓駭客為背後元兇。 Binance周五初步調查顯示，事件可能和一名DevOps工程師筆電被入侵有關，讓攻擊者得以存取服務容器，並上傳未經授權的"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:134d64a2a196",
-   "kind": "news",
-   "title": "無印良品、松屋系統被駭，分別外洩2,726萬、238萬筆會員個資",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180125",
-   "pts": [
-    "知名日本生活百貨連鎖無印良品及平價餐廳松屋於10月30日分別發布公告，受公司內部系統遭到非法存取影響，外洩官方App會員個資2,726萬及238萬筆。 擁有無印良品品牌的良品計畫公司指出，無印良品已確認內部系統遭未授權存取，使官方應用程式MUJI App一部分用戶資訊可能外洩。在發現異常時，公司已封"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:b148dce416c5",
-   "kind": "news",
-   "title": "繼日航後，Amadeus事件讓全日空外洩3.8萬名客戶個資",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T07:41:28+00:00",
-   "first_seen": "2026-11-02T07:41:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180123",
-   "pts": [
-    "繼上週日航資料外洩後，另一家日本龍頭航空公司全日空（ANA）於週末公告受到使用的票務系統Amadeus被駭影響，外洩約3.8萬名客戶資訊，並且可能已經有客戶被冒名登入系統帳號。 全日空和日航（JAL）一樣是西班牙票務及登機管理系統Amadeus的Altéa客戶。Amadeus IT Group於上週"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:7de7f7e124dd",
-   "kind": "news",
-   "title": "Cursor市集出現惡意Claude Code擴充套件，攻擊者企圖建立SSH後門",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T00:46:06+00:00",
-   "first_seen": "2026-11-02T00:46:06+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180119",
-   "pts": [
-    "AI程式碼編輯器業者Cursor近日公告，旗下擴充套件市集在10月29日出現遭植入惡意程式碼的Claude Code for VS Code擴充套件，攻擊者企圖在開發人員電腦建立SSH後門。受影響版本為2.1.312及2.1.313，可能有多達5,000名使用者受影響。惡意版本上架約11小時後遭到下"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:3a58ea01d457",
-   "kind": "news",
-   "title": "Infisical募資4,000萬美元，擴展AI代理憑證保護與存取管理",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "憑證/CA"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T00:46:06+00:00",
-   "first_seen": "2026-11-02T00:46:06+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180098",
-   "pts": [
-    "美國資安業者Infisical宣布完成4,000萬美元B輪融資，公司估值達6億美元。Infisical將利用本輪募資所得持續開發既有產品，並加碼投入AI代理安全產品的研發。"
-   ],
-   "fix": "",
-   "ai": true
-  },
-  {
-   "id": "tw:5f89aad28e3e",
-   "kind": "news",
-   "title": "數發部訂定通訊傳播控制系統資安防護基準，2027年元旦生效",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-02T00:46:06+00:00",
-   "first_seen": "2026-11-02T00:46:06+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180069",
-   "pts": [
-    "營運技術資安資訊分享與分析中心（OT-ISAC）近期盤點亞太地區關鍵基礎設施與營運技術（OT）資安政策變化，其中提到數位發展部已針對依《資通安全管理法》納管的通訊及傳播領域關鍵基礎設施提供者，訂定控制系統資安防護基準。根據數發部9月16日公告，這項新制將於2027年1月1日生效。"
    ],
    "fix": "",
    "ai": true
