@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:22:02+00:00",
+ "generated": "2027-01-01T17:26:27+00:00",
  "groups": [
   "網路與資安設備",
   "作業系統與伺服器",
@@ -324,19 +324,15 @@
   }
  ],
  "todo": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
-   {
-    "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種",
-    "desc": "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及"
-   },
-   {
-    "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，",
-    "desc": "微軟於12月24日發布資安公告，揭露Windows 11及Windows Server使用的SMB協定存在尚未修補的漏洞CVE-2026-126983，CVSS 3.1評分為7.4"
-   },
    {
     "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchang",
     "desc": "Group-IB威脅情報團隊在2026年10月追蹤到一個其命名為CaravanCrawler的攻擊者，利用開源AI滲透測試框架，針對烏茲別克面向網際網路的整個位址空間展開攻擊。駭客"
+   },
+   {
+    "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種",
+    "desc": "針對Microsoft IIS伺服器漏洞NemesIIS（CVE-2026-142748）的攻擊活動，出現新的演變，資安研究人員發現，攻擊者開始利用這個漏洞部署開源遠端控制與命令及"
    },
    {
     "title": "AI 平台 多個高風險漏洞",
@@ -349,6 +345,10 @@
    {
     "title": "Ivanti 漏洞 CVE-2026-63468",
     "desc": "升級至 16.1.2 以上（依原文擷取）"
+   },
+   {
+    "title": "AI 平台 多個高風險漏洞",
+    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
    }
   ],
   "ai": false
