@@ -25,12 +25,12 @@
     "desc": "依原廠公告套用修補或緩解措施；無法修補時應停止使用該產品（CISA 建議）。"
    },
    {
-    "title": "Ivanti 漏洞 CVE-2026-63468",
-    "desc": "升級至 16.1.2 以上（依原文擷取）"
+    "title": "Linux 核心 多個高風險漏洞",
+    "desc": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy sk"
    },
    {
-    "title": "AI 平台 多個高風險漏洞",
-    "desc": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient("
+    "title": "其他：37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+    "desc": "專案管理平臺Basecamp開發商37signals揭露資安事件，有人利用該公司誤植於公開程式碼中的內部金鑰，讀取旗下多項服務約7.6萬個帳號的資料。該金鑰已公開超過一年，但37s"
    }
   ],
   "ai": false
@@ -38796,147 +38796,10 @@
     "desc": "國泰航空（Cathay Pacific）、澳洲航空（Qantas Airlines）及馬來西亞航空（Malaysia Airlines）上週先後公布因航空訂位系統供應商Amadeus系統資安事件，導致大批客戶個資外流。 10月28、29日國泰航空接獲Amadeus IT Group通知，得知其系統帳號憑證被第三方人士用以非授權登入，並存取航空公司客戶訂位紀錄的事故，亦影響到國泰航空。",
     "summarize": true
    }
-  },
-  {
-   "id": "tw:da03ee2a5039",
-   "kind": "news",
-   "title": "荷蘭資安業者Hadrian獲4,000萬美元投資，擴展AI代理滲透測試業務",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-03T01:36:28+00:00",
-   "first_seen": "2026-11-03T01:36:28+00:00",
-   "updated": "2026-11-03T01:36:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180136",
-   "pts": [
-    "荷蘭資安業者Hadrian宣布完成4,000萬美元B輪募資，累計募資金額達6,500萬美元。Hadrian計畫將新資金投入歐洲、中東、非洲及美國的業務擴展，並增加工程與研究投入。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "荷蘭資安業者Hadrian獲4,000萬美元投資，擴展AI代理滲透測試業務",
-    "desc": "荷蘭資安業者Hadrian宣布完成4,000萬美元B輪募資，累計募資金額達6,500萬美元。Hadrian計畫將新資金投入歐洲、中東、非洲及美國的業務擴展，並增加工程與研究投入。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:76baf2a5ecfe",
-   "kind": "news",
-   "title": "PQC導入TLS面臨效能挑戰，交握延遲增加、防火牆相容性問題浮現",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-03T01:36:28+00:00",
-   "first_seen": "2026-11-03T01:36:28+00:00",
-   "updated": "2026-11-03T01:36:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180121",
-   "pts": [
-    "隨著後量子密碼學（Post-Quantum Cryptography，PQC）逐步應用於TLS連線，交握期間需要傳輸的資料量也可能增加，進而延長連線建立時間，甚至影響既有網路設備的正常運作。資安業者Red Sift近期彙整Google、Cloudflare及多項學術研究，分析PQC在實際網路環境中的"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "PQC導入TLS面臨效能挑戰，交握延遲增加、防火牆相容性問題浮現",
-    "desc": "隨著後量子密碼學（Post-Quantum Cryptography，PQC）逐步應用於TLS連線，交握期間需要傳輸的資料量也可能增加，進而延長連線建立時間，甚至影響既有網路設備的正常運作。資安業者Red Sift近期彙整Google、Cloudflare及多項學術研究，分析PQC在實際網路環境中的效能與相容性問題。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:186dd0a90926",
-   "kind": "news",
-   "title": "2026年第3季DDoS攻擊次數年增208%，短時間攻擊考驗企業防禦能力",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "其他"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-03T01:36:28+00:00",
-   "first_seen": "2026-11-03T01:36:28+00:00",
-   "updated": "2026-11-03T01:36:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180103",
-   "pts": [
-    "網路服務與資安業者Cloudflare公布2026年第3季分散式阻斷服務（DDoS）攻擊趨勢，該公司在旗下全球網路攔截1,820萬次網路層DDoS攻擊，較去年同期增加208%，平均每小時約8,226次。其中96%的攻擊持續不到10分鐘，98%的攻擊流量速率低於1Gbps。不過，超過1Tbps的超大流"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "2026年第3季DDoS攻擊次數年增208%，短時間攻擊考驗企業防禦能力",
-    "desc": "網路服務與資安業者Cloudflare公布2026年第3季分散式阻斷服務（DDoS）攻擊趨勢，該公司在旗下全球網路攔截1,820萬次網路層DDoS攻擊，較去年同期增加208%，平均每小時約8,226次。其中96%的攻擊持續不到10分鐘，98%的攻擊流量速率低於1Gbps。不過，超過1Tbps的超大流量攻擊從前一季805次降至251次，減少近69%。",
-    "summarize": true
-   }
-  },
-  {
-   "id": "tw:ce6ebc13fc13",
-   "kind": "news",
-   "title": "思科開源AI代理偵測工具Quarry，可分析多步驟操作找出可疑行為",
-   "sub": "iThome",
-   "sev": "note",
-   "kev": false,
-   "ransomware": false,
-   "products": [
-    "Cisco"
-   ],
-   "cves": [],
-   "cvss": null,
-   "published": "2026-11-03T01:36:28+00:00",
-   "first_seen": "2026-11-03T01:36:28+00:00",
-   "updated": "2026-11-03T01:36:28+00:00",
-   "src": "iThome",
-   "url": "https://www.ithome.com.tw/news/180074",
-   "pts": [
-    "網路設備與資安業者思科（Cisco）開源AI代理行為偵測工具Project Quarry，可分析AI代理執行任務期間的工具呼叫、工具執行結果及各項操作的先後順序，協助資安團隊辨識可疑行為。"
-   ],
-   "fix": "",
-   "ai": true,
-   "ai_ver": 2,
-   "raw": {
-    "title": "思科開源AI代理偵測工具Quarry，可分析多步驟操作找出可疑行為",
-    "desc": "網路設備與資安業者思科（Cisco）開源AI代理行為偵測工具Project Quarry，可分析AI代理執行任務期間的工具呼叫、工具執行結果及各項操作的先後順序，協助資安團隊辨識可疑行為。",
-    "summarize": true
-   }
   }
  ],
  "rules_version": 5,
  "decided": {
-  "CVE-2026-118469": [],
-  "CVE-2026-119584": [],
-  "CVE-2026-147424": [],
-  "CVE-2026-135192": [],
-  "CVE-2026-153348": [],
-  "CVE-2026-141544": [],
-  "CVE-2026-145855": [],
-  "CVE-2026-145683": [],
-  "CVE-2026-145679": [],
-  "CVE-2026-145680": [],
-  "CVE-2026-149052": [],
-  "CVE-2026-8246": [],
-  "CVE-2026-151084": [],
-  "CVE-2026-149261": [],
-  "CVE-2026-123794": [],
-  "CVE-2026-102482": [],
-  "CVE-2026-145151": [],
   "CVE-2026-145155": [],
   "CVE-2026-146495": [],
   "CVE-2026-151128": [],
@@ -42224,10 +42087,27 @@
   "CVE-2026-162597": [],
   "CVE-2026-163948": [],
   "CVE-2027-26761": [],
-  "CVE-2026-162599": []
+  "CVE-2026-162599": [],
+  "CVE-2026-82373": [],
+  "CVE-2026-163814": [],
+  "CVE-2026-82374": [],
+  "CVE-2027-26777": [],
+  "CVE-2026-52074": [],
+  "CVE-2026-163994": [],
+  "CVE-2026-164007": [],
+  "CVE-2025-70291": [],
+  "CVE-2026-52057": [],
+  "CVE-2026-163996": [],
+  "CVE-2026-163997": [],
+  "CVE-2026-163998": [],
+  "CVE-2026-163999": [],
+  "CVE-2026-164009": [],
+  "CVE-2026-164010": [],
+  "CVE-2026-43923": [],
+  "CVE-2026-52076": []
  },
- "nvd_last": "2027-01-01T23:39:34+00:00",
- "kev_last": "2027-01-01T23:39:34+00:00",
+ "nvd_last": "2027-01-02T06:19:44+00:00",
+ "kev_last": "2027-01-02T06:19:44+00:00",
  "news_skip": [
   "tw:0f0528290e30",
   "tw:e1ee68ce60be",
